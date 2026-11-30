@@ -1073,6 +1073,237 @@
       "correct_option_label": "C",
       "explanation": "The formula divides the allowed tolerance range (USL-LSL) by the total process variation (6 standard deviations).",
       "module": 3
+    },
+    {
+      "question_id": "M3_SC_Q1",
+      "question_text": "In a typical manufacturing supply chain, where does the flow of information usually start?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Factory",
+        "B": "Warehouse",
+        "C": "Customer",
+        "D": "Supplier"
+      },
+      "correct_option_label": "C",
+      "explanation": "Information (orders, demand) flows upstream starting from the customer; material flows downstream to the customer.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_SC_Q2",
+      "question_text": "Based on Discussion in Section 3.1.2, which of the following correctly represents the three main components of a supply chain?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Procurement, Production, Marketing",
+        "B": "Procurement (In-Bound), Manufacturing (In-House), Distribution (Out-Bound)",
+        "C": "Purchasing, Warehousing, Customer Relationship",
+        "D": "Supply, Demand, Delivery"
+      },
+      "correct_option_label": "B",
+      "explanation": "The course splits the supply chain into Inbound (procurement), In-house (manufacturing) and Outbound (distribution).",
+      "module": 3
+    },
+    {
+      "question_id": "M3_SC_Q3",
+      "question_text": "Which of the following activities is typically associated with Out-Bound Supply Chain management?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Supplier development and strategic sourcing",
+        "B": "capacity layout planning",
+        "C": "Distribution"
+      },
+      "correct_option_label": "C",
+      "explanation": "The outbound supply chain distributes finished products through the network to the end customer.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_SC_Q4",
+      "question_text": "A distributor in a supply chain is in an upstream position compared to a Factory. State if this statement is True or False.",
+      "question_type": "MCQ",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct_option_label": "B",
+      "explanation": "The distributor sits between the factory and the customer, so it is downstream of the factory.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_SC_Q5",
+      "question_text": "In supply chain terminology, which of the following statements is correct?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Material flows upstream, and information flows downstream",
+        "B": "Both material and information flow upstream",
+        "C": "Material flows downstream, and information flows upstream",
+        "D": "Both material and information flow downstream"
+      },
+      "correct_option_label": "C",
+      "explanation": "Goods move down towards the customer while orders and demand information move up towards suppliers.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_SC_Q6",
+      "question_text": "In the context of supply chain management, what does the Bullwhip Effect refer to?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "The reduction of supply chain layers due to e-commerce platforms",
+        "B": "The fluctuation in inventory levels caused by transportation delays",
+        "C": "The increasing amplification of order variations as they move upstream in the supply chain",
+        "D": "The delay in customer response to product promotions"
+      },
+      "correct_option_label": "C",
+      "explanation": "Small changes in customer demand grow into larger order swings at each layer further upstream.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_SC_Q7",
+      "question_text": "Which of the following is NOT a primary cause of the Bullwhip Effect in a supply chain?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Multiple layers between supplier and customer",
+        "B": "Delays in information and material flow between layers",
+        "C": "Frequent changes or fluctuations in demand",
+        "D": "Centralized forecasting and synchronized ordering across all layers"
+      },
+      "correct_option_label": "D",
+      "explanation": "Centralised forecasting and synchronised ordering reduce the bullwhip effect; the others cause it.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_SC_Q8",
+      "question_text": "How can one reduce bullwhip effect?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Stop the supply",
+        "B": "Collect point of sale data and share will all parties in supply chain",
+        "C": "Give price discount",
+        "D": "Increase the number of suppliers"
+      },
+      "correct_option_label": "B",
+      "explanation": "Sharing point-of-sale data lets every layer plan on real demand instead of amplified orders.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_SC_Q9",
+      "question_text": "What is the immediate consequence of Bullwhip effect in a supply chain?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "More inventory in the chain",
+        "B": "More layers in the supply chain"
+      },
+      "correct_option_label": "A",
+      "explanation": "Amplified orders lead each layer to build excess inventory.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_INV_Q1",
+      "question_text": "The type of inventory used to address price fluctuations is _______________.",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Safety stock",
+        "B": "Hedging inventory",
+        "C": "Pipeline inventory",
+        "D": "Cyclic inventory"
+      },
+      "correct_option_label": "B",
+      "explanation": "Hedging inventory is bought ahead to protect against expected price rises or fluctuations.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_INV_Q2",
+      "question_text": "The type of inventory in organisations due to lead time in business processes is called _________________.",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Cyclic inventory",
+        "B": "Pipeline inventory",
+        "C": "Safety stock",
+        "D": "Decoupling inventory"
+      },
+      "correct_option_label": "B",
+      "explanation": "Pipeline (in-transit) inventory exists because material takes time to move through the process.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_INV_Q3",
+      "question_text": "In inventory planning, organizations must decide both how much to order and when to order. These decisions aim to minimize which of the following sets of costs?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Ordering cost and holding cost",
+        "B": "Purchasing cost, transportation cost, and production cost",
+        "C": "Administrative cost, manpower cost, and training cost",
+        "D": "Setup cost, depreciation cost, and overhead cost"
+      },
+      "correct_option_label": "A",
+      "explanation": "How much and when to order trade off ordering cost against holding (carrying) cost.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_INV_Q4",
+      "question_text": "In an Economic Order Quantity (EOQ) Model, when the unit cost of carrying inventory increases, ____________________.",
+      "question_type": "MCQ",
+      "options": {
+        "A": "EOQ will increase",
+        "B": "EOQ will decrease",
+        "C": "Demand will increase",
+        "D": "Demand will decrease"
+      },
+      "correct_option_label": "B",
+      "explanation": "EOQ = √(2DS/H), so a higher holding cost H lowers the EOQ; demand is unaffected.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_INV_Q5",
+      "question_text": "What is the effect of increasing the holding cost (H) on the Economic order quantity (EOQ)?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "EOQ increases",
+        "B": "EOQ decreases",
+        "C": "EOQ stays the same",
+        "D": "EOQ becomes zero"
+      },
+      "correct_option_label": "B",
+      "explanation": "EOQ = √(2DS/H): a larger H gives a smaller order quantity.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_INV_Q6",
+      "question_text": "In the Economic Production Quantity (EPQ) model, which of the following statements is TRUE?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Production and demand occur simultaneously",
+        "B": "Holding cost is not considered",
+        "C": "Demand occurs only after production is completed"
+      },
+      "correct_option_label": "A",
+      "explanation": "In EPQ the item is consumed while it is being produced, so inventory builds up gradually.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_INV_Q7",
+      "question_text": "The EPQ model is most suitable for which type of situation?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "When items are purchased from an external supplier",
+        "B": "When items are produced internally and consumed simultaneously",
+        "C": "When inventory is replenished instantaneously",
+        "D": "When demand is highly irregular"
+      },
+      "correct_option_label": "B",
+      "explanation": "EPQ fits in-house production where output is used as it is made.",
+      "module": 3
+    },
+    {
+      "question_id": "M3_INV_Q8",
+      "question_text": "The main difference between the EOQ and EPQ models is that:",
+      "question_type": "MCQ",
+      "options": {
+        "A": "EOQ assumes gradual replenishment, EPQ assumes instantaneous replenishment",
+        "B": "EOQ ignores holding cost, EPQ includes it",
+        "C": "EOQ assumes instantaneous replenishment, EPQ assumes gradual replenishment"
+      },
+      "correct_option_label": "C",
+      "explanation": "An EOQ order arrives all at once; EPQ stock is replenished gradually at the production rate.",
+      "module": 3
     }
   ]
 }

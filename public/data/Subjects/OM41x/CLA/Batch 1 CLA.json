@@ -340,7 +340,7 @@
         "module": 2
       },
       {
-        "question_id": "CLA_M2_P01",
+        "question_id": "CLA_M2_SB_P01",
         "question_text": "Consider the below data on project network to solve the questions that follow.\n\n| Activity | Predecessor | Duration (weeks) |\n| --- | --- | --- |\n| A | - | 8 |\n| B | A | 3 |\n| C | A | 6 |\n| D | A | 4 |\n| E | B | 5 |\n| F | B | 4 |\n| G | C, E | 6 |\n| H | D | 6 |\n| I | F | 6 |\n| J | D | 4 |\n| K | G, H, I | 3 |\n| L | J, K | 3 |",
         "question_type": "SUBJECTIVE",
         "is_passage": true,
@@ -349,7 +349,7 @@
         "module": 2
       },
       {
-        "question_id": "CLA_M2_Q10",
+        "question_id": "CLA_M2_SB_Q01",
         "question_text": "Based on the given project network and activity durations, identify the critical path.",
         "question_type": "MCQ",
         "options": {
@@ -361,10 +361,10 @@
         "correct_option_label": "A",
         "explanation": "Path lengths: A-B-E-G-K-L = 28, A-B-F-I-K-L = 27, A-C-G-K-L = 26, A-D-H-K-L = 24, A-D-J-L = 15 weeks; the longest (28 weeks) is critical.",
         "module": 2,
-        "passage_id": "CLA_M2_P01"
+        "passage_id": "CLA_M2_SB_P01"
       },
       {
-        "question_id": "CLA_M2_Q11",
+        "question_id": "CLA_M2_SB_Q02",
         "question_text": "If activity A is delayed by 2 weeks, which of the following statements is most likely true?",
         "question_type": "MCQ",
         "options": {
@@ -376,10 +376,10 @@
         "correct_option_label": "B",
         "explanation": "A is on the critical path with zero slack, so a 2-week delay shifts every downstream critical activity and the project finish by 2 weeks.",
         "module": 2,
-        "passage_id": "CLA_M2_P01"
+        "passage_id": "CLA_M2_SB_P01"
       },
       {
-        "question_id": "CLA_M2_Q12",
+        "question_id": "CLA_M2_SB_Q03",
         "question_text": "Activity K has three predecessors — G, H, and I.\nIf any one of these predecessor activities is delayed, what is the most likely impact on Activity K?",
         "question_type": "MCQ",
         "options": {
@@ -391,10 +391,10 @@
         "correct_option_label": "B",
         "explanation": "An activity's early start is the latest early finish among all its predecessors, so K waits for whichever of G, H and I finishes last.",
         "module": 2,
-        "passage_id": "CLA_M2_P01"
+        "passage_id": "CLA_M2_SB_P01"
       },
       {
-        "question_id": "CLA_M2_Q13",
+        "question_id": "CLA_M2_SB_Q04",
         "question_text": "If activity F is delayed by 3 weeks and has a slack of only 1 week, what will happen to the project’s finish date?",
         "question_type": "MCQ",
         "options": {
@@ -406,10 +406,10 @@
         "correct_option_label": "B",
         "explanation": "Slack absorbs only 1 week of the 3-week delay, so the remaining 2 weeks push out the project finish (path A-B-F-I-K-L becomes 30 weeks).",
         "module": 2,
-        "passage_id": "CLA_M2_P01"
+        "passage_id": "CLA_M2_SB_P01"
       },
       {
-        "question_id": "CLA_M2_Q14",
+        "question_id": "CLA_M2_SB_Q05",
         "question_text": "Activity L has Finish-to-Start dependencies on J and K. If J finishes on time but K is delayed by 4 weeks, when is the earliest that L can start?",
         "question_type": "MCQ",
         "options": {
@@ -421,7 +421,119 @@
         "correct_option_label": "B",
         "explanation": "With Finish-to-Start links, L can start only after all predecessors finish, so it waits for the delayed K.",
         "module": 2,
-        "passage_id": "CLA_M2_P01"
+        "passage_id": "CLA_M2_SB_P01"
+      },
+      {
+        "question_id": "CLA_M3_SB_Q01",
+        "question_text": "An item has a daily demand of 200 units, and the lead time for supply is two days. There are 25 working days in a month. The ordering cost is ₹300 per order, and the annual carrying cost is ₹150 per unit. Determine how frequently the order should be placed with the supplier to minimize total inventory cost.",
+        "question_type": "MCQ",
+        "options": {
+          "A": "Every 2.45 working days",
+          "B": "Every 3.25 working days",
+          "C": "Every 1.80 working days",
+          "D": "Every 4.10 working days"
+        },
+        "correct_option_label": "A",
+        "explanation": "D = 200 × 25 × 12 = 60,000; EOQ = √(2 × 60,000 × 300 / 150) ≈ 490 units, which lasts 490 / 200 ≈ 2.45 working days.",
+        "module": 3
+      },
+      {
+        "question_id": "CLA_M3_SB_Q02",
+        "question_text": "An auto-component manufacturer requires a particular type of steel forging in large quantities. The annual demand for this item is 40,000 units, each costing ₹450. The cost of placing an order is ₹600, and the annual carrying cost is ₹100 per unit. What is the optimal order quantity?",
+        "question_type": "MCQ",
+        "options": {
+          "A": "793 units",
+          "B": "693 units",
+          "C": "853 units",
+          "D": "589 units"
+        },
+        "correct_option_label": "B",
+        "explanation": "EOQ = √(2 × 40,000 × 600 / 100) = √480,000 ≈ 693 units.",
+        "module": 3
+      },
+      {
+        "question_id": "CLA_M3_SB_Q03",
+        "question_text": "Excel Toys, a manufacturer of plastic toys, requires a steady supply of high-density polyethylene (HDPE) resin. The factory operates 250 days a year with a daily consumption of 4 tonnes. Each tonne costs ₹2,000. The ordering cost is ₹2,000 per order, and the annual carrying cost is ₹400 per tonne. Using the EOQ model, what is the total annual holding cost of the plan?",
+        "question_type": "MCQ",
+        "options": {
+          "A": "₹15,000",
+          "B": "₹20,000",
+          "C": "₹25,000",
+          "D": "₹18,000"
+        },
+        "correct_option_label": "B",
+        "explanation": "D = 1,000 t; EOQ = √(2 × 1,000 × 2,000 / 400) = 100 t; holding cost = (100 / 2) × 400 = ₹20,000.",
+        "module": 3
+      },
+      {
+        "question_id": "CLA_M3_SB_Q04",
+        "question_text": "Excel Toys, a manufacturer of plastic toys, uses 4 tonnes of HDPE resin per day and operates 250 days a year. The ordering cost is ₹2,000 per order, and the annual carrying cost is ₹400 per tonne. If the company implements improvement initiatives that reduce the ordering cost by 20%, what will be the new Economic Order Quantity (EOQ)?",
+        "question_type": "MCQ",
+        "options": {
+          "A": "100.00 tonnes",
+          "B": "89.44 tonnes",
+          "C": "120.00 tonnes",
+          "D": "79.20 tonnes"
+        },
+        "correct_option_label": "B",
+        "explanation": "S = ₹1,600; EOQ = √(2 × 1,000 × 1,600 / 400) = √8,000 ≈ 89.44 t.",
+        "module": 3
+      },
+      {
+        "question_id": "CLA_M3_SB_Q05",
+        "question_text": "GreenTech Appliances Ltd. manufactures eco-friendly air purifiers. The annual demand for one model is 48,000 units, and the production line can produce 240,000 units per year. The setup cost per production run is ₹1,800, and the annual holding cost is ₹10 per unit. The company operates 300 days a year, with demand occurring evenly throughout the year. Find the optimal production lot size.",
+        "question_type": "MCQ",
+        "options": {
+          "A": "4,200 units",
+          "B": "4,648 units",
+          "C": "5,000 units",
+          "D": "3,950 units"
+        },
+        "correct_option_label": "B",
+        "explanation": "EPQ = √(2 × 48,000 × 1,800 / (10 × (1 − 48,000/240,000))) = √21,600,000 ≈ 4,648 units.",
+        "module": 3
+      },
+      {
+        "question_id": "CLA_M3_SB_Q06",
+        "question_text": "If an organisation has acquired a firm that supplies raw material, which of the following costs would reduce?",
+        "question_type": "MCQ",
+        "options": {
+          "A": "Carrying cost",
+          "B": "Ordering cost",
+          "C": "Both",
+          "D": "None"
+        },
+        "correct_option_label": "B",
+        "explanation": "Owning the supplier cuts the cost of placing and processing orders; stock still has to be carried.",
+        "module": 3
+      },
+      {
+        "question_id": "CLA_M3_SB_Q07",
+        "question_text": "The Bullwhip Effect in supply chain management refers to:",
+        "question_type": "MCQ",
+        "options": {
+          "A": "Reduction in demand fluctuations along the supply chain",
+          "B": "Amplification of demand fluctuations as they move up the supply chain",
+          "C": "Elimination of lead time in the supply chain",
+          "D": "Synchronization of production and demand"
+        },
+        "correct_option_label": "B",
+        "explanation": "Small changes in customer demand are amplified into larger swings further upstream.",
+        "module": 3
+      },
+      {
+        "question_id": "CLA_M3_SB_Q08",
+        "question_text": "Which of the following is not a cause of the Bullwhip Effect?",
+        "question_type": "MCQ",
+        "options": {
+          "A": "Supply rationing",
+          "B": "Price fluctuations",
+          "C": "Improved information sharing between supply chain partners",
+          "D": "Demand forecasting errors"
+        },
+        "correct_option_label": "C",
+        "explanation": "Information sharing reduces the bullwhip effect; the others cause it.",
+        "module": 3
       },
       {
         "question_id": "CLA_M4_Q01",

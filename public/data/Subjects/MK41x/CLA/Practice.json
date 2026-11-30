@@ -140,6 +140,222 @@
       "module": 3
     },
     {
+      "question_id": "MK41x_M3_Q5",
+      "question_text": "Outbound channels: which channel type does **Booths** belong to?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Direct Response",
+        "B": "Broadcast Radio",
+        "C": "On-the-Ground Marketing"
+      },
+      "correct_option_label": "C",
+      "explanation": "Booths are on-the-ground (physical, event-based) marketing.",
+      "module": 3
+    },
+    {
+      "question_id": "MK41x_M3_Q6",
+      "question_text": "Outbound channels: which channel type does **Email** belong to?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Direct Response",
+        "B": "Broadcast Radio",
+        "C": "On-the-Ground Marketing"
+      },
+      "correct_option_label": "A",
+      "explanation": "Email is a direct response channel: a message sent to the individual that invites an action.",
+      "module": 3
+    },
+    {
+      "question_id": "MK41x_M3_Q7",
+      "question_text": "Outbound channels: which channel type does **Newspaper** belong to?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Direct Response",
+        "B": "Broadcast Radio",
+        "C": "On-the-Ground Marketing"
+      },
+      "correct_option_label": "B",
+      "explanation": "Newspapers are mass broadcast media, grouped with broadcast radio rather than direct response or on-ground marketing.",
+      "module": 3
+    },
+    {
+      "question_id": "MK41x_M3_P01",
+      "question_text": "A honey brand is building a Valentine's Day communication plan using the 6M framework (Mission, Market, Message, Media, Money, Metrics). Match each element of the plan to the right M.",
+      "question_type": "SUBJECTIVE",
+      "is_passage": true,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct_option_label": "",
+      "explanation": "Shared case for the 6M questions.",
+      "module": 3
+    },
+    {
+      "question_id": "MK41x_M3_Q8",
+      "question_text": "In this 6M plan, which element is: “Budget focused mainly on digital promotion.”",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Mission",
+        "B": "Metrics",
+        "C": "Market",
+        "D": "Media",
+        "E": "Message",
+        "F": "Money"
+      },
+      "correct_option_label": "F",
+      "explanation": "How much is spent and where is the Money decision.",
+      "module": 3,
+      "passage_id": "MK41x_M3_P01"
+    },
+    {
+      "question_id": "MK41x_M3_Q9",
+      "question_text": "In this 6M plan, which element is: “Digital, direct response, and on-ground channels.”",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Mission",
+        "B": "Metrics",
+        "C": "Market",
+        "D": "Media",
+        "E": "Message",
+        "F": "Money"
+      },
+      "correct_option_label": "D",
+      "explanation": "The channels used to reach the audience are the Media.",
+      "module": 3,
+      "passage_id": "MK41x_M3_P01"
+    },
+    {
+      "question_id": "MK41x_M3_Q10",
+      "question_text": "In this 6M plan, which element is: “Increase Valentine’s sales using honey as a symbol of love.”",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Mission",
+        "B": "Metrics",
+        "C": "Market",
+        "D": "Media",
+        "E": "Message",
+        "F": "Money"
+      },
+      "correct_option_label": "A",
+      "explanation": "The campaign objective is the Mission.",
+      "module": 3,
+      "passage_id": "MK41x_M3_P01"
+    },
+    {
+      "question_id": "MK41x_M3_Q11",
+      "question_text": "In this 6M plan, which element is: “Track reach, engagement, and sales.”",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Mission",
+        "B": "Metrics",
+        "C": "Market",
+        "D": "Media",
+        "E": "Message",
+        "F": "Money"
+      },
+      "correct_option_label": "B",
+      "explanation": "What is measured to judge success are the Metrics.",
+      "module": 3,
+      "passage_id": "MK41x_M3_P01"
+    },
+    {
+      "question_id": "MK41x_M3_Q12",
+      "question_text": "In this 6M plan, which element is: “Young urban couples and gift buyers.”",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Mission",
+        "B": "Metrics",
+        "C": "Market",
+        "D": "Media",
+        "E": "Message",
+        "F": "Money"
+      },
+      "correct_option_label": "C",
+      "explanation": "The target audience is the Market.",
+      "module": 3,
+      "passage_id": "MK41x_M3_P01"
+    },
+    {
+      "question_id": "MK41x_M3_Q13",
+      "question_text": "In this 6M plan, which element is: “Honey = natural, sweet love.”",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Mission",
+        "B": "Metrics",
+        "C": "Market",
+        "D": "Media",
+        "E": "Message",
+        "F": "Money"
+      },
+      "correct_option_label": "E",
+      "explanation": "What the campaign says is the Message.",
+      "module": 3,
+      "passage_id": "MK41x_M3_P01"
+    },
+    {
+      "question_id": "MK41x_M3_Q14",
+      "question_text": "Is “Sponsored influencer post” paid media or earned media?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Paid Media",
+        "B": "Earned Media"
+      },
+      "correct_option_label": "A",
+      "explanation": "The brand pays the influencer, so it is paid media.",
+      "module": 3
+    },
+    {
+      "question_id": "MK41x_M3_Q15",
+      "question_text": "Is “Instagram ads” paid media or earned media?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Paid Media",
+        "B": "Earned Media"
+      },
+      "correct_option_label": "A",
+      "explanation": "Ads bought on a platform are paid media.",
+      "module": 3
+    },
+    {
+      "question_id": "MK41x_M3_Q16",
+      "question_text": "Is “Social media shares by users” paid media or earned media?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Paid Media",
+        "B": "Earned Media"
+      },
+      "correct_option_label": "B",
+      "explanation": "Shares by users are free exposure the brand earns.",
+      "module": 3
+    },
+    {
+      "question_id": "MK41x_M3_Q17",
+      "question_text": "Is “Customer reviews on Google” paid media or earned media?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Paid Media",
+        "B": "Earned Media"
+      },
+      "correct_option_label": "B",
+      "explanation": "Reviews written by customers are earned media.",
+      "module": 3
+    },
+    {
+      "question_id": "MK41x_M3_Q18",
+      "question_text": "Is “Media coverage in newspapers” paid media or earned media?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Paid Media",
+        "B": "Earned Media"
+      },
+      "correct_option_label": "B",
+      "explanation": "Unpaid press coverage is earned media.",
+      "module": 3
+    },
+    {
       "question_id": "MK41x_M4_Q1",
       "question_text": "What kind of content does A and B represent in the diagram above?",
       "question_type": "MCQ",
