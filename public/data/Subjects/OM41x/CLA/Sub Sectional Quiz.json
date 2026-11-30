@@ -885,196 +885,6 @@
       "module": 2
     },
     {
-      "question_id": "M3_Q1",
-      "question_text": "Which of the following issues does a six-sigma program address?",
-      "question_type": "MCQ",
-      "options": {
-        "A": "Addressing issues faced by suppliers and trading partners",
-        "B": "Addressing quality issues",
-        "C": "Addressing employee motivation issues",
-        "D": "None of the above"
-      },
-      "correct_option_label": "B",
-      "explanation": "Six Sigma is a data-driven methodology specifically designed to reduce variation and eliminate defects in processes.",
-      "module": 3
-    },
-    {
-      "question_id": "M3_Q2",
-      "question_text": "Manufacturing firms measure defects in terms of “defects per million opportunities”",
-      "question_type": "MCQ",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "correct_option_label": "A",
-      "explanation": "DPMO is the standard metric used in Six Sigma to quantify quality performance across different process complexities.",
-      "module": 3
-    },
-    {
-      "question_id": "M3_Q3",
-      "question_text": "Which of the following system is a better method of quality management?",
-      "question_type": "MCQ",
-      "options": {
-        "A": "Detection and Correction",
-        "B": "Prevention and Elimination",
-        "C": "Detection and Elimination",
-        "D": "Prevention and Correction"
-      },
-      "correct_option_label": "B",
-      "explanation": "Focusing on prevention and the root-cause elimination of defects is more cost-effective and efficient than fixing errors after they occur.",
-      "module": 3
-    },
-    {
-      "question_id": "M3_Q4",
-      "question_text": "In DMAIC methodology, identifying possible sources of variation is done in _______ stage.",
-      "question_type": "MCQ",
-      "options": {
-        "A": "Define",
-        "B": "Analyze",
-        "C": "Improve",
-        "D": "Measure"
-      },
-      "correct_option_label": "B",
-      "explanation": "The 'Analyze' phase focuses on using data to identify the root causes of process problems and variation.",
-      "module": 3
-    },
-    {
-      "question_id": "M3_Q5",
-      "question_text": "Which of the following correctly represents the sequence of phases in the Six Sigma DMAIC methodology?",
-      "question_type": "MCQ",
-      "options": {
-        "A": "Define → Analyze → Measure → Improve → Control",
-        "B": "Define → Measure → Analyze → Improve → Control",
-        "C": "Design → Measure → Act → Implement → Control",
-        "D": "Define → Manage → Assess → Implement → Check"
-      },
-      "correct_option_label": "B",
-      "explanation": "DMAIC stands for Define, Measure, Analyze, Improve, and Control—the standard five-step process for Six Sigma improvements.",
-      "module": 3
-    },
-    {
-      "question_id": "M3_SPC_Q1",
-      "question_text": "Consider the quality control issues in an airline’s operation. Bad weather is a _________.",
-      "question_type": "MCQ",
-      "options": {
-        "A": "Common cause",
-        "B": "Assignable cause"
-      },
-      "correct_option_label": "A",
-      "explanation": "Common causes are inherent to the process or environment and are generally predictable or expected sources of variation.",
-      "module": 3
-    },
-    {
-      "question_id": "M3_SPC_Q2",
-      "question_text": "Customer specification limits represent the voice of the process.",
-      "question_type": "MCQ",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "correct_option_label": "B",
-      "explanation": "Specification limits represent the 'Voice of the Customer,' while control limits represent the 'Voice of the Process.'",
-      "module": 3
-    },
-    {
-      "question_id": "M3_SPC_Q3",
-      "question_text": "What is the main purpose of establishing control limits in Statistical Process Control (SPC)?",
-      "question_type": "MCQ",
-      "options": {
-        "A": "To define customer specifications for quality",
-        "B": "To identify variations caused by assignable (non-random) causes",
-        "C": "To eliminate the need for sampling",
-        "D": "To increase production speed"
-      },
-      "correct_option_label": "B",
-      "explanation": "Control limits help distinguish between natural random variation and variation that requires investigation and correction.",
-      "module": 3
-    },
-    {
-      "question_id": "M3_SPC_Q4",
-      "question_text": "For variable based measures we have ________________.",
-      "question_type": "MCQ",
-      "options": {
-        "A": "p chart",
-        "B": "X bar and R chart",
-        "C": "c chart",
-        "D": "None of the above"
-      },
-      "correct_option_label": "B",
-      "explanation": "X-bar and R charts are used for continuous data (variables) like weight, length, or time.",
-      "module": 3
-    },
-    {
-      "question_id": "M3_SPC_Q6",
-      "question_text": "What is the main purpose of using early detection rules in Statistical Process Control (SPC)?",
-      "question_type": "MCQ",
-      "options": {
-        "A": "To increase the sample size of the process",
-        "B": "To improve the visual appearance of control charts",
-        "C": "To detect non-random patterns or drifts in the process before defects occur",
-        "D": "To redefine the control limits for each batch"
-      },
-      "correct_option_label": "C",
-      "explanation": "Early detection rules (like Western Electric rules) flag trends or shifts that suggest a process is heading out of control.",
-      "module": 3
-    },
-    {
-      "question_id": "M3_CC_Q1",
-      "question_text": "What is the primary purpose of a c-chart in quality control?",
-      "question_type": "MCQ",
-      "options": {
-        "A": "To monitor variable data such as weight and temperature",
-        "B": "To monitor count data, such as the number of defects per unit",
-        "C": "To monitor the proportion of defective items",
-        "D": "To monitor the range of observations"
-      },
-      "correct_option_label": "B",
-      "explanation": "The c-chart is used for attributes when we are counting the total number of defects in a fixed-size sample.",
-      "module": 3
-    },
-    {
-      "question_id": "M3_CC_Q2",
-      "question_text": "Refer the problem on textile manufacturing. Suppose the average number of defects per unit is 4, what is the upper control limit (UCL) for the c-chart using 3-sigma limits?",
-      "question_type": "MCQ",
-      "options": {
-        "A": "3+ 3√3",
-        "B": "5+ 3√5",
-        "C": "2 + 3√2",
-        "D": "4 + 3√4"
-      },
-      "correct_option_label": "D",
-      "explanation": "The UCL for a c-chart is calculated as c + 3√c, where c is the average number of defects.",
-      "module": 3
-    },
-    {
-      "question_id": "M3_CC_Q6",
-      "question_text": "In process capability analysis, what does the Cp (Process Capability Index) represent?",
-      "question_type": "MCQ",
-      "options": {
-        "A": "The difference between the process mean and the target value",
-        "B": "The consistency or stability of the process over time",
-        "C": "The ratio of specification spread to process spread",
-        "D": "The rate of defects per produced unit"
-      },
-      "correct_option_label": "C",
-      "explanation": "Cp compares the width of the customer's tolerance limits to the natural spread of the process (6 sigma).",
-      "module": 3
-    },
-    {
-      "question_id": "M3_CC_Q7",
-      "question_text": "What is the correct formula for calculating the Process Capability Index (Cp)?",
-      "question_type": "MCQ",
-      "options": {
-        "A": "(USL+LSL)/6σ",
-        "B": "σ/(USL−LSL)",
-        "C": "(USL−LSL)/6σ",
-        "D": "(USL−LSL)/3σ"
-      },
-      "correct_option_label": "C",
-      "explanation": "The formula divides the allowed tolerance range (USL-LSL) by the total process variation (6 standard deviations).",
-      "module": 3
-    },
-    {
       "question_id": "M3_SC_Q1",
       "question_text": "In a typical manufacturing supply chain, where does the flow of information usually start?",
       "question_type": "MCQ",
@@ -1304,6 +1114,293 @@
       "correct_option_label": "C",
       "explanation": "An EOQ order arrives all at once; EPQ stock is replenished gradually at the production rate.",
       "module": 3
+    },
+    {
+      "question_id": "M4_Q1",
+      "question_text": "Which of the following issues does a six-sigma program address?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Addressing issues faced by suppliers and trading partners",
+        "B": "Addressing quality issues",
+        "C": "Addressing employee motivation issues",
+        "D": "None of the above"
+      },
+      "correct_option_label": "B",
+      "explanation": "Six Sigma is a data-driven methodology specifically designed to reduce variation and eliminate defects in processes.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_Q2",
+      "question_text": "Manufacturing firms measure defects in terms of “defects per million opportunities”",
+      "question_type": "MCQ",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct_option_label": "A",
+      "explanation": "DPMO is the standard metric used in Six Sigma to quantify quality performance across different process complexities.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_Q3",
+      "question_text": "Which of the following system is a better method of quality management?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Detection and Correction",
+        "B": "Prevention and Elimination",
+        "C": "Detection and Elimination",
+        "D": "Prevention and Correction"
+      },
+      "correct_option_label": "B",
+      "explanation": "Focusing on prevention and the root-cause elimination of defects is more cost-effective and efficient than fixing errors after they occur.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_Q4",
+      "question_text": "In DMAIC methodology, identifying possible sources of variation is done in _______ stage.",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Define",
+        "B": "Analyze",
+        "C": "Improve",
+        "D": "Measure"
+      },
+      "correct_option_label": "B",
+      "explanation": "The 'Analyze' phase focuses on using data to identify the root causes of process problems and variation.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_Q5",
+      "question_text": "Which of the following correctly represents the sequence of phases in the Six Sigma DMAIC methodology?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Define → Analyze → Measure → Improve → Control",
+        "B": "Define → Measure → Analyze → Improve → Control",
+        "C": "Design → Measure → Act → Implement → Control",
+        "D": "Define → Manage → Assess → Implement → Check"
+      },
+      "correct_option_label": "B",
+      "explanation": "DMAIC stands for Define, Measure, Analyze, Improve, and Control—the standard five-step process for Six Sigma improvements.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_TQM_Q1",
+      "question_text": "Which of the following are true with respect a Total Quality Management Program?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Suppliers will be required to submit quality inspection reports",
+        "B": "Top Management support is very critical for a TQM program to succeed",
+        "C": "Distributors will take training on use of QC tools"
+      },
+      "correct_option_label": "B",
+      "explanation": "TQM succeeds only with visible top-management commitment and support.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_SPC_Q1",
+      "question_text": "Consider the quality control issues in an airline’s operation. Bad weather is a _________.",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Common cause",
+        "B": "Assignable cause"
+      },
+      "correct_option_label": "A",
+      "explanation": "Common causes are inherent to the process or environment and are generally predictable or expected sources of variation.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_SPC_Q2",
+      "question_text": "Customer specification limits represent the voice of the process.",
+      "question_type": "MCQ",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "correct_option_label": "B",
+      "explanation": "Specification limits represent the 'Voice of the Customer,' while control limits represent the 'Voice of the Process.'",
+      "module": 4
+    },
+    {
+      "question_id": "M4_SPC_Q3",
+      "question_text": "What is the main purpose of establishing control limits in Statistical Process Control (SPC)?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "To define customer specifications for quality",
+        "B": "To identify variations caused by assignable (non-random) causes",
+        "C": "To eliminate the need for sampling",
+        "D": "To increase production speed"
+      },
+      "correct_option_label": "B",
+      "explanation": "Control limits help distinguish between natural random variation and variation that requires investigation and correction.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_SPC_Q4",
+      "question_text": "For variable based measures we have ________________.",
+      "question_type": "MCQ",
+      "options": {
+        "A": "p chart",
+        "B": "X bar and R chart",
+        "C": "c chart",
+        "D": "None of the above"
+      },
+      "correct_option_label": "B",
+      "explanation": "X-bar and R charts are used for continuous data (variables) like weight, length, or time.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_SPC_Q5",
+      "question_text": "In a financial services company a control chart was set-up using data collected on the time taken for approval of a loan process in hours. Which control chart will be appropriate for SPC in this case?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "X bar and R chart",
+        "B": "p chart",
+        "C": "c chart",
+        "D": "All of the above"
+      },
+      "correct_option_label": "A",
+      "explanation": "Approval time in hours is a continuous (variable) measure, so an X̄ and R chart is used.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_SPC_Q6",
+      "question_text": "What is the main purpose of using early detection rules in Statistical Process Control (SPC)?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "To increase the sample size of the process",
+        "B": "To improve the visual appearance of control charts",
+        "C": "To detect non-random patterns or drifts in the process before defects occur",
+        "D": "To redefine the control limits for each batch"
+      },
+      "correct_option_label": "C",
+      "explanation": "Early detection rules (like Western Electric rules) flag trends or shifts that suggest a process is heading out of control.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_SPC_Q7",
+      "question_text": "According to the SPC zone rules, which of the following patterns suggests a possible assignable cause in the process?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Random fluctuations around the centerline",
+        "B": "Six points in a row steadily increasing or decreasing",
+        "C": "Occasional point near the centerline",
+        "D": "Equal number of points above and below on an average"
+      },
+      "correct_option_label": "B",
+      "explanation": "A run of six points steadily rising or falling is a trend, a non-random signal of an assignable cause.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_SVC_Q1",
+      "question_text": "Why is it difficult to assure quality in services compared to products?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Because services can always be stored and tested in advance",
+        "B": "Because services are performances that cannot be counted, measured, or verified before delivery",
+        "C": "Because services are produced in a factory and delivered intact to the consumer",
+        "D": "Because consumers have no role in the service delivery process"
+      },
+      "correct_option_label": "B",
+      "explanation": "Services are performances: they cannot be counted, measured or checked before they are delivered.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_CC_Q1",
+      "question_text": "What is the primary purpose of a c-chart in quality control?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "To monitor variable data such as weight and temperature",
+        "B": "To monitor count data, such as the number of defects per unit",
+        "C": "To monitor the proportion of defective items",
+        "D": "To monitor the range of observations"
+      },
+      "correct_option_label": "B",
+      "explanation": "The c-chart is used for attributes when we are counting the total number of defects in a fixed-size sample.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_CC_Q2",
+      "question_text": "Refer the problem on textile manufacturing. Suppose the average number of defects per unit is 4, what is the upper control limit (UCL) for the c-chart using 3-sigma limits?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "3+ 3√3",
+        "B": "5+ 3√5",
+        "C": "2 + 3√2",
+        "D": "4 + 3√4"
+      },
+      "correct_option_label": "D",
+      "explanation": "The UCL for a c-chart is calculated as c + 3√c, where c is the average number of defects.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_CC_Q3",
+      "question_text": "What is the primary purpose of a p-chart in quality control?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "To monitor the number of defects per unit",
+        "B": "To monitor the time between failures",
+        "C": "To monitor the proportion of defective items in a sample",
+        "D": "To monitor the average of variable data"
+      },
+      "correct_option_label": "C",
+      "explanation": "A p-chart tracks the fraction of defective items in each sample.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_CC_Q4",
+      "question_text": "If the proportion defective (p̄) is 0.05 and the sample size is 100, what is the formula for calculating the standard deviation (σₚ) used in the control limits of a p-chart?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "√(0.05 × 100)",
+        "B": "√(0.05 × 0.95)",
+        "C": "√[0.05(1 – 0.05)/100]",
+        "D": "√[0.05(1 – 0.05) × 100]"
+      },
+      "correct_option_label": "C",
+      "explanation": "σₚ = √(p̄(1 − p̄)/n) = √(0.05 × 0.95 / 100).",
+      "module": 4
+    },
+    {
+      "question_id": "M4_CC_Q5",
+      "question_text": "In an X̄ and R chart, what does a point plotted outside the control limits indicate?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "The process is improving",
+        "B": "The sample size is too small",
+        "C": "The process is out of control",
+        "D": "The product specification limits have been exceeded"
+      },
+      "correct_option_label": "C",
+      "explanation": "A point beyond the control limits signals an assignable cause: the process is out of control.",
+      "module": 4
+    },
+    {
+      "question_id": "M4_CC_Q6",
+      "question_text": "In process capability analysis, what does the Cp (Process Capability Index) represent?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "The difference between the process mean and the target value",
+        "B": "The consistency or stability of the process over time",
+        "C": "The ratio of specification spread to process spread",
+        "D": "The rate of defects per produced unit"
+      },
+      "correct_option_label": "C",
+      "explanation": "Cp compares the width of the customer's tolerance limits to the natural spread of the process (6 sigma).",
+      "module": 4
+    },
+    {
+      "question_id": "M4_CC_Q7",
+      "question_text": "What is the correct formula for calculating the Process Capability Index (Cp)?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "(USL+LSL)/6σ",
+        "B": "σ/(USL−LSL)",
+        "C": "(USL−LSL)/6σ",
+        "D": "(USL−LSL)/3σ"
+      },
+      "correct_option_label": "C",
+      "explanation": "The formula divides the allowed tolerance range (USL-LSL) by the total process variation (6 standard deviations).",
+      "module": 4
     }
   ]
 }
