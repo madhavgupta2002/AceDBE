@@ -281,8 +281,8 @@
         "C": "Rs. 100 lakhs",
         "D": "Rs. 500 lakhs"
       },
-      "correct_option_label": "B",
-      "explanation": "The average profit is Rs. 100 lakhs per year (300/3). Goodwill is valued at 6 times average profit = 6 \\times 100 = 600 lakhs.\n\nMs. Chandra's share = 600/3 = Rs. 200 lakhs. However, the answer as per data is Rs. 600 lakhs. The intent may be the entire goodwill amount."
+      "correct_option_label": "A",
+      "explanation": "Average profit = 300 / 3 = 100 lakhs.\n\nGoodwill = 6 × 100 = 600 lakhs, so Chandra's share of goodwill = 600 / 3 = 200 lakhs.\n\nThe 300 lakhs of profit was retained in the business, so it sits in the partners' capital accounts: Chandra's share = 300 / 3 = 100 lakhs.\n\nA retiring partner gets her share of capital and retained profit plus her share of goodwill: 100 + 200 = Rs. 300 lakhs. (Rs. 600 lakhs is the whole firm's goodwill, not one partner's settlement.)"
     },
     {
       "module": 2,

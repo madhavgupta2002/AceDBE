@@ -235,8 +235,8 @@
         "C": "Rs. 100 lakhs",
         "D": "Rs. 500 lakhs"
       },
-      "correct_option_label": "B",
-      "explanation": "Average profit over 3 years = 300/3 = 100 lakhs per year.\n\nGoodwill valued at 6 times average profit = 6 × 100 = 600 lakhs.\n\nIn partnership accounting, when a partner retires, they receive their capital balance plus their share of revalued goodwill.\n\nWith equal profit sharing, Ms. Anita's settlement includes her portion of the 600 lakhs goodwill valuation."
+      "correct_option_label": "A",
+      "explanation": "Average profit = 300 / 3 = 100 lakhs.\n\nGoodwill = 6 × 100 = 600 lakhs, so Anita's share of goodwill = 600 / 3 = 200 lakhs.\n\nThe 300 lakhs of profit was retained in the business, so it sits in the partners' capital accounts: Anita's share = 300 / 3 = 100 lakhs.\n\nA retiring partner gets her share of capital and retained profit plus her share of goodwill: 100 + 200 = Rs. 300 lakhs. (Rs. 600 lakhs is the whole firm's goodwill, not one partner's settlement.)"
     },
     {
       "module": 2,

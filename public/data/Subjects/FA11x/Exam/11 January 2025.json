@@ -246,8 +246,8 @@
         "C": "Rs. 200 lakhs",
         "D": "Rs. 1200 lakhs"
       },
-      "correct_option_label": "C",
-      "explanation": "Average profit = 600/3 = 200 lakhs.\n\nGoodwill = 3 × 200 = 600 lakhs.\n\nAnita's share = 1/3 of Rs. 600 lakhs = Rs. 200 lakhs.\n\nThe calculation follows the goodwill valuation and partnership retirement settlement concepts."
+      "correct_option_label": "B",
+      "explanation": "Average profit = 600 / 3 = 200 lakhs.\n\nGoodwill = 3 × 200 = 600 lakhs, so Anita's share of goodwill = 600 / 3 = 200 lakhs.\n\nThe 600 lakhs of profit was retained in the business, so it sits in the partners' capital accounts: Anita's share = 600 / 3 = 200 lakhs.\n\nA retiring partner gets her share of capital and retained profit plus her share of goodwill: 200 + 200 = Rs. 400 lakhs."
     },
     {
       "question_id": "2361441461",
