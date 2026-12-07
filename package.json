@@ -4,9 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "predev": "node scripts/build-bank-manifest.js",
     "build:extension": "node scripts/zip-extension.js",
-    "prebuild": "node scripts/zip-extension.js && node scripts/build-answer-index.js",
+    "prebuild": "node scripts/zip-extension.js && node scripts/build-answer-index.js && node scripts/build-bank-manifest.js",
     "build:index": "node scripts/build-answer-index.js",
+    "build:manifest": "node scripts/build-bank-manifest.js",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",

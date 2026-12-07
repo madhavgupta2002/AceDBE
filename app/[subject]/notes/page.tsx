@@ -1,25 +1,28 @@
 import NotesPage from '@/components/NotesPage';
 import { Metadata } from 'next';
 import { Suspense } from 'react';
+import { subjectStaticParams } from '@/lib/subjectParams';
 
 interface NotesPageProps {
-  params: Promise<{
+  params: {
     subject: string;
-  }>;
-}
-
-export async function generateMetadata({ params }: NotesPageProps): Promise<Metadata> {
-  const { subject } = await params;
-  return {
-    title: `${subject.toUpperCase()} Notes`,
   };
 }
 
-export default async function NotesRoute({ params }: NotesPageProps) {
-  const { subject } = await params;
+// Prerender every subject's notes page at build time; unknown codes get the static 404.
+export const dynamicParams = false;
+export const generateStaticParams = subjectStaticParams;
+
+export function generateMetadata({ params }: NotesPageProps): Metadata {
+  return {
+    title: `${params.subject.toUpperCase()} Notes`,
+  };
+}
+
+export default function NotesRoute({ params }: NotesPageProps) {
   return (
     <Suspense>
-      <NotesPage subjectCode={subject} />
+      <NotesPage subjectCode={params.subject} />
     </Suspense>
   );
 }

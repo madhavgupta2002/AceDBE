@@ -10,6 +10,7 @@ import Button from './Button';
 import type { ExamPaperInfo, SubjectPyqInfo } from '@/lib/pyqService';
 import type { ExamPattern, QuestionFile } from '@/lib/types';
 import { resolveExamPattern } from '@/lib/cbtPattern';
+import { bankFileUrl } from '@/lib/questionLoader';
 import {
   BuiltCbtExam,
   DIGION_ENGINE_URL,
@@ -95,9 +96,7 @@ export default function CbtExam({
     let cancelled = false;
     (async () => {
       try {
-        const res = await fetch(
-          `/api/questions?bankType=Exam&subjectCode=${subject.code}&bankName=${encodeURIComponent(paper.bankName)}`
-        );
+        const res = await fetch(bankFileUrl('Exam', subject.code, paper.bankName));
         if (!res.ok) throw new Error('Could not load the paper.');
         const file: QuestionFile = await res.json();
         const resolved = resolveExamPattern(file);

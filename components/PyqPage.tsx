@@ -7,7 +7,7 @@ import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { Loader2 } from 'lucide-react';
 import { TermPyqGroup, ExamPaperInfo, SubjectPyqInfo } from '@/lib/pyqService';
-import { convertFileToQuestions } from '@/lib/questionLoader';
+import { bankFileUrl, convertFileToQuestions } from '@/lib/questionLoader';
 import { printExamPaper } from '@/lib/printExam';
 import CbtExam from './CbtExam';
 import Chip from './Chip';
@@ -84,11 +84,7 @@ export default function PyqPage() {
     setPrintingPaperKey(key);
 
     try {
-      const res = await fetch(
-        `/api/questions?bankType=Exam&subjectCode=${subject.code}&bankName=${encodeURIComponent(
-          paper.bankName
-        )}`
-      );
+      const res = await fetch(bankFileUrl('Exam', subject.code, paper.bankName));
 
       if (!res.ok) {
         throw new Error('Failed to load paper questions');

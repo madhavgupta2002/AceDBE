@@ -50,16 +50,19 @@ function convertToInternalFormat(
   };
 }
 
-// Load question file from public/data directory via API
-async function loadQuestionFile(
+/** Static URL of a bank file. Banks are served straight from the CDN (no serverless function per load). */
+export function bankFileUrl(bankType: 'CLA' | 'Exam' | 'Custom', subjectCode: string, bankName: string): string {
+  return `/data/Subjects/${[subjectCode, bankType, `${bankName}.json`].map(encodeURIComponent).join('/')}`;
+}
+
+// Load a question file from public/data
+export async function loadQuestionFile(
   bankType: 'CLA' | 'Exam' | 'Custom',
   subjectCode: string,
   bankName: string
 ): Promise<QuestionFile | null> {
   try {
-    const response = await fetch(
-      `/api/questions?bankType=${bankType}&subjectCode=${subjectCode}&bankName=${encodeURIComponent(bankName)}`
-    );
+    const response = await fetch(bankFileUrl(bankType, subjectCode, bankName));
 
     if (!response.ok) {
       console.error(`Failed to load questions: ${response.statusText}`);
@@ -82,33 +85,30 @@ export const compareModules = (a: string | number, b: string | number): number =
   return a.toString().localeCompare(b.toString());
 };
 
-// Bank info with display name
-interface BankInfo {
+// One entry per bank in public/data/banks.json (built by scripts/build-bank-manifest.js)
+interface BankManifestEntry {
   bankName: string;
   displayName: string;
+  modules: (string | number)[];
+  exam_date?: string;
 }
 
-// Get available banks for a subject and bank type
-async function getAvailableBanks(
-  bankType: 'CLA' | 'Exam' | 'Custom',
-  subjectCode: string
-): Promise<BankInfo[]> {
-  try {
-    const response = await fetch(
-      `/api/banks?bankType=${bankType}&subjectCode=${subjectCode}`
-    );
+type BankManifest = Record<string, Partial<Record<'CLA' | 'Exam' | 'Custom', BankManifestEntry[]>>>;
 
-    if (!response.ok) {
-      console.error(`Failed to get banks: ${response.statusText}`);
-      return [];
-    }
+let manifestPromise: Promise<BankManifest> | null = null;
 
-    const data = await response.json();
-    return data.banks || [];
-  } catch (error) {
-    console.error(`Error getting available banks:`, error);
-    return [];
+// Fetched once per page load; the file lists every subject, so switching subjects costs nothing extra.
+function loadBankManifest(): Promise<BankManifest> {
+  if (!manifestPromise) {
+    manifestPromise = fetch('/data/banks.json').then(response => {
+      if (!response.ok) throw new Error(`Failed to load bank manifest: ${response.statusText}`);
+      return response.json() as Promise<BankManifest>;
+    });
+    manifestPromise.catch(() => {
+      manifestPromise = null; // let a retry fetch again
+    });
   }
+  return manifestPromise;
 }
 
 // Load and convert questions for quiz
@@ -174,45 +174,16 @@ export interface SetWithModules {
 export async function getSetsWithModules(
   subjectCode: string
 ): Promise<{ cla: SetWithModules[]; exam: SetWithModules[]; custom: SetWithModules[] }> {
-  const [claBanks, examBanks, customBanks] = await Promise.all([
-    getAvailableBanks('CLA', subjectCode),
-    getAvailableBanks('Exam', subjectCode),
-    getAvailableBanks('Custom', subjectCode),
-  ]);
+  const entry = (await loadBankManifest())[subjectCode] ?? {};
 
-  const getModulesForBanks = async (banks: BankInfo[], bankType: 'CLA' | 'Exam' | 'Custom'): Promise<SetWithModules[]> => {
-    const setsWithModules: SetWithModules[] = [];
-
-    for (const bank of banks) {
-      const questionFile = await loadQuestionFile(bankType, subjectCode, bank.bankName);
-
-      if (questionFile && questionFile.questions) {
-        // Extract unique modules from questions
-        const modules = Array.from(
-          new Set(
-            questionFile.questions
-              .map(q => q.module)
-              .filter(Boolean) as (string | number)[]
-          )
-        ).sort(compareModules);
-
-        setsWithModules.push({
-          bankName: bank.bankName,
-          displayName: bank.displayName,
-          modules: modules,
-          bankType: bankType,
-          exam_date: questionFile.exam_metadata?.exam_date,
-        });
-      } else {
-        // If file couldn't be loaded, still add the set but with empty modules
-        setsWithModules.push({
-          bankName: bank.bankName,
-          displayName: bank.displayName,
-          modules: [],
-          bankType: bankType,
-        });
-      }
-    }
+  const getModulesForBanks = (bankType: 'CLA' | 'Exam' | 'Custom'): SetWithModules[] => {
+    const setsWithModules: SetWithModules[] = (entry[bankType] ?? []).map(bank => ({
+      bankName: bank.bankName,
+      displayName: bank.displayName,
+      modules: [...bank.modules].sort(compareModules),
+      bankType,
+      exam_date: bank.exam_date,
+    }));
 
     // Sort exam sets chronologically by date
     if (bankType === 'Exam') {
@@ -248,11 +219,5 @@ export async function getSetsWithModules(
     return setsWithModules;
   };
 
-  const [claSets, examSets, customSets] = await Promise.all([
-    getModulesForBanks(claBanks, 'CLA'),
-    getModulesForBanks(examBanks, 'Exam'),
-    getModulesForBanks(customBanks, 'Custom'),
-  ]);
-
-  return { cla: claSets, exam: examSets, custom: customSets };
+  return { cla: getModulesForBanks('CLA'), exam: getModulesForBanks('Exam'), custom: getModulesForBanks('Custom') };
 }
