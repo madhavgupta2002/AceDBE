@@ -758,6 +758,147 @@
         "correct_option_label": "C",
         "explanation": "X-bar and R charts are specifically for variable (measurable) data, not attribute (counted/categorical) data.",
         "module": 4
+      },
+      {
+        "question_id": "CLA_M4_Q17",
+        "question_text": "The differentiating factor(s) of services industry from product industry is/are",
+        "question_type": "MCQ",
+        "options": {
+          "A": "Services cannot be inventoried",
+          "B": "Services Firms do not sell products and vice versa",
+          "C": "Service workers need only interpersonal skills, but production workers need technical skills",
+          "D": "All of the above"
+        },
+        "correct_option_label": "A",
+        "explanation": "Services are perishable: they cannot be inventoried, measured or tested in advance. Service firms often sell products too, and service workers also need technical skills, so only (a) holds.",
+        "module": 4
+      },
+      {
+        "question_id": "CLA_M4_Q18",
+        "question_text": "In six sigma methodology, at which stage are the new standards established?",
+        "question_type": "MCQ",
+        "options": {
+          "A": "Define",
+          "B": "Measure",
+          "C": "Analyse",
+          "D": "Implement",
+          "E": "Control"
+        },
+        "correct_option_label": "E",
+        "explanation": "In DMAIC, the Control stage establishes standard procedures so the improved process does not slip back.",
+        "module": 4
+      },
+      {
+        "question_id": "CLA_M4_Q19",
+        "question_text": "Which tool is commonly used to determine the root causes of defects?",
+        "question_type": "MCQ",
+        "options": {
+          "A": "Control Chart",
+          "B": "Fishbone Diagram",
+          "C": "Histogram",
+          "D": "Flowchart"
+        },
+        "correct_option_label": "B",
+        "explanation": "The Fishbone (Ishikawa, cause-and-effect) diagram is used to trace defects back to their root causes.",
+        "module": 4
+      },
+      {
+        "question_id": "CLA_M4_Q20",
+        "question_text": "Formula for the upper control limit (UCL) in a C-Chart is:",
+        "question_type": "MCQ",
+        "options": {
+          "A": "3c̄",
+          "B": "c̄ + 3√c̄",
+          "C": "c̄ + 3c̄",
+          "D": "3√c̄"
+        },
+        "correct_option_label": "B",
+        "explanation": "For a c-chart the standard deviation is √c̄, so UCL = c̄ + 3√c̄.",
+        "module": 4
+      },
+      {
+        "question_id": "CLA_M4_Q21",
+        "question_text": "A p-Chart is best used to monitor:",
+        "question_type": "MCQ",
+        "options": {
+          "A": "Continuous measurements",
+          "B": "Count of non-conformities",
+          "C": "Fraction defective in a sample",
+          "D": "Mean of process readings"
+        },
+        "correct_option_label": "C",
+        "explanation": "A p-chart is an attribute chart that tracks the proportion (fraction) of defective items in a sample.",
+        "module": 4
+      },
+      {
+        "question_id": "CLA_M4_Q22",
+        "question_text": "If A₂ = 0.577 and R̄ = 4, X̄̄ = 25, find UCL and LCL for the X̄ chart.",
+        "question_type": "MCQ",
+        "options": {
+          "A": "UCL = 27.3, LCL = 22.7",
+          "B": "UCL = 26.1, LCL = 24.5",
+          "C": "UCL = 28.1, LCL = 22.3",
+          "D": "UCL = 25.3, LCL = 23.2"
+        },
+        "correct_option_label": "A",
+        "explanation": "A₂R̄ = 0.577 × 4 = 2.308. UCL = X̄̄ + A₂R̄ = 25 + 2.308 ≈ 27.3; LCL = X̄̄ − A₂R̄ = 25 − 2.308 ≈ 22.7.",
+        "module": 4
+      },
+      {
+        "question_id": "CLA_M4_Q23",
+        "question_text": "Poka-Yoke is a technique to",
+        "question_type": "MCQ",
+        "options": {
+          "A": "Identify improvement opportunity to a problem",
+          "B": "Process of finding the root cause of a problem",
+          "C": "Highlight problem",
+          "D": "Build quality into product by eliminating the source of problem"
+        },
+        "correct_option_label": "D",
+        "explanation": "Poka-Yoke (mistake-proofing) modifies a process or design so that a defect cannot happen, eliminating the problem at its source.",
+        "module": 4
+      },
+      {
+        "question_id": "CLA_M4_Q24",
+        "question_text": "A call centre is analysing the customer satisfaction scores. A customer is satisfied if the call gets answered within 4 rings. Which of the following charts can be used for this situation?",
+        "question_type": "MCQ",
+        "options": {
+          "A": "p chart",
+          "B": "X bar and R chart",
+          "C": "c chart",
+          "D": "All the above"
+        },
+        "correct_option_label": "A",
+        "explanation": "Each call is classified as satisfied or not (answered within 4 rings), so the proportion of unsatisfied calls is monitored with a p chart.",
+        "module": 4
+      },
+      {
+        "question_id": "CLA_M4_Q25",
+        "question_text": "X̄ and R charts are used to monitor:",
+        "question_type": "MCQ",
+        "options": {
+          "A": "Attributes data",
+          "B": "Variable data",
+          "C": "Count of defects",
+          "D": "Proportion defective"
+        },
+        "correct_option_label": "B",
+        "explanation": "X̄ and R charts are variable control charts for continuous measurements; p and c charts are for attributes.",
+        "module": 4
+      },
+      {
+        "question_id": "CLA_M4_Q26",
+        "question_text": "A process manufactures balls for bearings. Records are kept for the diameter of balls manufactured in the process. Which of the following chart can be used in this situation?",
+        "question_type": "MCQ",
+        "options": {
+          "A": "p chart",
+          "B": "X bar and R chart",
+          "C": "c chart",
+          "D": "All the above"
+        },
+        "correct_option_label": "B",
+        "explanation": "Ball diameter is a continuous measurement (variable data), so an X̄ and R chart is used.",
+        "module": 4
       }
     ]
   }

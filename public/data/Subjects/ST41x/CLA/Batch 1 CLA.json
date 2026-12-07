@@ -972,13 +972,13 @@
       },
       {
         "question_id": "CLA_M8_Q01",
-        "question_text": "What is the primary reason why aligning structure with strategy is critical in organisation",
+        "question_text": "What is the primary reason why aligning structure with strategy is critical in organisation?",
         "question_type": "MCQ",
         "options": {
-          "A": "It ensures ecient oper ations irrespective of market changes",
-          "B": "It enables better alignment between goals, decision-making, and execution",
-          "C": "It allows maximum profit optimisation through rigid hierarchy",
-          "D": "It minimises the importance of structure in execution"
+          "A": "It ensures efficient operations irrespective of market changes.",
+          "B": "It enables better alignment between goals, decision-making, and execution.",
+          "C": "It allows maximum profit optimisation through rigid hierarchy.",
+          "D": "It minimises the importance of structure in execution."
         },
         "correct_option_label": "B",
         "explanation": "An organization's structure must be designed to support and facilitate the execution of its strategic goals.",
@@ -986,13 +986,13 @@
       },
       {
         "question_id": "CLA_M8_Q02",
-        "question_text": "According to the A-S-P model, which component ensures continuous learning and adustment",
+        "question_text": "According to the A-S-P model, which component ensures continuous learning and adjustment?",
         "question_type": "MCQ",
         "options": {
-          "A": "Analysis component that monitors external conditions",
-          "B": "Strategy component that designs market choices",
-          "C": "Performance component that tests strategy execution",
-          "D": "Feedback loop that ensures dynamic realignment"
+          "A": "Analysis component that monitors external conditions.",
+          "B": "Strategy component that designs market choices.",
+          "C": "Performance component that tests strategy execution.",
+          "D": "Feedback loop that ensures dynamic realignment."
         },
         "correct_option_label": "D",
         "explanation": "The feedback loop provides the information necessary to adjust strategies and structures based on performance results.",
@@ -1000,13 +1000,13 @@
       },
       {
         "question_id": "CLA_M8_Q03",
-        "question_text": "A firm’s alanced Scor ecard shows strong process eciency but weak learning metrics What risk does this pose",
+        "question_text": "A firm’s Balanced Scorecard shows strong process efficiency but weak learning metrics. What risk does this pose?",
         "question_type": "MCQ",
         "options": {
-          "A": "Reduced adaptability to changing environments",
-          "B": "Potential skill gap in leadership training",
-          "C": "Increased employee resistance",
-          "D": "Decline in eciency metrics"
+          "A": "Reduced adaptability to changing environments.",
+          "B": "Potential skill gap in leadership training.",
+          "C": "Increased employee resistance.",
+          "D": "Decline in efficiency metrics."
         },
         "correct_option_label": "A",
         "explanation": "Poor learning and growth metrics indicate that the firm may struggle to innovate and adapt when market conditions shift.",
@@ -1014,13 +1014,13 @@
       },
       {
         "question_id": "CLA_M8_Q04",
-        "question_text": "Management notices that performance reviews are inconsistent across departments What aspect of performance management needs strengthening",
+        "question_text": "Management notices that performance reviews are inconsistent across departments. What aspect of performance management needs strengthening?",
         "question_type": "MCQ",
         "options": {
-          "A": "Clear goal-setting and calibration",
-          "B": "Automated tracking tools",
-          "C": "Manager coaching and feedback capability",
-          "D": "Employee incentive alignment"
+          "A": "Clear goal-setting and calibration.",
+          "B": "Automated tracking tools.",
+          "C": "Manager coaching and feedback capability.",
+          "D": "Employee incentive alignment."
         },
         "correct_option_label": "A",
         "explanation": "Calibration processes ensure that performance standards are applied consistently across various departments and teams.",
@@ -1028,13 +1028,13 @@
       },
       {
         "question_id": "CLA_M8_Q05",
-        "question_text": "What is the main dier ence between strategic and financial controls",
+        "question_text": "What is the main difference between strategic and financial controls?",
         "question_type": "MCQ",
         "options": {
-          "A": "Strategic controls are ualitative and futur e-oriented financial contr ols are uantitative and past-oriented",
-          "B": "Strategic controls focus on past results, while financial controls are forward-looking",
-          "C": "Strategic controls are rigid and measurable, unlike financial controls",
-          "D": "Financial controls are subective while str ategic are uantitative"
+          "A": "Strategic controls are qualitative and future-oriented; financial controls are quantitative and past-oriented.",
+          "B": "Strategic controls focus on past results, while financial controls are forward-looking.",
+          "C": "Strategic controls are rigid and measurable, unlike financial controls.",
+          "D": "Financial controls are subjective while strategic are quantitative."
         },
         "correct_option_label": "A",
         "explanation": "Strategic controls monitor the validity of the strategy and its implementation path, while financial controls measure past economic success.",
@@ -1042,13 +1042,13 @@
       },
       {
         "question_id": "CLA_M8_Q06",
-        "question_text": "A company notices delays in decision-making due to excessive centralisation Which structur al adaptation would best improve agility",
+        "question_text": "A company notices delays in decision-making due to excessive centralisation. Which structural adaptation would best improve agility?",
         "question_type": "MCQ",
         "options": {
-          "A": "Increase in hierarchical levels for better control",
-          "B": "Delegating more authority to lower levels",
-          "C": "Reinforce centralised reporting lines",
-          "D": "Reduce team autonomy"
+          "A": "Increase in hierarchical levels for better control.",
+          "B": "Delegating more authority to lower levels.",
+          "C": "Reinforce centralised reporting lines.",
+          "D": "Reduce team autonomy."
         },
         "correct_option_label": "B",
         "explanation": "Decentralization by delegating authority empowers local levels to make decisions faster and improves overall organizational responsiveness.",
@@ -1056,13 +1056,13 @@
       },
       {
         "question_id": "CLA_M8_Q07",
-        "question_text": "A fast-growing startup faces bottlenecks because all approvals go through the founder Which structur e could resolve this",
+        "question_text": "A fast-growing startup faces bottlenecks because all approvals go through the founder. Which structure could resolve this?",
         "question_type": "MCQ",
         "options": {
-          "A": "Remain in simple structure but add more assistants",
-          "B": "Adopt a functional structure with clear department heads",
-          "C": "Transition to functional structure for eciency",
-          "D": "Shift to a decentralised structure"
+          "A": "Remain in simple structure but add more assistants.",
+          "B": "Adopt a functional structure with clear department heads.",
+          "C": "Transition to functional structure for efficiency.",
+          "D": "Shift to a decentralised structure."
         },
         "correct_option_label": "B",
         "explanation": "Moving to a functional structure with departmental heads helps distribute responsibility and removes the founder as the sole bottleneck.",
@@ -1070,13 +1070,13 @@
       },
       {
         "question_id": "CLA_M8_Q08",
-        "question_text": "Which element in performance management translates strategy into measurable actions",
+        "question_text": "Which element in performance management translates strategy into measurable actions?",
         "question_type": "MCQ",
         "options": {
-          "A": "e y Performance Indicators PIs",
-          "B": "Performance appraisal system",
-          "C": "Organisational hierarchy",
-          "D": "Strategic communication channels"
+          "A": "Key Performance Indicators (KPIs).",
+          "B": "Performance appraisal system.",
+          "C": "Organisational hierarchy.",
+          "D": "Strategic communication channels."
         },
         "correct_option_label": "A",
         "explanation": "Key Performance Indicators (KPIs) act as the link between broad strategic goals and concrete, trackable operational metrics.",
@@ -1084,13 +1084,13 @@
       },
       {
         "question_id": "CLA_M8_Q09",
-        "question_text": "A firm implements new digital tools for tracking performance but sees no improvement What could be the reason",
+        "question_text": "A firm implements new digital tools for tracking performance but sees no improvement. What could be the reason?",
         "question_type": "MCQ",
         "options": {
-          "A": "Misalignment between digital tools and cultural adoption",
-          "B": "Lack of manager capability to use data eectively",
-          "C": "Overreliance on technology instead of training",
-          "D": "Overdependence on consultants"
+          "A": "Misalignment between digital tools and cultural adoption.",
+          "B": "Lack of manager capability to use data effectively.",
+          "C": "Overreliance on technology instead of training.",
+          "D": "Overdependence on consultants."
         },
         "correct_option_label": "A",
         "explanation": "Technology alone cannot improve performance if the organization's culture and people are not aligned to utilize it.",
@@ -1098,13 +1098,13 @@
       },
       {
         "question_id": "CLA_M8_Q10",
-        "question_text": "A diversified company’s divisions are competing for funds and customers Which contr ol mechanism would help align them",
+        "question_text": "A diversified company’s divisions are competing for funds and customers. Which control mechanism would help align them?",
         "question_type": "MCQ",
         "options": {
-          "A": "Corporate-level resource allocation and governance",
-          "B": "alanced Scor ecard integration",
-          "C": "Autonomous divisional planning systems",
-          "D": "Greater centralisation of authority"
+          "A": "Corporate-level resource allocation and governance.",
+          "B": "Balanced Scorecard integration.",
+          "C": "Autonomous divisional planning systems.",
+          "D": "Greater centralisation of authority."
         },
         "correct_option_label": "A",
         "explanation": "At the corporate level, management must govern and allocate resources across units to ensure collective organizational goals are prioritized over unit competition.",
