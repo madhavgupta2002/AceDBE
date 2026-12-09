@@ -15,14 +15,14 @@ The compiler operates through a two-stage process to bypass browser download lim
 ### Stage 1: Browser Compilation (The Extension)
 1. `GET /api/learner_home/init/` — lists your enrolled courses.
 2. `GET /api/courses/v2/blocks/?course_id=…&depth=all` — returns the course structural map.
-3. `GET /xblock/<vertical-block>?view=student_view` — fetches unit payloads in parallel.
+3. `GET /xblock/<vertical-block>?view=student_view` — fetches unit payloads in parallel: course outlines load 4 at a time, then every unit of every selected course goes through one pool of 10 requests, with retries and backoff for throttled (429) or 5xx responses.
 4. Aggregates all structural outlines, plain text modules, YouTube streaming IDs, and transcript URLs into a single structured JSON file: **`download.json`**.
 
 ### Stage 2: Local Processing (Companion Python Script)
 1. You run `organize_iimbx.py` directly inside your `Downloads` directory.
 2. The script parses `download.json` and creates a structured directory tree for each course.
 3. It converts HTML blocks into clean formatting templates (`Text.txt`), writes video maps (`Videos.json`), and creates direct hyperlinked indices for assessments (`Practice Questions.txt`).
-4. It downloads all PDFs sequentially using Python’s standard library, ensuring stable file saving.
+4. It downloads all PDFs in parallel (8 at a time by default, `--workers N` to change) using Python’s standard library, retrying failures and writing each file via a `.part` temp file so a broken download is never mistaken for a finished one. Module PDFs are then merged in parallel processes.
 
 ---
 
@@ -67,14 +67,15 @@ Create a file named `organize_iimbx.py` in your browser's default `Downloads` fo
 
 1. Log in to IIMBx in your browser.
 2. Click the extension icon to view your enrolled courses.
-3. Search and select the subjects you want to back up, then click **Compile Selected**.
+3. Pick your **Batch** and **Term** at the top: every subject of that term on your dashboard is ticked (each course shows its term, e.g. `T7`). Matching uses the course code in the IIMBx course id or the course name, from AceDBE's `lib/subjectMapping.ts` (regenerate `terms.js` with `npm run build:extension-terms` after editing it). Project submissions and retests are badged but not ticked. You can also search and tick courses by hand. Then click **Compile Selected**.
+   If a run stalls, open **Debug log** at the bottom of the popup and use **Copy**.
 4. Wait for the compilation progress bar to reach 100%. The browser will download a single **`download.json`** file.
 5. Ensure both `download.json` and `organize_iimbx.py` are inside your `Downloads` folder.
 6. Open your terminal or Command Prompt inside your `Downloads` directory and run:
    ```bash
    python organize_iimbx.py
    ```
-7. The terminal will print sequential download progress for your PDFs. Once complete, your structured assets will be organized inside the newly created `IIMBx Parsed/` folder.
+7. The terminal prints download progress for your PDFs as they finish. If any fail, they are listed and `download.json` stays in place, so running the script again fetches only the missing ones. Once complete, your structured assets will be organized inside the newly created `IIMBx Parsed/` folder.
 
 ---
 

@@ -74,6 +74,19 @@
 
             <!-- State 3: Course selection list -->
             <section id="course-selection" class="panel hidden">
+                <!-- Pick a batch and term to tick every enrolled course of that term (mapping: terms.js) -->
+                <div class="term-picker">
+                    <label class="term-field">
+                        <span>Batch</span>
+                        <select id="batch-select" aria-label="Batch"></select>
+                    </label>
+                    <label class="term-field">
+                        <span>Term</span>
+                        <select id="term-select" aria-label="Term"></select>
+                    </label>
+                    <button id="select-term" type="button" class="debug-btn">Select term</button>
+                </div>
+                <div id="term-note" class="term-note" role="status"></div>
                 <div class="search">
                     <svg class="search-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                         <circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.4" />
@@ -156,7 +169,18 @@
                 </button>
             </section>
         </main>
+
+        <!-- Debug log: live lines from the background worker (also in chrome://extensions -> Inspect views: service worker) -->
+        <details id="debug-panel" class="debug-panel">
+            <summary>Debug log <span id="debug-count" class="debug-count">0</span></summary>
+            <div class="debug-actions">
+                <button id="debug-copy" type="button" class="debug-btn">Copy</button>
+                <button id="debug-clear" type="button" class="debug-btn">Clear</button>
+            </div>
+            <pre id="debug-log" class="debug-log" aria-live="polite"></pre>
+        </details>
     </div>
+    <script src="terms.js"></script>
     <script src="popup.js"></script>
 </body>
 </html>

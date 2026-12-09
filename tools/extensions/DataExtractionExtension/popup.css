@@ -422,3 +422,117 @@ body {
 .module-row .course-name {
     font-size: 12px;
 }
+
+/* ─────────── DEBUG LOG ─────────── */
+.debug-panel {
+    border-top: 1px solid var(--navy-08);
+    padding: 8px 22px 12px;
+    font-size: 11px;
+}
+
+.debug-panel summary {
+    cursor: pointer;
+    color: var(--navy-70);
+    user-select: none;
+}
+
+.debug-count {
+    font-family: var(--mono);
+    color: var(--navy-50);
+    margin-left: 4px;
+}
+
+.debug-actions {
+    display: flex;
+    gap: 6px;
+    margin: 6px 0;
+}
+
+.debug-btn {
+    font: inherit;
+    font-size: 11px;
+    padding: 2px 8px;
+    border: 1px solid var(--navy-15);
+    background: var(--paper);
+    color: var(--navy);
+    cursor: pointer;
+}
+
+.debug-btn:hover {
+    background: var(--navy-03);
+}
+
+.debug-log {
+    max-height: 220px;
+    overflow: auto;
+    font-family: var(--mono);
+    font-size: 10px;
+    line-height: 1.45;
+    white-space: pre-wrap;
+    word-break: break-word;
+    background: var(--navy-03);
+    padding: 6px 8px;
+}
+
+.debug-log .lvl-warn {
+    color: #8a5a00;
+}
+
+.debug-log .lvl-error {
+    color: var(--error);
+    font-weight: 500;
+}
+
+.complete-summary.is-error {
+    color: var(--error);
+}
+
+/* ─────────── BATCH / TERM PICKER ─────────── */
+.term-picker {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    margin-bottom: 4px;
+}
+
+.term-field {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--navy-70);
+}
+
+.term-field select {
+    font: inherit;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--navy);
+    background: var(--paper);
+    border: 1px solid var(--navy-15);
+    padding: 3px 6px;
+    min-width: 96px;
+}
+
+.term-picker .debug-btn {
+    padding: 4px 10px;
+}
+
+.term-note {
+    font-size: 11px;
+    color: var(--navy-50);
+    min-height: 16px;
+    margin-bottom: 6px;
+}
+
+.term-badge {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--navy-50);
+    flex-shrink: 0;
+}

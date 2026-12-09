@@ -2,9 +2,21 @@
 # -*- coding: utf-8 -*-
 import os
 import json
+import time
 import urllib.request
 import shutil
 import re
+import argparse
+import threading
+from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor, as_completed
+
+DEFAULT_WORKERS = 8      # parallel PDF downloads (I/O bound)
+DOWNLOAD_RETRIES = 3     # attempts per PDF, with backoff, for flaky or throttled responses
+_print_lock = threading.Lock()
+
+def log(msg):
+    with _print_lock:
+        print(msg, flush=True)
 
 def sanitize_name(name):
     # Sanitize characters to match standard OS filesystem structures
@@ -78,7 +90,30 @@ def merge_pdfs(pdf_list, output_path):
 
     return False
 
-def process_payload(json_filepath):
+def download_pdf(url, path):
+    """Downloads one PDF to a .part file and renames it, so a failed download never looks finished."""
+    tmp = path + ".part"
+    last_err = None
+    for attempt in range(1, DOWNLOAD_RETRIES + 1):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
+            with urllib.request.urlopen(req, timeout=30) as response, open(tmp, 'wb') as out_file:
+                shutil.copyfileobj(response, out_file)
+            os.replace(tmp, path)
+            return None
+        except Exception as e:
+            last_err = e
+            if os.path.exists(tmp):
+                os.remove(tmp)
+            if attempt < DOWNLOAD_RETRIES:
+                time.sleep(2 ** attempt)  # 2s, 4s
+    return str(last_err)
+
+def merge_job(job):
+    paths, joined_path = job
+    return joined_path, merge_pdfs(paths, joined_path)
+
+def process_payload(json_filepath, workers=DEFAULT_WORKERS):
     print(f"\nReading dataset payload: {json_filepath}...")
     try:
         with open(json_filepath, 'r', encoding='utf-8') as f:
@@ -90,10 +125,14 @@ def process_payload(json_filepath):
     courses = data.get("courses", [])
     print(f"Discovered {len(courses)} compiled subject(s) inside this archive.")
 
+    downloads = []   # (url, path, label) across every course, fetched in one parallel pool
+    merges = []      # (ordered pdf paths, joined path) per module, merged after downloads finish
+
+    # ---- Stage 1: write text, links and video files; collect PDF jobs ----
     for course_data in courses:
         course_name = sanitize_name(course_data.get("courseName", "Course"))
         chapters = course_data.get("chapters", {})
-        
+
         print(f"\n{'='*60}")
         print(f"PROCESSING COURSE: {course_name}")
         print(f"{'='*60}")
@@ -142,50 +181,29 @@ def process_payload(json_filepath):
                     qf.write(qa_index)
                 print(f"   [WRITTEN] Practice Questions.txt ({len(questions)} links)")
 
-            # 4. Generate Transcript.txt index, download PDFs & merge into single module PDF
+            # 4. Transcript.txt index now; PDFs are queued for the parallel download stage
             transcripts = storage.get("transcripts", [])
             if transcripts:
                 urls_list = "\n".join([t['url'] for t in transcripts])
                 trans_index_path = os.path.join(folder_prefix, "Transcript.txt")
                 with open(trans_index_path, 'w', encoding='utf-8') as trf:
                     trf.write(urls_list)
-                print("   [WRITTEN] Transcript.txt index")
+                print(f"   [WRITTEN] Transcript.txt index ({len(transcripts)} PDFs queued)")
 
                 pdf_folder = os.path.join(folder_prefix, "Transcripts")
                 os.makedirs(pdf_folder, exist_ok=True)
-
-                downloaded_pdf_paths = []
-                print(f"   [DOWNLOADING] Downloading {len(transcripts)} PDFs...")
+                pdf_paths = []
                 for idx, t in enumerate(transcripts):
-                    pdf_url = t['url']
                     pdf_basename = t['filename'].replace('.pdf', '') if t['filename'] else t['unitTitle']
                     safe_pdf_name = f"{idx + 1:02d}_{sanitize_name(pdf_basename)}.pdf"
                     pdf_path = os.path.join(pdf_folder, safe_pdf_name)
-
+                    pdf_paths.append(pdf_path)
                     if not os.path.exists(pdf_path):
-                        try:
-                            req = urllib.request.Request(
-                                pdf_url, 
-                                headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
-                            )
-                            with urllib.request.urlopen(req, timeout=15) as response, open(pdf_path, 'wb') as out_file:
-                                shutil.copyfileobj(response, out_file)
-                            print(f"     ({idx+1}/{len(transcripts)}) Downloaded: {safe_pdf_name}")
-                        except Exception as dl_err:
-                            print(f"     [ERROR] Failed to download {safe_pdf_name}: {str(dl_err)}")
+                        downloads.append((t['url'], pdf_path, f"{course_name} / {safe_chapter} / {safe_pdf_name}"))
 
-                    if os.path.exists(pdf_path):
-                        downloaded_pdf_paths.append(pdf_path)
-
-                if downloaded_pdf_paths:
-                    joined_folder = os.path.join("IIMBx Parsed", course_name, "Joined Transcripts")
-                    os.makedirs(joined_folder, exist_ok=True)
-                    joined_pdf_path = os.path.join(joined_folder, f"{safe_chapter}.pdf")
-                    print(f"   [MERGING] Merging {len(downloaded_pdf_paths)} PDFs into module transcript PDF...")
-                    if merge_pdfs(downloaded_pdf_paths, joined_pdf_path):
-                        print(f"   [JOINED] Saved: Joined Transcripts/{safe_chapter}.pdf")
-                    else:
-                        print("   [WARNING] Could not merge PDFs (install 'pypdf', 'PyPDF2', or 'pymupdf').")
+                joined_folder = os.path.join("IIMBx Parsed", course_name, "Joined Transcripts")
+                os.makedirs(joined_folder, exist_ok=True)
+                merges.append((pdf_paths, os.path.join(joined_folder, f"{safe_chapter}.pdf")))
 
         # Write Master Videos.json inside the root Course folder
         if master_videos:
@@ -196,7 +214,50 @@ def process_payload(json_filepath):
                 json.dump(master_videos, vf, indent=4)
             print(f"\n[WRITTEN] Master Videos.json saved in the subject root folder.")
 
-    # Move the unified payload database file into the top-level 'IIMBx Parsed' directory
+    # ---- Stage 2: download every PDF in parallel ----
+    failed = []
+    if downloads:
+        print(f"\n[DOWNLOADING] {len(downloads)} PDFs with {workers} parallel downloads...")
+        started = time.time()
+        done = 0
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            futures = {pool.submit(download_pdf, url, path): label for url, path, label in downloads}
+            for future in as_completed(futures):
+                done += 1
+                err = future.result()
+                if err:
+                    failed.append(futures[future])
+                    log(f"   ({done}/{len(downloads)}) [ERROR] {futures[future]}: {err}")
+                else:
+                    log(f"   ({done}/{len(downloads)}) Downloaded: {futures[future]}")
+        print(f"[DOWNLOADED] {len(downloads) - len(failed)}/{len(downloads)} in {time.time() - started:.1f}s")
+    else:
+        print("\n[DOWNLOADING] Nothing to download (all PDFs already present).")
+
+    # ---- Stage 3: merge each module's PDFs, one process per module ----
+    merge_jobs = [([p for p in paths if os.path.exists(p)], joined) for paths, joined in merges]
+    merge_jobs = [job for job in merge_jobs if job[0]]
+    if merge_jobs:
+        print(f"\n[MERGING] {len(merge_jobs)} module transcript PDFs...")
+        try:
+            with ProcessPoolExecutor(max_workers=min(len(merge_jobs), os.cpu_count() or 2)) as pool:
+                results = list(pool.map(merge_job, merge_jobs))
+        except Exception as e:  # e.g. process pools unavailable; fall back to one at a time
+            print(f"   [WARNING] Parallel merge unavailable ({e}); merging sequentially")
+            results = [merge_job(job) for job in merge_jobs]
+        for joined_path, ok in results:
+            rel = os.path.relpath(joined_path, "IIMBx Parsed")
+            print(f"   [JOINED] {rel}" if ok else f"   [WARNING] Could not merge {rel} (install 'pypdf', 'PyPDF2', or 'pymupdf').")
+
+    if failed:
+        print(f"\n[WARNING] {len(failed)} PDF(s) failed; re-run the script to retry only those:")
+        for label in failed:
+            print(f"   - {label}")
+
+    # Move the unified payload database file into the top-level 'IIMBx Parsed' directory.
+    # Kept in place when downloads failed so a re-run can retry them.
+    if failed:
+        return
     try:
         parsed_dir = "IIMBx Parsed"
         os.makedirs(parsed_dir, exist_ok=True)
@@ -207,6 +268,11 @@ def process_payload(json_filepath):
         print(f"\n[WARNING] Could not move database file: {str(e)}")
 
 def main():
+    parser = argparse.ArgumentParser(description="Organize download.json and fetch transcript PDFs in parallel.")
+    parser.add_argument("--workers", type=int, default=DEFAULT_WORKERS,
+                        help=f"parallel PDF downloads (default {DEFAULT_WORKERS})")
+    args = parser.parse_args()
+
     print("=========================================================")
     print("IIMBx Unified Database Organizer & Downloader")
     print("=========================================================")
@@ -217,7 +283,7 @@ def main():
         print("Please verify that 'download.json' is located in the same directory as this script.")
         return
 
-    process_payload(target_file)
+    process_payload(target_file, max(1, args.workers))
     print("\nProcess finished! Your folders are organized under 'IIMBx Parsed/'.")
 
 if __name__ == '__main__':
