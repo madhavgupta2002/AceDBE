@@ -1,6 +1,6 @@
 # INTRODUCTION TO STRATEGIC MANAGEMENT (ST41x): COMPLETE EXAM REVISION SYSTEM
 
-*Final exam: 20 MCQ/MSQ + 10–12 short-answer and case-study questions, 120 min, 100 marks, no negative marking. Running course examples: **Ram-Jam** (Modules 1–2) and an Indian **D2C health-food brand** (Module 3). Both reappear as PYQ cases.*
+*Final exam: 20 MCQ/MSQ + 10–12 short-answer and case-study questions, 120 min, 100 marks, no negative marking. Running course examples: **Ram-Jam** (Modules 1–2) and an Indian **D2C health-food brand** (Module 3).*
 
 ---
 
@@ -8,9 +8,8 @@
 
 ---
 
-### What is a Firm & Why Firms Exist *(PYQ ×4: Feb + Jun 2026)*
+### What is a Firm & Why Firms Exist
 
-*PYQs on firm features: separate legal entity / perpetual succession (Feb Q1, Jun Q1), transaction costs (Feb Q13), joint-stock pooling of capital (Jun Q7). All sit below.*
 
 - **Firm:** "a distinct legal entity formed to organise resources, **reduce transaction costs**, and create value more effectively than individuals working alone." It is a collection of individuals working in a structured manner toward a common objective, usually goods or services for profit. *Firm = company = corporation.*
 - **Why firms exist (coordination):** making a phone needs R&D, procurement, assembly, marketing, payment collection and payroll. It is "not enough to leave it to the markets" as disjointed transactions. A firm **coordinates and manages these interdependent activities**.
@@ -35,7 +34,7 @@
 > **PYQ:** "Transaction costs" include the costs of:
 > - **Drafting, negotiating and enforcing contracts in the market** ✓
 >
-> **CLA/PYQ:** A distinct characteristic of a firm as a "Separate Legal Entity" is: *(PYQ ×2: Feb + Jun 2026, near-identical)*
+> **CLA/PYQ:** A distinct characteristic of a firm as a "Separate Legal Entity" is:
 > - **The firm has its own legal identity, distinct from its owners, and enjoys perpetual succession (it continues beyond the founders' lifetimes)** ✓
 > - *(**NOT** personal liability of owners, inability to own property, or owner = manager)*
 >
@@ -96,9 +95,8 @@
 
 ---
 
-### Organisational Structure & its Types *(PYQ ×6: Feb + Jun 2026)*
+### Organisational Structure & its Types
 
-*PYQs on structure types and choice: matrix = dual reporting (Feb Q6), why matrix is hard (Feb Q14) below; M-form for a diversified firm (Jun Q6) under Module 8 Structure Types; Ram-Jam structure choice (Jun Q21, Jun Q30) under the Ram-Jam Case; Global-Auto redesign to remove 12 approval levels (Feb Q30 b-i) under Module 8 Global-Auto.*
 
 - **Purpose of structure:** **task allocation** (who does what), **coordination**, **supervision**. It also fixes **information flow, clarity of responsibilities and relationships**. It must fit strategy, environment, size and culture.
 - "**Ram is not a superhero**," so he must delegate, and **delegating a task means delegating the authority** for it.
@@ -129,7 +127,7 @@
 > **CLA:** Which structure groups employees by specialised functions (marketing, finance)?
 > - **Functional** ✓
 >
-> **PYQ:** In a "Matrix" organisational structure: *(matrix PYQ ×2: Feb 2026; structure-choice PYQs ×6 across both papers)*
+> **PYQ:** In a "Matrix" organisational structure:
 > - **Dual reporting lines exist (e.g. functional and product)** ✓
 >
 > **CLA/PYQ:** Developers report to both a product manager and an engineering lead. Which structure is this, and what is its main challenge? / Why is a matrix often difficult to implement?
@@ -151,9 +149,8 @@
 
 ---
 
-### Effective Delegation *(PYQ ×2: Jun 2026)*
+### Effective Delegation
 
-*PYQs: barriers + three interventions for a regional sales head (Jun Q27); two delegation and control interventions for Ram (Jun Q31). Both sit under the Ram-Jam Case below.*
 
 - **Delegation:** transferring part of your responsibility to subordinates **with the necessary authority**, while you **retain accountability** for their performance.
 
@@ -285,11 +282,10 @@
 
 ---
 
-### Ram-Jam Case: Structure, POLC & Delegation (PYQ Case + Short Answers) *(PYQ ×4: Jun 2026)*
+### Ram-Jam Case: Structure, POLC & Delegation
 
-*Jun Q30 and Q21 belong to the structure-choice topic (PYQ ×6 overall); Jun Q31 and Q27 belong to the delegation topic (PYQ ×2). Use the two checklists above.*
 
-**PYQ Case (Ram-Jam, 20 marks):** *Ram-Jam has grown from a home experiment into a regional jam company with external investors and plans to expand into snacks/chips and ready-to-eat foods.*
+**PYQ (Case, Ram-Jam, 20 marks):** *Ram-Jam has grown from a home experiment into a regional jam company with external investors and plans to expand into snacks/chips and ready-to-eat foods.*
 - *It uses a **functional** structure (manufacturing, marketing, finance, distribution heads) and coordination runs through Ram.*
 - *Product proliferation is causing **silos and slow cross-functional response**.*
 - *It is a **separate legal entity** with **going-concern** continuity.*
@@ -349,9 +345,8 @@
 
 ---
 
-### Value & the Value Stick Framework *(PYQ ×5: Feb + Jun 2026)*
+### Value & the Value Stick Framework
 
-*PYQs: total value created = WTP − WTS (Jun Q14), value capture (Jun Q3), action that raises value creation (Jun Q9), Google/Marico creation vs appropriation essay (Feb Q23) below; NutriNative price vs differentiation (Jun Q34) under the NutriNative Case in Module 3.*
 
 **Value** = the benefit received by **all stakeholders** (customers, suppliers, employees **and** the firm), not just customers. The **Value Stick** comes from the book *Better, Simpler Strategy*. It is a vertical stick with **WTP on top** and **WTS at the bottom**.
 
@@ -405,9 +400,8 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 
 ---
 
-### Market Equilibrium, Disequilibrium & Abnormal Profits *(PYQ ×2: Jun 2026)*
+### Market Equilibrium, Disequilibrium & Abnormal Profits
 
-*PYQs: jam-market route to superior performance (Jun Q15) below; Apple and Toyota moves that raised WTP or cut cost (Jun Q22) in the next section.*
 
 | Condition | What happens | Profit |
 |---|---|---|
@@ -477,9 +471,8 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 
 ---
 
-### What is Strategy & Why Strategy Matters *(PYQ ×2: Feb + Jun 2026)*
+### What is Strategy & Why Strategy Matters
 
-*PYQs on what strategy is: definition (Feb Q15) below; strategy vs tactics (Jun Q2) in the next section.*
 
 - **Strategy:** "the **unifying logic** that connects the company's resources and capabilities to the opportunities and threats in its environment." It is both a **science** (rigorous analysis) and an **art** (creativity, judgment, leadership).
 - **Formal definition used:** a **comprehensive long-term plan** of action formulated by leaders to achieve organisational goals and secure a **long-term competitive advantage**.
@@ -523,14 +516,13 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 - Other pairs from the lecture: a retailer (strategy: raise average order value; tactics: in-store discounts, AI checkout, new layouts), a tech firm (strategy: enter Asia within 3 years; tactics: pilot city, local distributors), a logistics firm (strategy: cut cost and carbon by 10%; tactics: renegotiate contracts, efficient equipment).
 - **Good tactics without a strategy succeed "not for long"**, like a cricket team with talented players and no game plan. A strategy without tactics stays a **paper plan**.
 
-> **CLA/PYQ:** Tactics are best described as / the difference between strategy and tactics is: *(strategy-definition topic, PYQ ×2: Feb + Jun 2026)*
+> **CLA/PYQ:** Tactics are best described as / the difference between strategy and tactics is:
 > - **Strategy defines long-term direction and resource allocation; tactics are short-term actions and manoeuvres used to implement that strategy** ✓
 
 ---
 
-### Levels of Strategy *(PYQ ×3: Jun 2026)*
+### Levels of Strategy
 
-*PYQs: corporate-level question (Jun Q8) below; competitive positioning = how to compete, i.e. business level (Jun Q5) under Module 6 Competitive Positioning; NutriNative plan aligning corporate, business and functional actions (Jun Q33 A) under the NutriNative Case in Module 3.*
 
 | Level | **Key question** | Owner | Core activities | Course example |
 |---|---|---|---|---|
@@ -579,9 +571,8 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 
 ---
 
-### Ten Schools of Strategy (Mintzberg, *Strategy Safari*) *(PYQ ×2: Feb 2026)*
+### Ten Schools of Strategy (Mintzberg, *Strategy Safari*)
 
-*PYQs on deliberate (prescriptive) vs emergent (descriptive) strategy: prescriptive vs descriptive tension and the configurational resolution (Feb Q22) below; leader balancing deliberate planning with emergent learning (Feb Q26) under Module 8 A-S-P.*
 
 - **Elephant analogy:** strategy is an elephant seen by blindfolded observers. Each school touches one part (leg = pillar, ear = fan, tail = rope) and claims to know the whole.
 - **Why the schools coexist:** strategy is complex, there is no one-size-fits-all, context matters, and each school has strengths and limits. Real strategists **blend** them.
@@ -649,9 +640,8 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 
 ---
 
-### Strategic Management Process (SMP): 5 Steps *(PYQ ×2: Feb + Jun 2026)*
+### Strategic Management Process (SMP): 5 Steps
 
-*PYQs: define the SMP and its stages (Feb Q24) below; NutriNative implementation plan and KPIs (Jun Q33) under the NutriNative Case next.*
 
 **SMP** is a **systematic, continuous, cyclical** series of steps: set direction, analyse the environment, make choices, execute, monitor. It is **not a one-time event**.
 
@@ -718,9 +708,9 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 | Implementation | New product lines, R&D investment and hires, city warehouses |
 | Evaluation | **Sales growth, customer reviews, repeat purchase rates**; adjust marketing or product mix |
 
-**PYQ Case (NutriNative Foods, 20 marks):** *An Indian D2C health-food start-up with this exact vision and these goals faces global FMCG entrants who can outspend it on promotion and retail reach. It must choose between price promotions plus rapid channel expansion (margin erosion, unsustainable CAC) and concentrating on differentiated superfood/clean-label lines with influencer-led acquisition, while tracking CAC and repeat purchases.*
+**PYQ (Case, NutriNative Foods, 20 marks):** *An Indian D2C health-food start-up with this exact vision and these goals faces global FMCG entrants who can outspend it on promotion and retail reach. It must choose between price promotions plus rapid channel expansion (margin erosion, unsustainable CAC) and concentrating on differentiated superfood/clean-label lines with influencer-led acquisition, while tracking CAC and repeat purchases.*
 
-> **PYQ (Subjective):** (A) Construct a two-year implementation plan aligning corporate, business and functional actions to defend against global entrants, with one action and one metric per level (5 marks). (B) Identify three KPIs for influencer-marketing effectiveness and why each matters (5 marks). *(counts toward Levels of Strategy PYQ ×3 and SMP PYQ ×2)*
+> **PYQ (Subjective):** (A) Construct a two-year implementation plan aligning corporate, business and functional actions to defend against global entrants, with one action and one metric per level (5 marks). (B) Identify three KPIs for influencer-marketing effectiveness and why each matters (5 marks).
 > - **(A) Aligned plan:**
 >   - **Corporate (what businesses):** stay focused on health foods and extend into **ready-to-eat and superfood lines**; avoid mass grocery. *Metric:* share of revenue from new ready-to-eat and superfood SKUs.
 >   - **Business (how to compete):** **differentiate on Indian super-foods and clean labels** instead of matching global price promotions. *Metric:* price premium held vs global brands and gross margin.
@@ -731,7 +721,7 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 >   - **Repeat purchase rate:** shows whether influencer-acquired buyers stay, i.e. whether the stick's WTP is sticky.
 >   - **Conversion rate / engagement on campaign traffic:** shows credibility and audience fit of the influencer. Reviews and ratings add a trust signal ✓
 
-> **PYQ (Subjective):** Using the value stick, analyse whether competing on price or differentiating on Indian super-foods and clean labels is more likely to increase NutriNative's total value created and its captured value. Give two short analytical points (10 marks). *(value-stick topic, PYQ ×5: Feb + Jun 2026; use the value-stick checklist in Module 2)*
+> **PYQ (Subjective):** Using the value stick, analyse whether competing on price or differentiating on Indian super-foods and clean labels is more likely to increase NutriNative's total value created and its captured value. Give two short analytical points (10 marks).
 > - **Point 1, total value created (WTP − WTS):**
 >   - *Price war:* does **not** lengthen the stick. It only moves value from firm to customer (bigger customer surplus, smaller margin).
 >   - *Differentiation:* clean labels and Indian super-foods meet an unmet health and trust need, so they **raise WTP** and lengthen the stick. This is the disequilibrium-in-its-favour route from Module 2.
@@ -779,7 +769,7 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 
 ---
 
-### PESTEL Analysis *(PYQ ×2: Jun 2026)*
+### PESTEL Analysis
 
 | Factor | Analogy | Covers | Indian examples (course) |
 |---|---|---|---|
@@ -831,9 +821,8 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 
 ---
 
-### Porter's Five Forces *(PYQ ×3: Feb 2026)*
+### Porter's Five Forces
 
-*PYQs: economies of scale = entry barrier (Feb Q2), same need from another industry = substitutes (Feb Q5) below; Global-Auto five-forces case (Feb Q30 a) in the Global-Auto Case section next.*
 
 **Strong forces → more competition → lower profitability.** Industry structure determines **average profitability**.
 
@@ -904,7 +893,7 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 
 ---
 
-### Global-Auto Case: Five Forces Part (PYQ Case)
+### Global-Auto Case: Five Forces Part
 
 *Summary:* **Global-Auto** is a 40-year ICE leader with a "Vision 2030: EV-First" plan.
 - **Spend so far:** a Rs. 500 crore celebrity campaign and a green HQ. On consultancy advice it plans 3 premium EVs in 24 months.
@@ -914,7 +903,7 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 - **People:** a Pune plant of 10,000 ICE-trained workers. The union fears EVs need **30% less labour**, leading to quiet quitting and more defects.
 - **Internal friction:** a rigid functional structure with **12 approval levels**. ICE earns a 15% margin vs 2% for EVs. Sales heads are judged on quarterly volume, and the "Total Vehicles Sold" report has no EV dashboard. *(Part b is in Module 8.)*
 
-> **PYQ (Subjective):** *(Five Forces topic, PYQ ×3: Feb 2026)* (a) Using Porter's Five Forces, analyse the automotive industry in the case. For each force, identify the specific challenges Global-Auto faces in shifting from ICE to EVs.
+> **PYQ (Subjective):** (a) Using Porter's Five Forces, analyse the automotive industry in the case. For each force, identify the specific challenges Global-Auto faces in shifting from ICE to EVs.
 > - **Threat of new entrants: HIGH.**
 >   - Software-defined-vehicle startups and tech firms enter **without legacy factories** and sell **direct-to-consumer**, bypassing dealer networks (an access-to-distribution barrier that no longer protects).
 >   - Global-Auto's traditional barriers (scale in ICE plants, dealer network, brand in luxury sedans) matter less in EVs.
@@ -934,9 +923,8 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 
 ---
 
-### Strategic Groups & Mobility Barriers *(PYQ ×4: Feb + Jun 2026)*
+### Strategic Groups & Mobility Barriers
 
-*PYQs (all below): luxury-hotel margins (Jun Q10), banking switching-cost barriers (Jun Q19), strategic-group MSQ (Feb Q18), Jio/EdTech hybrid groups and intangible barriers essay (Feb Q25).*
 
 - **Strategic group:** a set of firms in an industry pursuing **similar strategies on key dimensions** (price, quality, channels, geographic reach, technology). Strategic groups ≠ market segments (segments are *customers*; groups are *firms*).
 - **Why they matter (8 points):** (1) real nature of rivalry; (2) mobility barriers; (3) profit differences; (4) opportunities and threats; (5) industry evolution; (6) resource allocation; (7) customer perception (customers see substitutes *within* groups); (8) government policy reshapes groups (insurance FDI caps).
@@ -1057,7 +1045,7 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 > **CLA:** Primary purpose of internal analysis in strategic management:
 > - **Identify internal strengths and weaknesses to gain competitive advantage** ✓
 >
-> **PYQ:** Internal analysis primarily looks at: *(VRIO topic, PYQ ×8: Feb + Jun 2026)*
+> **PYQ:** Internal analysis primarily looks at:
 > - **Resources and capabilities (VRIO)** ✓
 >
 > **CLA:** Why is internal analysis particularly vital in the Indian context?
@@ -1165,9 +1153,8 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 
 ---
 
-### VRIO Framework (Jay Barney) *(PYQ ×8: Feb + Jun 2026, the most-tested topic)*
+### VRIO Framework (Jay Barney)
 
-*PYQs: V + R but imitable (Feb Q3), V + R not organised (Feb Q9), the O dimension (Jun Q4), patents and imitation barriers (Feb Q12), brand-CEO essay (Jun Q24) below; internal analysis = VRIO (Feb Q16) under Purpose of Internal Analysis; Heritage-India VRIO case (Feb Q29 a) in the next section; Kodak/Nokia "O" and institutional voids (Feb Q27) under SWOT & Emerging Markets.*
 
 | Test | Question | Fail → |
 |---|---|---|
@@ -1270,7 +1257,7 @@ $$\text{Total Value Created} = \text{WTP} - \text{WTS}$$
 
 ---
 
-### Heritage-India Case: VRIO Part (PYQ Case) *(VRIO topic, PYQ ×8: Feb + Jun 2026)*
+### Heritage-India Case: VRIO Part
 
 *Summary:* a Varanasi silk firm (founded 1974 in a 200-year-old haveli).
 
@@ -1339,9 +1326,8 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 
 ---
 
-### SWOT, Challenges to Internal Analysis & Emerging Markets *(PYQ ×2: Feb 2026)*
+### SWOT, Challenges to Internal Analysis & Emerging Markets
 
-*PYQs (both below): emerging-market leadership MSQ (Feb Q17); Kodak/Nokia organisational alignment, institutional voids and nuanced judgment (Feb Q27, which also counts toward VRIO).*
 
 - **SWOT:** **S/W are internal** (positives/negatives), **O/T are external** (positives/negatives). It is a **snapshot**.
   - *Limit:* too broad or superficial on its own. A "strong brand" matters only if it is **VRIO-qualified**.
@@ -1420,7 +1406,7 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 - **Examples:** **TCS** (trusted expert partner for complex transformation); **Amul** dual focus (affordable quality for the masses plus a farmer-empowerment story); **Apple** (premium) vs **Samsung** (broad spectrum of price points).
 - **Positioning is dynamic:** Netflix vs Blockbuster; **Dabur** moving from Ayurvedic remedies to a **wellness brand** (juices, supplements, herbal cosmetics) for young urban health-seekers.
 
-> **PYQ:** Competitive positioning primarily answers which managerial question? *(levels-of-strategy topic, PYQ ×3: Jun 2026)*
+> **PYQ:** Competitive positioning primarily answers which managerial question?
 > - **How should the firm compete within its chosen businesses?** ✓ *(which businesses to enter = corporate level)*
 
 ---
@@ -1441,7 +1427,7 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 - **Positioning (perceptual) maps:** usually **price vs quality**. They reveal **crowded clusters** and **gaps** (e.g. "affordable premium" phones; Xiaomi and Lava vs Apple). Track them over time.
 - **Pitfalls:** (1) **stuck in the middle**; (2) **failure to adapt** (**Kodak**, slow to reposition away from film); (3) **underestimating new entrants** (Uber, Jio).
 
-> **PYQ (Subjective):** *(generic-strategies topic, PYQ ×4: Feb + Jun 2026; see the checklist under Porter's Generic Strategies)* Select an Indian firm (e.g. Titan or Dabur). Analyse which Porter generic strategy describes its position and which value proposition type it uses. Evaluate whether two internal capabilities align with that position and give two course-based pieces of evidence.
+> **PYQ (Subjective):** Select an Indian firm (e.g. Titan or Dabur). Analyse which Porter generic strategy describes its position and which value proposition type it uses. Evaluate whether two internal capabilities align with that position and give two course-based pieces of evidence.
 > - **Firm: Titan.**
 > - **Generic strategy:** **broad differentiation**. Unique, perceived-superior products justify **premium pricing**.
 > - **Value proposition:** mainly **brand reputation** (trust, craftsmanship, authenticity) with **superior design features**. It is about **personal identity and life-stage milestones**, not just timekeeping or jewellery.
@@ -1454,9 +1440,8 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 
 ---
 
-### Porter's Generic Strategies (Porter, 1980) *(PYQ ×4: Feb + Jun 2026)*
+### Porter's Generic Strategies (Porter, 1980)
 
-*PYQs: goal of cost leadership (Feb Q4, Jun Q11, near-identical) below; Heritage-India jet-looms and "stuck in the middle" (Feb Q29 b) in the next section; Titan/Dabur generic strategy + value proposition (Jun Q25) under Value Proposition above.*
 
 | Strategy | Goal / definition | Levers | Examples | Benefits | Risks |
 |---|---|---|---|---|---|
@@ -1475,10 +1460,10 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 4. **Test any "both" option for stuck in the middle:** does chasing cost destroy the source of uniqueness, or does chasing uniqueness break the cost base?
 5. **List the trade-offs accepted** (volume, price-sensitive customers given up, investment needed) and the **risks** from the table (imitation, segment shrinking, price wars).
 
-> **PYQ:** A "Cost Leadership" strategy aims to / the central goal of cost leadership is to: *(PYQ ×2: Feb + Jun 2026, near-identical)*
+> **PYQ:** A "Cost Leadership" strategy aims to / the central goal of cost leadership is to:
 > - **Achieve the lowest operating costs in the industry: become the lowest-cost producer offering acceptable products at lower prices** ✓ *(appears in both papers; NOT the most unique product, a narrow niche, or price skimming)*
 
-### Heritage-India Case: Generic Strategy Part (PYQ Case) *(generic-strategies topic, PYQ ×4: Feb + Jun 2026)*
+### Heritage-India Case: Generic Strategy Part
 
 *(Case summary in Module 5.)* The grandchildren disagree: one wants **German jet-looms** to cut costs; the other wants to **sell to Lumière de Paris**.
 
@@ -1592,7 +1577,6 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 - **Pitfalls without integrated strategy:** **resource wastage**, **strategic incoherence**, **missed synergies**, **corporate drift** (loss of identity).
 - **Integrated competitive strategy:** deliberate alignment of unit strategies into a coherent, mutually reinforcing portfolio. It does **NOT** mean every unit does the same thing.
 
-- *The PYQ "Which question is central to corporate-level strategy?" (answer: **what businesses/industries to operate in**) is attached as CLA/PYQ under Module 2, Levels of Strategy (levels-of-strategy topic, PYQ ×3: Jun 2026).*
 
 ---
 
@@ -1622,9 +1606,8 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 
 ---
 
-### BCG Growth-Share Matrix (early 1970s) *(PYQ ×2: Feb + Jun 2026)*
+### BCG Growth-Share Matrix (early 1970s)
 
-*Portfolio and growth matrices (BCG, Parenting, Ansoff) are tested by 3 PYQs in all: cash cow (Jun Q12) below; the SBU MSQ combining BCG question mark, parenting edge-of-heartland and Ansoff market development (Feb Q19) under Parenting Advantage; Asian Paints Ansoff essay (Jun Q26) under Ansoff.*
 
 **Axes:** **market growth rate** (industry attractiveness) × **relative market share** (vs the **largest competitor**; competitive strength and scale).
 
@@ -1659,7 +1642,7 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 
 ---
 
-### Ansoff Matrix (Product-Market Expansion Grid) *(PYQ ×2: Feb + Jun 2026)*
+### Ansoff Matrix (Product-Market Expansion Grid)
 
 | | **Existing products** | **New products** |
 |---|---|---|
@@ -1702,7 +1685,7 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 | **Knowledge sharing and best practices** (cross-business forums: "horizontal integration of capabilities") | |
 | **Leadership development and talent management** (rotations, academies, shared culture) | |
 
-- **Parenting matrix** *(tested in the exam; the lecture covers parenting advantage but not the matrix cells)*:
+- **Parenting matrix** *(the lecture covers parenting advantage but not the matrix cells)*:
   - **Heartland:** the parent adds value and the fit is good.
   - **Edge-of-heartland:** the parent adds value in some areas, **but there is a risk of misfit** (e.g. culture or systems).
   - **Ballast:** good fit, little value added.
@@ -1734,9 +1717,8 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 
 ---
 
-### Strategy Implementation, Strategy–Structure Alignment & the A-S-P Model *(PYQ ×6: Feb + Jun 2026)*
+### Strategy Implementation, Strategy–Structure Alignment & the A-S-P Model
 
-*PYQs: blueprint vs construction (Feb Q7), why good strategies fail (Jun Q20), McDonald's segment realignment MSQ (Feb Q20), Air India/HDFC deliberate vs emergent essay (Feb Q26) below; Airtel/Amul structural misalignment (Jun Q28) under Structure Types next; Global-Auto execution gap (Feb Q30 b) under the Global-Auto Case.*
 
 - **Implementation** is "where the rubber meets the road": translating strategy into action through **structure, control systems, leadership and culture**, all aligned.
 - **Blueprint analogy:** strategy = the **architectural blueprint**; implementation = **the construction** (logistics, materials, contractors). "**An ingenious blueprint executed poorly gives an unsound structure.**"
@@ -1783,7 +1765,7 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 > - **In the A-S-P cycle, "sensing the environment" is an ongoing process, not a one-time activity, so structure can be adjusted as markets change** ✓
 > - *(Bank key is A, B, D only. Option C is also course-true: the lecture links A-S-P "through continuous feedback and adaptation… analysis and sensing the environment", calls the cycle a flywheel, and says external analysis "is continuous, not a one-time activity". Mark all four if the paper allows)*
 
-> **PYQ (Subjective):** *(implementation topic, PYQ ×6: Feb + Jun 2026; also the deliberate-vs-emergent topic under Ten Schools)* Using a major organisational transformation (Air India's repositioning or HDFC Bank's digital evolution), evaluate the leader's role in balancing deliberate rational planning with emergent learning. How does this dual approach overcome structural inertia during implementation? Use the A-S-P cycle and explain why an "ingenious blueprint" (Strategy) fails if the "construction" (Process/Performance) is not aligned.
+> **PYQ (Subjective):** Using a major organisational transformation (Air India's repositioning or HDFC Bank's digital evolution), evaluate the leader's role in balancing deliberate rational planning with emergent learning. How does this dual approach overcome structural inertia during implementation? Use the A-S-P cycle and explain why an "ingenious blueprint" (Strategy) fails if the "construction" (Process/Performance) is not aligned.
 > - **Context:** **Air India** under Tata is repositioning as a **premium international carrier**. The course notes that repositioning "requires **significant investment and organisational and culture change**". **HDFC Bank** moved from nimble challenger to large bank and built **new business units for digital product management** under FinTech pressure.
 > - **Deliberate planning (prescriptive schools):**
 >   - Leaders set vision, positioning (premium / digital-first), capital commitments and a structure aligned to them (**Chandler**).
@@ -1804,9 +1786,8 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 
 ---
 
-### Structural Evolution & Structure Types (Chandler's Stages) *(PYQ ×2: Jun 2026)*
+### Structural Evolution & Structure Types (Chandler's Stages)
 
-*PYQs here: M-form for a large diversified firm (Jun Q6; structure-choice topic, PYQ ×6 overall, see Module 1) and Airtel/Amul structural misalignment (Jun Q28; implementation topic, PYQ ×6 overall).*
 
 | Structure | Characteristics | Strategic fit | Challenges | Example |
 |---|---|---|---|---|
@@ -1848,7 +1829,7 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 >   - *Effect:* representation and accountability at each level, efficient resource flow and scale. This is what other state co-ops lacked.
 > - **Conclusion:** get "the organisational plumbing right". Redesign structure when strategy changes and use feedback loops so inertia doesn't block progress ✓
 
-### Global-Auto Case: Implementation Part (PYQ Case) *(counts toward structure choice ×6, implementation ×6 and Balanced Scorecard ×2: Feb + Jun 2026)*
+### Global-Auto Case: Implementation Part
 
 *(Case summary in Module 4.)* The EV-First strategy fails in execution: **12 approval levels** in a rigid functional structure; ICE-trained workforce and union fears; misaligned KPIs (quarterly volume targets, merged ICE and EV reporting, ICE 15% vs EV 2% margin).
 
@@ -1873,9 +1854,8 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 
 ---
 
-### Performance Management & the Balanced Scorecard *(PYQ ×2: Feb + Jun 2026)*
+### Performance Management & the Balanced Scorecard
 
-*PYQs: most forward-looking perspective (Jun Q13) below; Global-Auto KPI bias and a Balanced Scorecard fix (Feb Q30 b-ii) under the Global-Auto Case above.*
 
 - **Performance management (PM):** systematic process to **monitor, measure and manage** achievement of strategic objectives. It is the feedback and control system that **translates strategy and structure into measurable outcomes**.
   - **Car dashboard analogy:** it doesn't choose the route or build the engine.
@@ -1947,9 +1927,8 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 
 ---
 
-### Strategic Biases & Debiasing *(PYQ ×2: Feb 2026)*
+### Strategic Biases & Debiasing
 
-*PYQs (both below): confirmation bias MCQ (Feb Q8); two biases in the A phase + three debiasing practices (Feb Q28). Related: Feb Q27 (c), nuanced judgment against cognitive biases, under Module 5 Emerging Markets.*
 
 - **Why biases arise in strategy:** **uncertainty, complexity, intra-organisational conflict** (R&D vs finance). **Judgment** = "the art of making successful decisions in the absence of explicit rules or complete data".
 
@@ -2075,101 +2054,72 @@ The **value chain** breaks a firm into discrete activities that collectively cre
 
 ---
 
-## Most-Tested PYQ Topics
-
-*Concept-level count across both papers (14 February 2026 and 20 June 2026). Multi-part case questions count toward each framework they test (Feb Q26, Q27, Q30 b and Jun Q33 appear under two or three topics).*
-
-| Topic | Times tested (PYQ ids) | One-line must-know |
-|---|---|---|
-| **VRIO & internal analysis** | **×8**: Feb Q3, Q9, Q12, Q16, Q27, Q29 a; Jun Q4, Q24 | Fail V = disadvantage, fail R = parity, fail I = temporary, fail O = unexploited; all four = sustained. O = structure, controls, incentives, culture ✓ |
-| **Organisational structure types & choice** | **×6**: Feb Q6, Q14, Q30 b-i; Jun Q6, Q21, Q30 | Functional = silos; divisional = responsiveness but duplication; matrix = dual reporting and ambiguity; M-form = decentralised divisions + central oversight ✓ |
-| **Implementation: A-S-P, Chandler, structural inertia** | **×6**: Feb Q7, Q20, Q26, Q30 b; Jun Q20, Q28 | Blueprint vs construction; structure follows strategy; strategies fail when structure is not realigned; P feeds back to A ✓ |
-| **Value stick (creation vs capture)** | **×5**: Feb Q23; Jun Q3, Q9, Q14, Q34 | Created = WTP − WTS; captured = Price − Cost; raise WTP to create value, a price war only shifts it ✓ |
-| **Strategic groups & mobility barriers** | **×4**: Feb Q18, Q25; Jun Q10, Q19 | Rivalry is fiercest within a group; barriers (brand, switching costs) protect margins; jumping groups needs new hard-to-copy resources ✓ |
-| **Porter's generic strategies** | **×4**: Feb Q4, Q29 b; Jun Q11, Q25 | Cost leadership = lowest-cost producer with an acceptable product; cost + differentiation without a hierarchy = stuck in the middle ✓ |
-| **Firm features** | **×4**: Feb Q1, Q13; Jun Q1, Q7 | Separate legal entity → perpetual succession; joint stock pools capital and spreads risk; transaction costs = drafting, negotiating, enforcing contracts ✓ |
-| **Porter's Five Forces** | **×3**: Feb Q2, Q5, Q30 a | Economies of scale = entry barrier; same need from another industry = substitutes; rate every force with a case fact ✓ |
-| **Portfolio & growth matrices (BCG, Parenting, Ansoff)** | **×3**: Feb Q19; Jun Q12, Q26 | High share + low growth = cash cow; high growth + low share = question mark; existing products to new markets = market development; penetration is least risky ✓ |
-| **Levels of strategy** | **×3**: Jun Q5, Q8, Q33 A | Corporate = what businesses; business = how to compete (positioning); functional = how functions support ✓ |
-| **Strategic Management Process** | **×2**: Feb Q24; Jun Q33 | Vision/mission/goals → analysis → formulation → implementation → evaluation, repeated as a cycle ✓ |
-| **Balanced Scorecard & control systems** | **×2**: Feb Q30 b-ii; Jun Q13 | Learning & growth is most forward-looking; replace volume-only KPIs with a BSC tied to the strategy ✓ |
-| **Delegation & control** | **×2**: Jun Q27, Q31 | Specific task + matching authority + accountability retained; barriers: trust, fear of failure, micromanagement ✓ |
-| **PESTEL** | **×2**: Jun Q16, Q23 | UPI = technological platform effect; prioritise 3 factors and turn each into a decision ✓ |
-| **Disequilibrium / raising WTP** | **×2**: Jun Q15, Q22 | Equilibrium = normal profit; unique attributes that raise WTP (Apple innovation, Toyota lean) give abnormal profit ✓ |
-| **Strategy definition & strategy vs tactics** | **×2**: Feb Q15; Jun Q2 | Coordinated actions for sustainable advantage; strategy = long-term direction, tactics = short-term implementing actions ✓ |
-| **Schools: deliberate vs emergent** | **×2**: Feb Q22, Q26 | Prescriptive = deliberate, descriptive = emergent; the configurational school blends them across life stages ✓ |
-| **Emerging-market internal analysis** | **×2**: Feb Q17, Q27 | Jugaad, trust networks, nuanced judgment; institutional voids make social complexity and path dependence the real imitation barriers ✓ |
-| **Cognitive biases & debiasing** | **×2**: Feb Q8, Q28 | Confirmation and overconfidence cause strategic myopia; debias with scenario planning, devil's advocate / red team, regular reviews ✓ |
-
-*Tested once only: stakeholders (Feb Q10), vertical integration (Feb Q11), management theories (Feb Q21), co-operatives (Jun Q17), extended value chain (Jun Q18).*
-
----
 
 ## RAPID-FIRE: Most Repeated Q&A Patterns
 
 | Question pattern | Answer |
 |---|---|
-| Separate legal entity feature *(PYQ ×2; firm-features topic PYQ ×4)* | **Perpetual succession / own legal identity** ✓ |
+| Separate legal entity feature | **Perpetual succession / own legal identity** ✓ |
 | Joint-stock companies for risky voyages | **Pool capital, spread risk** ✓ |
 | Transaction costs include | **Drafting, negotiating, enforcing contracts** ✓ |
 | Why firms exist | **Coordinate interdependent activities efficiently** ✓ |
 | Co-op vs corporation governance | **One member, one vote** ✓ |
 | Highest regulatory scrutiny | **Public limited company** ✓ |
 | Stakeholders include | **Customers, employees, suppliers, shareholders** ✓ |
-| Matrix structure *(PYQ ×2)* | **Dual reporting → power struggles, confusion** ✓ |
-| Structure choice in a case (Ram-Jam, Global-Auto) *(structure topic PYQ ×6)* | **Diagnose the symptom → structure follows strategy → compare coordination, speed, cost → recommend + trade-offs (divisional = duplication; matrix = ambiguity)** ✓ |
+| Matrix structure | **Dual reporting → power struggles, confusion** ✓ |
+| Structure choice in a case (Ram-Jam, Global-Auto) | **Diagnose the symptom → structure follows strategy → compare coordination, speed, cost → recommend + trade-offs (divisional = duplication; matrix = ambiguity)** ✓ |
 | Tall structure | **Many levels, narrow span** ✓ |
 | NOT a barrier to delegation | **Empowering subordinates** ✓ |
-| Delegation and control interventions *(delegation topic PYQ ×2)* | **Specific task + matching authority + accountability retained; pair with standards → measure → compare → correct** ✓ |
+| Delegation and control interventions | **Specific task + matching authority + accountability retained; pair with standards → measure → compare → correct** ✓ |
 | NOT a Mintzberg role category | **Technical** ✓ |
 | NOT in POLC | **Implementing** ✓ |
 | Benchmarking against standards | **Controlling** ✓ |
-| Total value created *(CLA + PYQ; value-stick topic PYQ ×5)* | **WTP − WTS** ✓ |
+| Total value created | **WTP − WTS** ✓ |
 | Value capture | **Price − cost** ✓ |
 | Increase total value created | **Raise WTP via features, brand, experience** ✓ |
-| Price war vs differentiation on the value stick *(value-stick topic PYQ ×5)* | **Differentiation lengthens the stick (↑ WTP) and keeps margin; a price war only shifts value to customers** ✓ |
-| Jam market superior performance *(CLA + PYQ; disequilibrium topic PYQ ×2)* | **Create disequilibrium; raise WTP with unique attributes** ✓ |
+| Price war vs differentiation on the value stick | **Differentiation lengthens the stick (↑ WTP) and keeps margin; a price war only shifts value to customers** ✓ |
+| Jam market superior performance | **Create disequilibrium; raise WTP with unique attributes** ✓ |
 | Abnormal profits | **Value creation and capture exceed competitors'** ✓ |
 | Extended value chain | **Activities before and after the firm; co-creation across boundaries** ✓ |
 | Strategy definition | **Coordinated actions for sustainable competitive advantage** ✓ |
-| Strategy vs tactics *(CLA + PYQ; strategy-definition topic PYQ ×2)* | **Long-term direction vs short-term implementing actions** ✓ |
-| Corporate-level question *(CLA + PYQ; levels-of-strategy topic PYQ ×3)* | **What businesses should we be in?** ✓ |
+| Strategy vs tactics | **Long-term direction vs short-term implementing actions** ✓ |
+| Corporate-level question | **What businesses should we be in?** ✓ |
 | Competitive positioning answers | **How to compete in chosen businesses** ✓ |
 | Saffola positioning | **Business-level strategy** ✓ |
 | Entrepreneurial / cognitive / learning / power / cultural / environmental / configurational | **Vision / perceptions and biases / emergent trial and error / politics / shared values / passive response / transformation across stages** ✓ |
-| Prescriptive vs descriptive schools *(schools topic PYQ ×2)* | **Deliberate vs emergent; the configurational school blends them by life stage (shifting gears)** ✓ |
-| First SMP step *(SMP topic PYQ ×2)* | **Vision, mission, goals** ✓ |
+| Prescriptive vs descriptive schools | **Deliberate vs emergent; the configurational school blends them by life stage (shifting gears)** ✓ |
+| First SMP step | **Vision, mission, goals** ✓ |
 | Scanning vs monitoring | **Early signals vs focused tracking** ✓ |
-| UPI in PESTEL *(PESTEL topic PYQ ×2)* | **Technological platform effect** ✓ |
-| Economies of scale *(Five Forces topic PYQ ×3)* | **Barrier to new entrants** ✓ |
+| UPI in PESTEL | **Technological platform effect** ✓ |
+| Economies of scale | **Barrier to new entrants** ✓ |
 | Easy switch to other industry's product | **Threat of substitutes** ✓ |
 | Chip shortage | **Supplier power** ✓ |
 | Reduces rivalry | **Product differentiation** ✓ |
 | KSF | **Critical elements to compete** ✓ |
-| Luxury hotels' high margins / high mobility barriers *(strategic-groups topic PYQ ×4)* | **Mobility barriers (brand prestige) → stable, sustained profit** ✓ |
+| Luxury hotels' high margins / high mobility barriers | **Mobility barriers (brand prestige) → stable, sustained profit** ✓ |
 | Banking switching-cost barriers | **Loyalty programmes, digital banking, personalised service** ✓ |
 | Strategic group MSQ | **Within-group rivalry, mobility barriers, white spaces; NOT just price change** ✓ |
 | Competitor analysis component | **Future objectives** (+ strategy, assumptions, capabilities) ✓ |
-| VRIO in a case (Heritage-India, brand CEO, Kodak) *(VRIO topic PYQ ×8)* | **Table V → R → I → O per resource; commodity assets fail R, unrelated real estate fails V; fix the O to make it sustained** ✓ |
+| VRIO in a case (Heritage-India, brand CEO, Kodak) | **Table V → R → I → O per resource; commodity assets fail R, unrelated real estate fails V; fix the O to make it sustained** ✓ |
 | VRIO: V + R, imitable | **Temporary advantage** ✓ |
-| VRIO: V + R (+ I), not organised *(CLA + PYQ)* | **Unexploited advantage / unused potential** ✓ |
+| VRIO: V + R (+ I), not organised | **Unexploited advantage / unused potential** ✓ |
 | VRIO dimension for structure and incentives | **Organised (O)** ✓ |
 | Patents help by | **Raising barriers to imitation** ✓ |
 | Internal analysis looks at | **Resources and capabilities (VRIO)** ✓ |
 | Causal ambiguity | **Rivals can't identify the source of success** ✓ |
 | Core competency | **Collective learning, integrating skills and technologies** ✓ |
 | Dynamic capability | **Adapt and reconfigure resources** ✓ |
-| Emerging-market leadership MSQ *(emerging-markets topic PYQ ×2)* | **Jugaad + trust networks + nuanced judgment; NOT centralise everything** ✓ |
-| Cost leadership *(PYQ ×2; generic-strategies topic PYQ ×4)* | **Lowest cost producer, acceptable product, lower price** ✓ |
-| Jet-looms + hand-woven luxury brand (Heritage-India) *(generic-strategies topic PYQ ×4)* | **Stuck in the middle → recommend differentiation focus** ✓ |
+| Emerging-market leadership MSQ | **Jugaad + trust networks + nuanced judgment; NOT centralise everything** ✓ |
+| Cost leadership | **Lowest cost producer, acceptable product, lower price** ✓ |
+| Jet-looms + hand-woven luxury brand (Heritage-India) | **Stuck in the middle → recommend differentiation focus** ✓ |
 | Forward vertical integration | **Enter customers' business (own retail)** ✓ |
-| BCG high share, low growth *(portfolio-matrices topic PYQ ×3)* | **Cash cow** ✓ |
+| BCG high share, low growth | **Cash cow** ✓ |
 | SBU high growth, low share + R&D help + culture misfit | **Question mark + edge-of-heartland + market development (all)** ✓ |
 | Large diversified firm structure | **M-form** ✓ |
 | Implementation analogy | **Blueprint vs construction** ✓ |
-| Why good strategies fail *(implementation topic PYQ ×6)* | **Structure not realigned (Chandler)** ✓ |
+| Why good strategies fail | **Structure not realigned (Chandler)** ✓ |
 | McDonald's segment realignment MSQ | **Structural inertia, digital-age specialised teams, PM as conductor (sensing is ongoing too)** ✓ |
-| Most forward-looking BSC perspective *(BSC topic PYQ ×2)* | **Learning & growth** ✓ |
+| Most forward-looking BSC perspective | **Learning & growth** ✓ |
 | Strategic vs financial control | **Future/qualitative vs past/quantitative** ✓ |
-| Cognitive bias example *(biases topic PYQ ×2)* | **Confirmation bias** ✓ |
-| **Subjective themes in both papers** | **VRIO + O-misalignment (Kodak, brand CEO, Heritage-India); value stick (Google/Marico, NutriNative); structure choice and delegation (Ram-Jam, Global-Auto, Airtel/Amul); A-S-P + Chandler + inertia (Air India/HDFC); biases and debiasing; five forces + strategic groups (Global-Auto, Jio/EdTech); PESTEL for FMCG; Porter generic + stuck in the middle; Ansoff (Asian Paints); schools of thought; SMP stages; Taylor/Fayol vs modern manager** ✓ |
+| Cognitive bias example | **Confirmation bias** ✓ |
+| **Common case-answer frameworks** | **VRIO + O-misalignment (Kodak, brand CEO, Heritage-India); value stick (Google/Marico, NutriNative); structure choice and delegation (Ram-Jam, Global-Auto, Airtel/Amul); A-S-P + Chandler + inertia (Air India/HDFC); biases and debiasing; five forces + strategic groups (Global-Auto, Jio/EdTech); PESTEL for FMCG; Porter generic + stuck in the middle; Ansoff (Asian Paints); schools of thought; SMP stages; Taylor/Fayol vs modern manager** ✓ |

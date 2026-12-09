@@ -6,9 +6,8 @@
 
 ---
 
-### Sociological Imagination: Definition & System Thinking (C. Wright Mills, 1959) *(PYQ ×4: Jun 2026)*
+### Sociological Imagination: Definition & System Thinking (C. Wright Mills, 1959)
 
-- **Mills PYQs (all Jun 2026):** Q6 series of traps (below) · Q5 automation self-blame and Q10 Smith's DoL as structure (Personal Troubles section) · Q4 drowsy-driving laws (Sleep section). Pattern: a private experience is explained by **impersonal, society-wide structure** → public issue.
 
 | Concept | Key Detail |
 | :--- | :--- |
@@ -95,7 +94,7 @@
 
 ---
 
-### The Radical Idea of Marrying for Love (Stephanie Coontz, 2005) *(PYQ ×2: Feb + Jun 2026)*
+### The Radical Idea of Marrying for Love (Stephanie Coontz, 2005)
 
 - **Thesis:** Marriage based on intense mutual love + sexual exclusivity for life is a **historically recent ideal / anomaly**; for most of history it was seen as "**absurd, impractical, and even a dangerous threat** to the social and economic order." Marriage was for labour, lineage, alliances.
 - **Modern Paradox:** by expecting **one relationship to satisfy all our needs**, we have made marriage **more fragile** ("No other society has placed such a burden on one single relationship").
@@ -140,7 +139,7 @@
 
 ---
 
-### Sleep and Society (Simon J. Williams) *(PYQ ×2: Feb + Jun 2026)*
+### Sleep and Society (Simon J. Williams)
 
 - **Thesis:** Sleep is a **socially scheduled role**, not just biology — *how, when, where, with whom* we sleep are social, cultural, historical.
 - **Rights & responsibilities:** sleepers get rights (**freedom from noise**, noise laws after 10 p.m.) and responsibilities (manage sleepiness). **New Jersey: drowsy driving → vehicular homicide charge**.
@@ -174,9 +173,8 @@
 
 ---
 
-### Thomas Hobbes: Equality & the State of Nature (Leviathan, 1651) *(PYQ ×2: Jun 2026)*
+### Thomas Hobbes: Equality & the State of Nature (Leviathan, 1651)
 
-- **State-of-nature PYQs:** Jun Q3 (disaster, no government → Hobbes, below) + Jun Q2 (no justice / property without a common power, next section). Traps: "general will collapses" = Rousseau; "DoL breaks down" = Smith; "troubles become issues" = Mills.
 
 - **Question:** What is human nature → how should we organise and rule ourselves?
 - **Equality of body:** "the weakest can kill the strongest" by **cunning or alliances**. **Equality of mind:** prudence comes from experience = time, equally given to all ("everybody is content with their share" of wisdom).
@@ -226,7 +224,7 @@
 
 ---
 
-### Hobbes: Commonwealth by Institution vs Acquisition & the Unchallengeable Sovereign *(PYQ ×2: Feb + Jun 2026)*
+### Hobbes: Commonwealth by Institution vs Acquisition & the Unchallengeable Sovereign
 
 | Type | How sovereign power arises |
 | :--- | :--- |
@@ -277,7 +275,7 @@
 
 ---
 
-### Rousseau: The Social Compact, General Will & "Forced to Be Free" *(PYQ ×2: Feb + Jun 2026)*
+### Rousseau: The Social Compact, General Will & "Forced to Be Free"
 
 - **Ruling a society ≠ subduing a people:** force creates an **aggregation** ("pile of individuals") — kidnapper with **10 hostages**; an empire dissolves when its master dies.
 - **First convention:** **100 want a monarch, 10 don't** — majority rule presupposes a **prior unanimous agreement**. That is the true foundation of society.
@@ -310,7 +308,7 @@
 
 ---
 
-### Hobbes vs Rousseau *(PYQ ×2: Feb + Jun 2026)*
+### Hobbes vs Rousseau
 
 | Feature | **Hobbes** | **Rousseau** |
 | :--- | :--- | :--- |
@@ -332,7 +330,7 @@
 
 ---
 
-### Adam Smith: Context, Moral Sentiments & Mercantilism *(PYQ ×3: Feb 2026)*
+### Adam Smith: Context, Moral Sentiments & Mercantilism
 
 - "**Father of modern economics**"; Professor of Logic and Moral Philosophy, **Glasgow** (1723–1790); contemporary of Rousseau, focused on **trade** not governance.
 - Two works: **Theory of Moral Sentiments (TMS)** + **Wealth of Nations (WN)** — **TMS is the foundation of WN**: **natural sympathy** (we feel what others feel; ear-piercing clip — onlookers flinch) → **rules of conduct**; sympathy **weakens with distance** → rules to deal with strangers.
@@ -357,9 +355,8 @@
 
 ---
 
-### Smith: Division of Labour, the Pin Factory & 3 Reasons *(PYQ ×6: Feb + Jun 2026)*
+### Smith: Division of Labour, the Pin Factory & 3 Reasons
 
-- **Most-tested Smith idea:** the **3 reasons** alone were asked ×3 (Feb Q5 machines, Feb Q50 NOT-a-reason, Jun Q1 bakery); plus Feb Q4 agriculture, Q6 small industries, Q7 woollen coat.
 
 - **Division of labour = main source of productivity** → **universal opulence** (abundance reaching even the poorest).
 - **Pin factory:** one untrained worker = 1, **at most 20 pins/day**; ~**18 distinct operations**; **10 men** → **12 lb/day × 4,000+ pins/lb = 48,000 pins/day = 4,800 per person**.
@@ -430,7 +427,7 @@
 > **CLA:** What does the "Invisible Hand" describe in Smith's theory?
 > - **How individuals pursuing their own profit unintentionally benefit society** ✓
 >
-> **PYQ:** Both Hobbes and Adam Smith are concerned with how society avoids chaos and achieves order. How do their solutions fundamentally differ? *(PYQ ×2: Jun 2026)*
+> **PYQ:** Both Hobbes and Adam Smith are concerned with how society avoids chaos and achieves order. How do their solutions fundamentally differ?
 > - **Hobbes argues a powerful sovereign is essential to impose order; Smith relies on the organic "invisible hand" of the market** ✓
 >
 > **PYQ:** How do the theories of Hobbes and Smith differ regarding the role of the "Monarch" or "Sovereign"?
@@ -547,7 +544,7 @@
 - Stages diagram (handout): Primitive → Slave → Feudalism → Capitalism → **Communism**.
 - "**The ruling ideas of each age have ever been the ideas of its ruling class**"; consciousness changes with material conditions. Clips: *Gladiator* (loyalty to king = feudal values) vs **Gordon Gekko "greed is good"** (capitalist values).
 
-> **PYQ:** In the context of Historical Materialism, what is the primary driver of social change? *(Base/superstructure topic — PYQ ×3: Feb + Jun 2026)*
+> **PYQ:** In the context of Historical Materialism, what is the primary driver of social change?
 > - **Changes in the modes and forces of production** ✓
 > *(Not peaceful negotiation, monarchs' decisions or religious ideas — "ideas drive change" is Weber.)*
 >
@@ -555,7 +552,7 @@
 > - **The legal system and religious doctrines** ✓
 > *(Factory owner–wage labourer relationship, raw materials, steam engine = base.)*
 >
-> **PYQ:** How does Marx define the "Proletariat"? *(PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** How does Marx define the "Proletariat"?
 > - **Modern wage laborers who sell their labor to survive** ✓
 > *(Distractors: "capitalists who employ others" = **bourgeoisie**; "ruling class of the ancient world" = **aristocracy** (ancient stage); "artisans who own their own tools" = the **lower middle class** (small manufacturer, shopkeeper, artisan, farmer) who own some means of production and fight the bourgeoisie to survive — they only later **sink into** the proletariat. The proletariat are also the "**grave-diggers**", Feb Q15.)*
 >
@@ -575,9 +572,8 @@
 
 ---
 
-### Downfall of Capitalism *(PYQ ×3: Feb 2026)*
+### Downfall of Capitalism
 
-- **PYQs:** Feb Q14 sorcerer → overproduction, Feb Q15 grave-diggers → proletariat (below), Feb Q20 Ehrenreich's two jobs → "cannot guarantee an existence to its slave" (Ehrenreich section).
 
 - Bourgeois society is "like a **sorcerer** who is no longer able to control the powers of the nether world whom he has called up by his spells."
 
@@ -609,7 +605,7 @@
 
 ---
 
-### Ehrenreich, *Nickel and Dimed* (2001): Marx Applied *(PYQ ×3: Feb + Jun 2026)*
+### Ehrenreich, *Nickel and Dimed* (2001): Marx Applied
 
 - **Barbara Ehrenreich** (1941–2022): copper-miner father; PhD scientist turned journalist ("veteran muckraker").
 - **Core question:** can a person survive with dignity on full-time **low-wage** work in America? (1990s welfare debate: "the poor are lazy").
@@ -663,7 +659,7 @@
 
 ---
 
-### Weber: Origin of Capitalism & Traditionalism *(PYQ ×2: Feb + Jun 2026)*
+### Weber: Origin of Capitalism & Traditionalism
 
 - Spirit must be held by a **group**; Weber calls historical materialism **naive** — in New England (founded by preachers for religious reasons) the **ethic predated capitalism**.
 - Pre-capitalist: money-making seen as lowest greed; **unscrupulous greed** is pre-capitalist (capitalism can't use shirkers or cheats).
@@ -693,7 +689,7 @@
 
 ---
 
-### Weber: Degeneration of the Ethic — the Iron Cage *(PYQ ×2: Feb 2026)*
+### Weber: Degeneration of the Ethic — the Iron Cage
 
 - Wealth over generations → "**secularising influence of wealth**"; capitalism becomes an irresistible world order.
 - "Care for external goods should lie on the shoulders of the saint like a **light cloak**, which can be thrown aside at any moment. But fate decreed that the cloak should become an **iron cage**."
@@ -721,7 +717,7 @@
 
 > **PYQ:** Both Marx and Weber analyzed the rise of capitalism but disagreed on its primary cause. Which best captures their core difference?
 > - **Marx focused on material economic conditions; Weber focused on religious and cultural values** ✓
-> *(Part of the "drivers of social change" topic, PYQ ×3 with Jun Q30 and Q31 — see Segmentary Structure section. Trap: option A reverses Marx and Weber.)*
+>
 
 ---
 
@@ -760,7 +756,7 @@
 
 ---
 
-### Collective vs Individual Consciousness *(PYQ ×4: Feb + Jun 2026)*
+### Collective vs Individual Consciousness
 
 - **Collective consciousness** = "the **totality (sum) of beliefs and sentiments common to the average members** of a society" (taking off slippers before entering a house, saying yes to tea).
 - **Both exist within every individual:** individual consciousness (personal tastes, personality — urges us to be different) vs collective consciousness (urges us to be like others) → **opposite directions**.
@@ -769,7 +765,7 @@
 - Large collective consciousness → **many taboos, many criminal laws**, violent punishment. Ancient example: honour killing of a boy and girl from different tribes.
 - **Beauty:** "Only if our collective consciousness **approves** of something do we think it beautiful" — **foot binding, neck rings, skinny models** vs historically rounded forms.
 
-> **CLA/PYQ:** How does Durkheim define "Collective Consciousness"? *(PYQ ×2: Feb + Jun 2026; also practice)*
+> **CLA/PYQ:** How does Durkheim define "Collective Consciousness"?
 > - **The totality of beliefs and sentiments common to (shared by) average members of a society** ✓
 > *(Distractors: "physiological energy at a cricket match" = collective effervescence; "decision to work hard to achieve a calling" = Weber; "individual likes and dislikes" = individual consciousness; not biological instincts, a state legal document or a leader's secret thoughts.)*
 >
@@ -784,9 +780,8 @@
 
 ---
 
-### Mechanical vs Organic Solidarity *(PYQ ×6: Feb + Jun 2026)*
+### Mechanical vs Organic Solidarity
 
-- **PYQs:** basis of organic solidarity (Feb Q23), pre-modern → modern transition (Jun Q40), large collective consciousness → criminal law (Feb Q30), criminal law shrinks (Feb Q32), public punishment (Jun Q26), village shaming vs city courts (Jun Q27). Watch for **reversed** options (organic = similarity, or village = organic) — always wrong.
 
 | Feature | **Mechanical Solidarity** | **Organic Solidarity** |
 | :--- | :--- | :--- |
@@ -877,14 +872,14 @@
 | **Belief systems / ideologies** must change first | **Weber** |
 | **Structure of social ties** — the extent and type of **contact** between humans | **Durkheim** |
 
-> **PYQ:** How does Durkheim explain the change from a segmentary structure to modern society? *(Segmentary structure — PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** How does Durkheim explain the change from a segmentary structure to modern society?
 > - **Isolated clans come closer together and identities become more general** ✓
 > *(Not a religious leader's mandate, a war, or "technology changing automatically without human contact" — for Durkheim, **contact** is the driver.)*
 >
 > **PYQ:** What does Durkheim mean by "segmentary structure"?
 > - **Isolated clans and villages with little connection to others** ✓
 >
-> **PYQ:** How does Durkheim's view of social change differ from Marx's? *(Drivers of social change — PYQ ×3: Jun 2026, with Q20 Marx vs Weber)*
+> **PYQ:** How does Durkheim's view of social change differ from Marx's?
 > - **Marx focused on material technology; Durkheim on the structure of social ties** ✓
 >
 > **PYQ:** How does Durkheim's view of social change differ from Weber's?
@@ -893,7 +888,7 @@
 
 ---
 
-### Anomie (Normlessness) *(PYQ ×4: Feb + Jun 2026)*
+### Anomie (Normlessness)
 
 - **Anomie** = **condition of normlessness**: old rules have disappeared, new rational rules **not yet taken hold**.
 - Cause: industrialisation **too rapid** — "not sufficient time for adequate systems, laws and norms to form" → transition is **inevitable (density) but not automatic or smooth**.
@@ -963,7 +958,7 @@
 - **Ended:** accusations reached **elites — a prominent pastor and finally the governor's wife** → governor dismissed courts, required **much more evidence**; of 52 awaiting trial, **49 acquitted**.
 - **Erikson's conclusion:** not "societal craziness" — the community had **lost its sense of mission and group feeling**, so it **invented a new enemy within** to come together and **restore group identity / mechanical solidarity** (a scapegoat; "a small and desperate way" to keep group feeling).
 
-> **PYQ:** How did the Salem witch hysteria begin in 1692? *(Salem events: began + evidence — PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** How did the Salem witch hysteria begin in 1692?
 > - **A group of girls showed contagious symptoms like convulsions and "barking like dogs"** ✓
 > *(Trap: the governor's wife was accused at the **end** — that is what stopped the trials; she never confessed and did not start it. No shop theft, no Native American "magic".)*
 >
@@ -973,7 +968,7 @@
 > **CLA:** What caused the "tide to turn" and the Salem trials to end?
 > - **Accusations reached elite members of society, including the governor's wife** ✓
 >
-> **CLA/PYQ:** How does Kai Erikson analyze the Salem Witch Trials from a Durkheimian perspective? / Why did the community "invent" this new enemy? *(Erikson's interpretation — PYQ ×4: Feb + Jun 2026 — Feb Q26 and Q44 are the same question repeated in one paper; Jun Q33, plus the modern-analogue Q34 below; also CLA + practice)*
+> **CLA/PYQ:** How does Kai Erikson analyze the Salem Witch Trials from a Durkheimian perspective? / Why did the community "invent" this new enemy?
 > - **As a desperate way for a community that had lost its original group feeling to restore group identity (collective identity) by finding a common enemy** ✓
 > *(Traps: not "societal craziness", not literal belief in demons or Voodoo, not a property grab, not obeying the King's new laws, and not a victory for organic solidarity — it was an attempt to restore **mechanical** solidarity.)*
 >
@@ -985,7 +980,7 @@
 
 ---
 
-### Hornsby, *Surfing the Net for Community*: Socialization, Regulation & Integration *(PYQ ×4: Feb + Jun 2026)*
+### Hornsby, *Surfing the Net for Community*: Socialization, Regulation & Integration
 
 - **Anne Hornsby** applies Durkheim to **online communities** (no shared background, rarely meet face-to-face).
 - Problem: sustain solidarity "**by attracting people to the pleasures of group life while controlling them to conform to group rules**" (balance individual vs group interest).
@@ -1001,7 +996,7 @@
 - **Integration** also via secondary associations (sports clubs, festivals, voluntary groups), celebrating rituals.
 - Finding: surviving online communities apply **both** regulation and integration → "extreme helpfulness and kindness" despite individualism.
 
-> **CLA/PYQ:** According to Durkheim/Hornsby, what are the two essential components for socializing a group? / Online communities develop solidarity by using: *(Regulation + integration — PYQ ×2: Feb + Jun 2026, with the gaming-community PYQ below)*
+> **CLA/PYQ:** According to Durkheim/Hornsby, what are the two essential components for socializing a group? / Online communities develop solidarity by using:
 > - **Regulation and Integration (rules/enforcement + rituals/meetings)** ✓
 > *(Traps: not money and power, science and religion, or education and technology; effective regulation is clarity, communication, enforcement — not "police, judges, prisons"; non-voting is not about a progressive income tax (Marx) or traditionalism (Weber).)*
 >
@@ -1059,14 +1054,14 @@
 > **PYQ:** Pierre Bourdieu's work in the late 1900s was most deeply concerned with which question?
 > - **How power is distributed and reproduced in society** ✓
 >
-> **PYQ:** While serving in Algeria, Bourdieu transferred from a dangerous military unit to clerical work. What form of capital did this illustrate? *(Social capital topic — PYQ ×3: Feb + Jun 2026; see Social Capital section)*
+> **PYQ:** While serving in Algeria, Bourdieu transferred from a dangerous military unit to clerical work. What form of capital did this illustrate?
 > - **Social Capital** ✓
 > *("Universal capital" and "academic capital" are not Bourdieu's three forms; the transfer came from his parents **knowing** an official, i.e. connections.)*
 >
 > **CLA:** Why is it insufficient to focus only on economic capital when studying power in society? (asked twice)
 > - **It fails to explain/account for how accumulated advantage and power are reproduced within society** ✓
 >
-> **PYQ:** Which best describes Bourdieu's view on converting one form of capital into another (e.g., economic to cultural)? *(Capital conversion topic — PYQ ×2: Feb 2026; see Conversion & Misrecognition section)*
+> **PYQ:** Which best describes Bourdieu's view on converting one form of capital into another (e.g., economic to cultural)?
 > - **Conversions are possible but are often imperfect and require significant time** ✓
 > *(Traps: never "simple and automatic", "instantaneous" or "impossible".)*
 
@@ -1088,7 +1083,7 @@
 | **Objectified** | **Cultural goods** | Books, paintings, instruments, curated art; easy to transfer materially (buy a Picasso) but **owning ≠ mastering** — "consuming" it needs embodied capital |
 | **Institutionalized** | **Official recognition** (degrees) | **Official guarantee of value and merit**; sharp boundary between the **successful candidate and the first unsuccessful** one; holder needn't keep proving ability |
 
-> **PYQ:** A wealthy child is encouraged to speak boldly and make eye contact with adults, while a lower-class child is taught to look down as respect. Why is this significant to Bourdieu? *(Embodied cultural capital — PYQ ×2: Feb 2026)*
+> **PYQ:** A wealthy child is encouraged to speak boldly and make eye contact with adults, while a lower-class child is taught to look down as respect. Why is this significant to Bourdieu?
 > - **It is a form of embodied capital that is often mistaken for innate competence** ✓
 > *(Traps: not institutionalized (that is a degree), not instantly transferable (embodied capital takes time), and does not show lower-class children are "naturally" more respectful. "Economic state" is not one of the three states.)*
 >
@@ -1100,9 +1095,8 @@
 
 ---
 
-### Bourdieu: Social Capital *(PYQ ×3: Feb + Jun 2026)*
+### Bourdieu: Social Capital
 
-- **PYQs:** Feb Q36 Algeria transfer (Biography section), Jun Q37 family-connection job tip, Jun Q50 volume of social capital. Traps: connections ≠ **human capital** or communication skill, ≠ dramaturgical discipline (Goffman), ≠ Protestant ethic (Weber); volume is **not** house location or bank cash, nor grading scales or books on shelves.
 
 - **Social capital** = resources from **membership in durable networks** of (institutionalised) relationships — family, friends, community, school, college.
 - **Volume** = **size of the network one can effectively mobilise × volume of capital (economic, cultural, symbolic) possessed by each member** (+ network structure: similar vs diverse).
@@ -1119,9 +1113,8 @@
 
 ---
 
-### Bourdieu: Conversion & Misrecognition *(PYQ ×2: Feb 2026)*
+### Bourdieu: Conversion & Misrecognition
 
-- **PYQs:** Feb Q37 conversion possible but imperfect and slow (Biography section) + Feb Q42 why conversion must be subtle (below).
 
 | Conversion | Example |
 | :--- | :--- |
@@ -1141,7 +1134,7 @@
 
 ---
 
-### Goffman: Biography & Dramaturgy (*The Arts of Impression Management*, 1956) *(PYQ ×2: Feb + Jun 2026)*
+### Goffman: Biography & Dramaturgy (*The Arts of Impression Management*, 1956)
 
 - **Erving Goffman:** small provincial town in **Canada**, **Ukrainian Jewish parents**; Toronto, Chicago, Paris; **lower-middle class → extreme affluence**; Jewish → Episcopalian via marriage → "**donning of different identities**" likely shaped his theory.
 - **Dramaturgy** = understanding social encounters through the **analogy of a stage / theatrical performance** ("All the world's a stage").
@@ -1177,7 +1170,7 @@
 
 ---
 
-### Goffman: Defensive Practices (Performer Tact) *(PYQ ×3: Feb + Jun 2026)*
+### Goffman: Defensive Practices (Performer Tact)
 
 | Practice | Meaning | Examples |
 | :--- | :--- | :--- |
@@ -1188,7 +1181,7 @@
 > **CLA:** Which defensive practice involves performers suppressing spontaneous feelings to maintain a professional front? / What is dramaturgical discipline?
 > - **Dramaturgical discipline — the capacity to remain poised, functional and emotionally detached (affective dissociation)** ✓
 >
-> **PYQ:** A customer service agent stays perfectly calm and polite while a customer shouts, though personally frustrated. The agent is practicing: *(Dramaturgical discipline — PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** A customer service agent stays perfectly calm and polite while a customer shouts, though personally frustrated. The agent is practicing:
 > - **Dramaturgical Discipline** ✓
 > *(Decoder: hiding **your own feelings** = discipline; hiding the **team's secret** = loyalty; **planning/controlling** audience and setting = circumspection; audience tact / polite blindness / tact regarding tact belong to **protective practices** (audience tact); **audience revolt** is a disruption (a scene); "**shared staging problems**" is Goffman's general phrase for the actor's constant concern with appearances, shame and ambivalence about the role — not a defensive practice.)*
 >
@@ -1233,9 +1226,8 @@
 
 ---
 
-### Berger & Luckmann: World Openness & Humans Produce Themselves (*The Social Construction of Reality*, 1966) *(PYQ ×3: Jun 2026)*
+### Berger & Luckmann: World Openness & Humans Produce Themselves (*The Social Construction of Reality*, 1966)
 
-- **Berger & Luckmann PYQs (all Jun 2026):** Q48 communal vs state forest (below), Q46 three phases and Q47 Netherlands grading (next section).
 
 - **Key question:** where do institutions come from?
 - **Animals are biologically determined** (a freshwater fish can't decide to live on a mountain); humans have **world openness** — drives "**unspecialized and undirected**" → vary hugely across societies, consistent within one. "Fetal period extends about a year after birth."
@@ -1277,7 +1269,7 @@
 
 ---
 
-### Baudrillard: Postmodernism, Meta-narratives & Hyper-reality *(PYQ ×3: Jun 2026)*
+### Baudrillard: Postmodernism, Meta-narratives & Hyper-reality
 
 - **Jean Baudrillard** (French; *Advertising*, 1968): postmodern thinker on media, consumer culture, what is "real."
 - **Lyotard:** postmodernism = "**incredulity towards meta-narratives**."
@@ -1304,7 +1296,7 @@
 
 ---
 
-### Baudrillard: The Two Elements of Advertising, Father Christmas & the Cold-blooded Carnival *(PYQ ×2: Jun 2026)*
+### Baudrillard: The Two Elements of Advertising, Father Christmas & the Cold-blooded Carnival
 
 - Ads in principle **supply product information**; now information is **secondary** — advertising is a "**tool of hidden persuasion**" aiming at "completely managed consumption" (cartoon: people love the ad, don't know the product).
 
@@ -1414,53 +1406,13 @@
 
 ---
 
-## Most-Tested PYQ Topics
-
-Counted by **concept** across the two papers (Feb = 14 February 2026, Jun = 20 June 2026). A question can count towards two overlapping topics (e.g. Jun Q4 is both Mills and Sleep).
-
-| Topic | Times tested | PYQs | Must-know |
-| :--- | :--- | :--- | :--- |
-| **Mechanical vs organic solidarity (law, punishment, transition)** | **×6** | Feb Q23, Q30, Q32; Jun Q26, Q27, Q40 | Similarity + criminal/repressive law + public punishment → specialisation + civil/restitutive law; fewer taboos |
-| **Smith: division of labour** | **×6** | Feb Q4, Q5, Q6, Q7, Q50; Jun Q1 | 3 reasons = dexterity, saving time, machines (never government regulation); agriculture = seasons; small industries = same place; woollen coat = universal opulence |
-| **Mills: sociological imagination / troubles vs issues** | **×4** | Jun Q4, Q5, Q6, Q10 | Private troubles are rooted in impersonal, society-wide structure → public issue |
-| **Collective consciousness** | **×4** | Feb Q24, Q31; Jun Q23, Q29 | Totality of beliefs and sentiments common to average members (definition asked ×2); coexists with individual consciousness; beauty = collective approval |
-| **Anomie** | **×4** | Feb Q29, Q33; Jun Q22, Q28 | Normlessness when change outpaces new rules → rise in suicide; Weber's parallel = disenchantment in the iron cage |
-| **Erikson on Salem** | **×4** | Feb Q26, Q44 (same question twice); Jun Q33, Q34 | A community that lost its group feeling invents a common enemy to restore identity; modern analogue = media scapegoating immigrants |
-| **Hornsby: socialization** | **×4** | Feb Q28, Q34; Jun Q35, Q36 | Regulation + integration (×2); effective regulation = clarity, communication, enforcement; non-voting = failure of socialization |
-| **Marx: base, superstructure & historical materialism** | **×3** | Feb Q16, Q17; Jun Q18 | Modes/forces of production drive change; law and religion = superstructure; owners of the base shape ideas |
-| **Marx: downfall of capitalism** | **×3** | Feb Q14, Q15, Q20 | Overproduction (sorcerer); proletariat = grave-diggers; cannot guarantee an existence to its slave |
-| **Ehrenreich, *Nickel and Dimed*** | **×3** | Feb Q20; Jun Q13, Q14 | Two jobs for food and rent; gossip ban blocks proletarian solidarity; emotional/skilled labour de-emphasised |
-| **Drivers of social change (Marx / Weber / Durkheim)** | **×3** | Jun Q20, Q30, Q31 | Marx = material technology/economy; Weber = beliefs/religion; Durkheim = extent and structure of social ties |
-| **Bourdieu: social capital** | **×3** | Feb Q36; Jun Q37, Q50 | Algeria transfer; network members' information and access; volume = network size × members' capital |
-| **Goffman: defensive practices** | **×3** | Feb Q47, Q48; Jun Q39 | Discipline = suppress own feelings (×2); loyalty = keep the team's secret |
-| **Berger & Luckmann: social construction** | **×3** | Jun Q46, Q47, Q48 | Externalization → Objectification → Internalization; Netherlands = absolute grading; land ownership = social institution |
-| **Postmodernism & hyper-reality** | **×3** | Jun Q41, Q44, Q45 | Lyotard = incredulity towards meta-narratives; reality-TV copying = hyper-reality; micro local fixes = postmodernists |
-| **Smith: context** | **×3** | Feb Q1, Q2, Q3 | TMS (natural sympathy) underpins WN; mercantilism = zero-sum; start of Industrial Revolution + parliamentary power |
-| Coontz: marriage | ×2 | Feb Q49; Jun Q49 | Imperial China: threat to extended family; who/how/why marry is sociocultural |
-| Sleep and society | ×2 | Feb Q9; Jun Q4 | Industrial Revolution ended naps (time discipline); drowsy-driving laws link private act to public structure |
-| Hobbes: state of nature | ×2 | Jun Q2, Q3 | No justice or property without a common power; no government → war of all against all |
-| Hobbes: Commonwealth by Institution vs Acquisition | ×2 | Feb Q11; Jun Q8 | Acquisition = force; Institution = covenant authorising a chosen sovereign |
-| Rousseau: social compact | ×2 | Feb Q46; Jun Q7 | Trade natural liberty for protection by the general will; "forced to be free" |
-| Hobbes vs Rousseau | ×2 | Feb Q13; Jun Q11 | Can't depose vs every generation consents; violent vs naturally peaceful and free |
-| Hobbes vs Smith | ×2 | Jun Q9, Q12 | Absolute sovereign vs invisible hand; monarchical regulation of trade counterproductive |
-| Marx: proletariat | ×2 | Feb Q18; Jun Q15 | Modern wage labourers who sell their labour to survive |
-| Weber: traditionalism | ×2 | Feb Q19; Jun Q21 | Fundamental enemy of capitalism; higher pay → work less |
-| Weber: iron cage | ×2 | Feb Q22, Q29 | Inexorable power of material goods; disenchantment |
-| Durkheim: segmentary structure | ×2 | Feb Q25; Jun Q25 | Isolated clans; they come closer and identities become general |
-| Salem events | ×2 | Feb Q27; Jun Q32 | Began with girls' convulsions ("barking like dogs"); evidence = fits when the accused entered |
-| Bourdieu: embodied cultural capital | ×2 | Feb Q38, Q41 | Accent, body language, eye contact; mistaken for innate competence |
-| Bourdieu: capital conversion | ×2 | Feb Q37, Q42 | Possible but imperfect and slow; must be subtle (misrecognition) |
-| Goffman: dramaturgy & biography | ×2 | Feb Q43; Jun Q38 | Theatrical stage analogy; his life of donning different identities |
-| Baudrillard: advertising | ×2 | Jun Q42, Q43 | Father Christmas; information → hidden persuasion, infant-like dependency |
-
----
 
 ## RAPID-FIRE: Most Repeated Q&A Patterns
 
 | Question Pattern | Answer |
 | :--- | :--- |
-| Mills: traps / automation self-blame / drowsy-driving laws / Smith's DoL as structure **(PYQ ×4)** | **Private trouble rooted in impersonal, society-wide structure → public issue** ✓ |
-| Why private lives feel like "a series of traps" **(CLA + PYQ)** | **Private orbits vs impersonal society-wide changes** ✓ |
+| Mills: traps / automation self-blame / drowsy-driving laws / Smith's DoL as structure ** | **Private trouble rooted in impersonal, society-wide structure → public issue** ✓ |
+| Why private lives feel like "a series of traps" | **Private orbits vs impersonal society-wide changes** ✓ |
 | Joint → nuclear family in India | **Fact of contemporary history shaping success/failure** ✓ |
 | "Structure" guiding question | **Which institutions matter and how they connect** ✓ |
 | 5-step framework Step 2 | **Check for patterns → public issue** ✓ |
@@ -1469,27 +1421,27 @@ Counted by **concept** across the two papers (Feb = 14 February 2026, Jun = 20 J
 | Coontz: modern love match | **Historical anomaly** ✓ |
 | Courtly love | **Separate from practical alliances of marriage** ✓ |
 | Modern paradox of marriage | **One relationship for all needs → more fragile** ✓ |
-| Coontz: Imperial China spousal love / biology vs culture **(PYQ ×2)** | **Threat to extended-family solidarity; marriage rules are sociocultural, not biological** ✓ |
-| Sleep & society: Industrial Revolution / drowsy-driving laws **(PYQ ×2)** | **Ended naps; mechanised time discipline; private act tied to public laws** ✓ |
+| Coontz: Imperial China spousal love / biology vs culture ** | **Threat to extended-family solidarity; marriage rules are sociocultural, not biological** ✓ |
+| Sleep & society: Industrial Revolution / drowsy-driving laws ** | **Ended naps; mechanised time discipline; private act tied to public laws** ✓ |
 | Drowsy-driving laws | **Private act linked to public laws/structures** ✓ |
 | Coontz + Williams in common | **"Private" behaviour is social, cultural, historical** ✓ |
 | Right of Nature vs Law of Nature | **Liberty for self-preservation vs rule of reason forbidding self-destruction** ✓ |
-| Hobbes's state of nature: justice / property; city with no government **(PYQ ×2)** | **Don't exist without common power and law; war of all against all** ✓ |
-| Commonwealth by Acquisition / Institution **(PYQ ×2)** | **Force / voluntary covenant authorising a chosen sovereign** ✓ |
-| Hobbes vs Rousseau: deposing sovereign (+ human nature, next row) **(PYQ ×2)** | **Cannot be deposed vs every generation must consent** ✓ |
+| Hobbes's state of nature: justice / property; city with no government ** | **Don't exist without common power and law; war of all against all** ✓ |
+| Commonwealth by Acquisition / Institution ** | **Force / voluntary covenant authorising a chosen sovereign** ✓ |
+| Hobbes vs Rousseau: deposing sovereign (+ human nature, next row) ** | **Cannot be deposed vs every generation must consent** ✓ |
 | Hobbes vs Rousseau on human nature | **Violent without authority vs naturally peaceful and free** ✓ |
-| Hobbes vs Smith on order / monarch **(PYQ ×2)** | **Absolute sovereign vs invisible hand; monarchical regulation counterproductive** ✓ |
+| Hobbes vs Smith on order / monarch ** | **Absolute sovereign vs invisible hand; monarchical regulation counterproductive** ✓ |
 | Might is right invalid because | **Right vanishes when strength fails** ✓ |
-| Rousseau's social compact: referendum / ensuring rule-following **(PYQ ×2)** | **Social compact under the general will; "forced to be free"** ✓ |
+| Rousseau's social compact: referendum / ensuring rule-following ** | **Social compact under the general will; "forced to be free"** ✓ |
 | Ensuring rule-following (pre-classical) | **Forced to be free** ✓ |
-| Smith's context: TMS / zero-sum trade / his era **(PYQ ×3)** | **Natural sympathy underpins behaviour; mercantilism; start of Industrial Revolution + parliamentary power** ✓ |
+| Smith's context: TMS / zero-sum trade / his era ** | **Natural sympathy underpins behaviour; mercantilism; start of Industrial Revolution + parliamentary power** ✓ |
 | Wealth as zero-sum | **Mercantilism** ✓ |
 | Smith's era | **Beginning of Industrial Revolution + parliamentary power** ✓ |
-| Smith's division of labour: bakery, machines, NOT-a-reason, agriculture, small industries, woollen coat **(PYQ ×6)** | **3 reasons = dexterity, saving time, machines; seasons; same place; universal opulence** ✓ |
-| DoL hardest in agriculture **(CLA + PYQ)** | **Tasks change with the seasons** ✓ |
+| Smith's division of labour: bakery, machines, NOT-a-reason, agriculture, small industries, woollen coat ** | **3 reasons = dexterity, saving time, machines; seasons; same place; universal opulence** ✓ |
+| DoL hardest in agriculture | **Tasks change with the seasons** ✓ |
 | DoL easier to see in small industries | **All workers in the same place** ✓ |
 | Workers invent machines | **Focus on one simple task → quicker ways** ✓ |
-| Smith's 3 reasons: bakery / machines / which is NOT a reason **(PYQ ×3)** | **Dexterity + saving of time + invention of machines; NOT a reason = government regulation of commerce** ✓ |
+| Smith's 3 reasons: bakery / machines / which is NOT a reason ** | **Dexterity + saving of time + invention of machines; NOT a reason = government regulation of commerce** ✓ |
 | Woollen coat / universal opulence | **Cooperation of thousands of unknown people; even the poorest benefit** ✓ |
 | Philosopher vs porter | **Habit, custom, education (specialisation), not birth** ✓ |
 | Worker's wretchedness | **Inverse proportion to power of his production** ✓ |
@@ -1499,27 +1451,27 @@ Counted by **concept** across the two papers (Feb = 14 February 2026, Jun = 20 J
 | Repetitive bolt-tightening / can't afford the car | **Alienation from the product** ✓ |
 | Alienated labour | **External and forced** ✓ |
 | Wage increase (Marx) | **Better payment for the slave** ✓ |
-| Base & superstructure: driver of change / superstructure example / billionaire media **(PYQ ×3)** | **Changes in modes/forces of production; law + religion = superstructure; base shapes superstructure** ✓ |
+| Base & superstructure: driver of change / superstructure example / billionaire media ** | **Changes in modes/forces of production; law + religion = superstructure; base shapes superstructure** ✓ |
 | Superstructure example | **Legal system and religious doctrines** ✓ |
-| Proletariat **(PYQ ×2)** | **Wage labourers who sell labour to survive** ✓ |
+| Proletariat ** | **Wage labourers who sell labour to survive** ✓ |
 | Billionaire-owned media | **Base shapes superstructure** ✓ |
-| Downfall of capitalism: sorcerer / grave-diggers / can't sustain its slave **(PYQ ×3)** | **Epidemic of overproduction; proletariat; cannot guarantee an existence to its slave** ✓ |
+| Downfall of capitalism: sorcerer / grave-diggers / can't sustain its slave ** | **Epidemic of overproduction; proletariat; cannot guarantee an existence to its slave** ✓ |
 | Grave-diggers of capitalism | **Proletariat** ✓ |
 | One of the ten measures | **Free education + abolition of child labour** ✓ |
-| Ehrenreich: two jobs / gossip ban / talking to customers **(PYQ ×3)** | **Capitalism can't guarantee existence of its oppressed class; block proletarian solidarity; emotional/skilled labour de-emphasised** ✓ |
+| Ehrenreich: two jobs / gossip ban / talking to customers ** | **Capitalism can't guarantee existence of its oppressed class; block proletarian solidarity; emotional/skilled labour de-emphasised** ✓ |
 | Gossip ban | **Prevent proletarian solidarity** ✓ |
 | "Too much time with customers" | **Emotional/skilled labour de-emphasised** ✓ |
 | Work as absolute end in itself | **A Calling** ✓ |
-| Capitalism's fundamental enemy / higher piece-rate, workers go home early **(PYQ ×2)** | **Traditionalism** ✓ |
+| Capitalism's fundamental enemy / higher piece-rate, workers go home early ** | **Traditionalism** ✓ |
 | Higher piece-rate, workers go home early | **Traditionalism** ✓ |
 | Protestant middle class vs nobility | **Sober simplicity over opulent luxury** ✓ |
-| Iron cage / Weber vs Durkheim on meaninglessness **(PYQ ×2)** | **Inexorable power of material goods; rationalised, meaningless system** ✓ |
+| Iron cage / Weber vs Durkheim on meaninglessness ** | **Inexorable power of material goods; rationalised, meaningless system** ✓ |
 | Marx vs Weber on capitalism's cause | **Material conditions vs religious/cultural values** ✓ |
-| Collective consciousness: definition / private vs peer taste / beauty **(PYQ ×4; definition ×2)** | **Totality of beliefs and sentiments common to average members; coexists with individual consciousness; beauty = collective approval** ✓ |
+| Collective consciousness: definition / private vs peer taste / beauty ** | **Totality of beliefs and sentiments common to average members; coexists with individual consciousness; beauty = collective approval** ✓ |
 | Private taste vs peer-group norms | **Individual + collective consciousness coexist** ✓ |
 | Beauty | **Determined by collective approval** ✓ |
-| Mechanical vs organic: basis, transition, law, punishment **(PYQ ×6)** | **Similarity + criminal/repressive law + public punishment → specialisation + civil/restitutive law; fewer taboos** ✓ |
-| Organic solidarity basis **(CLA + PYQ)** | **Specialisation and interdependence** ✓ |
+| Mechanical vs organic: basis, transition, law, punishment ** | **Similarity + criminal/repressive law + public punishment → specialisation + civil/restitutive law; fewer taboos** ✓ |
+| Organic solidarity basis | **Specialisation and interdependence** ✓ |
 | Living organism analogy | **Organic solidarity** ✓ |
 | Pre-modern → modern | **Mechanical (similarity) → organic (specialisation)** ✓ |
 | Large collective consciousness → law | **Criminal law** ✓ |
@@ -1527,48 +1479,48 @@ Counted by **concept** across the two papers (Feb = 14 February 2026, Jun = 20 J
 | Mechanical punishment | **Public and collective** ✓ |
 | Village shaming vs city courts | **Mechanical/repressive vs organic/restitutive** ✓ |
 | Real function of punishment | **Satisfy the honest; heal collective consciousness** ✓ |
-| Segmentary structure: meaning / how it changes **(PYQ ×2)** | **Isolated clans/villages; clans come closer, identities become general** ✓ |
+| Segmentary structure: meaning / how it changes ** | **Isolated clans/villages; clans come closer, identities become general** ✓ |
 | Segmentary → modern | **Clans come closer; identities become general** ✓ |
-| Drivers of change: Marx vs Weber / Durkheim vs Marx / Durkheim vs Weber **(PYQ ×3)** | **Marx = material technology/economy; Weber = beliefs/religion; Durkheim = structure and extent of social ties** ✓ |
+| Drivers of change: Marx vs Weber / Durkheim vs Marx / Durkheim vs Weber ** | **Marx = material technology/economy; Weber = beliefs/religion; Durkheim = structure and extent of social ties** ✓ |
 | Durkheim vs Weber on change | **Extent of social contact vs belief systems** ✓ |
-| Anomie: definition / consequence / migrant city / vs iron cage **(PYQ ×4)** | **Normlessness → rise in suicide** ✓ |
+| Anomie: definition / consequence / migrant city / vs iron cage ** | **Normlessness → rise in suicide** ✓ |
 | Anomie consequence / migrant city | **Rise in suicide; breakdown of norms** ✓ |
 | Weber vs Durkheim on meaninglessness | **Disenchantment in iron cage vs anomie/egoism** ✓ |
 | Vigils after terror attack | **Collective effervescence** ✓ |
 | Dreyfus affair | **Restore mechanical solidarity by punishing the "other"** ✓ |
-| Salem events: how it began / court evidence **(PYQ ×2)** | **Girls' convulsions, barking like dogs; fits when the accused entered** ✓ |
+| Salem events: how it began / court evidence ** | **Girls' convulsions, barking like dogs; fits when the accused entered** ✓ |
 | Salem evidence | **Girls' fits when accused entered court** ✓ |
 | Salem ended | **Accusations reached the governor's wife** ✓ |
-| Erikson on Salem / modern analogue **(PYQ ×4)** | **Restore group identity by finding a common enemy** ✓ |
+| Erikson on Salem / modern analogue ** | **Restore group identity by finding a common enemy** ✓ |
 | Modern Salem analogue | **Media scapegoating immigrants** ✓ |
 | Non-voting | **Failure of socialization** ✓ |
-| Hornsby: two components / effective regulation / non-voting / gaming community **(PYQ ×4; regulation + integration ×2)** | **Regulation and Integration; clarity, communication, enforcement; failure of socialization** ✓ |
+| Hornsby: two components / effective regulation / non-voting / gaming community ** | **Regulation and Integration; clarity, communication, enforcement; failure of socialization** ✓ |
 | Effective regulation | **Clarity, communication, enforcement** ✓ |
 | Gaming community bans + co-op missions | **Regulation + integration** ✓ |
 | Weak integration / lack of regulation | **Egoism / Anomie** ✓ |
 | Bourdieu's concern | **How power is distributed and reproduced** ✓ |
 | Algeria transfer | **Social capital** ✓ |
-| Capital conversion: possible? / why subtle **(PYQ ×2)** | **Possible but imperfect, takes time; avoid a crude exchange (misrecognition)** ✓ |
-| Embodied capital: eye-contact child / accent and body language **(PYQ ×2)** | **Embodied state, mistaken for innate competence** ✓ |
-| Accent / body language **(CLA + PYQ)** | **Embodied state** ✓ |
+| Capital conversion: possible? / why subtle ** | **Possible but imperfect, takes time; avoid a crude exchange (misrecognition)** ✓ |
+| Embodied capital: eye-contact child / accent and body language ** | **Embodied state, mistaken for innate competence** ✓ |
+| Accent / body language | **Embodied state** ✓ |
 | Degree | **Institutionalized: official guarantee of merit** ✓ |
-| Social capital: Algeria transfer / job tip / volume **(PYQ ×3)** | **Network size × members' capital, mobilised on your behalf** ✓ |
+| Social capital: Algeria transfer / job tip / volume ** | **Network size × members' capital, mobilised on your behalf** ✓ |
 | Family-connection job tip | **Social capital** ✓ |
-| Subtle conversion / misrecognition **(CLA + PYQ)** | **Avoid "crude" exchange; appear innate** ✓ |
-| Goffman: analogy / biography **(PYQ ×2)** | **Theatrical stage / enacted dramas; donning different identities** ✓ |
+| Subtle conversion / misrecognition | **Avoid "crude" exchange; appear innate** ✓ |
+| Goffman: analogy / biography ** | **Theatrical stage / enacted dramas; donning different identities** ✓ |
 | Goffman's biography | **Donning different identities** ✓ |
 | Unmeant gesture | **Accidental act disrupting formal aura** ✓ |
-| Defensive practices: calm agent / furious employee / team hides bug **(PYQ ×3; discipline ×2)** | **Dramaturgical discipline (own feelings); loyalty (team secret)** ✓ |
+| Defensive practices: calm agent / furious employee / team hides bug ** | **Dramaturgical discipline (own feelings); loyalty (team secret)** ✓ |
 | Team hides bug from client | **Dramaturgical loyalty** ✓ |
 | CEO private elevator | **Dramaturgical circumspection** ✓ |
 | Why audience tact | **Collapse embarrasses all, dissolves social reality** ✓ |
 | Tact regarding tact | **Performer enables audience's tact** ✓ |
-| Structuration **(CLA + PYQ)** | **Individuals collectively break norms → new reality** ✓ |
-| Berger & Luckmann: forest ownership / 3 phases / Netherlands grading **(PYQ ×3)** | **Land ownership is a social institution; externalization, objectification, internalization; Netherlands** ✓ |
+| Structuration | **Individuals collectively break norms → new reality** ✓ |
+| Berger & Luckmann: forest ownership / 3 phases / Netherlands grading ** | **Land ownership is a social institution; externalization, objectification, internalization; Netherlands** ✓ |
 | Three phases of institutionalization | **Externalization, Objectification, Internalization** ✓ |
 | Absolute grading, collaboration | **The Netherlands** ✓ |
-| Postmodernism: "incredulity towards meta-narratives" / reality-TV vacation / rejecting grand ideologies **(PYQ ×3)** | **Lyotard; hyper-reality; postmodernists** ✓ |
+| Postmodernism: "incredulity towards meta-narratives" / reality-TV vacation / rejecting grand ideologies ** | **Lyotard; hyper-reality; postmodernists** ✓ |
 | Reality-TV-copied vacation | **Hyper-reality** ✓ |
 | Rejecting grand ideologies | **Postmodernists** ✓ |
-| Baudrillard on advertising: agency that foresees desires / objective vs impact **(PYQ ×2)** | **Father Christmas; info → hidden persuasion, infant-like dependency** ✓ |
+| Baudrillard on advertising: agency that foresees desires / objective vs impact ** | **Father Christmas; info → hidden persuasion, infant-like dependency** ✓ |
 | Advertising's objective vs impact | **Info → hidden persuasion, infant-like dependency** ✓ |

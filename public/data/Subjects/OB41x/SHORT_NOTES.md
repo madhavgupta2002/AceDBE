@@ -3,8 +3,7 @@
 | Final exam | Detail |
 |------------|--------|
 | **Pattern** | 10 MCQs + 25 multi-select (exact match) + 30 caselet MCQs; 120 min; 100 marks |
-| **Tags** | **PYQ** = Feb/Jun 2026 final papers; **CLA** = CLA / practice banks |
-| **Exam source mix** | Lecture concepts + Robbins & Judge pre-reading concepts (topics marked *Robbins pre-reading, exam-tested*) |
+| **Sources** | Lecture concepts + Robbins & Judge pre-reading (topics marked *Robbins pre-reading*) |
 
 ---
 
@@ -202,12 +201,11 @@
 | **Situation** | Context of the perception (time, location, light, heat) | Same target perceived differently in different settings |
 
 - We **selectively perceive** the world (laptop example). **Consumer psychology** exploits all of these target features.
-- **From PYQs (Robbins):** **we don't look at targets in isolation.** A target's **relationship to its background** shapes how we perceive it.
+- **Robbins pre-reading:** **we don't look at targets in isolation.** A target's **relationship to its background** shapes how we perceive it.
 - **Perceptual salience:** one person who contrasts sharply with a homogeneous group (extremely attractive or unattractive; the only boisterous marketer among nine quiet auditors) **stands out**, so observers **over-attribute** outcomes to them.
 - **Tokenism and distinctiveness:** a lone, highly salient member gets **over-scrutinised and stereotyped**, and their errors are **remembered vividly** while others' mistakes are overlooked.
-- **Tested 4 times:** attractive/unattractive person (Feb Q2), lone boisterous marketer (Jun Q10), lone young board member (Jun Q35), and the auditor who ignores the highway closure (Jun Q14, option B: judging the target outside its true background context).
 
-> **PYQ:** Extremely attractive or unattractive individuals are most likely to be noticed in a group. Why? *(PYQ ×4: Feb + Jun 2026)*
+> **PYQ:** Extremely attractive or unattractive individuals are most likely to be noticed in a group. Why?
 > - **We don't look at targets in isolation** ✓
 > *(Not: past experience, personality, timing of the observation)*
 >
@@ -269,7 +267,6 @@
 | **Horn effect** | **One negative attribute** → many of the person's other strengths dismissed |
 
 - **Drawing a general impression from one characteristic = halo/horn, NOT the contrast effect.**
-- **PYQ repeats here:** halo/horn vs contrast effect ×3 (Feb Q5, Jun Q7, Jun Q4 under *Perceptual Errors: The Contrast Effect*); fundamental attribution error ×2 (Jun Q7, Jun Q14).
 - **Managing bias:**
   1. **Self-awareness.** Asking "how do I manage my bias?" is already the start.
   2. **Be open-minded.** **Listen even more carefully to people you are not favourably oriented towards.**
@@ -277,11 +274,11 @@
   4. **Engage with ideas that make you uncomfortable.**
   5. **Stay open to being wrong.**
 
-> **PYQ:** Statement 1: Drawing a general impression of a person from a single characteristic is the contrast effect. Statement 2: Stereotyping helps people make quick decisions through generalisations. Which is true? *(PYQ ×3: Feb + Jun 2026)*
+> **PYQ:** Statement 1: Drawing a general impression of a person from a single characteristic is the contrast effect. Statement 2: Stereotyping helps people make quick decisions through generalisations. Which is true?
 > - **Drawing a general impression from one characteristic is the halo/horn effect (NOT the contrast effect), so Statement 1 is False** ✓
 > - **Stereotyping enables quick decisions through generalisation, so Statement 2 is True** ✓
 >
-> **PYQ:** Match each scenario to its bias: *(PYQ ×2: Jun 2026)* (FAE repeat; halo/horn counted above)
+> **PYQ:** Match each scenario to its bias: (FAE repeat; halo/horn counted above)
 > - P (blames tardiness entirely on laziness, ignoring a transit strike) = **Fundamental Attribution Error** ✓
 > - Q (passing credited to intelligence, failing blamed on biased interviewers) = **Self-Serving Bias** ✓
 > - R (applicant judged universally brilliant because of an elite university) = **Halo Effect** ✓
@@ -327,7 +324,7 @@
 
 ### McClelland's Theory of Needs
 
-| Need | Contribution (lecture) | Exam-tested profile (PYQ) |
+| Need | Contribution (lecture) | Typical profile |
 |---|---|---|
 | **Need for Achievement (nAch)** | Drives **success and growth** | Thrives on **high personal responsibility, moderate risk, frequent performance feedback**; suits technical tasks with clear, rapid milestones and personal accountability |
 | **Need for Affiliation (nAff)** | Builds **effective relationships** | Wants harmony and avoids conflict, so **not** suited to hard negotiation with failing vendors |
@@ -340,9 +337,9 @@
 > **CLA:** Which is NOT a need in McClelland's theory?
 > - **Need for security** ✓
 
-**Caselet — McClelland's five employees (PYQ, Feb 2026):** You manage five employees: Joel (high nAch), Gita (high nPow), Feroze (high nAff), Priya (high nPow, low nAff) and Deep (low nPow, low nAff).
+**Caselet — McClelland's five employees:** You manage five employees: Joel (high nAch), Gita (high nPow), Feroze (high nAff), Priya (high nPow, low nAff) and Deep (low nPow, low nAff).
 
-> **PYQ:** Who would thrive in an assignment with high personal responsibility, moderate risks and frequent performance feedback? (Select all) *(PYQ ×3: Feb + Jun 2026)*
+> **PYQ:** Who would thrive in an assignment with high personal responsibility, moderate risks and frequent performance feedback? (Select all)
 > - **Joel** ✓
 > - **An employee who possesses a high nAch** ✓
 > *(Not: Gita (nPow), Feroze (nAff))*
@@ -352,7 +349,7 @@
 > - **Gita** ✓
 > *(Managerial Motive = high nPow + low nAff; Not: Deep, Joel)*
 
-**Caselet — Same five employees, turnaround task force (PYQ, Jun 2026):** A 3-month task force must navigate corporate politics, hold failing vendors accountable, make unpopular personnel cuts without letting relationships interfere, and operate with full autonomy and accountability resting on the leader.
+**Caselet — Same five employees, turnaround task force:** A 3-month task force must navigate corporate politics, hold failing vendors accountable, make unpopular personnel cuts without letting relationships interfere, and operate with full autonomy and accountability resting on the leader.
 
 > **PYQ:** Which placement strategies are theoretically sound? (Select all)
 > - **Joel gets the sub-task of re-engineering the product's core technical architecture, with clear, rapid milestones and personal accountability for the code's performance** ✓
@@ -381,13 +378,13 @@
 - **Large MNCs:** they provide all the **hygiene** factors, yet graduates **quit within a year** ("boring, not growing").
 - **Applications:** **job rotation**, and **job enrichment** (combine tasks, form natural work units, make the role client-centred, integrate responsibilities, widen scale and scope, **open feedback channels**).
 
-> **PYQ:** A manager using Herzberg finds employees neither fully dissatisfied nor fully satisfied. Which scenario fits? *(PYQ ×3: Feb + Jun 2026)*
+> **PYQ:** A manager using Herzberg finds employees neither fully dissatisfied nor fully satisfied. Which scenario fits?
 > - **Hygiene factors at an acceptable level but motivators absent → "no dissatisfaction, but low satisfaction"** ✓
 > *(Not: "high satisfaction despite complaints" or "moderate satisfaction with moderate complaints": the stem's "neither dissatisfied nor satisfied" means hygiene fine + motivators absent)*
 >
 > **PYQ:** Engineers get pay 20% above market, pristine conditions and excellent healthcare, but repetitive legacy work with no growth, recognition or advancement. Their motivational state?
 > - **No job dissatisfaction, but low job satisfaction** ✓
-> *(Third repeat: the "Zero Noise, Max Comfort" Herzberg + JCM PYQ under Goal-Setting below)*
+>
 >
 > **CLA:** An MNC offers excellent pay, security and facilities, yet graduates leave within a year ("boring, not growing"). Best conclusion?
 > - **Hygiene factors like salary and conditions eliminate dissatisfaction but do not by themselves create strong, sustained motivation** ✓
@@ -603,9 +600,9 @@ $$M = E \times I \times V$$
 
 ---
 
-### Personality Traits: Big Five, Core Self-Evaluation, Proactive Personality, Self-Monitoring (Robbins pre-reading, exam-tested)
+### Personality Traits: Big Five, Core Self-Evaluation, Proactive Personality, Self-Monitoring (Robbins pre-reading)
 
-| Trait | What the PYQs say |
+| Trait | Key points |
 |---|---|
 | **Openness to experience** (Big Five) | **Curiosity, desire for novelty, eagerness to learn** beyond the role (extra training, reading travelogues) |
 | **Conscientiousness** (Big Five) | **Meticulous, highly structured** work; excellent in predictable, structured roles |
@@ -615,7 +612,7 @@ $$M = E \times I \times V$$
 | **High self-monitoring** | **Adjusts behaviour and appearance to social cues**; reads others well and tailors opinions to please those in power. With **low proactivity** it brings conformity but **no innovation** |
 | **Low self-efficacy** | Low belief in one's own capability; **hurts job search** |
 
-> **PYQ:** Rashmi, a flight-reservation executive, takes extra hotel-reservation training and reads travelogues every evening, eager to learn. Big Five dimension? *(PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** Rashmi, a flight-reservation executive, takes extra hotel-reservation training and reads travelogues every evening, eager to learn. Big Five dimension?
 > - **Openness to experience** ✓
 > *(Not: extroversion, agreeableness, conscientiousness; the cue is curiosity and desire for novelty)*
 >
@@ -626,7 +623,7 @@ $$M = E \times I \times V$$
 > - **A strong trait (conscientiousness) can become maladaptive in environments needing frequent, unstructured pivots, turning his usual strengths into a liability** ✓
 > *(Not: low openness, collapsed CSE, reduced intrinsic satisfaction)*
 >
-> **PYQ:** Those with a ______ personality identify opportunities, show initiative and persevere until meaningful change occurs, compared to those with ______, which hurts job search. *(PYQ ×3: Feb + Jun 2026)*
+> **PYQ:** Those with a ______ personality identify opportunities, show initiative and persevere until meaningful change occurs, compared to those with ______, which hurts job search.
 > - **Proactive; low self-efficacy** ✓
 > *(Not: high self-monitoring, high Mach, narcissist)*
 >
@@ -640,9 +637,9 @@ $$M = E \times I \times V$$
 
 ---
 
-### Self-Concept Constructs: Self-Efficacy, Self-Esteem, Locus of Control (Robbins pre-reading, exam-tested)
+### Self-Concept Constructs: Self-Efficacy, Self-Esteem, Locus of Control (Robbins pre-reading)
 
-| Construct | Meaning (from PYQs) |
+| Construct | Meaning |
 |---|---|
 | **Self-efficacy** | Conviction that one can **successfully perform a specific task** (task-specific) |
 | **Self-esteem** | **Overall, general evaluation of one's self-worth**; positive feelings about oneself |
@@ -650,7 +647,7 @@ $$M = E \times I \times V$$
 | **External locus of control** | Believes success or failure is set by **fate, luck or powerful external forces** |
 | **Self-monitoring** | Ability to **monitor and adapt one's actions and appearance** in social situations |
 
-> **PYQ:** Match the descriptions to concepts: *(PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** Match the descriptions to concepts:
 > - P (Dheer monitors his actions and appearance in social situations) = **Self-monitoring** ✓
 > - Q (Rani has overall positive feelings about herself) = **Self-esteem** ✓
 > - R (Jhanvi believes she can perform a specific task successfully) = **Self-efficacy** ✓
@@ -664,13 +661,13 @@ $$M = E \times I \times V$$
 
 ---
 
-### Dark Triad: Narcissism, Machiavellianism, Psychopathy (Robbins pre-reading, exam-tested)
+### Dark Triad: Narcissism, Machiavellianism, Psychopathy (Robbins pre-reading)
 
-| Trait | Behavioural profile (from PYQ) |
+| Trait | Behavioural profile |
 |---|---|
 | **Narcissism** | Needs **continuous, extreme admiration**; **entitled** to elite privileges; **grandiose**; reacts with **intense defensive anger to criticism** |
 | **Machiavellianism (high Mach)** | **Pragmatic**, keeps **cold emotional distance**, **manipulates** political alliances; "**the end justifies the means**" |
-| **Psychopathy** | The third trait; only "moderate" in the PYQ, which does not describe it further |
+| **Psychopathy** | The third Dark Triad trait (not described further in the course) |
 | **Combined (high Narcissism + Mach)** | **Effective in the short term** at aggressive political deals, but builds a **toxic, self-serving culture over time** |
 
 > **PYQ:** An executive candidate scores extremely high on Narcissism and Machiavellianism, moderate on Psychopathy. Expected behaviour if hired? (Select all)
@@ -681,7 +678,7 @@ $$M = E \times I \times V$$
 
 ---
 
-### Emotional Labour: Surface Acting and Display Rules (Robbins pre-reading, exam-tested)
+### Emotional Labour: Surface Acting and Display Rules (Robbins pre-reading)
 
 - **Display rules:** the organisation's required emotional expressions.
 - **Surface acting:** **suppressing and hiding one's genuine inner feelings** and putting on the required expressions, i.e. **forgoing emotional expressions in response to display rules**.
@@ -692,20 +689,20 @@ $$M = E \times I \times V$$
 
 ---
 
-### Perceptual Errors: The Contrast Effect (Robbins pre-reading, exam-tested)
+### Perceptual Errors: The Contrast Effect (Robbins pre-reading)
 
-| Error | Meaning (from PYQ) |
+| Error | Meaning |
 |---|---|
 | **Contrast effect** | Our evaluation of a person is skewed by **comparison with people recently encountered** who rank much higher or lower on the same characteristic, **instead of an objective rubric** |
 | **NOT the contrast effect** | Judging a whole person from **one trait = halo/horn**. Projection, selective perception and the Pygmalion effect appear only as distractors |
 
-> **PYQ:** Candidate B gives a brilliant interview; Candidate C follows immediately with a solid, competent one and is rated "mediocre and structurally weak." Which perceptual error? *(contrast effect also tested in Feb Q5; counted in PYQ ×3 under Perceptual Shortcuts)*
+> **PYQ:** Candidate B gives a brilliant interview; Candidate C follows immediately with a solid, competent one and is rated "mediocre and structurally weak." Which perceptual error?
 > - **The Contrast Effect: Candidate C was judged against Candidate B's extraordinary standard rather than an objective rubric** ✓
 > *(Not: projection, halo effect, selective perception)*
 
 ---
 
-### Cognitive Evaluation Theory (Robbins pre-reading, exam-tested)
+### Cognitive Evaluation Theory (Robbins pre-reading)
 
 - **Cognitive Evaluation Theory (CET):** adding **controlling extrinsic rewards** (high salary tied to strict quotas and software tracking) moves the person's perceived **locus of causality from internal to external**.
 - This **undermines the sense of autonomy** and **erodes intrinsic motivation**. A **passion becomes a structured chore** and spontaneous creativity falls.
@@ -718,16 +715,16 @@ $$M = E \times I \times V$$
 
 ---
 
-### Goal-Setting Theory and Job Characteristics Model, Combined with Herzberg (Robbins pre-reading, exam-tested)
+### Goal-Setting Theory and Job Characteristics Model, Combined with Herzberg (Robbins pre-reading)
 
-| Framework | What the PYQs test |
+| Framework | Key points |
 |---|---|
 | **Locke's goal-setting theory** | **Specific, challenging (ambitious), clear** performance targets, set **collaboratively** with employees; **acknowledge and celebrate mastery** when goals are met |
 | **Herzberg overlap** | Keep **hygiene** (base pay, safety, policies, working conditions) at an adequate level **and** add **motivators** (recognition, growth) |
 | **Job Characteristics Model (JCM)** | Motivation needs core job characteristics: **skill variety, autonomy, task significance, meaningfulness, performance recognition/feedback**. Good hygiene with these missing → "no dissatisfaction" but **unmotivated** |
 | **Fails both models** | **Cutting pay below market while boosting praise and titles; stripping task significance and autonomy; ignoring working conditions** |
 
-> **PYQ:** A manager uses both Herzberg and goal-setting theory. Which actions fit both? (Select all) *(PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** A manager uses both Herzberg and goal-setting theory. Which actions fit both? (Select all)
 > - **Providing challenging objectives with clear targets** ✓
 > - **Ensuring adequate salary while setting specific performance goals** ✓
 > - **Offering recognition when goals are achieved** ✓
@@ -963,7 +960,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 
 ---
 
-### Group Roles, Group Biases and Group Decision Techniques (Robbins pre-reading, exam-tested)
+### Group Roles, Group Biases and Group Decision Techniques (Robbins pre-reading)
 
 | Concept | Meaning (as tested) |
 |---------|---------------------|
@@ -976,7 +973,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 | **Interacting groups + brainstorming** | Small close team, short notice, tight budget: **rapid, open, low-cost creative idea generation** |
 | **Nominal / electronic meetings** | Distractors when the need is fast, cheap, close collaboration |
 
-> **PYQ:** A new employee is told by the CEO to "be creative" but by the direct manager to "follow the manual exactly". The employee is experiencing: (Select all) *(PYQ ×3: Feb 2026)* (role-conflict family; the other two are the 2 AM message PYQs under *Workplace Stress*)
+> **PYQ:** A new employee is told by the CEO to "be creative" but by the direct manager to "follow the manual exactly". The employee is experiencing: (Select all) (role-conflict family; the other two are the 2 AM message PYQs under *Workplace Stress*)
 > - **Role ambiguity** ✓
 > - **Role conflict** ✓
 > *(Not: role overload, inter-role conflict)*
@@ -989,7 +986,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 
 ---
 
-### Work Design Interventions: Job Rotation, Job Enrichment, Flexible Arrangements, JCM (Robbins pre-reading, exam-tested)
+### Work Design Interventions: Job Rotation, Job Enrichment, Flexible Arrangements, JCM (Robbins pre-reading)
 
 | Intervention | What it is | Arguments **against** launching it now |
 |--------------|-----------|----------------------------------------|
@@ -1001,7 +998,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 - **Mechanistic shift (tall, siloed, high formalisation):** fragmented work → **task identity falls**; rules/centralised approvals → **autonomy falls**; critical psychological states drop. Extra vertical layers do **NOT** raise meaningfulness.
 - **NOT arguments against:** a competitor's success with rotation; employees bored/underutilised (that supports rotation); training time under 2 hours; employees frustrated by monotony (supports enrichment).
 
-> **PYQ:** Which factors argue against the immediate implementation of a job rotation programme? (Select all) *(PYQ ×4: Feb + Jun 2026)* (three rotation + one enrichment)
+> **PYQ:** Which factors argue against the immediate implementation of a job rotation programme? (Select all) (three rotation + one enrichment)
 > - **The organisation is entering its peak busy season with critical project deadlines** ✓
 > - **Primary focus for the next month is maximising immediate, short-term productivity** ✓
 > - **Training and transition time for new roles will significantly disrupt current workflows** ✓
@@ -1030,7 +1027,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 > - **Compressed work week** ✓
 > *(Not: recognition programmes, job enlargement)*
 >
-> **PYQ:** An organisation moves from organic/flat to a mechanistic, tall structure with silos and high formalisation. Likely changes in employees' internal experience (JCM)? (Select all) *(PYQ ×3: Jun 2026)* (JCM also in the "Zero Noise" PYQ and the job-enrichment GNS PYQ)
+> **PYQ:** An organisation moves from organic/flat to a mechanistic, tall structure with silos and high formalisation. Likely changes in employees' internal experience (JCM)? (Select all) (JCM also in the "Zero Noise" PYQ and the job-enrichment GNS PYQ)
 > - **A drop in the critical psychological states required for high intrinsic work satisfaction** ✓
 > - **Task identity declines as workers handle small, fragmented pieces of work in rigid silos** ✓
 > - **Autonomy plummets due to standardised rules, formalisation and centralised approvals** ✓
@@ -1426,7 +1423,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 
 ---
 
-### Leadership Theories (Robbins pre-reading, exam-tested)
+### Leadership Theories (Robbins pre-reading)
 
 | Theory / concept | Core idea (as tested) | Exam cue |
 |------------------|-----------------------|----------|
@@ -1435,7 +1432,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 | **Path-goal (and situational) for experts** | Highly skilled, motivated, self-directed experts do best with **delegation, achievement-oriented** (challenging goals, confidence in team) and **participative** leadership | Veteran engineers, epidemiologists |
 | | **Redundant / damaging for experts:** **directive step-by-step micromanagement** and **emotional "cheerleading" on routine tasks** | "Select all that would diminish" |
 | **Transformational: intellectual stimulation** | Encourage followers to **challenge long-held assumptions**, rethink conventions, see problems from new angles | "Imagine transportation, not cars" |
-| **Transformational: individualised consideration** | Other transformational dimension (distractor in PYQ) | |
+| **Transformational: individualised consideration** | Other transformational dimension (often confused with the above) | |
 | **Transactional** | **Contingent reward**, **management by exception** (distractors) | |
 | **Passive-avoidant** | Distractor | |
 | **Attribution theory of leadership** | Leadership is a **label/perception observers attribute**; success credited to the leader even when the cause is **external** | Board credits CEO's "divine insight" after competitor's bankruptcy |
@@ -1443,7 +1440,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 | **LMX (leader–member exchange)** | **In-group** (autonomy, coaching, elite projects, social access) → **higher OCB and job satisfaction** | |
 | | **Out-group** (formal transactional directives, compliance monitoring) → **psychological withdrawal, CWB, turnover intentions**; **perceived relational injustice** → **fragmented unit performance** | NOT: out-group boosts intrinsic motivation to outperform |
 
-> **PYQ:** Veteran aerospace engineers, highly motivated, advanced degrees, prefer no supervision, on a high-stakes ambiguous project. Which leader actions are redundant or diminish performance? (Select all that apply) *(PYQ ×4: Feb + Jun 2026)* (two expert-team PYQs + Sarah's two readiness PYQs below)
+> **PYQ:** Veteran aerospace engineers, highly motivated, advanced degrees, prefer no supervision, on a high-stakes ambiguous project. Which leader actions are redundant or diminish performance? (Select all that apply) (two expert-team PYQs + Sarah's two readiness PYQs below)
 > - **Providing specific, step-by-step instructions on how to perform tasks** ✓
 > - **Spending significant time on emotional support and "cheerleading" for routine tasks** ✓
 > *(Not: setting challenging goals and expressing confidence; involving them in technical decisions.)*
@@ -1459,7 +1456,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 > - **In-group: significantly higher OCB and job satisfaction** ✓
 > *(Not: out-group maximises intrinsic motivation and outperforms the in-group.)*
 
-**Caselet — Legacy Motors Turnaround (PYQ, Feb 2026):** New CEO Sarah takes over a 70-year-old unionised auto plant moving to EVs. Assembly workers are seasoned artisans but lack EV/battery skills and resist; mid-level managers are competent but paralysed by fear of mistakes. Small bonus budget, but a clear inspiring vision.
+**Caselet — Legacy Motors Turnaround:** New CEO Sarah takes over a 70-year-old unionised auto plant moving to EVs. Assembly workers are seasoned artisans but lack EV/battery skills and resist; mid-level managers are competent but paralysed by fear of mistakes. Small bonus budget, but a clear inspiring vision.
 
 > **PYQ:** Workers are proficient in old methods but "unskilled and hesitant" on EV tech. How should Sarah approach them initially?
 > - **Provide highly specific, step-by-step technical instructions and monitor the floor closely** ✓
@@ -1486,9 +1483,9 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 | **Empower + shield juniors** | Creates **psychological safety** for high-stakes problem-solving |
 | **Radical transparency: long-term risk** | **Perpetual anxiety** if negative news is shared **without a sense of agency or hope** |
 
-**Caselet — Crisis Management in Tech (PYQ, Jun 2026):** After a cybersecurity breach at a SaaS firm, CTO David Vance publicly takes full responsibility and apologises, but internally goes directive: strict protocols bypassing lengthy committee approvals. He puts junior engineers in charge of the investigative task force, gives them full resources, shields them from executive scrutiny, and holds daily radically transparent briefings including bad news.
+**Caselet — Crisis Management in Tech:** After a cybersecurity breach at a SaaS firm, CTO David Vance publicly takes full responsibility and apologises, but internally goes directive: strict protocols bypassing lengthy committee approvals. He puts junior engineers in charge of the investigative task force, gives them full resources, shields them from executive scrutiny, and holds daily radically transparent briefings including bad news.
 
-> **PYQ:** Which leadership paradox does Vance's dual approach most explicitly illustrate? *(PYQ ×2: Jun 2026)* (directive crisis style, with the remediation PYQ below)
+> **PYQ:** Which leadership paradox does Vance's dual approach most explicitly illustrate? (directive crisis style, with the remediation PYQ below)
 > - **Balancing external accountability with an internal shift to directive, streamlined action** ✓
 >
 > **PYQ:** By empowering junior engineers and shielding them from executive scrutiny, Vance was primarily trying to:
@@ -1505,7 +1502,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 
 ---
 
-### Power and Politics (Robbins pre-reading, exam-tested)
+### Power and Politics (Robbins pre-reading)
 
 | Power base | Type | Effect (as tested) |
 |------------|------|--------------------|
@@ -1523,7 +1520,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 | **Long-run risk of coalitions** | **Sub-unit political conflict**: departments prioritise alliances over the firm's financial health (logrolling, horse-trading) |
 | **Distractors** | Groupthink, strategic ambiguity, normalisation of deviance |
 
-> **PYQ:** Sarah can hire and fire, and is respected for 20 years of niche-industry experience and her approachable, mentoring nature. Which statements about her power bases are correct? (Select all that apply) *(PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** Sarah can hire and fire, and is respected for 20 years of niche-industry experience and her approachable, mentoring nature. Which statements about her power bases are correct? (Select all that apply)
 > - **Her personal power bases (expert/referent) are more effective for long-term employee commitment than her formal power** ✓
 > - **Legitimate power is often the most unstable because it relies entirely on position in the hierarchy** ✓
 > - **Coercive power is a formal base most likely to result in resistance rather than compliance or commitment** ✓
@@ -1534,9 +1531,9 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 > - **Relying primarily on formal legitimate power is unstable because it depends on keeping her specific position in the hierarchy** ✓
 > *(Not: coercive power is her most stable tool and maximises OCB; referent power dissolves immediately on moving to a new industry.)*
 
-**Caselet — The Battle for the Sustainability Budget (PYQ, Jun 2026):** Head of Sustainability Elena Rossi needs a large budget increase for a "Green-First" carbon-neutrality policy, opposed by a fiscally strict CFO. Over months she builds informal alliances with the heads of Marketing and R&D, frames sustainability as brand differentiation and innovation with data and case studies; at the board meeting her allies' united advocacy boxes the CFO in.
+**Caselet — The Battle for the Sustainability Budget:** Head of Sustainability Elena Rossi needs a large budget increase for a "Green-First" carbon-neutrality policy, opposed by a fiscally strict CFO. Over months she builds informal alliances with the heads of Marketing and R&D, frames sustainability as brand differentiation and innovation with data and case studies; at the board meeting her allies' united advocacy boxes the CFO in.
 
-> **PYQ:** Elena building informal alliances before the board meeting is which power tactic? *(PYQ ×2: Jun 2026)* (coalition building, with the long-run risk PYQ below)
+> **PYQ:** Elena building informal alliances before the board meeting is which power tactic? (coalition building, with the long-run risk PYQ below)
 > - **Coalition building to create "pluralistic support"** ✓
 >
 > **PYQ:** Which concept best explains why the CFO was "boxed in" despite his fiscal mandate?
@@ -1637,7 +1634,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Communication in Organisations: Filtering, Overload, Non-verbal Cues (Robbins pre-reading, exam-tested)
+### Communication in Organisations: Filtering, Overload, Non-verbal Cues (Robbins pre-reading)
 
 | Concept | Meaning (as tested) |
 |---------|---------------------|
@@ -1653,7 +1650,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Selective perception by middle management** ✓
 > *(Not: grapevine distortion, channel richness)*
 >
-> **PYQ:** The opposing negotiator says "We are very interested" with arms tightly crossed, avoiding eye contact, foot tapping. Conclusions? (Select all) *(PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** The opposing negotiator says "We are very interested" with arms tightly crossed, avoiding eye contact, foot tapping. Conclusions? (Select all)
 > - **Non-verbal communication contradicts the verbal message** ✓
 > - **The negotiator may be experiencing anxiety or discomfort** ✓
 > *(Not: "definitely lying"; not "only the verbal message matters")*
@@ -1817,7 +1814,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### The Conflict Process and Structural Causes (Robbins pre-reading, exam-tested)
+### The Conflict Process and Structural Causes (Robbins pre-reading)
 
 | Stage / concept | Meaning (as tested) |
 |-----------------|---------------------|
@@ -1832,7 +1829,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Collaborating** | Win-win: satisfy **both** sides' essential goals **without compromise** (vs compromising, accommodating, competing) |
 | **Dyadic conflict** | Two-person conflict (distractor for a two-department dispute) |
 
-> **PYQ:** A software team argues heatedly about which language is most efficient, then ships more robust, bug-free code than teams that agreed at once. True statements? (Select all) *(PYQ ×4: Feb + Jun 2026)* (two debate PYQs + the Global Logistics task-conflict PYQs below)
+> **PYQ:** A software team argues heatedly about which language is most efficient, then ships more robust, bug-free code than teams that agreed at once. True statements? (Select all) (two debate PYQs + the Global Logistics task-conflict PYQs below)
 > - **Functional conflict, because it improves the quality of decisions** ✓
 > - **Task conflict, which is often beneficial in non-routine activities** ✓
 > *(Not: process conflict; not "dysfunctional because time-consuming")*
@@ -1842,7 +1839,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Functional conflict, because it enhanced the quality of the decision and output** ✓
 > *(Not: process conflict; "dysfunctional by definition" because of the delay)*
 >
-> **PYQ:** Abhoy dismisses Jordan's budget proposal because he finds Jordan "arrogant"; Jordan turns defensive and refuses to share resources. What is occurring? (Select all) *(PYQ ×3: Feb + Jun 2026)* (escalation and stages; third is the "refuse to speak" behaviour-stage PYQ below)
+> **PYQ:** Abhoy dismisses Jordan's budget proposal because he finds Jordan "arrogant"; Jordan turns defensive and refuses to share resources. What is occurring? (Select all) (escalation and stages; third is the "refuse to speak" behaviour-stage PYQ below)
 > - **The conflict has shifted from the task level to the relationship level** ✓
 > - **It is becoming dysfunctional because it centres on personalities** ✓
 > - **Focus moved to cognition and personalisation, where emotions influence behaviour** ✓
@@ -1854,7 +1851,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Deeply dysfunctional conflict focused on personal retaliation** ✓
 > *(Not: "purely functional" conflict)*
 >
-> **PYQ:** Sales is rewarded on order volume, Production on cost efficiency and waste minimisation; constant conflict. Structural causes? (Select all) *(PYQ ×5: Feb + Jun 2026)* (with the airline, innovation-team, Global Logistics and semiconductor-interdependence PYQs)
+> **PYQ:** Sales is rewarded on order volume, Production on cost efficiency and waste minimisation; constant conflict. Structural causes? (Select all) (with the airline, innovation-team, Global Logistics and semiconductor-interdependence PYQs)
 > - **Goal incompatibility between the two units** ✓
 > - **Interdependence — one unit cannot succeed without the other** ✓
 > *(Not: personal variables; jurisdictional ambiguity not indicated)*
@@ -1870,7 +1867,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Goal incompatibility: novelty metrics vs predictability and cost-minimisation metrics** ✓
 > *(Not: sharing too much technical data)*
 
-**Caselet — Global Logistics "Digital Transformation Deadlock" (PYQ, Feb 2026):** Operations (rewarded on speed and cost) wants to launch an AI routing system now; IT Security (rewarded on risk mitigation) wants months of patching; the two department heads stop speaking and company morale drops.
+**Caselet — Global Logistics "Digital Transformation Deadlock":** Operations (rewarded on speed and cost) wants to launch an AI routing system now; IT Security (rewarded on risk mitigation) wants months of patching; the two department heads stop speaking and company morale drops.
 
 > **PYQ:** The "launch date" vs "security patches" conflict is primarily:
 > - **Task conflict** ✓
@@ -1881,7 +1878,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **PYQ:** The department heads' refusal to speak to each other means the conflict has moved into which stage?
 > - **Behaviour** ✓
 >
-> **PYQ:** The CEO makes the teams find a solution satisfying both speed requirements and security protocols without compromise. She encourages: *(PYQ ×2: Feb + Jun 2026)* (integrative win-win; the Jun repeat is "positions to interests" under *Founders' Conflict*)
+> **PYQ:** The CEO makes the teams find a solution satisfying both speed requirements and security protocols without compromise. She encourages: (integrative win-win; the Jun repeat is "positions to interests" under *Founders' Conflict*)
 > - **Collaborating** ✓
 > *(Not: compromising, accommodating, competing)*
 >
@@ -2468,7 +2465,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Structure Elements and Decentralisation (Robbins pre-reading, exam-tested)
+### Structure Elements and Decentralisation (Robbins pre-reading)
 
 | Element | Meaning (as used in exam items) |
 |---------|--------------------------------|
@@ -2487,7 +2484,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Reduces frontline alienation**, raises job satisfaction via empowerment | |
 | **Reduces cognitive load on top executives** → focus on long-term strategy | |
 
-> **PYQ:** Global retail chain: local store managers can't react to regional competitor pricing; CEO considers decentralising. Which justify the move? (Select all that apply) *(PYQ ×5: Feb + Jun 2026)* (two decentralisation PYQs + three LHV Pank product-domain PYQs)
+> **PYQ:** Global retail chain: local store managers can't react to regional competitor pricing; CEO considers decentralising. Which justify the move? (Select all that apply) (two decentralisation PYQs + three LHV Pank product-domain PYQs)
 > - **It empowers lower-level managers to provide more detailed input** ✓
 > - **It allows faster tactical responses to localised problems** ✓
 > - **It reduces the feeling of alienation among frontline employees** ✓
@@ -2501,7 +2498,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Mechanistic vs Organic Structures and Contingency Theory (Robbins pre-reading, exam-tested)
+### Mechanistic vs Organic Structures and Contingency Theory (Robbins pre-reading)
 
 | Feature | **Mechanistic** | **Organic** |
 |---------|-----------------|-------------|
@@ -2514,7 +2511,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 - **Multiple contingencies (high volatility + high regulatory complexity):** **hybrid** = **organic for responsiveness + mechanistic pockets for regulatory compliance** (not 100% either; not a simple structure).
 - **Innovation-fostering variables:** **high tolerance for risk and conflict**, **flat structure**, **focus on ends rather than means** (evaluate creative output, not bureaucratic compliance); **NOT** high formalisation.
 
-> **PYQ:** A tech company in a dynamic, complex environment: per contingency theory, which structural traits help it survive? (Select all that apply) *(PYQ ×5: Feb + Jun 2026)* (with the pharma innovation PYQ, GlobalBank formalisation and contingency PYQs, and the organic-to-mechanistic JCM PYQ)
+> **PYQ:** A tech company in a dynamic, complex environment: per contingency theory, which structural traits help it survive? (Select all that apply) (with the pharma innovation PYQ, GlobalBank formalisation and contingency PYQs, and the organic-to-mechanistic JCM PYQ)
 > - **High levels of decentralisation** ✓
 > - **Low formalisation** ✓
 > - **Wide spans of control to encourage autonomy** ✓
@@ -2528,7 +2525,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Structural Types: Simple, Matrix, Team, Virtual, Boundaryless (Robbins pre-reading, exam-tested)
+### Structural Types: Simple, Matrix, Team, Virtual, Boundaryless (Robbins pre-reading)
 
 | Structure | Key features (from exam items) | Risk / requirement |
 |-----------|-------------------------------|--------------------|
@@ -2544,15 +2541,15 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Significant savings by reducing permanent staff and physical overhead** ✓
 > *(Not: total control over partners' processes; clear long-term career paths)*
 >
-> **PYQ:** Global electronics firm's dual-reporting matrix is crippled by infighting between regional VPs and product leads. What must leadership realise? (Select all that apply) *(PYQ ×3: Feb + Jun 2026)* (matrix/team structure and unity of command; with GlobalBank's team-structure PYQ and LHV Pank's chain-of-command PYQ)
+> **PYQ:** Global electronics firm's dual-reporting matrix is crippled by infighting between regional VPs and product leads. What must leadership realise? (Select all that apply) (matrix/team structure and unity of command; with GlobalBank's team-structure PYQ and LHV Pank's chain-of-command PYQ)
 > - **It must rely on formal dual-budgeting systems and clear, shared performance metrics to force collaboration** ✓
 > - **The matrix will fail if key managers lack high emotional intelligence and strong lateral communication skills** ✓
 > - **A matrix intentionally institutionalises conflict; success needs strong conflict-resolution skills rather than eliminating disagreement** ✓
 > *(Not: instantly re-centralise authority to a single vertical line at any debate)*
 
-**Caselet — The "Agile" Transformation of GlobalBank (PYQ, Feb 2026):** A century-old bank suffers a silo mentality: months-long decisions needing approvals from Risk, Legal and the Regional VP stifle innovation against fintechs. The CEO pushes a boundaryless, team-based structure for collaboration and speed.
+**Caselet — The "Agile" Transformation of GlobalBank:** A century-old bank suffers a silo mentality: months-long decisions needing approvals from Risk, Legal and the Regional VP stifle innovation against fintechs. The CEO pushes a boundaryless, team-based structure for collaboration and speed.
 
-> **PYQ:** Which structural change most likely reduces GlobalBank's "horizontal boundaries"? *(PYQ ×2: Feb 2026)* (boundaryless: horizontal + vertical)
+> **PYQ:** Which structural change most likely reduces GlobalBank's "horizontal boundaries"? (boundaryless: horizontal + vertical)
 > - **Replacing functional departments with cross-functional "Tribes" focused on specific customer journeys** ✓
 >
 > **PYQ:** If GlobalBank adopts a Team Structure, which behavioural risk must be mitigated to prevent a performance drop?
@@ -2568,7 +2565,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **PYQ:** With high volatility (market shifts) and high complexity (regulation), how does Robbins' contingency theory suggest balancing the structure?
 > - **Organic structure for responsiveness, with specific mechanistic pockets for regulatory compliance** ✓
 
-**Caselet — Product-Led Transformation at LHV Pank (PYQ, Jun 2026):** The bank moves from a functional, client-segment-based model to a product-led structure: retail banking split into four autonomous product domains (banking platform, investment products, loan products, customer experience), each owning development, technology, risk and operations, with authority decentralised to product teams for speed and scalability.
+**Caselet — Product-Led Transformation at LHV Pank:** The bank moves from a functional, client-segment-based model to a product-led structure: retail banking split into four autonomous product domains (banking platform, investment products, loan products, customer experience), each owning development, technology, risk and operations, with authority decentralised to product teams for speed and scalability.
 
 > **PYQ:** The shift from client-segment silos to a product-led structure is a move to which paradigm?
 > - **Decentralised domain autonomy** ✓
@@ -2587,7 +2584,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Sustaining Culture and Socialisation Tactics (Robbins pre-reading, exam-tested)
+### Sustaining Culture and Socialisation Tactics (Robbins pre-reading)
 
 | Practice that sustains culture | Exam detail |
 |--------------------------------|-------------|
@@ -2602,7 +2599,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Individualised** | Individual, informal, **variable** | Maximises unique, non-conformist **role innovation** |
 | **Divestiture** | Strips away newcomers' old identities | **NOT** the fix in BlueJet: staff needed the **"why"** of the new standards explained in orientation |
 
-> **PYQ:** A CEO wants the "Spirit of Service" culture to survive her retirement. Which practices sustain culture? (Select all that apply) *(PYQ ×4: Feb + Jun 2026)* (two culture-sustaining PYQs, the bootcamp PYQ, and BlueJet's socialisation PYQ under *Organisational Change*)
+> **PYQ:** A CEO wants the "Spirit of Service" culture to survive her retirement. Which practices sustain culture? (Select all that apply) (two culture-sustaining PYQs, the bootcamp PYQ, and BlueJet's socialisation PYQ under *Organisational Change*)
 > - **Selection processes that identify and hire people with matching values** ✓
 > - **Top management behaving in ways that reinforce the values** ✓
 > - **Socialisation programmes to help new employees adapt** ✓
@@ -2621,7 +2618,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Founders' Conflict and Governance (exam-tested caselet concepts)
+### Founders' Conflict and Governance
 
 | Concept | Meaning (from exam items) |
 |---------|--------------------------|
@@ -2631,7 +2628,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Stakeholder balance** (partial reinvestment + partial dividend) | Requires **dynamic capability** to manage conflicting strategic priorities simultaneously |
 | **Relational view** | Prioritises the **stability of relationships between key stakeholders** over immediate technical/financial output |
 
-**Caselet — The Shareholder–Partner Disagreement (PYQ, Jun 2026):** Two founders of a fast-growing tech firm clash: one wants to reinvest all profit in R&D, product lines and scaling; the other, finance-minded, wants regular dividends for investor loyalty. Their operating agreement is ambiguous on resolving such disputes; a consultant runs "strategic mediation" that moves them from positions to interests, yielding partial reinvestment plus a smaller scheduled dividend.
+**Caselet — The Shareholder–Partner Disagreement:** Two founders of a fast-growing tech firm clash: one wants to reinvest all profit in R&D, product lines and scaling; the other, finance-minded, wants regular dividends for investor loyalty. Their operating agreement is ambiguous on resolving such disputes; a consultant runs "strategic mediation" that moves them from positions to interests, yielding partial reinvestment plus a smaller scheduled dividend.
 
 > **PYQ:** The founders' initial conflict highlights which classic agency problem?
 > - **The horizon problem: preference for quick returns conflicts with long-term growth needs** ✓
@@ -2639,7 +2636,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **PYQ:** Why is the ambiguous operating agreement (an "ex-ante" governance failure) dangerous for a startup?
 > - **It creates a governance vacuum where power is determined by personal influence rather than institutional procedure** ✓
 >
-> **PYQ:** Primary theoretical value of moving the founders from positions to interests? *(integrative win-win: counted with "Collaborating" as PYQ ×2 under The Conflict Process)*
+> **PYQ:** Primary theoretical value of moving the founders from positions to interests?
 > - **It reveals integrative potential: ways to satisfy underlying needs without a zero-sum trade-off** ✓
 >
 > **PYQ:** Main organisational challenge of the balanced (partial reinvestment + partial dividend) approach?
@@ -2835,9 +2832,9 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **CLA:** Candidate posts that interviewers seemed unprepared and unaware of job requirements. Which C was violated?
 > - **Content: organisation unclear about role expectations; signals weak professionalism** ✓
 
-**Caselet — 360.org interview (PYQ, Feb 2026):** A climate-change NGO interviews Anirudh for a **public relations officer** role. Ahmed says he lacks in-depth knowledge of global warming; Laura says he is perfect because of **strong networking and interpersonal skills**.
+**Caselet — 360.org interview:** A climate-change NGO interviews Anirudh for a **public relations officer** role. Ahmed says he lacks in-depth knowledge of global warming; Laura says he is perfect because of **strong networking and interpersonal skills**.
 
-> **PYQ:** Which, if true, would strengthen Laura's argument? *(PYQ ×2: Feb 2026)*
+> **PYQ:** Which, if true, would strengthen Laura's argument?
 > - **Gaining the support of corporate giants would comprise a large part of the job** ✓
 > *(Not: extensive climate reports, expert presentations on renewables, negligible R&D experience: these favour Ahmed's knowledge view)*
 >
@@ -3117,7 +3114,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Performance Appraisal Criteria (Robbins pre-reading, exam-tested)
+### Performance Appraisal Criteria (Robbins pre-reading)
 
 | Criterion | Sales example | Hospital example | Valid? |
 |-----------|---------------|------------------|--------|
@@ -3126,7 +3123,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Citizenship behaviour (OCB)** | Helping colleagues with their clients | Voluntarily covering night shifts, unprompted safety protocols | **Valid** |
 | **Traits** | "Good attitude", "being confident" | "Empathetic disposition", "aura of authority" | **Weak**: subjective, open to rater bias, not legally defensible |
 
-> **PYQ:** Sales manager: which are valid criteria for performance evaluation? (Select all) *(PYQ ×3: Feb + Jun 2026)* (third: CloudScale "task outcomes over log-on behaviours" PYQ below)
+> **PYQ:** Sales manager: which are valid criteria for performance evaluation? (Select all) (third: CloudScale "task outcomes over log-on behaviours" PYQ below)
 > - **Individual task outcomes (total sales volume)** ✓
 > - **Behaviours (promptness in filing reports, teamwork)** ✓
 > - **Citizenship behaviour (helping colleagues with their clients)** ✓
@@ -3140,9 +3137,9 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Appraisal in a Remote Company: MBO, Peer Appraisal, Rater Errors (Robbins pre-reading, exam-tested)
+### Appraisal in a Remote Company: MBO, Peer Appraisal, Rater Errors (Robbins pre-reading)
 
-| Concept | Key points (from PYQ) |
+| Concept | Key points |
 |---------|-----------------------|
 | **Management by Objectives (MBO)** | Goals set **jointly by manager and employee**; focus on **measurable outcomes**, not activity |
 | **SMART goals** | **Specific, Measurable, Attainable, Results-oriented, Time-bound** (CLA option variant: Achievable, Relevant) |
@@ -3152,9 +3149,9 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Distractors** | Contrast error, similarity error, central tendency error |
 | **Lecture contrast** | Lecture: annual goals mostly set by the **immediate manager, often with the skip-level manager**; MBO: **joint** manager–employee |
 
-**Caselet — CloudScale remote-work appraisal (PYQ, Feb 2026):** A fully remote firm where managers do not monitor daily activity uses **MBO**: clear, measurable goals set collaboratively, judged on results rather than activity.
+**Caselet — CloudScale remote-work appraisal:** A fully remote firm where managers do not monitor daily activity uses **MBO**: clear, measurable goals set collaboratively, judged on results rather than activity.
 
-> **PYQ:** In an MBO system, goals are set: *(PYQ ×2: Feb 2026)*
+> **PYQ:** In an MBO system, goals are set:
 > - **Jointly by the manager and employee** ✓
 >
 > **PYQ:** For a remote company, evaluating behaviours (like log-on time) is less effective than evaluating:
@@ -3171,7 +3168,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Training Transfer (Robbins pre-reading, exam-tested)
+### Training Transfer (Robbins pre-reading)
 
 | Ensures learning transfers to the job | Does not |
 |---------------------------------------|----------|
@@ -3189,9 +3186,9 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Power vs Process in Discipline: Covert Marginalisation (Robbins pre-reading, exam-tested)
+### Power vs Process in Discipline: Covert Marginalisation (Robbins pre-reading)
 
-| Concept | Key points (from PYQ) |
+| Concept | Key points |
 |---------|-----------------------|
 | **Strategic marginalisation** | Quietly removing someone from key accounts and resources to **neutralise an institutional risk** without scandal or lawsuit |
 | **Operational camouflage** | Presenting a personnel action as routine ("**realignment of project needs**") to avoid scrutiny |
@@ -3199,9 +3196,9 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Main ethical criticism** | Puts **firm reputation above the employee's dignity and due process**; links to lecture **natural justice** (right to be heard, decisions disclosed, fair and seen to be fair) |
 | **Power and process (bank answer)** | **Leaders often subvert standard HR processes to protect the collective interest** |
 
-**Caselet — Talent War, Julian and Sofia (PYQ, Jun 2026):** Star consultant Julian secretly poaches clients despite a non-compete. Partner Sofia avoids dismissal, quietly moves his key clients to others "for project realignment", cuts his access to data and tools; after three months he resigns.
+**Caselet — Talent War, Julian and Sofia:** Star consultant Julian secretly poaches clients despite a non-compete. Partner Sofia avoids dismissal, quietly moves his key clients to others "for project realignment", cuts his access to data and tools; after three months he resigns.
 
-> **PYQ:** Sofia's leadership strategy is best characterised as: *(PYQ ×5: Jun 2026)* (all five Julian caselet PYQs test this one concept)
+> **PYQ:** Sofia's leadership strategy is best characterised as: (all five Julian caselet PYQs test this one concept)
 > - **Strategic marginalisation to mitigate institutional risk** ✓
 > *(Not: transparent restructuring, passive-aggressive resolution, diplomatic mediation)*
 >
@@ -3219,9 +3216,9 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Psychological Contract and Labour Negotiation (Robbins pre-reading, exam-tested)
+### Psychological Contract and Labour Negotiation (Robbins pre-reading)
 
-| Concept | Key points (from PYQ) |
+| Concept | Key points |
 |---------|-----------------------|
 | **Psychological contract** | **Unwritten set of expectations about fairness and mutual obligation** (NOT the legal contract, NOT KPIs, NOT just job security) |
 | **Repair** | Candid dialogue that **validates workers' contributions** and **restores perceived equity** |
@@ -3230,7 +3227,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Hidden long-term risk** | Conceding under strike threat may make the workforce **threaten strikes more often** |
 | **Why conflict was intense** | **High functional interdependence**: massive scale and industry impact amplify any disruption (not flat structure, centralisation or formalisation) |
 
-**Caselet — 11th-Hour Labour Accord (PYQ, Jun 2026):** 47,000 semiconductor workers threaten a strike over a profit-sharing pool and wage rises. The Labour Minister mediates a final candid round; deal = revamped performance bonus + **6.2% wage rise**.
+**Caselet — 11th-Hour Labour Accord:** 47,000 semiconductor workers threaten a strike over a profit-sharing pool and wage rises. The Labour Minister mediates a final candid round; deal = revamped performance bonus + **6.2% wage rise**.
 
 > **PYQ:** How does the psychological contract explain workers' motivation, and how did the mediator repair it?
 > - **Unwritten expectations of fairness and mutual obligation; the Minister facilitated candid dialogue that validated contributions and restored perceived equity** ✓
@@ -3244,7 +3241,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **PYQ:** Hidden long-term risk of the pressured "win-win" deal?
 > - **The workforce may feel empowered to threaten strikes more frequently to achieve future demands** ✓
 >
-> **PYQ:** Which structural feature of the semiconductor industry intensified the conflict? *(interdependence: counted in the structural-causes PYQ ×5 under The Conflict Process)*
+> **PYQ:** Which structural feature of the semiconductor industry intensified the conflict?
 > - **High functional interdependence: massive scale and industry impact amplify the consequences of any disruption** ✓
 
 ---
@@ -3460,7 +3457,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Building an Ethical Culture and Ethical Leadership (Robbins pre-reading, exam-tested)
+### Building an Ethical Culture and Ethical Leadership (Robbins pre-reading)
 
 | Lever | Effect (as tested) |
 |-------|--------------------|
@@ -3470,7 +3467,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Rewarding results regardless of methods** | **NOT** ethical — encourages predatory tactics |
 | **Ethical leadership** | Act on **personal values even when costly**; build **trust through honest information sharing**; protect **long-term ethical health over short-term profit** (not position power) |
 
-> **PYQ:** A retail chain faces scandals over predatory sales tactics. To create a more ethical culture, management should: (Select all) *(PYQ ×2: Feb 2026)*
+> **PYQ:** A retail chain faces scandals over predatory sales tactics. To create a more ethical culture, management should: (Select all)
 > - **Be a visible role model for ethical behaviour** ✓
 > - **Provide ethical training and workshops** ✓
 > - **Visibly punish unethical acts** ✓
@@ -3484,7 +3481,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Organisational Change: Lewin, Resistance and Tactics (Robbins pre-reading, exam-tested)
+### Organisational Change: Lewin, Resistance and Tactics (Robbins pre-reading)
 
 | Concept | Meaning (as tested) |
 |---------|---------------------|
@@ -3495,18 +3492,18 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Tactics** | Education; participation; **co-optation** = give resisters a **symbolic role without real power** to win endorsement; coercion |
 | **Socialisation in change** | Orientation explaining **the "why"** behind new standards |
 
-> **PYQ:** Implementing an AI-driven workflow using Lewin's Force Field Analysis — how to reach the "desired state"? (Select all) *(PYQ ×2: Feb 2026)* (with BlueJet's skipped-step PYQ)
+> **PYQ:** Implementing an AI-driven workflow using Lewin's Force Field Analysis — how to reach the "desired state"? (Select all) (with BlueJet's skipped-step PYQ)
 > - **Increase the driving forces (incentives for using AI)** ✓
 > - **Decrease the restraining forces (address fear of job loss)** ✓
 > - **Combine increasing driving forces and decreasing restraining forces** ✓
 > *(Not: ignore restraining forces to keep momentum)*
 
-**Caselet — BlueJet Airlines cultural erosion (PYQ, Feb 2026):** A "Family First" airline with casual attire, intercom jokes and high empowerment gets a CEO from a legacy carrier who imposes formal uniforms, timed bathroom breaks and a 500-page manual; within a year flight attendants strike and customer satisfaction plummets.
+**Caselet — BlueJet Airlines cultural erosion:** A "Family First" airline with casual attire, intercom jokes and high empowerment gets a CEO from a legacy carrier who imposes formal uniforms, timed bathroom breaks and a 500-page manual; within a year flight attendants strike and customer satisfaction plummets.
 
 > **PYQ:** What happened to BlueJet's culture under the new CEO?
 > - **It shifted from a high-trust to a high-formalisation environment** ✓
 >
-> **PYQ:** The flight attendants' strike represents which source of resistance to change? *(PYQ ×2: Feb 2026)* (resistance and co-optation)
+> **PYQ:** The flight attendants' strike represents which source of resistance to change? (resistance and co-optation)
 > - **Organisational: threat to established power relationships** ✓
 > *(Not: habit, fear of the unknown, structural inertia)*
 >
@@ -3518,7 +3515,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Co-optation** ✓
 > *(Not: education, participation (real involvement), coercion)*
 >
-> **PYQ:** How could the CEO have used socialisation to make the change more effective? *(counted in the culture-and-socialisation PYQ ×4 under Sustaining Culture)*
+> **PYQ:** How could the CEO have used socialisation to make the change more effective?
 > - **Orientation programmes that explain the "why" behind the new professional standards** ✓
 > *(Not: firing everyone, ignoring the old culture, more divestiture)*
 
@@ -3760,7 +3757,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ---
 
-### Workplace Stress (Robbins pre-reading, exam-tested)
+### Workplace Stress (Robbins pre-reading)
 
 | Concept | Meaning (as tested) |
 |---------|---------------------|
@@ -3773,15 +3770,15 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Wellness perks (nap pods, energy drinks)** | Organisational programmes that treat **symptoms, NOT stressors** |
 | **Structural fix** | **Organisational strategy** removing the stressor: **"Right to Disconnect"** policy |
 
-**Caselet — FinTech Corp "Always-On" culture (PYQ, Feb 2026):** CEO-driven 24/7 hustle; Slack messages at 2 AM expecting instant replies; free energy drinks and nap pods; three top developers quit with heart palpitations and anxiety.
+**Caselet — FinTech Corp "Always-On" culture:** CEO-driven 24/7 hustle; Slack messages at 2 AM expecting instant replies; free energy drinks and nap pods; three top developers quit with heart palpitations and anxiety.
 
 > **PYQ:** The developers' heart palpitations are categorised as:
 > - **Physiological symptoms** ✓
 >
-> **PYQ:** The 2 AM messages create which stressor? *(role-conflict family: counted in PYQ ×3 under Group Roles)*
+> **PYQ:** The 2 AM messages create which stressor?
 > - **Inter-role conflict (work-life blurring)** ✓
 >
-> **PYQ:** "Nap pods" and "energy drinks" are examples of: *(PYQ ×2: Feb 2026)* (treat stressors, not symptoms; with the Right to Disconnect PYQ)
+> **PYQ:** "Nap pods" and "energy drinks" are examples of: (treat stressors, not symptoms; with the Right to Disconnect PYQ)
 > - **Organisational wellness programmes that address symptoms, not stressors** ✓
 >
 > **PYQ:** A developer feels he must answer the 2 AM message to get promoted but also wants to sleep to stay healthy. He faces:
@@ -3892,43 +3889,42 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ## RAPID-FIRE: Most Repeated Q&A Patterns
 
-Rows tagged **(PYQ ×N)** were tested N times across the Feb 2026 and Jun 2026 papers and come first, most-repeated at the top; the rest are single-PYQ or CLA patterns.
 
 | Question Pattern | Answer |
 |------------------|--------|
-| Split rewards (speed vs safety, volume vs cost, novelty vs predictability); scale-driven disruption (PYQ ×5) | **Goal incompatibility + interdependence** (+ jurisdictional ambiguity only if no clear veto); NOT personal variables ✓ |
-| Decentralise pricing / autonomous product domains: why, and the risk (PYQ ×5) | **Faster local response, less frontline alienation, more lower-level input, less top-executive load, fewer vertical bottlenecks**; risk = **siloed innovation, lost cross-product synergy**; NOT uniform global identity ✓ |
-| Dynamic/complex or innovative firm; agile bank; volatile + regulated bank (PYQ ×5) | **Organic: decentralised, low formalisation, wide spans, flat; risk tolerance, ends over means**; volatile + regulated = **organic with mechanistic compliance pockets** ✓ |
-| Herzberg: hygiene fine, motivators absent (×3) / combined with goal-setting (×2) (PYQ ×5) | **No dissatisfaction, but low satisfaction** / **adequate pay and safety + specific challenging goals + recognition on completion** ✓ |
-| Sofia sidelining Julian (PYQ ×5) | **Strategic marginalisation + operational camouflage; avoids lawsuit discovery; leaders subvert HR process; ethical flaw = reputation over dignity and due process** ✓ |
-| Arguments against job rotation (×3) / job enrichment (×1) now (PYQ ×4) | Rotation: **peak season, short-term output priority, transition dip, supervisor strain, specialised high-risk roles, understaffing, change fatigue**; enrichment: **low GNS, lacking competence, supervisor sabotage**; NOT boredom/monotony ✓ |
-| Task conflict: heated debate, better output; when functional (PYQ ×4) | **Task conflict + functional conflict** (non-routine work), only if **relationship conflict stays very low**; NOT process conflict ✓ |
-| Match style to follower readiness (experts / unskilled + hesitant / capable but apprehensive) (PYQ ×4) | Experts: **no step-by-step or routine cheerleading**; unskilled: **step-by-step + close monitoring**; apprehensive: **two-way communication + involvement** ✓ |
-| Target stands out against a homogeneous group (PYQ ×4) | **We don't see targets in isolation → perceptual salience / tokenism** ✓ |
-| Sustain culture; bootcamp socialisation; change orientation (PYQ ×4) | **Selection for fit + top-management modelling + structured socialisation**; bootcamp = **institutionalised (collective, formal, sequential) → minimises role innovation**; orientation explains the **"why"** ✓ |
-| Self-monitoring vs proactive personality (PYQ ×3) | **High SM = reads cues and conforms; proactive = initiative, persists for change** ✓ |
-| One trait colours the whole judgment / rated poorly right after a brilliant candidate (PYQ ×3) | **Halo (positive) / horn (negative)** vs **contrast effect**; stereotyping = quick decisions through generalisation ✓ |
-| McClelland's five employees (PYQ ×3) | **nAch (Joel): personal responsibility, moderate risk, feedback, technical sub-task; managerial motive = high nPow + low nAff (Priya, Gita)**; NOT Deep or Feroze ✓ |
-| JCM: comfort but no autonomy / organic → mechanistic / low GNS (PYQ ×3) | **Task identity, autonomy, meaningfulness and critical psychological states fall**; low-GNS staff resist enrichment ✓ |
-| Role conflict family: CEO vs manager / 2 AM messages / promotion vs sleep (PYQ ×3) | **Role conflict + role ambiguity / inter-role conflict / person-role conflict** ✓ |
-| Proposal dismissed as "arrogant" / heads refuse to speak (PYQ ×3) | **Relationship conflict, Stage II cognition & personalisation, dysfunctional / Stage IV behaviour** ✓ |
-| Matrix or team structure: behavioural risk and requirement (PYQ ×3) | **Loss of unity of command → role conflict and stress**; matrix institutionalises conflict → **shared metrics, EI, conflict-resolution skills**; product team restores unity of command ✓ |
-| Valid appraisal criteria; remote company (PYQ ×3) | **Task outcomes + behaviours + OCB; NOT traits**; remote: **task outcomes, not log-on behaviours** ✓ |
-| Match self-efficacy / self-esteem / locus of control (PYQ ×2) | **Task-specific belief / overall self-worth / fate vs own agency** ✓ |
-| Blames the person, ignores the situation (PYQ ×2) | **Fundamental attribution error** ✓ |
-| Big Five: eager learner / conscientious analyst in agile setup (PYQ ×2) | **Openness to experience / strong trait becomes maladaptive in context** ✓ |
-| Formal authority + expertise + mentoring (PYQ ×2) | **Personal power (expert/referent) > formal; legitimate is unstable; coercive → resistance; referent does NOT vanish on transfer** ✓ |
-| Positive words, defensive body language (PYQ ×2) | **Non-verbal contradicts verbal; discomfort/leakage, NOT proof of lying** ✓ |
-| Satisfy both sides without compromise / positions to interests (PYQ ×2) | **Collaborating / integrative, non-zero-sum potential** ✓ |
-| Crisis CTO: public ownership + internal directive style (PYQ ×2) | **External accountability + directive streamlined action; execution speed over consensus** ✓ |
-| Informal alliances before the budget meeting; long-run risk (PYQ ×2) | **Coalition building (pluralistic support) / sub-unit political conflict** ✓ |
-| Reduce horizontal / vertical boundaries (PYQ ×2) | **Cross-functional tribes / 360-degree appraisal** ✓ |
-| MBO goals set by / must be (PYQ ×2) | **Jointly by manager and employee / SMART** ✓ |
-| Strengthen / weaken Laura's (networking) case (PYQ ×2) | **Job is mostly winning corporate support / he couldn't communicate why he fits** ✓ |
-| Ethical culture levers / ethical leadership (PYQ ×2) | **Role model, training, visible punishment (not results-at-any-cost) / act on values when costly, honest sharing, long-term ethical health** ✓ |
-| Lewin: force field / step BlueJet skipped (PYQ ×2) | **Raise driving, lower restraining, or both / unfreezing** ✓ |
-| BlueJet strike / union seat without power (PYQ ×2) | **Organisational resistance: threat to established power relationships / co-optation** ✓ |
-| Nap pods and energy drinks; structural fix (PYQ ×2) | **Treat symptoms, not stressors → right to disconnect** ✓ |
+| Split rewards (speed vs safety, volume vs cost, novelty vs predictability); scale-driven disruption | **Goal incompatibility + interdependence** (+ jurisdictional ambiguity only if no clear veto); NOT personal variables ✓ |
+| Decentralise pricing / autonomous product domains: why, and the risk | **Faster local response, less frontline alienation, more lower-level input, less top-executive load, fewer vertical bottlenecks**; risk = **siloed innovation, lost cross-product synergy**; NOT uniform global identity ✓ |
+| Dynamic/complex or innovative firm; agile bank; volatile + regulated bank | **Organic: decentralised, low formalisation, wide spans, flat; risk tolerance, ends over means**; volatile + regulated = **organic with mechanistic compliance pockets** ✓ |
+| Herzberg: hygiene fine, motivators absent / combined with goal-setting | **No dissatisfaction, but low satisfaction** / **adequate pay and safety + specific challenging goals + recognition on completion** ✓ |
+| Sofia sidelining Julian | **Strategic marginalisation + operational camouflage; avoids lawsuit discovery; leaders subvert HR process; ethical flaw = reputation over dignity and due process** ✓ |
+| Arguments against job rotation / job enrichment now | Rotation: **peak season, short-term output priority, transition dip, supervisor strain, specialised high-risk roles, understaffing, change fatigue**; enrichment: **low GNS, lacking competence, supervisor sabotage**; NOT boredom/monotony ✓ |
+| Task conflict: heated debate, better output; when functional | **Task conflict + functional conflict** (non-routine work), only if **relationship conflict stays very low**; NOT process conflict ✓ |
+| Match style to follower readiness (experts / unskilled + hesitant / capable but apprehensive) | Experts: **no step-by-step or routine cheerleading**; unskilled: **step-by-step + close monitoring**; apprehensive: **two-way communication + involvement** ✓ |
+| Target stands out against a homogeneous group | **We don't see targets in isolation → perceptual salience / tokenism** ✓ |
+| Sustain culture; bootcamp socialisation; change orientation | **Selection for fit + top-management modelling + structured socialisation**; bootcamp = **institutionalised (collective, formal, sequential) → minimises role innovation**; orientation explains the **"why"** ✓ |
+| Self-monitoring vs proactive personality | **High SM = reads cues and conforms; proactive = initiative, persists for change** ✓ |
+| One trait colours the whole judgment / rated poorly right after a brilliant candidate | **Halo (positive) / horn (negative)** vs **contrast effect**; stereotyping = quick decisions through generalisation ✓ |
+| McClelland's five employees | **nAch (Joel): personal responsibility, moderate risk, feedback, technical sub-task; managerial motive = high nPow + low nAff (Priya, Gita)**; NOT Deep or Feroze ✓ |
+| JCM: comfort but no autonomy / organic → mechanistic / low GNS | **Task identity, autonomy, meaningfulness and critical psychological states fall**; low-GNS staff resist enrichment ✓ |
+| Role conflict family: CEO vs manager / 2 AM messages / promotion vs sleep | **Role conflict + role ambiguity / inter-role conflict / person-role conflict** ✓ |
+| Proposal dismissed as "arrogant" / heads refuse to speak | **Relationship conflict, Stage II cognition & personalisation, dysfunctional / Stage IV behaviour** ✓ |
+| Matrix or team structure: behavioural risk and requirement | **Loss of unity of command → role conflict and stress**; matrix institutionalises conflict → **shared metrics, EI, conflict-resolution skills**; product team restores unity of command ✓ |
+| Valid appraisal criteria; remote company | **Task outcomes + behaviours + OCB; NOT traits**; remote: **task outcomes, not log-on behaviours** ✓ |
+| Match self-efficacy / self-esteem / locus of control | **Task-specific belief / overall self-worth / fate vs own agency** ✓ |
+| Blames the person, ignores the situation | **Fundamental attribution error** ✓ |
+| Big Five: eager learner / conscientious analyst in agile setup | **Openness to experience / strong trait becomes maladaptive in context** ✓ |
+| Formal authority + expertise + mentoring | **Personal power (expert/referent) > formal; legitimate is unstable; coercive → resistance; referent does NOT vanish on transfer** ✓ |
+| Positive words, defensive body language | **Non-verbal contradicts verbal; discomfort/leakage, NOT proof of lying** ✓ |
+| Satisfy both sides without compromise / positions to interests | **Collaborating / integrative, non-zero-sum potential** ✓ |
+| Crisis CTO: public ownership + internal directive style | **External accountability + directive streamlined action; execution speed over consensus** ✓ |
+| Informal alliances before the budget meeting; long-run risk | **Coalition building (pluralistic support) / sub-unit political conflict** ✓ |
+| Reduce horizontal / vertical boundaries | **Cross-functional tribes / 360-degree appraisal** ✓ |
+| MBO goals set by / must be | **Jointly by manager and employee / SMART** ✓ |
+| Strengthen / weaken Laura's (networking) case | **Job is mostly winning corporate support / he couldn't communicate why he fits** ✓ |
+| Ethical culture levers / ethical leadership | **Role model, training, visible punishment (not results-at-any-cost) / act on values when costly, honest sharing, long-term ethical health** ✓ |
+| Lewin: force field / step BlueJet skipped | **Raise driving, lower restraining, or both / unfreezing** ✓ |
+| BlueJet strike / union seat without power | **Organisational resistance: threat to established power relationships / co-optation** ✓ |
+| Nap pods and energy drinks; structural fix | **Treat symptoms, not stressors → right to disconnect** ✓ |
 | Expectancy or valence = 0 (Vroom) | **Motivation near zero (multiplicative)** ✓ |
 | Controlling rewards on an intrinsically motivated designer (CET) | **Locus of causality shifts outward; intrinsic motivation drops** ✓ |
 | High Narcissism + Machiavellianism | **Entitled, defensive, manipulative; short-term wins, toxic culture** ✓ |

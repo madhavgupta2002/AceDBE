@@ -40,7 +40,7 @@
 
 ---
 
-### Alternative Configurations: Three Flow Systems *(PYQ ×7: Feb + Jun 2026 caselet)*
+### Alternative Configurations: Three Flow Systems
 
 | Feature | **Continuous / Streamlined flow** | **Intermittent flow** | **Jumbled flow** |
 |---|---|---|---|
@@ -52,9 +52,9 @@
 
 - **Discrete vs process (both continuous):** discrete (auto, restaurant) → **inventory between stages**; process (petrochemicals, pharma) → **very little inventory**, WIP is a function of technology.
 - **Volume and variety always trade off.** HV-LV → continuous; MV-MV → intermittent; LV-HV → jumbled. Trend is **towards mid-volume, mid-variety**.
-- **Exam convention (PYQ keys):** machines **grouped by function** = **process (functional) layout**; high-variety configured/customised products → inventory sits in **raw materials and WIP** (not finished goods, which are risky to stock for many variants).
+- **Convention:** machines **grouped by function** = **process (functional) layout**; high-variety configured/customised products → inventory sits in **raw materials and WIP** (not finished goods, which are risky to stock for many variants).
 
-**How to solve this PYQ type (manufacturing-firm caselet, 3–4 Qs every paper):**
+**How to solve this problem type (manufacturing-firm caselet):**
 1. **Flow system:** read volume and variety cues. A catalogue of **many standard models with variants / add-ons, made in batches** on functionally grouped machines = **intermittent** (mid volume, mid variety; Feb key). **Each order configured after receipt, jobs wait and take non-standard routes** between departments, and "intermittent" is **not** among the options = **jumbled** (Jun key). Few models, very high volume, balanced stations = continuous / streamlined (never the answer for these firms).
 2. **Layout:** machines **arranged / grouped by function** → **process layout** (product layout = dedicated line for one product).
 3. **Inventory location:** high variety + customisation → stocking finished goods of every variant is risky → inventory piles up in **raw materials + WIP** (jobs queue between departments). Pick the option with **both** RM and WIP, not RM alone or FG.
@@ -75,18 +75,18 @@
 > **CLA:** Example of a jumbled flow system:
 > - **Construction of an atomic power station** ✓
 
-**PYQ (Feb 2026) caselet: Material-handling equipment maker** – ~750 components per product, 5 plants with 700 machine tools, 50 welding units, 12 presses; **machines grouped by function**; welding, pressing and final assembly common to all variants; **~70 models** with sub-assembly variations (cover plates in aluminium/steel/polymer) and **optional add-ons per order**; large raw-material store.
+**PYQ (Caselet): Material-handling equipment maker** – ~750 components per product, 5 plants with 700 machine tools, 50 welding units, 12 presses; **machines grouped by function**; welding, pressing and final assembly common to all variants; **~70 models** with sub-assembly variations (cover plates in aluminium/steel/polymer) and **optional add-ons per order**; large raw-material store.
 
-> **PYQ:** Which operations system best describes the firm? *(PYQ ×2: Feb + Jun 2026, flow-system type; + layout ×1 Jun)*
+> **PYQ:** Which operations system best describes the firm?
 > - **Intermittent flow system** ✓ *(wide variety, moderate volumes, functional grouping, batches; not continuous)*
 >
-> **PYQ:** Where is the maximum investment in inventory most likely? *(PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** Where is the maximum investment in inventory most likely?
 > - **Raw materials and work-in-progress** ✓
 >
-> **PYQ:** Which combination best improves competitiveness on quality, delivery, flexibility and cost? *(PYQ ×2: Feb + Jun 2026, improve without cutting variety)*
+> **PYQ:** Which combination best improves competitiveness on quality, delivery, flexibility and cost?
 > - **(B) and (C): invest in supplier development + implement lead-time reduction projects** ✓ *(discontinuing models sacrifices variety)*
 
-**PYQ (Jun 2026) caselet: Precision pump maker** – 45 pump models, multiple motor sizes and casing materials; **most orders configured after order receipt**; machining, casting finishing, heat treatment, painting, final assembly **arranged by function**; jobs **wait between departments** because each order differs.
+**PYQ (Caselet): Precision pump maker** – 45 pump models, multiple motor sizes and casing materials; **most orders configured after order receipt**; machining, casting finishing, heat treatment, painting, final assembly **arranged by function**; jobs **wait between departments** because each order differs.
 
 > **PYQ:** Which production system best describes this factory?
 > - **Jumbled flow system** ✓ *(options were jumbled / streamlined / continuous; configured-to-order with job-specific routings)*
@@ -156,7 +156,7 @@
 > **CLA:** Defect rate at the assembly line (400 ppm vs 8,900 ppm) directly affects which metric?
 > - **Quality** ✓
 
-**Operational decision → impact pattern** *(PYQ ×2: Feb + Jun 2026)*: map each decision to the **one measure it most directly moves**, then pick the option where both D1 and D2 match. Adding people/inspection = **cost ↑**; automation / SOPs / standard work = **quality ↑** and **speed (delivery) ↑**; multiskilling / cross-training = **flexibility ↑** (and quality ↑); dedicated product layout = **flexibility ↓**.
+**Operational decision → impact pattern**: map each decision to the **one measure it most directly moves**, then pick the option where both D1 and D2 match. Adding people/inspection = **cost ↑**; automation / SOPs / standard work = **quality ↑** and **speed (delivery) ↑**; multiskilling / cross-training = **flexibility ↑** (and quality ↑); dedicated product layout = **flexibility ↓**.
 
 > **PYQ:** D1: extra technician for daily machine inspections and preventive checks; D2: automated drilling machine replaces manual operation. Impact?
 > - **D1: increase in cost; D2: improvement in quality** ✓
@@ -271,7 +271,7 @@ $$\text{Station capacity (per hour)} = \frac{60}{\text{process time (min)}} \tim
 
 ---
 
-### Capacity, Utilisation, Idle Time and the Bottleneck Rule *(PYQ ×3: Feb + Jun 2026)*
+### Capacity, Utilisation, Idle Time and the Bottleneck Rule
 
 $$\text{Line output (process capacity)} = \min(\text{station capacities}) = \text{bottleneck capacity}$$
 
@@ -289,7 +289,7 @@ $$\text{Parallel resources: } C = \sum C_i \qquad \text{Batch resource: } C = \f
 | Dry | 10 | n/a | n/a | n/a |
 | Inspect & pack | 5 | 12 | **25%** | 15 |
 
-**How to solve this PYQ type (system capacity / bottleneck):**
+**How to solve this problem type (system capacity / bottleneck):**
 1. Put every station in the **same unit** (units per hour): capacity given directly, or $60 / \text{minutes per unit} \times$ units of capacity.
 2. **Parallel** machines/workers at one station: **add** them ($12 + 12 = 24$).
 3. **Serial** stations: system capacity = **minimum** of the station capacities. Never add serial stations.
@@ -431,7 +431,7 @@ $$\text{Direct labour cost per unit} = \frac{\text{Wages paid per hour}}{\text{O
 
 ---
 
-### Little's Law (WIP, Flow Rate, Lead Time) *(PYQ ×4: Feb + Jun 2026)*
+### Little's Law (WIP, Flow Rate, Lead Time)
 
 $$\text{Average WIP} = \text{Average flow rate (throughput)} \times \text{Average lead time (flow time)} \qquad I = R \times T$$
 
@@ -441,18 +441,18 @@ $$\text{Average WIP} = \text{Average flow rate (throughput)} \times \text{Averag
 | $R$ | Average flow rate / throughput (units per time) |
 | $T$ | Average lead time / flow time a unit spends in the process |
 
-- Course provides only a reading link on Little's Law, but **every PYQ paper asks it twice** (statement + one calculation). Rearrange: $T = I / R$, $R = I / T$; keep time units consistent.
+- Little's Law relates inventory, flow rate and flow time. Rearrange: $T = I / R$, $R = I / T$; keep time units consistent.
 
-**How to solve this PYQ type (Little's Law calculation):**
+**How to solve this problem type (Little's Law calculation):**
 1. Label the two given values: WIP $I$ (units), flow rate / throughput $R$ (units per time), lead time / flow time $T$ (time).
 2. Convert so the time units match (units/hour with hours, units/day with days).
 3. Missing WIP → $I = R \times T$; missing lead time → $T = I / R$; missing flow rate → $R = I / T$.
 4. Unit check: (units/hour) × hours = units; units ÷ (units/hour) = hours. The trap options are $R / T$ or $T / R$ (e.g. 10/5 = 2 units).
 
-> **PYQ:** (Feb + Jun papers) *(PYQ ×2: Feb + Jun 2026, statement)* Little's Law is expressed as:
+> **PYQ:** (Feb + Jun papers) Little's Law is expressed as:
 > - **Average WIP = Average flow rate × Average lead time** (WIP = Throughput × Flow time) ✓
 
-**PYQ:** *(PYQ ×2: Feb + Jun 2026, calculation)* Flow rate 10 units/hr, average lead time 5 hours. Average WIP?
+**PYQ:** Flow rate 10 units/hr, average lead time 5 hours. Average WIP?
 
 > *Why: Little's Law, I = R × T.*
 > $I = 10 \times 5 = 50$
@@ -681,7 +681,7 @@ $$\text{Lead time to work content ratio} = \frac{\text{Total lead time}}{\text{V
 
 ---
 
-### Network Analysis (CPM): ES, EF, LS, LF, Slack, Critical Path *(PYQ ×14: Feb + Jun 2026 caselet)*
+### Network Analysis (CPM): ES, EF, LS, LF, Slack, Critical Path
 
 $$EF = ES + t \qquad ES = \max(EF \text{ of all immediate predecessors})$$
 
@@ -706,13 +706,13 @@ $$\text{Slack} = LF - EF = LS - ES$$
 > **CLA:** Primary purpose of calculating slack:
 > - **Identify which activities can be safely delayed or rescheduled without affecting the project deadline** ✓
 >
-> **PYQ:** *(PYQ ×4: Feb 2026, ES/LF, slack and delay impact)* Correct interpretation of ES and LF:
+> **PYQ:** Correct interpretation of ES and LF:
 > - **ES = earliest an activity can start (after predecessors); LF = latest it can finish without delaying successors** ✓
 >
-> **PYQ:** *(PYQ ×3: Feb + Jun 2026, critical path / multiple CPs / crash choice)* If multiple critical paths exist, the primary implication is:
+> **PYQ:** If multiple critical paths exist, the primary implication is:
 > - **Resources must be carefully managed across multiple paths to avoid delays** ✓
 
-**How to solve this PYQ type (project network caselet, 6–8 Qs every paper):**
+**How to solve this problem type (project network caselet):**
 1. From the predecessor table, write each activity's **immediate successors** (reverse the arrows). Activities with no predecessor = **start activities**; activity with ≥2 predecessors = **merge point**; the merge point feeding the finish = **final merge point**; activity with ≥2 successors = burst point.
 2. **Forward pass:** $ES = 0$ for start activities; $EF = ES + t$; at a merge, $ES = \max(EF \text{ of predecessors})$. Project duration = largest EF.
 3. **Backward pass:** $LF$ of end activity = project duration; $LS = LF - t$; at a burst, $LF = \min(LS \text{ of successors})$.
@@ -725,7 +725,7 @@ $$\text{Slack} = LF - EF = LS - ES$$
    - **Multiple CPs**: monitor / resource-manage **all** of them.
    - **"Crash one activity"**: only a **critical** activity helps; best is one on **every** path (e.g. the final merge activity), because crashing it cannot be capped by a parallel path becoming critical.
 
-**PYQ (Feb 2026) network caselet:** A–2; B(A)–3; C(A)–6; D(A)–4; E(B)–3; F(B)–8; G(C,E)–6; H(F,G)–3; I(D)–4; J(H,I)–2 (weeks).
+**PYQ (Network caselet):** A–2; B(A)–3; C(A)–6; D(A)–4; E(B)–3; F(B)–8; G(C,E)–6; H(F,G)–3; I(D)–4; J(H,I)–2 (weeks).
 
 | Act | t | ES | EF | LS | LF | **Slack** |
 |---|---|---|---|---|---|---|
@@ -761,7 +761,7 @@ $$\text{Slack} = LF - EF = LS - ES$$
 > **PYQ:** J depends on H and I. If I is delayed 3 weeks but has 7 weeks slack, impact?
 > - **No impact as long as the delay is within the slack** ✓
 
-**PYQ (Jun 2026) network caselet:** A–3; B–4; C(A)–2; D(B)–5; E(C)–4; F(D)–3; G(C)–6; H(E)–2; I(E,F)–5; J(G,H,I)–3.
+**PYQ (Network caselet):** A–3; B–4; C(A)–2; D(B)–5; E(C)–4; F(D)–3; G(C)–6; H(E)–2; I(E,F)–5; J(G,H,I)–3.
 
 | Act | t | ES | EF | LS | LF | **Slack** |
 |---|---|---|---|---|---|---|
@@ -778,7 +778,7 @@ $$\text{Slack} = LF - EF = LS - ES$$
 
 - Paths: **B-D-F-I-J = 20 (CP)**, A-C-E-I-J = 17, A-C-G-J = 14, A-C-E-H-J = 14. Project = **20 weeks**. Merge points: **I** (E, F) and **J** (G, H, I, final). Burst: C → E, G.
 
-> **PYQ:** *(PYQ ×7: Jun 2026, reading the network: merge point / successors / start activities / valid path)* Which activity is a merge point? (options F, E, G, I)
+> **PYQ:** Which activity is a merge point? (options F, E, G, I)
 > - **I** ✓ *(two predecessors E and F)*
 >
 > **PYQ:** If D is completed early, which activity can begin earlier immediately?
@@ -1027,7 +1027,7 @@ $$\text{Net gain of crashing 1 week} = \text{Indirect (overhead) saving per week
 
 ---
 
-### EOQ Model (Buy Strategy) *(PYQ ×10: Feb + Jun 2026 two-supplier caselet)*
+### EOQ Model (Buy Strategy)
 
 $$\text{No. of orders per year} = \frac{D}{Q} \qquad \text{Annual ordering cost} = \frac{D}{Q} \times S$$
 
@@ -1089,8 +1089,8 @@ $$Q_{EOQ} = \sqrt{\frac{2DS}{H}} \qquad \text{Reorder point } ROP = d \times L \
 > $Q = \sqrt{\frac{2 \times 1{,}000 \times 1{,}600}{400}} = \sqrt{8{,}000} = 89.44$
 > **Answer = 89.44 tonnes** ✓
 
-**How to solve this PYQ type (two-supplier EOQ / ROP caselet, 5 Qs every paper):**
-1. **Compare suppliers:** unit price and lead time only. In both papers S2 = **lower price, longer lead time** → "lower-cost, longer lead-time supplier".
+**How to solve this problem type (two-supplier EOQ / ROP caselet):**
+1. **Compare suppliers:** unit price and lead time only. e.g. S2 = **lower price, longer lead time** → "lower-cost, longer lead-time supplier".
 2. **Annual demand:** $D = d \times 365$ (use the days given; 100 × 365 = 36,500; 80 × 365 = 29,200).
 3. **Ordering cost S per supplier** = every cost incurred **once per order**: vehicle trip / transport per order for S1, staff visit / staff time per order for S2. "Phone call free" or "no order-processing charge" does **not** make S = 0. $H$ = holding cost per kg per **year** (same for both).
 4. **EOQ:** $Q = \sqrt{2DS/H}$ for each supplier. Unit price does **not** enter EOQ.
@@ -1098,17 +1098,17 @@ $$Q_{EOQ} = \sqrt{\frac{2DS}{H}} \qquad \text{Reorder point } ROP = d \times L \
 6. **Reorder point:** $ROP = d \times L$ → same $d$, so the **longer lead-time supplier has the higher ROP**. Reason = longer lead time, not price or order size.
 7. **Which supplier is cheaper overall (if asked):** $TAC = D \times C + \sqrt{2DSH}$ (purchase cost + ordering + holding at EOQ); the price gap usually dominates.
 
-**PYQ (Feb 2026) caselet: Restaurant rice** – 100 kg/day, 365 days; holding ₹2/kg/yr. **S1:** ₹10/kg, phone order free but **vehicle trip ₹100 per order**, lead time **5 days**. **S2:** ₹9.50/kg, staff visit **₹81 per order**, free delivery, lead time **8 days**.
+**PYQ (Caselet): Restaurant rice** – 100 kg/day, 365 days; holding ₹2/kg/yr. **S1:** ₹10/kg, phone order free but **vehicle trip ₹100 per order**, lead time **5 days**. **S2:** ₹9.50/kg, staff visit **₹81 per order**, free delivery, lead time **8 days**.
 
-> **PYQ:** *(PYQ ×2: Feb + Jun 2026, supplier comparison)* Compared to S1, S2 is:
+> **PYQ:** Compared to S1, S2 is:
 > - **A lower-cost, longer lead-time supplier** ✓
 
-**PYQ:** *(PYQ ×2: Feb + Jun 2026, annual demand)* Annual demand for rice?
+**PYQ:** Annual demand for rice?
 
 > $D = 100 \times 365 = 36{,}500$
 > **Answer = 36,500 kg** ✓
 
-**PYQ:** *(PYQ ×4: Feb + Jun 2026, EOQ / average inventory)* Order quantity that minimises total annual inventory cost from S1?
+**PYQ:** Order quantity that minimises total annual inventory cost from S1?
 
 > *Why: the ₹100 vehicle trip is incurred per order, so it is the ordering cost S.*
 > $Q = \sqrt{\frac{2 \times 36{,}500 \times 100}{2}} = \sqrt{36{,}50{,}000} = 1{,}910.5$
@@ -1120,14 +1120,14 @@ $$Q_{EOQ} = \sqrt{\frac{2DS}{H}} \qquad \text{Reorder point } ROP = d \times L \
 > $Q = \sqrt{\frac{2 \times 36{,}500 \times 81}{2}} = \sqrt{29{,}56{,}500} = 1{,}719.4$
 > **Answer = 1,720 kg** ✓
 
-**PYQ:** *(PYQ ×2: Feb + Jun 2026, reorder point)* For which supplier will the reorder point be higher, and why?
+**PYQ:** For which supplier will the reorder point be higher, and why?
 
 > *Why: ROP = daily demand × lead time; demand is the same.*
 > $ROP_{S1} = 100 \times 5 = 500 \text{ kg}; \ ROP_{S2} = 100 \times 8 = 800 \text{ kg}$
 > **Answer = Supplier S2, because longer lead time requires more inventory to cover demand** ✓
 > *(Follow-up if asked: TAC S1 = 3,65,000 + √(2 × 36,500 × 100 × 2) ≈ ₹3,68,821; TAC S2 = 3,46,750 + √(2 × 36,500 × 81 × 2) ≈ ₹3,50,189 → S2 cheaper.)*
 
-**PYQ (Jun 2026) caselet: Bakery flour** – 80 kg/day, 365 days; holding ₹4/kg/yr. **S1:** ₹20/kg, no order-processing charge but **transport ₹144 per order/trip**, lead time **4 days**. **S2:** ₹19/kg, free delivery, staff time **₹100 per order**, lead time **7 days**.
+**PYQ (Caselet): Bakery flour** – 80 kg/day, 365 days; holding ₹4/kg/yr. **S1:** ₹20/kg, no order-processing charge but **transport ₹144 per order/trip**, lead time **4 days**. **S2:** ₹19/kg, free delivery, staff time **₹100 per order**, lead time **7 days**.
 
 > **PYQ:** Compared with S1, S2 is:
 > - **Lower-cost, longer lead-time supplier** ✓
@@ -1494,13 +1494,13 @@ $$UCL_p = \bar{p} + 3\sigma_p \qquad LCL_p = \max(0, \ \bar{p} - 3\sigma_p) \qqu
 > $\sigma_p = \sqrt{\frac{0.05(1 - 0.05)}{100}}$
 > **Answer = √[0.05(1 − 0.05)/100]** ✓
 
-**How to solve this PYQ type (p-chart sample conclusion):**
-1. Convert the named sample's **count** to a **proportion**: $p_i = \text{defectives}_i / n$ (n = units per sample, 100 or 90 in the PYQs).
+**How to solve this problem type (p-chart sample conclusion):**
+1. Convert the named sample's **count** to a **proportion**: $p_i = \text{defectives}_i / n$ (n = units per sample).
 2. If limits are given, use them. If not: $\bar{p} = \text{total defectives} / (m \times n)$ for m samples, $\sigma_p = \sqrt{\bar{p}(1-\bar{p})/n}$, $UCL = \bar{p} + 3\sigma_p$, $LCL = \max(0, \bar{p} - 3\sigma_p)$.
 3. Compare: $LCL \le p_i \le UCL$ → **within limits** (in control, common-cause variation only); $p_i > UCL$ → above UCL (assignable cause); $p_i < LCL$ → below LCL.
 4. Trap: comparing the raw count (15 or 9) with limits like 0.20.
 
-**PYQ:** *(PYQ ×2: Feb + Jun 2026)* (Feb 2026) p-chart, 20 samples of 100; stated total 215, p̄ = 0.1075, UCL = 0.20, LCL = 0.015. Sample 18 has 15 defectives. Conclusion?
+**PYQ:** (Feb 2026) p-chart, 20 samples of 100; stated total 215, p̄ = 0.1075, UCL = 0.20, LCL = 0.015. Sample 18 has 15 defectives. Conclusion?
 
 > *Why: plot the sample's proportion, not its count, against the limits.*
 > $\sigma_p = \sqrt{0.1075 \times 0.8925 / 100} = 0.0310; \ UCL = 0.1075 + 0.0929 = 0.200; \ LCL = 0.015$ ✓ (stated limits consistent with p̄)
@@ -1577,7 +1577,7 @@ $$\bar{c} = \frac{\sum c_i}{m} \qquad \sigma_c = \sqrt{\bar{c}} \qquad UCL_c = \
 
 ---
 
-### Process Capability: Cp and Cpk *(PYQ ×4: Feb + Jun 2026)*
+### Process Capability: Cp and Cpk
 
 $$C_p = \frac{USL - LSL}{6\sigma} \qquad C_{pk} = \min\left(\frac{USL - \mu}{3\sigma}, \ \frac{\mu - LSL}{3\sigma}\right)$$
 
@@ -1599,7 +1599,7 @@ $$C_p = \frac{USL - LSL}{6\sigma} \qquad C_{pk} = \min\left(\frac{USL - \mu}{3\s
 | **Lower spread = better process**; for equal spread, **centred on target = better** | — |
 | **Uses of $C_{pk}$** | Predict defects, set improvement targets (e.g., 0.5 → 0.75 → 1), **ask suppliers to submit $C_{pk}$** |
 
-- **PYQ answer pattern (asked 2× per paper):** $C_p$ = **spread only** (spec width vs $6\sigma$); $C_{pk}$ = **spread + centering**. Neither index measures **stability / statistical control** (that is the control chart's job), defect counts, rejections or speed. Higher value = better.
+- **Key distinction:** $C_p$ = **spread only** (spec width vs $6\sigma$); $C_{pk}$ = **spread + centering**. Neither index measures **stability / statistical control** (that is the control chart's job), defect counts, rejections or speed. Higher value = better.
 
 📋 **Cpk → defects outside specs (Juran & Gryna):**
 
@@ -1749,24 +1749,24 @@ $$C_p = \frac{USL - LSL}{6\sigma} \qquad C_{pk} = \min\left(\frac{USL - \mu}{3\s
 
 | Question Pattern | Answer |
 |---|---|
-| **Project network caselet, 6–8 Qs per paper (PYQ ×14)** | Build successor list + ES/EF/LS/LF table; CP = longest path, slack 0 (Feb: two CPs of 19 weeks; Jun: B-D-F-I-J = 20 weeks) ✓ |
-| ↳ **Reading the network: merge point / successors / start activities / valid path (PYQ ×7)** | Merge = ≥2 predecessors (**I**); final merge = **J**; D early → **F**; F early → **I may start earlier**; C delayed → **E and G** first; no predecessor = **A and B**; valid path **A → C → E → I → J** ✓ |
-| ↳ **ES/LF meaning, slack and delay impact (PYQ ×4)** | ES = earliest start after predecessors; LF = latest finish without delaying successors; slack 1 = can slip 1 week; project delay = max(0, delay − slack): C on CP +2 → **+2 weeks**; I +3 with slack 7 → **no impact** ✓ |
-| ↳ **Critical path / multiple CPs / crash one activity (PYQ ×3)** | Monitor **both** 19-week paths; multiple CPs → **manage resources carefully across all of them**; crash a critical activity on every path (**J**) ✓ |
-| **Two-supplier EOQ / ROP caselet, 5 Qs per paper (PYQ ×10)** | D = d × 365; S = per-order trip / visit cost; EOQ = √(2DS/H); avg inventory = EOQ/2; ROP = d × L ✓ |
-| ↳ **S2 vs S1 (PYQ ×2)** | **Lower-cost, longer lead-time supplier** ✓ |
-| ↳ **Annual demand (PYQ ×2)** | 100 × 365 = **36,500 kg**; 80 × 365 = **29,200 kg** ✓ |
-| ↳ **EOQ / average inventory (PYQ ×4)** | Rice S1 **1,910 kg**, S2 **1,720 kg**; flour S1 **1,450 kg**; flour S2 EOQ 1,208 → avg **604 kg** ✓ |
-| ↳ **Higher reorder point (PYQ ×2)** | **S2, because lead time is longer** (800 vs 500 kg; 560 vs 320 kg) ✓ |
-| **Little's Law statement + calc (PYQ ×4)** | Average WIP = average flow rate × average lead time; 10/hr × 5 hr = **50 units**; 40 units ÷ 8/hr = **5 hours** ✓ |
-| **Cp / Cpk (PYQ ×4; + CLA ×4)** | Cp = spread vs specs (USL − LSL)/6σ; Cp > 1 spread smaller than specs; Cpk = centering + spread; higher Cpk = closer to target; neither measures stability ✓ |
-| **Line capacity / bottleneck (PYQ ×3; + CLA ×6)** | Min of station capacities (6, 4, 5 → **4**); parallel 12 + 12 then min with 18 → **18**; bottleneck = **lowest capacity** ✓ |
-| **Flow system / layout from caselet (PYQ ×3)** | Functional grouping + many models in batches = **intermittent** (Feb) / configured-to-order pumps with jobs waiting between departments = **jumbled** (Jun); functional grouping = **process layout** ✓ |
-| **Where is inventory concentrated (PYQ ×2)** | **Raw materials + WIP** (high variety, customised; not FG) ✓ |
-| **Improve without cutting variety (PYQ ×2)** | **Supplier development + lead-time reduction** (Feb); **reduce set-up times** (Jun) ✓ |
-| **Decision → measure impact (PYQ ×2; + CLA ×2)** | Extra technician → cost ↑; automation → quality ↑; cross-training → flexibility ↑; kiosks → speed ↑; product layout → flexibility ↓; SOPs → delivery ↑ ✓ |
-| **p-chart sample conclusion (PYQ ×2)** | p = defectives/n (15/100 = 0.15; 9/90 = 0.10) lies **within limits** ✓ |
-| **c-chart monitors (PYQ ×1; + CLA)** | Number of defects per inspection unit ✓ |
+| **Project network caselet, 6–8 Qs per paper** | Build successor list + ES/EF/LS/LF table; CP = longest path, slack 0 (Feb: two CPs of 19 weeks; Jun: B-D-F-I-J = 20 weeks) ✓ |
+| ↳ **Reading the network: merge point / successors / start activities / valid path** | Merge = ≥2 predecessors (**I**); final merge = **J**; D early → **F**; F early → **I may start earlier**; C delayed → **E and G** first; no predecessor = **A and B**; valid path **A → C → E → I → J** ✓ |
+| ↳ **ES/LF meaning, slack and delay impact** | ES = earliest start after predecessors; LF = latest finish without delaying successors; slack 1 = can slip 1 week; project delay = max(0, delay − slack): C on CP +2 → **+2 weeks**; I +3 with slack 7 → **no impact** ✓ |
+| ↳ **Critical path / multiple CPs / crash one activity** | Monitor **both** 19-week paths; multiple CPs → **manage resources carefully across all of them**; crash a critical activity on every path (**J**) ✓ |
+| **Two-supplier EOQ / ROP caselet, 5 Qs per paper** | D = d × 365; S = per-order trip / visit cost; EOQ = √(2DS/H); avg inventory = EOQ/2; ROP = d × L ✓ |
+| ↳ **S2 vs S1** | **Lower-cost, longer lead-time supplier** ✓ |
+| ↳ **Annual demand** | 100 × 365 = **36,500 kg**; 80 × 365 = **29,200 kg** ✓ |
+| ↳ **EOQ / average inventory** | Rice S1 **1,910 kg**, S2 **1,720 kg**; flour S1 **1,450 kg**; flour S2 EOQ 1,208 → avg **604 kg** ✓ |
+| ↳ **Higher reorder point** | **S2, because lead time is longer** (800 vs 500 kg; 560 vs 320 kg) ✓ |
+| **Little's Law statement + calc** | Average WIP = average flow rate × average lead time; 10/hr × 5 hr = **50 units**; 40 units ÷ 8/hr = **5 hours** ✓ |
+| **Cp / Cpk** | Cp = spread vs specs (USL − LSL)/6σ; Cp > 1 spread smaller than specs; Cpk = centering + spread; higher Cpk = closer to target; neither measures stability ✓ |
+| **Line capacity / bottleneck** | Min of station capacities (6, 4, 5 → **4**); parallel 12 + 12 then min with 18 → **18**; bottleneck = **lowest capacity** ✓ |
+| **Flow system / layout from caselet** | Functional grouping + many models in batches = **intermittent** (Feb) / configured-to-order pumps with jobs waiting between departments = **jumbled** (Jun); functional grouping = **process layout** ✓ |
+| **Where is inventory concentrated** | **Raw materials + WIP** (high variety, customised; not FG) ✓ |
+| **Improve without cutting variety** | **Supplier development + lead-time reduction** (Feb); **reduce set-up times** (Jun) ✓ |
+| **Decision → measure impact** | Extra technician → cost ↑; automation → quality ↑; cross-training → flexibility ↑; kiosks → speed ↑; product layout → flexibility ↓; SOPs → delivery ↑ ✓ |
+| **p-chart sample conclusion** | p = defectives/n (15/100 = 0.15; 9/90 = 0.10) lies **within limits** ✓ |
+| **c-chart monitors** | Number of defects per inspection unit ✓ |
 | Toy process throughput / cycle / daily output | **55 min / 20 min (painting) / 24 pallets** ✓ |
 | Second paint booth effect | Output 3 → **5** (not 6): **wandering bottleneck** to pre-treatment ✓ |
 | Worker-paced R1 10/2, R2 6/1, R3 16/3 | Bottleneck **R2**, 1/6 u/min, CT **6 min**, labour content **32**, utilisation **88.9%**, DLC **₹300/unit** ✓ |

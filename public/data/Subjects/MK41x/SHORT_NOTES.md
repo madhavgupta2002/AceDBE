@@ -21,7 +21,7 @@
 - **Key line:** "Selling is inherent… a core part of marketing." The two differ in how you approach the problem, not in whether you sell.
 - **Winning in competitive markets** (top-management view): a long-term value proposition and advantages that are "difficult for competitors to copy."
 
-> **PYQ:** Which statement best differentiates marketing from selling? *(PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** Which statement best differentiates marketing from selling?
 > - **Marketing begins with the target market, while selling begins with the product** ✓
 > - *Traps:* long-term value creation and integrating many functions describe **marketing**, not selling. Promotion is only selling's **means**, so "marketing is limited to promotion" is wrong.
 
@@ -53,11 +53,11 @@ $$\text{Positioning} = \text{Targeting} + \text{Differentiation}$$
 - **RevPAR index** (hotels): an index of **110** means the hotel sells at a **10% premium** to its peers, and **95** means it sells below the average.
 - *(Text.txt also phrases the process as "creating, communicating, capturing value". In MCQs use the lecture's 4 stages.)*
 
-> **PYQ:** A firm segments a market, selects a narrow target group and designs its offering for unmet needs despite competitors serving the same group. This reflects which strategic logic? *(PYQ ×3: Feb 2026, STP and positioning)*
+> **PYQ:** A firm segments a market, selects a narrow target group and designs its offering for unmet needs despite competitors serving the same group. This reflects which strategic logic?
 > - **Differentiation through positioning** ✓
 > - *Traps:* sales maximisation and product orientation are the **selling** mindset; operational efficiency is not a positioning choice.
 >
-> **PYQ:** A marketer uses usage data to refine features, adjusts pricing to perceived value and redesigns distribution. These decisions belong to which stage? *(PYQ ×4: Feb + Jun 2026, value delivery process)*
+> **PYQ:** A marketer uses usage data to refine features, adjusts pricing to perceived value and redesigns distribution. These decisions belong to which stage?
 > - **Providing value** ✓
 > - *Stage test:* STP = **Choose**; features + pricing + sourcing + distribution + servicing = **Provide**; salesforce, promotions, IMC = **Communicate**; CRM, brand equity, innovation against value erosion = **Sustain**.
 >
@@ -77,7 +77,7 @@ $$\text{Positioning} = \text{Targeting} + \text{Differentiation}$$
 > **CLA:** In the same diagram: "Netflix uses tiered pricing (mobile-only, standard, premium) to match different willingness to pay."
 > - **Pricing** ✓
 
-> **PYQ (Subjective):** *(Feb 2026; value delivery topic, PYQ ×4 with the two MCQs above and the Jun selling-vs-marketing subjective)* Discuss how digital technologies can be leveraged across the four stages of the value delivery process to prevent value erosion and sustain competitive advantage.
+> **PYQ (Subjective):** Discuss how digital technologies can be leveraged across the four stages of the value delivery process to prevent value erosion and sustain competitive advantage.
 > - **Core anchor:** Value delivery runs Choose → Provide → Communicate → Sustain. Digital applies at every stage "irrespective of which function", and lasting advantage must be hard to copy.
 > - **Choose value:** Behavioural and clickstream data plus AI. Mechanical AI segments the market, Thinking AI picks targets by growth and profitability, and Feeling AI crafts the positioning. The result is sharper STP and new niche segments served through D2C.
 > - **Provide value:** SaaS and IoT usage data drive feature decisions (a smart fridge augments the core product). Pricing can be personalised within legal limits (MRP). Delivery uses omnichannel, self-checkout, chatbots and anticipatory shipping (Amazon).
@@ -141,7 +141,7 @@ $$\text{Optimal Value Proposition} = \text{Customer Value} \cap \text{Collaborat
 > **CLA:** Which PESTLE factor creates opportunities and threats across an entire industry rather than for one firm?
 > - **Industry context factors** ✓
 >
-> **PYQ:** Which element of the strategic marketing framework explicitly captures macro-level opportunities and threats? *(PYQ ×5: Feb 2026, strategic marketing framework; the other four are in the next section)*
+> **PYQ:** Which element of the strategic marketing framework explicitly captures macro-level opportunities and threats?
 > - **Context** ✓ *(Context = PESTEL, industry-wide; company capabilities are internal resources, and customers and collaborators are the firm's own market actors)*
 >
 > **PYQ:** A business model is best interpreted as:
@@ -162,7 +162,7 @@ $$\text{Optimal Value Proposition} = \text{Customer Value} \cap \text{Collaborat
 | **Customer journey (L08)** | Awareness → consideration/evaluation → decision → **usage experience** → **sharing** (reviews, WOM) → repeat/loyalty, and the cycle continues |
 | **Augmented product (smart fridge)** | Core benefit (keep food fresh) + service (7–10-year compressor warranty) + digital layer (camera, reorders, recipes, usage data to the firm) |
 
-> **PYQ:** Why are marketing-mix decisions considered "action" rather than "analysis"? *(PYQ ×5: Feb 2026, strategic marketing framework, with the Context question above)*
+> **PYQ:** Why are marketing-mix decisions considered "action" rather than "analysis"?
 > - **They operationalize strategic intent in the marketplace** ✓ *(the mix follows STP and is visible to customers and competitors, so "precede segmentation" and "invisible to customers" are wrong)*
 >
 > **PYQ:** Customer satisfaction is best viewed in the strategic marketing framework as:
@@ -439,7 +439,7 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 - Brand success "depends upon the **user experience**", and that experience is **omnichannel**.
 - **CX (Text.txt):** "how customers think, feel and perceive a brand across all interactions, not just during the purchase".
 
-> **PYQ:** A firm relies on digital touchpoints to influence awareness, evaluation, purchase and post-purchase sharing. Which concept best captures this integrated view? *(PYQ ×5: Feb + Jun 2026, customer journey and journey mapping; the rest sit under Buyer Persona and Mapping CX below)*
+> **PYQ:** A firm relies on digital touchpoints to influence awareness, evaluation, purchase and post-purchase sharing. Which concept best captures this integrated view?
 > - **Customer journey** ✓ *(stage-by-stage, awareness → sharing; brand equity, market sensing and value proposition are not the stage view)*
 
 ---
@@ -478,11 +478,11 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 - **Web analytics:** **GA4 Behavior Flow** ("how a customer moves through your site, one interaction at a time") and **Goal Flow** ("the path visitors follow to complete a goal conversion", which shows the drop-offs). **Adobe Experience Cloud** maps experience across channels.
 - **Plaeto (kids' school shoes):** **user** = child, **payer** = parents, **decision-maker/buyer** = school management. Each needs a separate persona even in "B2C". In B2B, build personas for DMU members.
 
-> **PYQ:** A buyer persona is best described as: *(PYQ ×3: Feb 2026, buyer persona; the third is the "same touchpoint, different personas" MCQ under Mapping CX)*
+> **PYQ:** A buyer persona is best described as:
 > - **A detailed representation of a target customer archetype** ✓
 > - *Traps:* not a generalised segment description (it is a half-page-to-one-page profile *within* the segment), not demographics only (also values, identifiers, challenges, goals, quotes), and not one real customer picked for interviews.
 >
-> **PYQ:** Journey analysis shows high drop-offs between search and purchase. Which stage needs immediate diagnostic focus? *(customer journey topic, PYQ ×5)*
+> **PYQ:** Journey analysis shows high drop-offs between search and purchase. Which stage needs immediate diagnostic focus?
 > - **Evaluation and conversion** ✓ *(the leak sits between research and purchase; need recognition comes before it, and post-purchase engagement and loyalty come after it)*
 
 > **PYQ (Subjective):** *(Feb 2026; buyer persona topic)* Explain the role of the buyer persona in designing a comprehensive digital customer journey. Why is a well-defined buyer persona critical for effective touchpoint selection?
@@ -510,19 +510,19 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 - **Methods to learn about the experience:** customer interviews, reviews (a small sample), **observation research**, **mystery shoppers** ("Friends of Treebo").
 - **A detailed map has 4 levels per stage:** activities; questions; motivations; uncertainties and barriers.
 
-> **PYQ:** Mapping journeys for different personas shows one touchpoint is positive for one persona but negative for another. The primary response is to: *(buyer persona topic, PYQ ×3: Feb 2026)*
+> **PYQ:** Mapping journeys for different personas shows one touchpoint is positive for one persona but negative for another. The primary response is to:
 > - **Customize the touchpoint by persona** ✓ *(standardising or eliminating it ignores that "the same touchpoint gives different experiences to different personas"; more promotion fixes nothing)*
 >
-> **PYQ:** A company adds many digital touchpoints but fails to monitor experience across them. The most likely outcome is: *(PYQ ×2: Feb 2026, cumulative cross-channel experience; the other is "track experiences across channels" under Moments of Truth)*
+> **PYQ:** A company adds many digital touchpoints but fails to monitor experience across them. The most likely outcome is:
 > - **Inconsistent customer experiences** ✓ *(more channels without tracking do not bring clarity, efficiency or lower service cost)*
 >
-> **PYQ:** The primary objective of customer journey mapping is to: *(customer journey topic, PYQ ×5: Feb + Jun 2026)*
+> **PYQ:** The primary objective of customer journey mapping is to:
 > - **Identify and improve customer experiences across stages** ✓ *(cost reduction, promotional efficiency and standardised communication are side effects at best)*
 >
 > **PYQ:** Why is customer journey mapping a dynamic process?
 > - **Touchpoints change and customer expectations evolve** ✓ *(so it is never done once at launch, and it covers offline channels too)*
 
-> **PYQ (Subjective):** *(Jun 2026; customer journey topic, PYQ ×5)* Discuss how customer journey mapping can improve digital marketing outcomes. Give a brief example of how a journey map might reveal optimisation opportunities.
+> **PYQ (Subjective):** Discuss how customer journey mapping can improve digital marketing outcomes. Give a brief example of how a journey map might reveal optimisation opportunities.
 > - **Core anchor:** A CJM is a **diagnostic tool**. It maps each persona's stages and touchpoints and colour-codes the experience (white = as designed, green = delight, red = failure) so the firm can **prioritise and fix roadblocks to conversion**.
 > - **How it improves outcomes:**
 >   - **Targeted spend:** money goes to the touchpoints that matter at each stage (ZMOT: paid and organic search, UGC; FMOT: load speed, UPI and one-click payment, return policy; SMOT: reviews, FAQs, loyalty).
@@ -583,7 +583,7 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 - **Malavika Harita's framing:** P&G proposed the first, second and third moments; **Google added ZMOT**; the "**final moment of truth**" (product in hand) is make-or-break for repeat purchase.
 - **Text.txt's alternate definition** of the 4-step model: customer **identity, goals, actions and emotions, pain points**.
 
-> **CLA/PYQ:** The Zero Moment of Truth emphasises / primarily occurs when customers: *(PYQ ×5: Feb 2026, moments of truth)*
+> **CLA/PYQ:** The Zero Moment of Truth emphasises / primarily occurs when customers:
 > - **Search for information before purchase** ✓
 >
 > **PYQ:** The First Moment of Truth most closely corresponds to:
@@ -599,7 +599,7 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 > **PYQ:** Negative experiences at critical touchpoints are strategically important because they:
 > - **Have disproportionate impact on overall brand perception** ✓ *(Carlzon: customers remember the very positive and the very negative moments, and with no attachment they simply switch; the effect is not limited to short-term sales)*
 >
-> **PYQ:** Which insight best explains why firms should track customer experiences across channels? *(cumulative cross-channel experience topic, PYQ ×2: Feb 2026; see also the Jun POEM-integration MCQ in Module 5)*
+> **PYQ:** Which insight best explains why firms should track customer experiences across channels?
 > - **Customer perception is shaped by cumulative experiences** ✓ *(channels do not operate independently)*
 >
 > **CLA:** Ravi sees an Instagram phone ad, then searches Google, reads reviews, watches YouTube videos and compares prices before buying. This stage is:
@@ -630,7 +630,7 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 - **Method:** "You don't ask the customer, you simply **observe the behaviour**", then run **cluster analysis** (3, 4, 5, 6 clusters; the segment shares shift as data layers are added).
 - **Learnings:** (1) "**There's nothing called an average customer**": heterogeneity matters. (2) **Data-driven personas surpass traditional survey/interview personas on relevance, accuracy and applicability**. (3) Segment of one in B2B; micro-segments in B2C. (4) Two critical decisions: **which data** and **what level of granularity**. (5) Managers and data scientists iterate between granularity and business applicability.
 
-> **PYQ (Subjective):** *(PYQ ×2: Feb + Jun 2026, behavioural (observed) customer data; the Jun MCQ "behavioural targeting relies on observed online actions" sits under the Engagement Funnel in Module 5)* Discuss the role of customer understanding in digital marketing. How does analysing audience behaviour deepen engagement and improve campaign efficiency? Support your answer with examples of how different data types (e.g. search behaviour, social engagement) inform marketing decisions.
+> **PYQ (Subjective):** Discuss the role of customer understanding in digital marketing. How does analysing audience behaviour deepen engagement and improve campaign efficiency? Support your answer with examples of how different data types (e.g. search behaviour, social engagement) inform marketing decisions.
 > - **Core anchor:** "There's nothing called an average customer". Understanding heterogeneous customers lets the firm fit the 4 Ps and its spending to real segments, which avoids wasted reach.
 > - **Behavioural data beats stated data:** Clickstream (observe, don't ask) gives trip, customer and outcome variables. Clustering on these builds **data-driven personas** that are more accurate than surveys.
 > - **Search behaviour (ZMOT intent):** Category keywords reveal intent and the stage of the journey. Branded keywords convert far better (Hilton LA: about 15% CTR and 6% conversion vs 0.3% CTR for generic keywords), so the firm bids and writes content accordingly.
@@ -658,10 +658,10 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 | **Monappa: automation** | Segment queries by type. Routine ones ("**where's my stuff / where's my money**", "what's my balance") → order tracking, instant wallet refunds, real-time alerts. Complex ones (fraud, lost deliveries) → empathetic humans. Complaints are **negative value actions (NVAs)** with a P&L cost |
 | **Behavioural-economics nudges** *(Monappa session in the long notes; not in the transcript export)* | Mental accounting (loyalty coins), loss aversion (free trials, limited-time offers), social proof (ratings), saliency (sale takeovers), commitment (milestone rewards), lottery effect (scratch cards), framing ("No Cost EMI", 3.99 pricing) |
 
-> **PYQ:** A campaign generates strong impressions and clicks but attracts customers who churn quickly. Which metric should the firm prioritise? *(PYQ ×3: Feb + Jun 2026, CLV as the long-term metric)*
+> **PYQ:** A campaign generates strong impressions and clicks but attracts customers who churn quickly. Which metric should the firm prioritise?
 > - **Customer lifetime value** ✓
 >
-> **PYQ:** Which metric best captures long-term relationship value / long-term value creation rather than short-term response? *(asked in both papers)*
+> **PYQ:** Which metric best captures long-term relationship value / long-term value creation rather than short-term response?
 > - **Customer lifetime value** ✓
 > - *Why the other options lose:* CTR, impressions, impression share and reach / frequency measure **short-term exposure or response**; CPC and CPA measure **cost**, not value. CLV = total margin over the customer's tenure − CPA (Module 8), so it penalises customers who churn. Low CPA with low CLV = an **unsustainable** acquisition strategy.
 
@@ -727,7 +727,7 @@ Marketing communication is a **subset of "communicate value"**, and digital is a
 
 - "6Ms is something we will use in **every campaign, every communication plan**", for outbound, inbound content and Atomberg alike.
 
-> **PYQ:** Which component of the 6M framework specifically addresses accountability and learning in inbound marketing? *(PYQ ×2: Jun 2026, measurement for learning and reallocation; the other is "role of analytics in inbound" in Module 4)*
+> **PYQ:** Which component of the 6M framework specifically addresses accountability and learning in inbound marketing?
 > - **Measures (metrics / measurement)** ✓ *(Media = the vehicle, Money = the budget, Market = the persona; only Measures links results back to the mission)*
 >
 > **CLA:** In the 6M framework, the element that directly links campaign outcomes to objectives is:
@@ -951,7 +951,7 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 - **The danger of last-click:** the display ad clicked last gets all the credit, so budget is cut from Facebook and Instagram and those channels are "starved". Attribution is also blind when the journey jumps offline.
 - Beginners start with simple rules-based models; sophisticated firms use statistical models.
 
-> **PYQ:** The main / key limitation of last-click attribution is that it: *(PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** The main / key limitation of last-click attribution is that it:
 > - **Ignores upper-funnel contributions / earlier touchpoints** ✓
 > - *Traps:* "overstates early-stage influence" and "overvalues awareness channels" describe **first-click**, the opposite bias. "Difficult to implement", "requires complex modelling" and "requires experimental data" are wrong because last click is the simplest rules-based model; statistical and data-driven models are the complex ones. "Unsuitable for digital media" is also wrong: it is a standard digital attribution rule.
 >
@@ -990,7 +990,7 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 - **Offline ads are often necessary for brand building and trust** (Century Plywood; dealers ask "are you running TV?"). Managers wrongly shift budget to easy-to-track digital. D2C firms have **low barriers to entry but high barriers to scale** (Nykaa, Furlenco, Atomberg).
 - Choosing an ad network: cost-effectiveness (adjusted CPA), reach, and **duplication** with others (Google dominates).
 
-> **PYQ:** Online advertising increases offline sales even when online conversions stay flat. Which phenomenon explains this? *(PYQ ×4: Feb + Jun 2026, cross-channel spillover)*
+> **PYQ:** Online advertising increases offline sales even when online conversions stay flat. Which phenomenon explains this?
 > - **Cross-channel spillover effects** ✓ *(online ads lifting offline sales is a spillover gain; cannibalisation would mean one channel taking sales away from another, and attribution noise or search bias don't explain a real offline lift)*
 >
 > **PYQ:** Cross-channel advertising effects imply that:
@@ -999,13 +999,13 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 > **PYQ:** Why is it problematic to evaluate channels in isolation?
 > - **Consumers are exposed to multiple touchpoints** ✓ *(the reason is the shared customer journey, not cost structures or missing offline metrics)*
 >
-> **PYQ:** Social engagement keeps improving long after a campaign ends. This reflects which advertising effect? *(PYQ ×3: Jun 2026, dynamic / carryover effects; the third is the social-ROI "long-term" MCQ in Module 5)*
+> **PYQ:** Social engagement keeps improving long after a campaign ends. This reflects which advertising effect?
 > - **Dynamic carryover effect** ✓ *(an effect that keeps building after the campaign is carryover; "immediate response" is the opposite, and decay or wear-out describe impact falling, not rising)*
 >
 > **CLA/PYQ:** Dynamic (advertising) effects suggest / refer to the idea that:
 > - **Advertising impact changes over time** (PYQ) and **effects may persist beyond exposure** (CLA) ✓ *(not "works only in the short term"; daily media-cost swings are irrelevant)*
 
-> **PYQ (Subjective):** *(Jun 2026; cross-channel spillover topic, PYQ ×4)* Explain the concept of cross-channel effects in advertising with reference to online and offline media.
+> **PYQ (Subjective):** Explain the concept of cross-channel effects in advertising with reference to online and offline media.
 > - **Definition:** Cross-channel effects (spillovers) happen when advertising in one channel changes outcomes in another. Online ads drive offline (store) sales and offline ads drive online search and sales, as well as each channel's own direct effect.
 > - **Evidence (Dinner, Van Heerde & Neslin, US apparel retailer):** Cross effects are real, and **cross-elasticities are almost as high as own-elasticities**. Display and search ads proved more effective than traditional ads because they also lift offline sales. Traditional ads raise online sales but **lower paid-search CTR**, because aware customers navigate directly.
 > - **Bank example:** Online ads open offline accounts and offline ads open online accounts (θ and β paths). Crediting each channel only with its own sales misses these paths.
@@ -1055,13 +1055,13 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 > **CLA:** In content experience, system design primarily ensures:
 > - **Consistency and scalability of content delivery** ✓
 >
-> **PYQ:** Which statement BEST summarizes the strategic value of inbound marketing? *(PYQ ×2: Feb + Jun 2026, inbound vs outbound; the Feb subjective is below)*
+> **PYQ:** Which statement BEST summarizes the strategic value of inbound marketing?
 > - **It builds long-term relationships by delivering customer-centric value** ✓ *(it is slow and cumulative, so it does not guarantee immediate sales; the best firms blend it with outbound rather than substitute; and it is not only for digital natives: John Deere's Furrow dates from 1895)*
 >
-> **PYQ:** In inbound marketing, the primary role of analytics is to: *(measurement for learning and reallocation, PYQ ×2: Jun 2026; the other is the 6M "Measures" MCQ in Module 3)*
+> **PYQ:** In inbound marketing, the primary role of analytics is to:
 > - **Enable learning, optimization and reallocation** ✓ *(6M "Measures": "is it effective and efficient? Hence reallocate budget to what is working". Analytics does NOT replace judgement or remove uncertainty)*
 
-> **PYQ (Subjective):** *(Feb 2026; inbound vs outbound topic, PYQ ×2)* What is inbound marketing, and how does it differ from outbound marketing in the digital context?
+> **PYQ (Subjective):** What is inbound marketing, and how does it differ from outbound marketing in the digital context?
 > - **Definition:** Inbound marketing **attracts** prospects and customers to the firm's **own properties** (website, blog, apps, social handles) through useful content and SEO/GEO. The consumer **seeks the information and arrives (pull)**.
 > - **Outbound:** The firm **initiates** contact (push): search, display and social ads, email and other paid media. It is like broadcast but more targeted, and it is interruptive.
 > - **Key differences:**
@@ -1154,7 +1154,7 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 > **CLA:** Many visitors view a cordless straightener's product page but don't buy. Which action best targets the Leads → Clients stage?
 > - **A limited-time coupon plus a free heat-protect spray at checkout** ✓
 >
-> **PYQ:** A firm notices high website traffic but low lead conversion. From an inbound marketing perspective the MOST likely issue is: *(PYQ ×3: Feb + Jun 2026, traffic arrives but doesn't convert; the others are the bounce-rate MCQ under Website Performance Metrics and the "strong attraction, weak conversion" MCQ in Module 8)*
+> **PYQ:** A firm notices high website traffic but low lead conversion. From an inbound marketing perspective the MOST likely issue is:
 > - **Weak alignment between content and funnel stage** ✓ *(traffic is already high, so low awareness is not the problem; visitors need lead-stage content such as gated downloads, not more content or more outbound)*
 
 ---
@@ -1262,7 +1262,7 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 > **CLA:** Which metric BEST indicates poor alignment between search intent and landing-page content?
 > - **High bounce rate** ✓
 >
-> **PYQ:** A high bounce rate combined with low time on site usually signals: *(traffic-but-no-conversion topic, PYQ ×3: Feb + Jun 2026)*
+> **PYQ:** A high bounce rate combined with low time on site usually signals:
 > - **Poor landing-page relevance** ✓ *(visitors leave fast because the page doesn't match their intent; repeat visits, strong purchase intent and effective targeting would show the opposite pattern)*
 
 ---
@@ -1283,7 +1283,7 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 | **Pitfalls** | **Inauthenticity** (greenwashing backfires), style over substance, **inconsistency across channels**, audience mismatch. "**A bad story can do more harm than no story**" |
 | **Best practices** | Anchor in values and mission (the North Star); showcase real stories (customers, employees); diversify formats; **listen, measure, adapt**; keep stories alive. Storytelling is a **process** (curate, co-create, amplify) that builds trust, self-brand connection and consideration |
 
-> **PYQ:** Storytelling is more effective than feature-based messaging because stories: *(PYQ ×4: Jun 2026, brand storytelling)*
+> **PYQ:** Storytelling is more effective than feature-based messaging because stories:
 > - **Align with how human memory retains information** ✓ *("our brains are wired to retain stories more than numbers"; the reason given is **memorability**, not lower media spend, imitability or less processing effort)*
 >
 > **PYQ:** Which factor MOST enhances the credibility of brand stories in digital environments?
@@ -1360,7 +1360,7 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 - **3 dimensions of campaign design:** **purpose** (sale / traffic / awareness) × **audience relationship with the ad** (proactive / interactive / passive) × **level of targeting**. Proactive + sale + high targeting → SEM, coupons, retargeting. Interactive + traffic → social recommendations, experience videos, comparison sites. Passive + awareness → broad display, viral videos.
 - **History:** pre-industrial business was "all social" → mass production, communication and distribution removed it → digital brings one-to-one back. "**Humans are hardwired to be social**". "It's not being on social, it's about **being social**."
 
-> **PYQ:** A marketer integrates paid, owned and earned media across the stages of the customer journey. The main strategic benefit is: *(PYQ ×4: Feb + Jun 2026, integrating media across journey stages; the Feb subjective is below)*
+> **PYQ:** A marketer integrates paid, owned and earned media across the stages of the customer journey. The main strategic benefit is:
 > - **Cumulative experience consistency** ✓ *(customer perception is cumulative, the same idea as the Module 2 "track experiences across channels" MCQ; "isolated channel optimisation" is the opposite, and integration doesn't cut creative cost or data needs)*
 >
 > **PYQ:** The engagement funnel concept implies that:
@@ -1369,7 +1369,7 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 > **PYQ:** The primary strategic role of social media in post-purchase stages is to:
 > - **Facilitate advocacy and referrals** ✓ *(the Engage stage; initial awareness is the top of the funnel, and social does not replace customer service)*
 >
-> **PYQ:** Behavioural targeting relies primarily on information about users': *(behavioural customer data topic, PYQ ×2: Feb + Jun 2026; the Feb subjective sits under Data-Driven Segmentation in Module 2)*
+> **PYQ:** Behavioural targeting relies primarily on information about users':
 > - **Observed online actions** ✓ *(the innermost targeting layer: "a specific state of mind, identified from online behaviour". Demographics and location are profile targeting; declared preferences are stated, not observed)*
 >
 > **CLA:** A marketer targets users who previously visited product pages with tailored messages. This practice is:
@@ -1387,7 +1387,7 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 > **CLA:** A new shampoo brand wants to reach many people and make them aware of the product for the first time. Which stage should it focus on?
 > - **Awareness** ✓
 
-> **PYQ (Subjective):** *(Feb 2026; media-integration topic, PYQ ×4)* Explain how a digital marketing strategy integrates multiple online channels (SEO, social media, email, paid advertising) to achieve both brand awareness and customer conversion. Describe how channel selection and sequencing affect overall campaign effectiveness.
+> **PYQ (Subjective):** Explain how a digital marketing strategy integrates multiple online channels (SEO, social media, email, paid advertising) to achieve both brand awareness and customer conversion. Describe how channel selection and sequencing affect overall campaign effectiveness.
 > - **Core anchor:** Use the **6Ms** (mission → market → message → media → money → metrics) and the **engagement funnel**. The funnel stage decides the media, and **POEM** (paid, owned and earned) must work together.
 > - **Sequencing along the funnel:**
 >   - **Awareness:** paid social, display, influencers and viral content give broad reach to receptive audiences (content to entertain or educate).
@@ -1502,10 +1502,10 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 | **MIT SMR 2×2 (subjective effectiveness × ability to measure)** | Failing + fuzzy = **dead end** (stop); succeeding + quantifiable = **iterate for success** (replicate, grow); succeeding + fuzzy = **naive optimist** (avoid) |
 | **Funnel measurement** | **Activity** (engagement, bounce rate, comments, views, sentiment) → **process** (traffic, lead quality, time on site, cost per lead) → **business** (leads, conversion rate, sales, **cost per sale**) |
 
-> **PYQ:** Intermediate metrics such as likes, impressions and clicks are limited indicators because they: *(PYQ ×3: Feb + Jun 2026, intermediate / vanity metrics; asked twice in June, once with "likes" and once with "impressions and clicks". The Feb "budget moved to high-CTR channels → vanity metrics" MCQ sits under MPM in Module 8)*
+> **PYQ:** Intermediate metrics such as likes, impressions and clicks are limited indicators because they:
 > - **Do not directly measure / capture business outcomes** ✓ *(they are the cheapest and easiest metrics to track, so "expensive", "difficult to track / measure" are wrong; they don't "apply only to digital", aren't "biased toward offline" and don't "overestimate loyalty")*
 >
-> **PYQ:** Why is it problematic to assess social-media ROI using only short-term sales? *(dynamic / long-term effects topic, PYQ ×3: Jun 2026; the other two are in Module 3's cross-channel and dynamic effects block)*
+> **PYQ:** Why is it problematic to assess social-media ROI using only short-term sales?
 > - **Social effects are often long-term** ✓ *("a long-term payoff, not just short-term results"; the issue is timing, not unreliable sales data or cost allocation)*
 >
 > **CLA:** A firm judges campaign success mainly by likes and shares despite weak revenue impact. Which managerial bias is evident?
@@ -1548,10 +1548,10 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 > **CLA:** A fitness app encourages users to create playlists, share progress and customise plans; users who create and share stay engaged longer and renew more. What best explains the performance gain?
 > - **Customer-owned resources strengthen the impact of customer engagement on firm performance** ✓
 >
-> **PYQ:** Which outcome best indicates successful customer engagement? *(PYQ ×2: Jun 2026, customer engagement → firm performance; the subjective is below)*
+> **PYQ:** Which outcome best indicates successful customer engagement?
 > - **Positive customer response and action** ✓ *(engagement is the customer's voluntary contribution; frequent communications, a large database and high delivery rates are firm-side activity, not customer response)*
 
-> **PYQ (Subjective):** *(Jun 2026; engagement topic, PYQ ×2)* A firm sees high customer engagement on its digital platforms but limited impact on revenues or cost reduction. Using the customer engagement marketing framework, explain two possible reasons.
+> **PYQ (Subjective):** A firm sees high customer engagement on its digital platforms but limited impact on revenues or cost reduction. Using the customer engagement marketing framework, explain two possible reasons.
 > - **Framework:** Firm-initiated engagement marketing → customer engagement → **firm performance (higher revenue / lower cost)**. That last link is **moderated by customer-owned resources** and depends on the two tenets.
 > - **Reason 1, weak customer-owned resources (the moderator):** The engaged customers may lack **network assets, persuasion capital, knowledge stores or creativity**. Likes and views from small, low-influence networks don't become referrals (CRV), influence (CIV) or useful ideas (CKV), so engagement never reaches revenue or cost. *Fix:* identify **hubs and weak-link connectors** and engage high-CEV customers.
 > - **Reason 2, engagement not anchored in product experience or ownership (the tenets):** If the **product experience or brand associations are weak**, or initiatives are shallow and task-based without psychological ownership or self-transformation, the activity stays superficial. Likes alone don't change purchase behaviour ("mere endorsing… does not lead to increased purchasing"). *Fix:* experiential initiatives (communities, co-creation), and a smooth path from engagement to purchase (consistent IMC from ad to landing page, a fast checkout).
@@ -1694,7 +1694,7 @@ $$\text{CEV} = f(\text{CLV}, \text{CRV}, \text{CIV}, \text{CKV})$$
 | **Traditional focus groups** | Observe the research live; can probe; quick; measures reactions; uses lead users; easy to replicate across markets | **Not a natural (home) setting**; costly; doesn't scale; unrepresentative small sample; groupthink; **moderator bias**; respondents may not be candid |
 | **Online community ("Beauty Bubble")** | Home-use videos (natural setting); consumer expertise; **flexible and agile (no moderator), quick feedback, easy to expand (scalable), continuous interaction**; crowdsourcing; candid views; loyalty; spots trends early | **Information overload** |
 
-> **PYQ:** Information overload is most likely in which insight-generation method? *(PYQ ×2: Jun 2026, online communities for insight)*
+> **PYQ:** Information overload is most likely in which insight-generation method?
 > - **Customer communities** ✓ *(it is the community's one listed disadvantage; focus groups and interviews suffer from small samples and moderator bias instead)*
 >
 > **PYQ:** Digital communities enable insight generation mainly because they are:
@@ -1718,13 +1718,13 @@ $$\text{CEV} = f(\text{CLV}, \text{CRV}, \text{CIV}, \text{CKV})$$
 - **Limits:** needs highly flexible production, an elaborate elicitation system, strong direct logistics, and **enough customers willing to pay a premium**.
 - **Co-production typology:** stage of customer activation (design → production → assembly → distribution → usage) × type of input (information or expertise vs physical or mental effort), ranging from adaptive customization up to co-design and collaborative customization.
 
-> **PYQ:** Transparent customization is most suitable when customer needs are: *(PYQ ×2: Jun 2026, Gilmore & Pine customization types)*
+> **PYQ:** Transparent customization is most suitable when customer needs are:
 > - **Easily inferred** ✓ *(predictable needs the firm can deduce, and customers don't want to restate them; unpredictable or highly unique needs that customers struggle to articulate call for **collaborative** customization)*
 >
 > **PYQ:** Which form of customization requires the highest level of customer–firm interaction?
 > - **Collaborative** ✓ *(a dialogue that changes both product and representation; transparent has the least dialogue, cosmetic changes only presentation, and adaptive is changed by the user alone)*
 >
-> **PYQ:** Co-production requires customers primarily to: *(PYQ ×2: Jun 2026, customer participation in creation; the co-creation MCQ is in the next section)*
+> **PYQ:** Co-production requires customers primarily to:
 > - **Share information or effort in creation** ✓ *("customer competence co-opted"; it doesn't reduce firm involvement or mean accepting standard products, and the price premium is a limit of mass customization, not the customer's role)*
 >
 > **PYQ:** Which capability is most critical for large-scale mass customization?
@@ -1763,7 +1763,7 @@ $$\text{CEV} = f(\text{CLV}, \text{CRV}, \text{CIV}, \text{CKV})$$
 | **Digital capability: customer-experience pillar** | Experience design, **customer intelligence**, emotional engagement |
 | **Salesforce Ignite (B2B co-creation)** | A design-thinking programme to win enterprise clients **before they sign**. Cycle: **See & Experience** (concrete experience, reflective observation: embed with the customer) → **Dimension & Diagram** → **Question & Reframe** (abstract conceptualisation; question assumptions) → **Imagine & Model** (active experimentation: prototypes, pilots) → **Test & Shape** (embrace failure) → repeat |
 
-> **PYQ:** Co-creation initiatives primarily aim to improve: *(customer participation topic, PYQ ×2: Jun 2026, with the co-production MCQ above)*
+> **PYQ:** Co-creation initiatives primarily aim to improve:
 > - **Customer involvement and innovation** ✓ *(Barilla MIW, LEGO Ideas: the goal is new ideas and products, not operational efficiency, supply-chain speed or price)*
 >
 > **CLA:** Which sequence best represents the cyclical design-and-learning process starting from concrete experience?
@@ -2126,7 +2126,7 @@ where $f$ = the supplier firm's offering and CIB = **customer incentive to buy**
 - **Best practice = blend both:** a brand campaign first gives a disproportionate lift to later performance campaigns (Monappa).
 - **Define why you are online:** sell online (Flipkart), **lead generation** (real estate, insurance), brand awareness (local restaurants), or information (corporate sites). **Conversion depends on context**: Domino's = online order; Apollo Hospitals = appointment; an NGO = donation or volunteer sign-up.
 
-> **PYQ:** Performance marketing aligns most closely with which managerial objective? *(PYQ ×2: Feb + Jun 2026, performance marketing = ROMI; the ROMI MCQ is under MPM below)*
+> **PYQ:** Performance marketing aligns most closely with which managerial objective?
 > - **Optimizing return on measurable investments** ✓ *(maximising awareness, emotional connection and corporate reputation are brand-marketing goals)*
 >
 > **CLA:** Performance marketing is best characterised by its focus on:
@@ -2188,13 +2188,13 @@ $$\text{Conversion Rate} = \frac{\text{Conversions (purchases, sign-ups, downloa
 | **Market too small** (low inherent demand) | Rethink the market |
 | *All of the above* | **A/B testing** to optimise |
 
-> **PYQ:** A funnel with strong attraction but weak conversion most likely needs: *(traffic-but-no-conversion topic, PYQ ×3: Feb + Jun 2026; the other two are in Module 4)*
+> **PYQ:** A funnel with strong attraction but weak conversion most likely needs:
 > - **Landing-page and offer optimization** ✓ *(attraction is already strong, so more spend, more reach or brand storytelling only pour more visitors into the same leak)*
 >
 > **CLA:** A campaign with high traffic but very low conversions most likely indicates:
 > - **Poor targeting or a weak value proposition** ✓
 >
-> **PYQ:** Performance marketing emphasises experimentation because: *(PYQ ×2: Feb + Jun 2026, experimentation / A/B testing)*
+> **PYQ:** Performance marketing emphasises experimentation because:
 > - **Small changes can materially affect outcomes** ✓ *(journeys are not linear and markets are not predictable, which is why you test; brand equity still matters)*
 >
 > **PYQ:** A/B testing in performance marketing is primarily used to:
@@ -2251,10 +2251,10 @@ $$\text{CLV} = \text{Total margin over the customer's tenure} - \text{CPA}$$
 | **4. Triangulate** | Cross-validate with multiple internal and external sources (behavioural + firmographic lead scoring) |
 | **5. Reject vanity, seek sanity** | Avoid flattering but empty metrics (**blog likes, follower counts**); focus on **customer equity** growth |
 
-> **PYQ:** A manager moves budget toward channels with high CTR without considering downstream conversions. The most likely risk is: *(intermediate / vanity metrics topic, PYQ ×3: Feb + Jun 2026; the two June MCQs are under Measuring ROI in Social Media, Module 5)*
+> **PYQ:** A manager moves budget toward channels with high CTR without considering downstream conversions. The most likely risk is:
 > - **Focusing on vanity metrics** ✓ *(CTR is an intermediate metric; reach, frequency and brand equity are not what is being misjudged)*
 >
-> **PYQ:** Return on marketing investment (ROMI) fundamentally compares: *(performance marketing = ROMI topic, PYQ ×2: Feb + Jun 2026)*
+> **PYQ:** Return on marketing investment (ROMI) fundamentally compares:
 > - **Incremental benefits to marketing costs** ✓ *(clicks to conversions is a conversion rate, awareness to consideration is a funnel ratio, and revenue to impressions is not a return on cost)*
 >
 > **CLA:** Performance-marketing dashboards are most valuable when they:
@@ -2406,70 +2406,37 @@ $$\text{CLV} = \text{Total margin over the customer's tenure} - \text{CPA}$$
 
 ---
 
-## Most-Tested PYQ Topics
-
-Counted by concept across the 14 February 2026 and 20 June 2026 papers (S = subjective). The Jun Q41 subjective counts under both selling vs marketing and the value delivery process.
-
-| Topic | Times tested | PYQs | Must-know |
-|---|---|---|---|
-| **Customer journey & journey mapping** | **5** | Feb Q3, Q15, Q20, Q24; Jun Q45 (S) | A CJM identifies and improves experience across stages. It is dynamic because touchpoints and expectations change. A search-to-purchase drop-off means diagnosing evaluation and conversion |
-| **Moments of truth (ZMOT / FMOT / SMOT)** | **5** | Feb Q16, Q21, Q22, Q23, Q25 | ZMOT = research before purchase; FMOT = evaluation and purchase interaction; SMOT = usage. Negative post-purchase MOTs hurt retention and weigh disproportionately on brand perception |
-| **Strategic marketing framework (5Cs → action → outcomes)** | **5** | Feb Q7, Q9, Q10, Q11, Q12 | Context = macro opportunities and threats; the mix is action (it operationalises strategy); CSAT is an outcome; revenue and profit = value created by customers for the firm; digital touches analysis, action and outcomes |
-| **Value delivery process (Choose → Provide → Communicate → Sustain)** | **4** | Feb Q2, Q6, Q41 (S); Jun Q41 (S) | Features + pricing + distribution = Provide; pricing needs customer value + competitor prices + internal costs; Sustain = CRM, brand equity, innovation against value erosion |
-| **Cross-channel spillover effects** | **4** | Feb Q28, Q32; Jun Q32, Q42 (S) | Advertising in one channel affects outcomes in another (online ↔ offline); cross-elasticities ≈ own elasticities, so don't judge channels in isolation |
-| **Brand storytelling** | **4** | Jun Q6, Q7, Q8, Q9 | Stories match how memory works; consumer-authored stories are most credible; curating and amplifying them = shared storytelling power; consistency builds coherent brand meaning |
-| **Integrating media across journey stages (engagement funnel, POEM)** | **4** | Feb Q45 (S); Jun Q12, Q16, Q20 | Media effectiveness varies by stage; integrating paid, owned and earned gives cumulative experience consistency; post-purchase social = advocacy and referrals |
-| **STP & positioning** | **3** | Feb Q1, Q5, Q8 | Positioning = targeting + differentiation for a chosen segment; STP is strategic because it guides long-term resource allocation |
-| **Buyer persona** | **3** | Feb Q14, Q18, Q42 (S) | A detailed archetype of the target customer; when one touchpoint is good for one persona and bad for another, customise it by persona |
-| **CLV as the long-term metric** | **3** | Feb Q29, Q30; Jun Q19 | CLV, not CTR, CPC, CPA or impressions; it fixes campaigns that attract quick churners |
-| **Intermediate / vanity metrics** | **3** | Feb Q27; Jun Q14, Q34 | Likes, impressions, clicks and CTR don't directly capture business outcomes; chasing them is a vanity-metric risk |
-| **Dynamic / carryover (long-term) effects** | **3** | Jun Q13, Q18, Q35 | Advertising impact changes over time and persists after the campaign (carryover); social ROI is a long-term payoff |
-| **Traffic arrives but doesn't convert** | **3** | Feb Q36; Jun Q1, Q40 | Fix the landing page, offer and content-to-funnel fit; high bounce + low time on site = poor landing-page relevance |
-| **Selling vs marketing** | **2** | Feb Q4; Jun Q41 (S) | Marketing starts with the target market and profits through satisfaction; selling starts with the product and profits through volume |
-| **Cumulative cross-channel experience** | **2** | Feb Q17, Q26 | Perception is cumulative, so untracked touchpoints produce inconsistent experiences (see also Jun Q12) |
-| **Last-click attribution** | **2** | Feb Q35; Jun Q17 | Ignores earlier / upper-funnel touchpoints; overvaluing awareness is first-click's bias |
-| **Experimentation / A/B testing** | **2** | Feb Q34; Jun Q38 | Small changes move outcomes materially; A/B testing identifies causal impact |
-| **Performance marketing = ROMI** | **2** | Feb Q37; Jun Q33 | Optimise return on measurable investment; ROMI = incremental benefits vs marketing cost |
-| **Inbound vs outbound** | **2** | Feb Q43 (S); Jun Q11 | Inbound = customer-initiated pull to owned properties; builds long-term relationships with customer-centric value |
-| **Measurement for learning and reallocation** | **2** | Jun Q2, Q10 | 6M "Measures" gives accountability; analytics enables learning, optimisation and reallocation |
-| **Customization types (Gilmore & Pine)** | **2** | Jun Q22, Q24 | Transparent = easily inferred needs; collaborative = highest interaction |
-| **Co-production & co-creation** | **2** | Jun Q23, Q25 | Customers share information or effort; co-creation targets involvement and innovation |
-| **Online communities for insight** | **2** | Jun Q27, Q28 | Scalable and continuous, but prone to information overload |
-| **Customer engagement → firm performance** | **2** | Jun Q21, Q43 (S) | Success = positive customer response and action; engagement without revenue = weak customer-owned resources or weak product experience / ownership |
-| **Behavioural (observed) customer data** | **2** | Feb Q44 (S); Jun Q15 | Observe, don't ask: behavioural targeting uses observed online actions; search and social data show intent and sentiment |
-
----
 
 ## RAPID-FIRE: Most Repeated Q&A Patterns
 
 | Question pattern | Answer |
 |---|---|
-| **Journey mapping objective / why dynamic / search-to-purchase drop-off / integrated view** *(PYQ ×5)* | **Improve CX across stages / touchpoints and expectations evolve / diagnose evaluation and conversion / customer journey** ✓ |
-| **ZMOT / FMOT / SMOT, negative MOTs** *(PYQ ×5)* | **Research before purchase / evaluation and purchase interaction / usage and experience; negative MOTs hit retention and weigh disproportionately on brand perception** ✓ |
-| **Strategic marketing framework** *(PYQ ×5)* | **Context (PESTEL) = macro opportunities and threats; mix = action (operationalises strategy); CSAT = outcome; revenue and profit = value by customers for the firm; digital touches all blocks** ✓ |
-| **Value delivery stages / pricing inputs** *(PYQ ×4)* | **Features + pricing + distribution = Providing value; pricing = customer value + competitor prices + internal costs** ✓ |
-| **Online ads → offline sales / one channel affects another / channels in isolation** *(PYQ ×4)* | **Cross-channel spillover effects; consumers see multiple touchpoints** ✓ |
-| **Storytelling: why, credibility, shared power, consistency** *(PYQ ×4)* | **Memory retains stories / consumer-authored narratives / shared storytelling power / coherent brand meaning** ✓ |
-| **POEM integration benefit / engagement funnel / social post-purchase role** *(PYQ ×4)* | **Cumulative experience consistency / media effectiveness varies by stage / advocacy and referrals** ✓ |
-| **Positioning / STP is strategic because…** *(PYQ ×3)* | **Differentiation for a chosen target segment (targeting + differentiation) / it guides long-term resource allocation (decided by top management)** ✓ |
-| **Buyer persona / same touchpoint +/− across personas** *(PYQ ×3)* | **A detailed archetype of the target customer / customise the touchpoint by persona** ✓ |
-| **CLV as the long-term metric** *(PYQ ×3, plus CLA)* | **Customer lifetime value** ✓ |
-| **Likes, impressions, clicks are limited / budget chases CTR** *(PYQ ×3, plus CLA)* | **They don't directly measure business outcomes** (vanity metrics) ✓ |
-| **Dynamic / carryover effects / social ROI on short-term sales** *(PYQ ×3, plus CLA)* | **Impact changes over time and persists after exposure; social effects are long-term** ✓ |
-| **High traffic, low conversion / high bounce + low time on site** *(PYQ ×3)* | **Landing-page and offer optimisation; content not aligned with funnel stage; poor landing-page relevance / intent mismatch** ✓ |
-| **Marketing vs selling** *(PYQ ×2)* | **Marketing begins with the target market; selling begins with the product** ✓ |
-| **Many touchpoints, no monitoring / why track across channels** *(PYQ ×2)* | **Inconsistent customer experiences / perception is shaped by cumulative experiences** ✓ |
-| **Limitation of last-click attribution** *(PYQ ×2)* | **Ignores earlier / upper-funnel touchpoints** ✓ |
-| **Why experiment / A/B testing purpose** *(PYQ ×2)* | **Small changes materially affect outcomes / causal impact of changes** ✓ |
-| **Performance marketing objective / ROMI** *(PYQ ×2)* | **Optimise return on measurable investment / incremental benefits vs marketing cost** ✓ |
-| **Inbound marketing: strategic value / vs outbound** *(PYQ ×2)* | **Long-term relationships through customer-centric value; customer-initiated pull vs firm-initiated push** ✓ |
-| **6M element for accountability / role of analytics in inbound** *(PYQ ×2)* | **Metrics / Measures; enable learning, optimisation and reallocation** ✓ |
-| **Transparent / collaborative / cosmetic customization** *(PYQ ×2)* | **Easily inferred needs / highest interaction / same product, different presentation** ✓ |
-| **Co-production / co-creation** *(PYQ ×2)* | **Share information or effort in creation / customer involvement and innovation** ✓ |
-| **Communities: strength vs weakness** *(PYQ ×2)* | **Scalable and continuous vs information overload** ✓ |
-| **Engagement success / engagement without revenue** *(PYQ ×2)* | **Positive customer response and action / weak customer-owned resources or weak product experience** ✓ |
-| **Behavioural targeting / audience-behaviour data** *(PYQ ×2)* | **Observed online actions** ✓ |
-| **MMM is useful because…** *(CLA/PYQ)* | **It accounts for multiple marketing variables at once** ✓ |
+| **Journey mapping objective / why dynamic / search-to-purchase drop-off / integrated view** | **Improve CX across stages / touchpoints and expectations evolve / diagnose evaluation and conversion / customer journey** ✓ |
+| **ZMOT / FMOT / SMOT, negative MOTs** | **Research before purchase / evaluation and purchase interaction / usage and experience; negative MOTs hit retention and weigh disproportionately on brand perception** ✓ |
+| **Strategic marketing framework** | **Context (PESTEL) = macro opportunities and threats; mix = action (operationalises strategy); CSAT = outcome; revenue and profit = value by customers for the firm; digital touches all blocks** ✓ |
+| **Value delivery stages / pricing inputs** | **Features + pricing + distribution = Providing value; pricing = customer value + competitor prices + internal costs** ✓ |
+| **Online ads → offline sales / one channel affects another / channels in isolation** | **Cross-channel spillover effects; consumers see multiple touchpoints** ✓ |
+| **Storytelling: why, credibility, shared power, consistency** | **Memory retains stories / consumer-authored narratives / shared storytelling power / coherent brand meaning** ✓ |
+| **POEM integration benefit / engagement funnel / social post-purchase role** | **Cumulative experience consistency / media effectiveness varies by stage / advocacy and referrals** ✓ |
+| **Positioning / STP is strategic because…** | **Differentiation for a chosen target segment (targeting + differentiation) / it guides long-term resource allocation (decided by top management)** ✓ |
+| **Buyer persona / same touchpoint +/− across personas** | **A detailed archetype of the target customer / customise the touchpoint by persona** ✓ |
+| **CLV as the long-term metric** | **Customer lifetime value** ✓ |
+| **Likes, impressions, clicks are limited / budget chases CTR** | **They don't directly measure business outcomes** (vanity metrics) ✓ |
+| **Dynamic / carryover effects / social ROI on short-term sales** | **Impact changes over time and persists after exposure; social effects are long-term** ✓ |
+| **High traffic, low conversion / high bounce + low time on site** | **Landing-page and offer optimisation; content not aligned with funnel stage; poor landing-page relevance / intent mismatch** ✓ |
+| **Marketing vs selling** | **Marketing begins with the target market; selling begins with the product** ✓ |
+| **Many touchpoints, no monitoring / why track across channels** | **Inconsistent customer experiences / perception is shaped by cumulative experiences** ✓ |
+| **Limitation of last-click attribution** | **Ignores earlier / upper-funnel touchpoints** ✓ |
+| **Why experiment / A/B testing purpose** | **Small changes materially affect outcomes / causal impact of changes** ✓ |
+| **Performance marketing objective / ROMI** | **Optimise return on measurable investment / incremental benefits vs marketing cost** ✓ |
+| **Inbound marketing: strategic value / vs outbound** | **Long-term relationships through customer-centric value; customer-initiated pull vs firm-initiated push** ✓ |
+| **6M element for accountability / role of analytics in inbound** | **Metrics / Measures; enable learning, optimisation and reallocation** ✓ |
+| **Transparent / collaborative / cosmetic customization** | **Easily inferred needs / highest interaction / same product, different presentation** ✓ |
+| **Co-production / co-creation** | **Share information or effort in creation / customer involvement and innovation** ✓ |
+| **Communities: strength vs weakness** | **Scalable and continuous vs information overload** ✓ |
+| **Engagement success / engagement without revenue** | **Positive customer response and action / weak customer-owned resources or weak product experience** ✓ |
+| **Behavioural targeting / audience-behaviour data** | **Observed online actions** ✓ |
+| **MMM is useful because…** | **It accounts for multiple marketing variables at once** ✓ |
 | Touchpoint definition | **Any brand contact before, during or after purchase** ✓ |
 | Budget allocation principle | **Effectiveness + efficiency** ✓ |
 | Business model | **A snapshot of value creation and capture**; VP + delivery + target customer ✓ |
