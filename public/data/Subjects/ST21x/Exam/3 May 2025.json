@@ -1,0 +1,631 @@
+{
+    "exam_metadata": {
+        "subject_name": "Evolution of Business and Market",
+        "exam_date": "03 May 2025",
+        "exam_pattern": {
+            "exam_name": "IIMB BBA DBE Batch 1 Term 2",
+            "duration_min": 60,
+            "total_marks": 100,
+            "negative_marking": false,
+            "calculator": "none",
+            "timing_mode": "global",
+            "reference_materials": [],
+            "instructions": [
+                "No negative marking. 100 total marks per paper."
+            ],
+            "sections": [
+                {
+                    "name": "Section 1",
+                    "question_type": "MCQ",
+                    "num_questions": 40,
+                    "marks_per_question": 2.5,
+                    "question_ids": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6",
+                        "7",
+                        "8",
+                        "9",
+                        "10",
+                        "11",
+                        "12",
+                        "13",
+                        "14",
+                        "15",
+                        "16",
+                        "17",
+                        "18",
+                        "19",
+                        "20",
+                        "21",
+                        "22",
+                        "23",
+                        "24",
+                        "25",
+                        "26",
+                        "27",
+                        "28",
+                        "29",
+                        "30",
+                        "31",
+                        "32",
+                        "33",
+                        "34",
+                        "35",
+                        "36",
+                        "37",
+                        "38",
+                        "39",
+                        "40"
+                    ]
+                }
+            ],
+            "total_questions": 40
+        }
+    },
+    "questions": [
+        {
+            "question_id": "1",
+            "question_text": "What is the primary difference between a partnership and a joint-stock company, as described in the course?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Partnerships are only verbal, joint-stock companies are written.",
+                "B": "Partnerships involve two or few people, joint-stock companies involve thousands.",
+                "C": "Partnerships are government-owned, joint-stock companies are private.",
+                "D": "Partnerships cannot trade internationally, joint-stock companies can."
+            },
+            "correct_option_label": "B",
+            "explanation": "Partnerships were small arrangements of two to four known people, while joint-stock companies pooled capital from thousands of strangers by selling shares.",
+            "module": 2
+        },
+        {
+            "question_id": "2",
+            "question_text": "What was one key innovation that supported the emergence of modern business in Northwestern Europe?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "The feudal land system",
+                "B": "Double-entry bookkeeping",
+                "C": "Verbal agreements",
+                "D": "Barter trade"
+            },
+            "correct_option_label": "B",
+            "explanation": "The printing press spread double-entry bookkeeping and standardized business practices, creating the records trail that let modern business and contract enforcement emerge.",
+            "module": 2
+        },
+        {
+            "question_id": "3",
+            "question_text": "Which of the following is NOT one of the three major modes of exchange discussed in the course?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Contractual exchange",
+                "B": "Power-based exchange",
+                "C": "Government-mandated exchange",
+                "D": "Relational exchange"
+            },
+            "correct_option_label": "C",
+            "explanation": "The course's three modes of exchange are relational, power-based and contractual. Government-mandated exchange is not one of them.",
+            "module": 1
+        },
+        {
+            "question_id": "4",
+            "question_text": "In a town where social ties are extremely strong, businesses rarely fail due to fraud, but innovations and new ideas take much longer to spread.\n\nQuestion: What is the trade-off described in this scenario?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Market expansion vs cost reduction",
+                "B": "Wealth accumulation vs taxation",
+                "C": "Political stability vs cultural change",
+                "D": "Risk reduction vs innovation stagnation"
+            },
+            "correct_option_label": "D",
+            "explanation": "Close-knit networks reduce fraud through reputation and sanctions, but they recirculate the same information (echo chambers), so new ideas spread slowly: risk reduction comes at the cost of innovation.",
+            "module": 1
+        },
+        {
+            "question_id": "5",
+            "question_text": "In the past, India supplied not only clothing for itself but also for regions like the Arabian Peninsula, especially for hot-weather gear.\n\nQuestion: What textile innovation helped India export to such regions?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Embroidered velvet turbans that the rich arab noble wanted",
+                "B": "Linen headgear dipped in oil for cooling",
+                "C": "Cotton headgear dipped in oil for cooling",
+                "D": "Silk headgear dipped in oil for cooling"
+            },
+            "correct_option_label": "C",
+            "explanation": "India exported cotton headgear dipped in oil, which kept the wearer cool, to hot regions like the Arabian Peninsula.",
+            "module": 3
+        },
+        {
+            "question_id": "6",
+            "question_text": "Which scholar's research was cited for highlighting that access to multiple social groups leads to better information diversity?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Joel Mokyr",
+                "B": "Max Weber",
+                "C": "Ronald Burt",
+                "D": "Emily Kadens"
+            },
+            "correct_option_label": "C",
+            "explanation": "Ronald Burt's research shows it is better to hold network positions with access to diverse groups than to sit only in tight-knit ones, because diverse ties bring diverse information.",
+            "module": 1
+        },
+        {
+            "question_id": "7",
+            "question_text": "A Dalit entrepreneur builds a successful factory but faces constant exclusion from upper-caste business networks, limiting her ability to access better deals.\n\nQuestion: This situation highlights the challenges discussed under which topic?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Industrial revolution",
+                "B": "Dalit Entrepreneurship",
+                "C": "Cotton trade",
+                "D": "Financial globalization"
+            },
+            "correct_option_label": "B",
+            "explanation": "Exclusion from established networks is the key barrier in the Dalit Entrepreneurship case: without effective social capital, Dalit entrepreneurs face higher market frictions.",
+            "module": 1
+        },
+        {
+            "question_id": "8",
+            "question_text": "During the early days of the industrial revolution, workers feared that machines like computers or looms would take away their jobs. Decades later, new types of work emerged instead.\n\nQuestion: What does this historical example teach us about technological evolution in markets?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "History does not repeat itself in technology",
+                "B": "Technology always reduces employment permanently",
+                "C": "Manual labor is immune to change",
+                "D": "Technology may displace some jobs but creates new ones"
+            },
+            "correct_option_label": "D",
+            "explanation": "Technology disrupts existing jobs but, over time, creates new kinds of work, as the Industrial Revolution showed.",
+            "module": 4
+        },
+        {
+            "question_id": "9",
+            "question_text": "Professor Prateek Raj emphasizes that ordinary individuals today have access to comforts and entertainment that even royal Nawabs of the past didn’t have.\n\nQuestion: What does this reflect about the evolution of consumption patterns?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Comfort depends only on income",
+                "B": "Entertainment is no longer a business",
+                "C": "Royalty today consumes more than the past",
+                "D": "Technology has made luxury accessible to many"
+            },
+            "correct_option_label": "D",
+            "explanation": "Technological progress and mass production have made comforts and entertainment that were once luxuries for royalty available to ordinary people.",
+            "module": 4
+        },
+        {
+            "question_id": "10",
+            "question_text": "Which two early joint stock companies were mentioned as examples in the course?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "The English East India Company and the French Trade Company",
+                "B": "The Dutch East India Company and the English East India Company",
+                "C": "The Venetian Guild and the Ottoman Company",
+                "D": "The Belgian Mercantile Association and the Hamburg Corporation"
+            },
+            "correct_option_label": "B",
+            "explanation": "The Dutch East India Company and the English East India Company are the early joint-stock companies the course cites.",
+            "module": 2
+        },
+        {
+            "question_id": "11",
+            "question_text": "What is a primary function of a \"contract enforcer\" in a contractual exchange?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Certifying product quality",
+                "B": "Providing loans to traders",
+                "C": "Resolving disputes and punishing opportunistic behavior",
+                "D": "Collecting taxes on trade"
+            },
+            "correct_option_label": "C",
+            "explanation": "Contractual exchange needs a fair and effective third-party enforcer (state, courts, police) to resolve disputes and punish parties who renege.",
+            "module": 1
+        },
+        {
+            "question_id": "12",
+            "question_text": "A trader from Gujarat in the 16th century trades across several port cities using personal letters of recommendation rather than formal contracts to conduct transactions.\n\nQuestion: What type of exchange is this?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Contractual exchange",
+                "B": "Impersonal exchange",
+                "C": "Relational exchange",
+                "D": "Government exchange"
+            },
+            "correct_option_label": "C",
+            "explanation": "Trading on personal letters of recommendation relies on trust and reputation within a network rather than formal contracts, which is relational exchange.",
+            "module": 1
+        },
+        {
+            "question_id": "13",
+            "question_text": "According to the course, what is the biggest benefit of conducting business through embedded social structures?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Faster product innovation",
+                "B": "Cheaper access to foreign markets",
+                "C": "Elimination of competition",
+                "D": "Resolution of information asymmetry and moral hazard"
+            },
+            "correct_option_label": "D",
+            "explanation": "Embeddedness persists because social networks solve market frictions: they give better information about members (information asymmetry) and impose sanctions on cheaters (moral hazard).",
+            "module": 1
+        },
+        {
+            "question_id": "14",
+            "question_text": "A group of entrepreneurs study everyday items around them and trace their histories — from textiles to food to electronics — uncovering patterns of trade, adaptation, and influence.\n\nQuestion: What skill are they practicing that is core to the study of market evolution?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Historical and cultural analysis",
+                "B": "Economic forecasting",
+                "C": "Cost-benefit modeling",
+                "D": "Technical auditing"
+            },
+            "correct_option_label": "A",
+            "explanation": "Tracing the histories of everyday objects to uncover patterns of trade, adaptation and influence is historical and cultural analysis, the core method for studying how markets evolve.",
+            "module": 1
+        },
+        {
+            "question_id": "15",
+            "question_text": "An entrepreneur refuses to deal with outsiders and only does business with people from his own community, even if it limits his profits.\n\nQuestion: Which concept explains this behavior?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Technological superiority",
+                "B": "Embeddedness",
+                "C": "Industrial revolution",
+                "D": "Democratization of markets"
+            },
+            "correct_option_label": "B",
+            "explanation": "Choosing to trade only within one's own community, even at a cost, is economic behaviour embedded in social structure, which is embeddedness.",
+            "module": 1
+        },
+        {
+            "question_id": "16",
+            "question_text": "Experience-based products like tourism, hand-crafted saris, and artisan coffee are examples of how modern economies value uniqueness.\n\nQuestion: What explains the continuing demand for such products?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Hand-made products can be made locally & cheaper",
+                "B": "Automation leads to better hand-made goods",
+                "C": "The desire for personalized, authentic experiences",
+                "D": "Customers would like to experience products similar to the West"
+            },
+            "correct_option_label": "C",
+            "explanation": "Experience-based and hand-crafted products keep their demand because consumers value uniqueness, personalization and authenticity.",
+            "module": 1
+        },
+        {
+            "question_id": "17",
+            "question_text": "A merchant in medieval Europe is trusted because he belongs to a reputable merchant guild.\n\nQuestion: Which feature of markets does the merchant guild primarily provide?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Free pricing and competition",
+                "B": "Contract enforcement and trust",
+                "C": "State-backed taxation",
+                "D": "Redundancy of information"
+            },
+            "correct_option_label": "B",
+            "explanation": "Merchant guilds acted as clubs that shared information and took collective action to protect members, providing the trust and contract enforcement that made trade with members safe.",
+            "module": 1
+        },
+        {
+            "question_id": "18",
+            "question_text": "A village trader relies mainly on personal relationships and trust to conduct his exchanges with neighboring villages.\n\nQuestion: Which mode of exchange is the trader using?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Impersonal exchange",
+                "B": "Relational exchange",
+                "C": "Contractual exchange",
+                "D": "Power-based exchange"
+            },
+            "correct_option_label": "B",
+            "explanation": "Exchange based on personal relationships and trust between people who know each other is relational exchange.",
+            "module": 1
+        },
+        {
+            "question_id": "19",
+            "question_text": "Coffee emerged in the Arab world as a stimulant and became a popular drink in social business settings.\n\nQuestion: What role did coffee houses play in the evolution of business markets?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "They replaced formal marketplaces",
+                "B": "They served as third places for commerce and discussion",
+                "C": "They provided quiet spaces for solitary work",
+                "D": "They were religious spaces that banned trade"
+            },
+            "correct_option_label": "B",
+            "explanation": "Coffee houses became third places where merchants met, exchanged information and did business.",
+            "module": 3
+        },
+        {
+            "question_id": "20",
+            "question_text": "A new trading community emerges around a pilgrimage site in South India where devotees not only worship but also engage in business activities during their stay.\n\nQuestion: This scenario best illustrates which economic concept?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Industrialization",
+                "B": "Democratized market",
+                "C": "Impersonal exchange",
+                "D": "Embeddedness"
+            },
+            "correct_option_label": "D",
+            "explanation": "When trade happens inside religious and social settings such as a pilgrimage site, economic exchange is embedded in social structure: embeddedness.",
+            "module": 1
+        },
+        {
+            "question_id": "21",
+            "question_text": "In Amsterdam during the 1600s, investors who had never met the ship captains or traders personally still bought shares in global trade voyages based on standardized legal documents.\n\nQuestion: What major shift does this represent in business evolution?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Increase in class-based entrepreneurship",
+                "B": "Better state regulations",
+                "C": "Rise of impersonal exchange",
+                "D": "Embedded trade networks"
+            },
+            "correct_option_label": "C",
+            "explanation": "Buying shares in voyages from strangers on the strength of standardized documents, as on the Amsterdam stock market in the early 1600s, marks the rise of impersonal exchange.",
+            "module": 2
+        },
+        {
+            "question_id": "22",
+            "question_text": "A Dalit-owned startup in modern India faces obstacles when attempting to partner with old established business networks, despite offering competitive products.\n\nQuestion: What concept does this challenge reflect?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Agricultural modernization",
+                "B": "Caste-based market exclusion",
+                "C": "Inclusive democratization",
+                "D": "Industrial market disruption"
+            },
+            "correct_option_label": "B",
+            "explanation": "Established networks keep outsiders such as Dalit-owned firms out through entry barriers, which is caste-based market exclusion.",
+            "module": 1
+        },
+        {
+            "question_id": "23",
+            "question_text": "Which port city was NOT mentioned as part of the Atlantic trade's rise in Northwestern Europe?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Lisbon",
+                "B": "London",
+                "C": "Antwerp",
+                "D": "Amsterdam"
+            },
+            "correct_option_label": "A",
+            "explanation": "The course names Antwerp, Amsterdam and London as the Atlantic-trade ports of Northwestern Europe. Lisbon is not among them.",
+            "module": 2
+        },
+        {
+            "question_id": "24",
+            "question_text": "In early Europe, wool and hemp were common but Indian cotton was popular.\n\nQuestion: Why did Indian textiles become popular?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Indian merchants controlled the spice trade and so could supply good cotton",
+                "B": "India had better access to silk",
+                "C": "Indian cotton was unique in quality, texture, and color",
+                "D": "Europe lacked the technology to grow wool"
+            },
+            "correct_option_label": "C",
+            "explanation": "Compared with Europe's wool and hemp, Indian cotton was prized for its unique quality, texture and colour.",
+            "module": 3
+        },
+        {
+            "question_id": "25",
+            "question_text": "A cotton trader moves from relational exchanges in his hometown to trading on an international platform.\n\nQuestion: What major economic transition does this reflect?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Rise of impersonal exchange",
+                "B": "Fall of capitalism",
+                "C": "Transition from agriculture to services",
+                "D": "Formation of caste-based trade"
+            },
+            "correct_option_label": "A",
+            "explanation": "Moving from relationship-based local trade to dealing with strangers on an international platform is the rise of impersonal exchange.",
+            "module": 2
+        },
+        {
+            "question_id": "26",
+            "question_text": "After liberalization in the 1990s, Indian businesses expanded with greater access to technology, finance, and global supply chains.\n\nQuestion: What trend does this represent?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Collapse of embedded societies",
+                "B": "Fall of institutions",
+                "C": "Globalization of Indian Business",
+                "D": "Rise of Northwestern Europe"
+            },
+            "correct_option_label": "C",
+            "explanation": "Liberalization in the 1990s gave Indian firms access to technology, finance and global supply chains, which is the globalization of Indian business.",
+            "module": 2
+        },
+        {
+            "question_id": "27",
+            "question_text": "After observing repetitive failures due to trust issues in inter-regional trade, a merchant group establishes a standard legal system to enforce contracts across cities.\n\nQuestion: What market-supporting feature are they trying to create?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Financial speculation",
+                "B": "Property rights",
+                "C": "Technology hubs",
+                "D": "Informal settlements"
+            },
+            "correct_option_label": "B",
+            "explanation": "A standard legal system that enforces contracts across cities secures traders' claims to their assets and agreements, which is the market-supporting institution of property rights.",
+            "module": 4
+        },
+        {
+            "question_id": "28",
+            "question_text": "India’s ability to produce ultra-fine muslin and vividly colored cotton textiles made it a hub for global trade during medieval times.\n\nQuestion: What contributed most to India’s dominance in textile trade?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Access to high-quality European dyes",
+                "B": "Unique weaving techniques and color-fastening skill",
+                "C": "Access to cheap labor and innovative trade routes",
+                "D": "Industrial machinery in every region"
+            },
+            "correct_option_label": "B",
+            "explanation": "India's dominance in textiles came from unique weaving techniques and color-fastening skills, such as ultra-fine muslin and vivid, lasting dyes.",
+            "module": 3
+        },
+        {
+            "question_id": "29",
+            "question_text": "A community where land ownership is based on lineage and religious affiliation makes it very difficult for outsiders to buy land and do business.\n\nQuestion: What barrier to market democratization is illustrated here?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Urbanization pressures",
+                "B": "Social embeddedness",
+                "C": "Technological limitations",
+                "D": "State-led capitalism"
+            },
+            "correct_option_label": "B",
+            "explanation": "Land and business access that depends on lineage and religion is an entry barrier created by social embeddedness, which locks outsiders out of markets.",
+            "module": 1
+        },
+        {
+            "question_id": "30",
+            "question_text": "A large port city witnesses the rise of trader associations that regulate quality, prices, and contract enforcement among their members.\n\nQuestion: What institution does this describe?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Merchant led religious temple trust",
+                "B": "Merchant Association",
+                "C": "Merchant guild",
+                "D": "Merchant Joint-stock companies"
+            },
+            "correct_option_label": "C",
+            "explanation": "City-based associations of traders that regulate quality, prices and enforcement among their members are merchant guilds.",
+            "module": 1
+        },
+        {
+            "question_id": "31",
+            "question_text": "If Dara Shikoh had won against Aurangzeb, Indian society may have evolved with more openness and quicker adoption of European technology.\n\nQuestion: This speculative scenario highlights what kind of thinking in historical studies?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Behavioral economics",
+                "B": "Supply-side economics",
+                "C": "Counterfactual analysis",
+                "D": "Democratic theory"
+            },
+            "correct_option_label": "C",
+            "explanation": "Asking how history would have unfolded if Dara Shikoh had won is counterfactual analysis: a 'what if' used to understand the effect of an event.",
+            "module": 4
+        },
+        {
+            "question_id": "32",
+            "question_text": "Little over 100 years ago, Indian farmers are forced to grow cotton for British mills rather than food crops, impacting local food security and traditional business patterns.\n\nQuestion: This shift reflects:",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Temple-based economy strengthening",
+                "B": "Transformation of Indian Business under colonialism",
+                "C": "Embedded agricultural growth into global markets",
+                "D": "Liberalization of Indian economy to address global needs"
+            },
+            "correct_option_label": "B",
+            "explanation": "Forcing farmers to grow cotton for British mills instead of food reshaped Indian agriculture and business, which is the transformation of Indian business under colonialism.",
+            "module": 2
+        },
+        {
+            "question_id": "33",
+            "question_text": "Question: Despite industrialization, handloom survives in India what kept India’s handloom industry alive when it vanished elsewhere?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Markets want to replace fast fashion with slow fashion",
+                "B": "Cultural relevance, unique products, and market adaptation",
+                "C": "Generous government subsidies and policies",
+                "D": "Access to international markets gives access to good designs"
+            },
+            "correct_option_label": "B",
+            "explanation": "Indian handloom survived industrialization because of its cultural relevance, unique products and ability to adapt to markets.",
+            "module": 4
+        },
+        {
+            "question_id": "34",
+            "question_text": "What major problem arises when too many traders flood into port cities according to the historical context discussed?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Increase in agricultural output",
+                "B": "Rise of religious control over trade",
+                "C": "Decline of merchant guilds",
+                "D": "Decrease in commodity prices"
+            },
+            "correct_option_label": "C",
+            "explanation": "The Atlantic trade brought a flood of merchants to ports like Antwerp; rulers let non-guild members trade, so exclusive merchant guilds lost influence and declined.",
+            "module": 2
+        },
+        {
+            "question_id": "35",
+            "question_text": "A joint-stock company raises funds from thousands of investors to finance a risky voyage to Asia.\n\nQuestion: What is the key financial innovation highlighted here?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Tax-collection based investment",
+                "B": "Religious finance system",
+                "C": "Decentralized barter economy",
+                "D": "Risk-sharing through joint-stock model"
+            },
+            "correct_option_label": "D",
+            "explanation": "Joint-stock companies raise money from thousands of investors who share the profits and losses of a risky venture: risk-sharing through the joint-stock model.",
+            "module": 2
+        },
+        {
+            "question_id": "36",
+            "question_text": "A society where trade is dominated by kinship-based networks starts to open up to outsiders and anonymous transactions.\n\nQuestion: This describes a shift from ___ to ___ exchange?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Power-based to contractual",
+                "B": "Embedded to impersonal",
+                "C": "Contractual to relational",
+                "D": "Impersonal to Embedded"
+            },
+            "correct_option_label": "B",
+            "explanation": "Opening kinship-based trade to outsiders and anonymous transactions is the shift from embedded (relational) to impersonal (market) exchange.",
+            "module": 3
+        },
+        {
+            "question_id": "37",
+            "question_text": "An Indian company in the 19th century faces stiff competition as British textile mills flood the Indian market with cheaper machine-made cloth.\n\nQuestion: Which historical process is being described?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Democratization of the global markets",
+                "B": "Embeddedness of society",
+                "C": "Transformation of Indian Business",
+                "D": "Fall of modern finance"
+            },
+            "correct_option_label": "C",
+            "explanation": "Cheap British machine-made cloth flooding India and hurting Indian firms is part of the transformation of Indian business under colonial rule.",
+            "module": 2
+        },
+        {
+            "question_id": "38",
+            "question_text": "A village has multiple weavers who belong to a traditional guild; however, new machine-made cloth from cities begins flooding their markets, leading to loss of livelihood.\n\nQuestion: Which historical transformation does this situation reflect?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Rise of social embeddedness",
+                "B": "Decentralization of trade",
+                "C": "Democratization of technology",
+                "D": "Impact of the Industrial Revolution"
+            },
+            "correct_option_label": "D",
+            "explanation": "Machine-made cloth displacing traditional guild weavers is the impact of the Industrial Revolution.",
+            "module": 4
+        },
+        {
+            "question_id": "39",
+            "question_text": "Question: A joint-stock company is formed to fund a trading expedition to Asia. what key feature allows this model to pool large sums of money?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Religious donations",
+                "B": "Free labor from colonies",
+                "C": "Separation of ownership and management",
+                "D": "Shared agricultural lands"
+            },
+            "correct_option_label": "C",
+            "explanation": "Joint-stock companies separate ownership (shareholders) from management, so thousands of investors can contribute capital without running the business.",
+            "module": 2
+        },
+        {
+            "question_id": "40",
+            "question_text": "In the context of embeddedness, which major limitation was highlighted when dealing within tightly knit social groups?",
+            "question_type": "MCQ",
+            "options": {
+                "A": "Diversity of information increases",
+                "B": "Information redundancy occurs",
+                "C": "Cost of transactions decreases",
+                "D": "Access to new markets increases"
+            },
+            "correct_option_label": "B",
+            "explanation": "Tightly knit networks recirculate the same information, so information becomes redundant (echo chambers); Ronald Burt shows diverse ties give better information.",
+            "module": 1
+        }
+    ]
+}
