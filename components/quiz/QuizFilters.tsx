@@ -8,6 +8,7 @@ const HEADING = 'block text-[10px] font-bold text-slate-400 uppercase tracking-w
 export default function QuizFilters({
   modules,
   sources,
+  sourceLabels,
   selectedModule,
   selectedSource,
   onModuleChange,
@@ -20,6 +21,8 @@ export default function QuizFilters({
 }: {
   modules: (string | number)[];
   sources: string[];
+  /** Display names for `sources` (e.g. "CLA" for "Batch 1 CLA"). */
+  sourceLabels?: Record<string, string>;
   selectedModule: string | number | 'all';
   selectedSource: string | 'all';
   onModuleChange: (module: string | number | 'all') => void;
@@ -46,7 +49,7 @@ export default function QuizFilters({
   const sourceField = hasSources && (
     <div className={layout === 'row' ? 'flex-1 w-full' : hasModules ? 'pt-2 border-t border-slate-700/40' : ''}>
       <label htmlFor={sourceId} className={HEADING}>{sourceHeading}</label>
-      <SourceSelector id={sourceId} sources={sources} selectedSource={selectedSource} onSelect={onSourceChange} />
+      <SourceSelector id={sourceId} sources={sources} labels={sourceLabels} selectedSource={selectedSource} onSelect={onSourceChange} />
     </div>
   );
 

@@ -120,7 +120,7 @@ const QuizQuestion: React.FC<QuizQuestionProps> = ({
     onClearResponse,
     hasResponse: !!selectedAnswer,
     module: question.module,
-    source: question.source,
+    source: question.sourceLabel ?? question.source,
     elapsedSeconds,
     isTimerActive,
     onToggleTimer,

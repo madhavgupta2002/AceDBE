@@ -6,11 +6,13 @@ import { Filter } from 'lucide-react';
 interface SourceSelectorProps {
     id?: string;
     sources: string[];
+    /** Display names by source value (bank name); values themselves stay the bank names. */
+    labels?: Record<string, string>;
     selectedSource: string | 'all';
     onSelect: (source: string | 'all') => void;
 }
 
-const SourceSelector: React.FC<SourceSelectorProps> = ({ id, sources, selectedSource, onSelect }) => {
+const SourceSelector: React.FC<SourceSelectorProps> = ({ id, sources, labels, selectedSource, onSelect }) => {
     if (sources.length <= 1) return null;
 
     return (
@@ -26,7 +28,7 @@ const SourceSelector: React.FC<SourceSelectorProps> = ({ id, sources, selectedSo
                     <option value="all">All Sources</option>
                     {sources.map((source) => (
                         <option key={source} value={source}>
-                            {source}
+                            {labels?.[source] ?? source}
                         </option>
                     ))}
                 </select>

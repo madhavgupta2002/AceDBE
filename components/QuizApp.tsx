@@ -463,6 +463,9 @@ const QuizApp: React.FC<QuizAppProps> = ({ subjectCode, autoExam, autoType, auto
   const filtersProps = {
     modules: availableModules,
     sources: availableSources,
+    sourceLabels: Object.fromEntries(
+      allQuestions.filter(q => q.source).map(q => [q.source as string, q.sourceLabel ?? (q.source as string)])
+    ),
     selectedModule,
     selectedSource,
     onModuleChange: (module: string | number | 'all') => applyFilters(module, selectedSource),

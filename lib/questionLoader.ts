@@ -93,12 +93,12 @@ interface BankManifestEntry {
   exam_date?: string;
 }
 
-type BankManifest = Record<string, Partial<Record<'CLA' | 'Exam' | 'Custom', BankManifestEntry[]>>>;
+export type BankManifest = Record<string, Partial<Record<'CLA' | 'Exam' | 'Custom', BankManifestEntry[]>>>;
 
 let manifestPromise: Promise<BankManifest> | null = null;
 
 // Fetched once per page load; the file lists every subject, so switching subjects costs nothing extra.
-function loadBankManifest(): Promise<BankManifest> {
+export function loadBankManifest(): Promise<BankManifest> {
   if (!manifestPromise) {
     manifestPromise = fetch('/data/banks.json').then(response => {
       if (!response.ok) throw new Error(`Failed to load bank manifest: ${response.statusText}`);
@@ -109,6 +109,25 @@ function loadBankManifest(): Promise<BankManifest> {
     });
   }
   return manifestPromise;
+}
+
+const BATCH_PREFIX = /^Batch\s+(\d+)\s+(.+)$/i;
+
+/**
+ * Display name of a bank among its siblings (same subject and bank type). Files stay "Batch 1 CLA", "Batch 2 CLA", …;
+ * the site shows just "CLA" when only one batch has a bank of that kind (other batches share it unless stated),
+ * and "CLA · Batch 1" / "CLA · Batch 2" when several batches have their own.
+ */
+export function bankDisplayLabel(bankName: string, siblingNames: string[]): string {
+  const m = bankName.match(BATCH_PREFIX);
+  if (!m) return bankName;
+  const kind = m[2].trim();
+  const sameKind = (name: string) => {
+    const s = name.match(BATCH_PREFIX);
+    return s ? s[2].trim().toLowerCase() === kind.toLowerCase() : name.trim().toLowerCase() === kind.toLowerCase();
+  };
+  const others = siblingNames.filter(n => n !== bankName && sameKind(n));
+  return others.length > 0 ? `${kind} · Batch ${m[1]}` : kind;
 }
 
 // Load and convert questions for quiz
@@ -123,7 +142,16 @@ export async function loadQuestions(
     return [];
   }
 
-  return convertFileToQuestions(questionFile, bankName, subjectCode, bankType);
+  const questions = convertFileToQuestions(questionFile, bankName, subjectCode, bankType);
+  if (bankType === 'Exam') return questions;
+  let siblings: string[] = [bankName];
+  try {
+    siblings = ((await loadBankManifest())[subjectCode]?.[bankType] ?? []).map(b => b.bankName);
+  } catch {
+    /* label falls back to the raw bank name */
+  }
+  const label = bankDisplayLabel(bankName, siblings);
+  return questions.map(q => ({ ...q, sourceLabel: label }));
 }
 
 /**
@@ -177,9 +205,10 @@ export async function getSetsWithModules(
   const entry = (await loadBankManifest())[subjectCode] ?? {};
 
   const getModulesForBanks = (bankType: 'CLA' | 'Exam' | 'Custom'): SetWithModules[] => {
+    const siblings = (entry[bankType] ?? []).map(b => b.bankName);
     const setsWithModules: SetWithModules[] = (entry[bankType] ?? []).map(bank => ({
       bankName: bank.bankName,
-      displayName: bank.displayName,
+      displayName: bankType === 'Exam' ? bank.displayName : bankDisplayLabel(bank.bankName, siblings),
       modules: [...bank.modules].sort(compareModules),
       bankType,
       exam_date: bank.exam_date,

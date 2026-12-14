@@ -175,7 +175,7 @@ function ReviewQuestionCard({
           )}
           {q.module && <span className={`${META_CHIP} text-slate-300`}>{moduleLabel(q.module)}</span>}
           {q.source && (
-            <span className={`${META_CHIP} text-slate-400 min-w-0 truncate max-w-[200px] sm:max-w-none`}>{q.source}</span>
+            <span className={`${META_CHIP} text-slate-400 min-w-0 truncate max-w-[200px] sm:max-w-none`}>{q.sourceLabel ?? q.source}</span>
           )}
         </div>
       </div>

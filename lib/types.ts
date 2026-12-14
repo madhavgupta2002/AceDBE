@@ -89,6 +89,8 @@ export interface Question {
   module?: string | number;
   selectedAnswer?: string[];
   source?: string; // bank name (also the folder/file name) the question came from
+  /** How the bank is shown on the site: the batch prefix is dropped unless several batches have their own bank of that kind ("CLA" vs "CLA · Batch 2"). */
+  sourceLabel?: string;
   subjectCode?: string; // subject code used for locating image assets
   bankType?: BankType; // bank type (CLA | Exam | Custom) used for locating image assets
   explanation?: string;

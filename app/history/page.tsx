@@ -9,6 +9,7 @@ import Button from '@/components/Button';
 import PageTitle from '@/components/PageTitle';
 import { useAuth } from '@/contexts/AuthContext';
 import { getSubjectByCode } from '@/lib/subjectMapping';
+import { bankDisplayLabel, loadBankManifest, type BankManifest } from '@/lib/questionLoader';
 import { Attempt, AttemptMode, deleteAttempt, fetchAllAttempts, formatDuration, pct, pctCls, setLabel } from '@/lib/history';
 
 const subjectName = (code: string) => getSubjectByCode(code)?.name ?? code;
@@ -28,6 +29,20 @@ export default function HistoryPage() {
   const [loadFailed, setLoadFailed] = useState(false);
   const [reload, setReload] = useState(0);
   const [deleteError, setDeleteError] = useState<string | null>(null);
+  const [manifest, setManifest] = useState<BankManifest | null>(null);
+
+  useEffect(() => {
+    loadBankManifest().then(setManifest).catch(() => setManifest(null));
+  }, []);
+
+  /** "CLA|Batch 1 CLA" -> "CLA" (or "CLA · Batch 1" when the subject has several batch banks of that kind). */
+  const displaySet = (subjectCode: string, set: string) => {
+    const [bankType, ...rest] = set.split('|');
+    const bankName = rest.join('|');
+    if (!manifest || bankType === 'Exam') return setLabel(set);
+    const siblings = (manifest[subjectCode]?.[bankType as 'CLA' | 'Custom'] ?? []).map(b => b.bankName);
+    return bankDisplayLabel(bankName, siblings.length ? siblings : [bankName]);
+  };
   const userId = user?.id;
 
   useEffect(() => {
@@ -202,7 +217,7 @@ export default function HistoryPage() {
                         const mods = units.filter(u => u.module !== '').map(u => `M${u.module}`);
                         return (
                           <span key={set} className="px-2 py-0.5 rounded-md bg-surface-dark border border-surface-border text-[11px]">
-                            {setLabel(set)}
+                            {displaySet(a.subject_code, set)}
                             {mods.length > 0 && <span className="text-slate-400"> ({mods.join(', ')})</span>}:{' '}
                             <span className={pctCls(pct(correct, total))}>{correct}/{total}</span>
                           </span>

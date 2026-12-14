@@ -67,7 +67,7 @@ export function downloadQuizJson(questions: Question[], subjectCode: string, sub
 /** Opens a print window for `questions`, optionally with answers and explanations. */
 export function printQuiz(questions: Question[], title: string, withAnswers: boolean) {
   if (questions.length === 0) return;
-  const uniqueSources = Array.from(new Set(questions.map(q => q.source).filter(Boolean))) as string[];
+  const uniqueSources = Array.from(new Set(questions.map(q => q.sourceLabel ?? q.source).filter(Boolean))) as string[];
 
   // Helper: escape HTML tags but preserve LaTeX dollar-sign delimiters for KaTeX auto-render
   const escapeHtml = (str: string) => str
