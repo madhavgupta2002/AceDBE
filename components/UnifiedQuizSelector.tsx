@@ -365,12 +365,27 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
     </div>
   );
 
-  /** One card for a kind of set that several batches have separately (e.g. Module Quizzes for Batch 1 and Batch 2). */
-  const renderBatchGroup = (label: string, sets: SetWithModules[]) => {
+  /**
+   * One card holding several sets as rows: batch siblings in Course Quizzes ("Module Quizzes" → Batch 1 / Batch 2)
+   * and all past papers in PYQ. The title circle selects every row; each row has its own circle, chips and actions.
+   */
+  const renderGroupCard = ({
+    cardKey,
+    label,
+    countText,
+    sets,
+    rowLabel,
+  }: {
+    cardKey: string;
+    label: string;
+    countText: string;
+    sets: SetWithModules[];
+    rowLabel: (set: SetWithModules) => string;
+  }) => {
     const full = sets.every(isSetFullySelected);
     const partial = !full && sets.some(s => isSetFullySelected(s) || isSetPartiallySelected(s));
     return (
-      <div key={`group:${label}`} className="mb-4 sm:mb-6 p-3 sm:p-4 bg-surface-dark/40 border border-surface-border/40 rounded-xl">
+      <div key={cardKey} className="mb-4 sm:mb-6 p-3 sm:p-4 bg-surface-dark/40 border border-surface-border/40 rounded-xl">
         <button
           onClick={() => toggleGroup(sets)}
           aria-pressed={full}
@@ -379,13 +394,14 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
         >
           {selectionDot(full, partial, 'md')}
           <span className="truncate">{label}</span>
-          <span className="text-xs font-medium text-slate-400 shrink-0">· {sets.length} batches</span>
+          <span className="text-xs font-medium text-slate-400 shrink-0">· {countText}</span>
         </button>
         <div className="ml-4 sm:ml-6 flex flex-col gap-2">
           {sets.map(set => {
             const setFull = isSetFullySelected(set);
             const setPartial = isSetPartiallySelected(set);
             const hasHistory = setsWithHistory.has(setKey(set.bankType, set.bankName));
+            const showCbt = set.bankType === 'Exam' && !!onStartCbt;
             return (
               <div key={getSetKey(set.bankName, set.bankType)} className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                 <button
@@ -396,11 +412,11 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
                   className="flex items-center gap-2 shrink-0 rounded-full pr-1 hover:opacity-90"
                 >
                   {selectionDot(setFull, setPartial, 'sm')}
-                  <span className={`px-2 py-0.5 rounded-full border text-2xs font-bold tracking-wide ${setFull
+                  <span className={`inline-block min-w-[5.75rem] text-center px-2 py-0.5 rounded-full border text-2xs font-bold tracking-wide whitespace-nowrap ${setFull
                     ? 'border-emerald-600/60 text-emerald-300 bg-emerald-950/40'
                     : 'border-surface-border bg-surface-dark text-slate-400'
                     }`}>
-                    {set.batchGroup?.batch}
+                    {rowLabel(set)}
                   </span>
                 </button>
                 {set.modules.map((module) => (
@@ -413,15 +429,30 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
                     {moduleLabel(module)}
                   </Chip>
                 ))}
-                {hasHistory && (
-                  <button
-                    type="button"
-                    onClick={() => setHistoryFor(set)}
-                    aria-label={`See history for ${set.displayName}`}
-                    className="flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-800/70 hover:bg-slate-700 border border-slate-600/60 text-slate-300 hover:text-white text-xs font-bold transition-colors"
-                  >
-                    <History className="w-3.5 h-3.5" /> History
-                  </button>
+                {(hasHistory || showCbt) && (
+                  <div className="ml-auto flex items-center gap-1.5">
+                    {hasHistory && (
+                      <button
+                        type="button"
+                        onClick={() => setHistoryFor(set)}
+                        aria-label={`See history for ${set.displayName}`}
+                        title="See history"
+                        className="flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-800/70 hover:bg-slate-700 border border-slate-600/60 text-slate-300 hover:text-white text-xs font-bold transition-colors"
+                      >
+                        <History className="w-3.5 h-3.5" /> History
+                      </button>
+                    )}
+                    {showCbt && (
+                      <button
+                        type="button"
+                        onClick={() => onStartCbt?.(set.bankName, set.exam_date || set.displayName)}
+                        aria-label={`Take ${set.displayName} as a CBT exam`}
+                        className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-violet-950/50 hover:bg-violet-600 border border-violet-700/50 text-violet-200 hover:text-white text-xs font-bold transition-colors"
+                      >
+                        <MonitorPlay className="w-3.5 h-3.5" /> CBT
+                      </button>
+                    )}
+                  </div>
                 )}
               </div>
             );
@@ -430,6 +461,30 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
       </div>
     );
   };
+
+  const renderBatchGroup = (label: string, sets: SetWithModules[]) =>
+    renderGroupCard({
+      cardKey: `group:${label}`,
+      label,
+      countText: `${sets.length} batches`,
+      sets,
+      rowLabel: set => set.batchGroup?.batch ?? set.displayName,
+    });
+
+  /** "28 January 2026" / "03 May 2025" → "28 Jan 2026" for the compact row badge. */
+  const shortDate = (label: string) => label.replace(/\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/, m => m.slice(0, 3));
+
+  /** All past papers in one card, newest first; a single paper keeps its own card. */
+  const renderPapers = (sets: SetWithModules[]) =>
+    sets.length < 2
+      ? sets.map(renderSet)
+      : renderGroupCard({
+        cardKey: 'group:pyq',
+        label: 'Past papers',
+        countText: `${sets.length} papers`,
+        sets: [...sets].reverse(),
+        rowLabel: set => shortDate(set.displayName),
+      });
 
   /** Sets in display order, with batch siblings folded into one group at the first one's position. */
   const renderSetsGrouped = (sets: SetWithModules[]) => {
@@ -640,7 +695,7 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
           {examSets.length === 0 ? (
             <p className="text-slate-400 text-sm">No PYQs available</p>
           ) : (
-            examSets.map(renderSet)
+            renderPapers(examSets)
           )}
         </div>
       </div>
