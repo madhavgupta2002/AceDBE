@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Inter, Merriweather, Open_Sans, Lora, Roboto } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import 'katex/dist/katex.min.css';
 import { BatchProvider } from '@/contexts/BatchContext';
@@ -7,29 +7,33 @@ import { AuthProvider } from '@/contexts/AuthContext';
 import Script from 'next/script';
 import { NavigationProgress } from '@/components/NavigationProgress';
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
-const merriweather = Merriweather({
-  subsets: ['latin'],
-  weight: ['300', '400', '700'],
+// Fonts are self-hosted (latin subset, variable woff2 files in app/fonts) so builds never depend on Google Fonts:
+// a bad Google Fonts response once broke `next/font/google` during a Vercel build.
+const inter = localFont({ src: './fonts/inter-variable.woff2', weight: '100 900', variable: '--font-inter' });
+const merriweather = localFont({
+  src: './fonts/merriweather-variable.woff2',
+  weight: '300 900',
   variable: '--font-merriweather',
   display: 'swap',
   preload: false,
 });
-const openSans = Open_Sans({
-  subsets: ['latin'],
+const openSans = localFont({
+  src: './fonts/open-sans-variable.woff2',
+  weight: '300 800',
   variable: '--font-open-sans',
   display: 'swap',
   preload: false,
 });
-const lora = Lora({
-  subsets: ['latin'],
+const lora = localFont({
+  src: './fonts/lora-variable.woff2',
+  weight: '400 700',
   variable: '--font-lora',
   display: 'swap',
   preload: false,
 });
-const roboto = Roboto({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '700'],
+const roboto = localFont({
+  src: './fonts/roboto-variable.woff2',
+  weight: '100 900',
   variable: '--font-roboto',
   display: 'swap',
   preload: false,
