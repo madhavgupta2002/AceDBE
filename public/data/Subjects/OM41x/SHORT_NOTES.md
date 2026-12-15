@@ -4,7 +4,7 @@
 
 ### What is Operations? Importance and Roles of OM
 
-| Term | Course definition |
+| Term | Definition |
 |---|---|
 | **Operations system** | Several **activities** performed to **transform a set of inputs into useful output** using a **transformation process** involving **multiple stakeholders** |
 | **Operations Management (OM)** | A **systematic approach** to address all issues pertaining to an operations system |
@@ -13,8 +13,16 @@
 | **Importance (industry view)** | OM is where **corporate strategy converts into action** in the three spheres of **cost, quality, delivery**; gives **competitive advantage**; without OM performance becomes **unpredictable** |
 | **Trade-offs** | **Quality, cost, delivery, flexibility** are in a "very tight trade-off" (better quality or faster delivery usually costs more) |
 
-- **Issues OM must address:** right **capacity** for demand; **quality assurance** with **predictability** and **early detection of impending problems** (e.g., machine vibrating now → defects half an hour later); **productivity** of processes and people; a well-configured **supply chain**.
-- **Typologies differ:** L&T / BHEL = **turnkey projects**; Toyota = **mass production**; Reliance = **petrochemicals (process)**. Recognise the typology first, then choose tools.
+- **Issues OM must address:**
+  - Right **capacity** for demand.
+  - **Quality assurance** with **predictability** and **early detection of impending problems** (e.g., machine vibrating now → defects half an hour later).
+  - **Productivity** of processes and people.
+  - A well-configured **supply chain**.
+- **Typologies differ:**
+  - L&T / BHEL = **turnkey projects**.
+  - Toyota = **mass production**.
+  - Reliance = **petrochemicals (process)**.
+- Recognise the typology first, then choose tools.
 
 | Layer (linkage of operations with other functions) | Contents |
 |---|---|
@@ -55,6 +63,7 @@
 - **Convention:** machines **grouped by function** = **process (functional) layout**; high-variety configured/customised products → inventory sits in **raw materials and WIP** (not finished goods, which are risky to stock for many variants).
 
 **How to solve this problem type (manufacturing-firm caselet):**
+
 1. **Flow system:** read volume and variety cues. A catalogue of **many standard models with variants / add-ons, made in batches** on functionally grouped machines = **intermittent** (mid volume, mid variety; Feb key). **Each order configured after receipt, jobs wait and take non-standard routes** between departments, and "intermittent" is **not** among the options = **jumbled** (Jun key). Few models, very high volume, balanced stations = continuous / streamlined (never the answer for these firms).
 2. **Layout:** machines **arranged / grouped by function** → **process layout** (product layout = dedicated line for one product).
 3. **Inventory location:** high variety + customisation → stocking finished goods of every variant is risky → inventory piles up in **raw materials + WIP** (jobs queue between departments). Pick the option with **both** RM and WIP, not RM alone or FG.
@@ -156,7 +165,12 @@
 > **CLA:** Defect rate at the assembly line (400 ppm vs 8,900 ppm) directly affects which metric?
 > - **Quality** ✓
 
-**Operational decision → impact pattern**: map each decision to the **one measure it most directly moves**, then pick the option where both D1 and D2 match. Adding people/inspection = **cost ↑**; automation / SOPs / standard work = **quality ↑** and **speed (delivery) ↑**; multiskilling / cross-training = **flexibility ↑** (and quality ↑); dedicated product layout = **flexibility ↓**.
+**Operational decision → impact pattern**: map each decision to the **one measure it most directly moves**, then pick the option where both D1 and D2 match.
+
+- Adding people/inspection = **cost ↑**.
+- Automation / SOPs / standard work = **quality ↑** and **speed (delivery) ↑**.
+- Multiskilling / cross-training = **flexibility ↑** (and quality ↑).
+- Dedicated product layout = **flexibility ↓**.
 
 > **PYQ:** D1: extra technician for daily machine inspections and preventive checks; D2: automated drilling machine replaces manual operation. Impact?
 > - **D1: increase in cost; D2: improvement in quality** ✓
@@ -177,19 +191,29 @@
 | Term | Meaning | Example |
 |---|---|---|
 | **Order qualifiers** | Attributes customers **expect**; **basic measures** needed to get **shortlisted** | Restaurant: tasty food, clean environment, pleasing place |
-| **Order winners** | Attributes that **sufficiently motivate the customer to buy**; **clinch the deal** | (no explicit example in course) |
+| **Order winners** | Attributes that **sufficiently motivate the customer to buy**; **clinch the deal** | — |
 
-- **How to identify important metrics (3 dimensions):** (1) know **what customers want** (IRDA survey: "too expensive" 55–57% and "limited range" ~28–30% → cost, variety); (2) analyse **existing offerings vs competitors** (car: firm's cost ₹7,00,000 vs best ₹5,40,000; delivery 2 weeks vs best 3 days → focus on cost and time); (3) understand **emerging trends** (growing expectations, rapid technology, environment).
-- **Priorities for operations today:** relate operations to customer/market; tolerate **product proliferation**; promote **learning**; **green** practices.
+- **How to identify important metrics (3 dimensions):**
+  1. Know **what customers want** (IRDA survey: "too expensive" 55–57% and "limited range" ~28–30% → cost, variety).
+  2. Analyse **existing offerings vs competitors** (car: firm's cost ₹7,00,000 vs best ₹5,40,000; delivery 2 weeks vs best 3 days → focus on cost and time).
+  3. Understand **emerging trends** (growing expectations, rapid technology, environment).
+- **Priorities for operations today:**
+  - Relate operations to customer/market.
+  - Tolerate **product proliferation**.
+  - Promote **learning**.
+  - Adopt **green** practices.
 
 > **CLA:** What are order qualifying attributes?
 > - **Basic performance measures that customers expect for shortlisting a firm's offering** ✓
 
 ---
 
-### Case Video: Narayana Health (Graded Assessment 1)
+### Case: Narayana Health
 
-- Model: **high-volume, low-cost, specialised cardiac care**; quality from **specialisation and repetition**; cost from **high equipment utilisation**, **frugal innovation** (reusing sterilised clamps) and **economies of scale**; speed from **task specialisation** in pre-op/post-op.
+- Model: **high-volume, low-cost, specialised cardiac care**.
+  - **Quality** from **specialisation and repetition**.
+  - **Cost** from **high equipment utilisation**, **frugal innovation** (reusing sterilised clamps) and **economies of scale**.
+  - **Speed** from **task specialisation** in pre-op/post-op.
 
 > **CLA:** Primary strategic focus of Narayana Health:
 > - **Delivering affordable, high-volume, specialised cardiac care** ✓
@@ -252,8 +276,11 @@ $$\text{Station capacity (per hour)} = \frac{60}{\text{process time (min)}} \tim
 **CLA:** Toy process 8, 12, 20, 10, 5 min. Total throughput time for the first batch?
 
 > *Why: first batch must pass every stage in sequence, so add all times.*
+>
 > $8 + 12 + 20 + 10 + 5 = 55 \text{ min}$
+>
 > **Answer = 55 minutes** ✓
+>
 > *(Do NOT multiply by stations or use the bottleneck; that is cycle time.)*
 
 > **CLA:** Which stage is the bottleneck in the toy process? *(asked twice, incl. "before adding capacity")*
@@ -262,8 +289,11 @@ $$\text{Station capacity (per hour)} = \frac{60}{\text{process time (min)}} \tim
 **CLA:** Cycle time 20 min (painting bottleneck), 8-hour day. Maximum pallets per day?
 
 > *Why: output per hour = 60 / cycle time; scale to the working day.*
+>
 > $60 / 20 = 3 \text{ pallets/hr}$
+>
 > $3 \times 8 = 24 \text{ pallets/day}$
+>
 > **Answer = 24 pallets per day** ✓
 
 > **CLA:** Why is drying a "non-capacity constrained resource"?
@@ -290,6 +320,7 @@ $$\text{Parallel resources: } C = \sum C_i \qquad \text{Batch resource: } C = \f
 | Inspect & pack | 5 | 12 | **25%** | 15 |
 
 **How to solve this problem type (system capacity / bottleneck):**
+
 1. Put every station in the **same unit** (units per hour): capacity given directly, or $60 / \text{minutes per unit} \times$ units of capacity.
 2. **Parallel** machines/workers at one station: **add** them ($12 + 12 = 24$).
 3. **Serial** stations: system capacity = **minimum** of the station capacities. Never add serial stations.
@@ -298,8 +329,11 @@ $$\text{Parallel resources: } C = \sum C_i \qquad \text{Batch resource: } C = \f
 **PYQ:** A production line has three stations with capacities 6, 4 and 5 units/hour. Capacity of the overall system?
 
 > *Why: serial line output is limited by the slowest (bottleneck) station.*
+>
 > $\min(6, 4, 5) = 4$
+>
 > **Answer = 4 units per hour** ✓
+>
 > *(15 = sum is the trap; capacities in series do NOT add.)*
 
 > **CLA/PYQ:** The bottleneck in a process (three-station line) is the step / station that:
@@ -308,26 +342,35 @@ $$\text{Parallel resources: } C = \sum C_i \qquad \text{Batch resource: } C = \f
 **PYQ:** A station has two parallel machines, each 12 units/hr, followed by a station of 18 units/hr. Overall process capacity?
 
 > *Why: parallel machines add; then take the minimum across serial stations.*
+>
 > $\text{Station 1} = 12 + 12 = 24 \text{ units/hr}$
+>
 > $\min(24, 18) = 18$
+>
 > **Answer = 18 units/hour** ✓
+>
 > *(12 = forgetting to add parallel machines; 30 = adding serial stations.)*
 
 **CLA:** Steps: 60, 45, 50 units/hr. Bottleneck? Overall capacity?
 
 > *Why: lowest capacity step limits the line.*
+>
 > $\min(60, 45, 50) = 45$
+>
 > **Answer = Step 2 is the bottleneck; process capacity = 45 units/hour** ✓
 
 **CLA:** Two machines in parallel, each 20 units/hr. Combined capacity?
 
 > $20 + 20 = 40$
+>
 > **Answer = 40 units/hour** ✓
 
 **CLA:** A reactor holds 100 units and each batch takes 2 hours. Capacity per hour?
 
 > *Why: batch resource capacity = units per batch / time per batch.*
+>
 > $100 / 2 = 50$
+>
 > **Answer = 50 units/hour** ✓
 
 > **CLA:** Bottleneck 40 units/hr, all other steps 60 units/hr. Which action increases total capacity?
@@ -336,8 +379,11 @@ $$\text{Parallel resources: } C = \sum C_i \qquad \text{Batch resource: } C = \f
 **CLA:** Cutting 30, Assembly 25, Painting 35, Packaging 40 units/hr. A second assembly line doubles assembly capacity. New bottleneck?
 
 > *Why: recompute capacities after the change and take the new minimum (wandering bottleneck).*
+>
 > $\text{Assembly} = 2 \times 25 = 50$
+>
 > $\min(30, 50, 35, 40) = 30$
+>
 > **Answer = Cutting** ✓
 
 ---
@@ -388,45 +434,64 @@ $$\text{Direct labour cost per unit} = \frac{\text{Wages paid per hour}}{\text{O
 | **Labour utilisation** | Fraction of time workers are **busy** |
 | **Direct labour cost** | Rupees spent on labour per **unit** of output (idle time is also paid) |
 
-**CLA caselet (Table 1):** R1 = 10 min/unit, 2 workers; R2 = 6 min/unit, 1 worker; R3 = 16 min/unit, 3 workers; flow R1 → R2 → R3; demand very high; wage ₹500/hr.
+**CLA caselet:** R1 = 10 min/unit, 2 workers; R2 = 6 min/unit, 1 worker; R3 = 16 min/unit, 3 workers; flow R1 → R2 → R3; demand very high; wage ₹500/hr.
 
 **CLA:** Which resource is the bottleneck? Estimate process capacity.
 
 > *Why: capacity per resource = workers / time; lowest is the bottleneck (NOT the longest per-worker time).*
+>
 > $C_1 = 2/10 = 1/5 = 0.200 \text{ u/min}$
+>
 > $C_2 = 1/6 = 0.167 \text{ u/min}$
+>
 > $C_3 = 3/16 = 0.1875 \text{ u/min}$
+>
 > **Answer = Resource 2 is the bottleneck; process capacity = 1/6 unit/minute (10 units/hr)** ✓
+>
 > *(R2 has the SHORTEST time per unit (6 min) yet is the bottleneck because it has only one worker; R3 is a 16-min trap.)*
 
 **CLA:** If demand is very high, what are flow rate and cycle time?
 
 > *Why: flow rate = min(demand, capacity) = capacity when demand is very high.*
+>
 > $\text{Flow rate} = \min(\text{large}, 1/6) = 1/6 \text{ u/min}$
+>
 > $\text{Cycle time} = 1/(1/6) = 6 \text{ min/unit}$
+>
 > **Answer = Flow rate 1/6 unit/minute; cycle time 6 min/unit** ✓
 
 **CLA:** Estimate the average labour content.
 
 > $10 + 6 + 16 = 32 \text{ min/unit}$
+>
 > **Answer = 32 min/unit** ✓
 
 **CLA:** If demand is very high, what is labour utilisation?
 
 > *Why: labour used per hour / labour available per hour.*
+>
 > $\text{Available} = (2+1+3) \times 60 = 360 \text{ min/hr}$
+>
 > $\text{Used} = 10 \text{ u/hr} \times 32 \text{ min/u} = 320 \text{ min/hr}$
+>
 > $320 / 360 = 0.8889$
+>
 > **Answer = 88.88%** ✓
+>
 > *(Equivalent per cycle: 32 / (6 workers × 6 min) = 32/36.)*
 
 **CLA:** Wage ₹500/hr, demand very high. Cost of direct labour?
 
 > *Why: wages paid per hour / units produced per hour.*
+>
 > $\text{Wages} = 6 \times 500 = \text{Rs. } 3{,}000 \text{ per hour}$
+>
 > $\text{Output} = 10 \text{ units/hr}$
+>
 > $3{,}000 / 10 = 300$
+>
 > **Answer = ₹300 (per unit; the bank option prints "per hour")** ✓
+>
 > *(32/60 × 500 = ₹266.67 is wrong: idle labour is still paid.)*
 
 ---
@@ -444,6 +509,7 @@ $$\text{Average WIP} = \text{Average flow rate (throughput)} \times \text{Averag
 - Little's Law relates inventory, flow rate and flow time. Rearrange: $T = I / R$, $R = I / T$; keep time units consistent.
 
 **How to solve this problem type (Little's Law calculation):**
+
 1. Label the two given values: WIP $I$ (units), flow rate / throughput $R$ (units per time), lead time / flow time $T$ (time).
 2. Convert so the time units match (units/hour with hours, units/day with days).
 3. Missing WIP → $I = R \times T$; missing lead time → $T = I / R$; missing flow rate → $R = I / T$.
@@ -455,14 +521,19 @@ $$\text{Average WIP} = \text{Average flow rate (throughput)} \times \text{Averag
 **PYQ:** Flow rate 10 units/hr, average lead time 5 hours. Average WIP?
 
 > *Why: Little's Law, I = R × T.*
+>
 > $I = 10 \times 5 = 50$
+>
 > **Answer = 50 units** ✓
+>
 > *(2 units = dividing instead of multiplying.)*
 
 **PYQ:** Average WIP 40 units, average flow rate 8 units/hr. Average lead time?
 
 > *Why: T = I / R.*
+>
 > $T = 40 / 8 = 5$
+>
 > **Answer = 5 hours** ✓
 
 ---
@@ -475,19 +546,32 @@ $$\text{Average WIP} = \text{Average flow rate (throughput)} \times \text{Averag
 
 - **Definition:** **internal/local performance looks good**, but **external results** (order winning, customer satisfaction, business growth) **remain poor**; apparent productivity gains in some areas do **not translate into business gains**.
 
-- **Symptoms:** **high inventory but market shortages**; **enough manpower but excessive delays**; CRM in place but slow response; **low labour cost but not low cost of delivered products**; large offerings but customers unhappy.
+- **Symptoms:**
+  - **High inventory but market shortages**.
+  - **Enough manpower but excessive delays**.
+  - CRM in place but slow response.
+  - **Low labour cost but not low cost of delivered products**.
+  - Large offerings but customers unhappy.
 
-| Root of the paradox | Course illustration |
+| Root of the paradox | Illustration |
 |---|---|
 | **Bad manufacturing system** | Company C: avg distance per item 348 m (A) to **959 m (C)** |
 | **Bad business process** | Company A: special orders, **order handling 71.2 days (39.6%) + scheduling 79.2 days (44.1%)**, production only 3.1 days |
 | **Bad organisation structure** | Company D: order intake 2 weeks via branch → HQ → design → planning → costing; customers closed deals with competitors |
 
-| Item | Course statement |
+| Item | Statement |
 |---|---|
 | **Inferences** | Excellent in some parameters but not in **order winning**; no business growth; **profitless turnover**; **piece-meal improvements are no good** |
 | **What contributes to productivity** | Output/input is a **local** measure; replace "output" with **"useful output"**; only improvements that contribute to **order winning** create useful output; order winning is decided by the **end customer** |
-| **Causes** | (1) **Piece-meal excellence** – **local optima ≠ global optima**; (2) productivity is **moderated by the supply chain**; (3) **yesterday's order winners become today's order qualifiers** (changing customer preferences, market change e.g. quality in the 80s, new technologies) |
+
+**Causes:**
+
+1. **Piece-meal excellence** – **local optima ≠ global optima**.
+2. Productivity is **moderated by the supply chain**.
+3. **Yesterday's order winners become today's order qualifiers** (changing customer preferences, market change e.g. quality in the 80s, new technologies).
+
+| Principle | Statement |
+|---|---|
 | **Rule 1** | **What creates value alone contributes to productivity**; the rest is cost / waste |
 | **Rule 2** | **Locus of reference for value = the customer** |
 | **Rule 3** | **Multiple entities** contribute to value creation for the ultimate customer |
@@ -584,7 +668,7 @@ $$\text{Average WIP} = \text{Average flow rate (throughput)} \times \text{Averag
 > - **The number of Kanban cards controlling inventory flow** ✓
 >
 > **CLA:** Components of a JIT system (multi-select):
-> - **Set-up time reduction, Quality circles, Pull scheduling** ✓ *(bank key A, C, D; benchmarking excluded. Course slide lists quality circles among the TQM tools, so the strict JIT elements are set-up reduction and pull scheduling)*
+> - **Set-up time reduction, Quality circles, Pull scheduling** ✓ *(bank key A, C, D; benchmarking excluded. Quality circles are usually listed among the TQM tools, so the strict JIT elements are set-up reduction and pull scheduling)*
 
 ---
 
@@ -663,7 +747,7 @@ $$\text{Lead time to work content ratio} = \frac{\text{Total lead time}}{\text{V
 
 ### Projects: Definition, Goals, Overruns, Life Cycle
 
-| Item | Course content |
+| Item | Content |
 |---|---|
 | **Operations vs projects** | Operations = **ongoing, repetitive** (DMRC running trains, ticketing, regular maintenance). Projects = **temporary, unique**, clear start and end (new corridors, route extensions, station upgrades, new signalling tech) |
 | **Goals** | **Delivery** (due date), **Cost** (budget), **Quality** (specs), **Flexibility** (adapt to changing requirements without hurting D, C, Q) |
@@ -701,7 +785,7 @@ $$\text{Slack} = LF - EF = LS - ES$$
 | **Start activities** | No predecessor (start at time 0) |
 
 - **Two methods:** forward + backward pass, **or** list every path and take the longest. **Gantt chart:** time on x-axis, activities on y-axis; critical activities run back-to-back; also shows **which activities run in parallel** (need parallel resources/teams).
-- **Course example (TJ):** A6, B(A)4, C(B)7, D(A)2, E(D)4, F(E)10, G2, H(G)10, I(H,J)6, J13, K(A)9, L(C,K)3, M(I,L)5. Paths: **A-B-C-L-M = 25 (CP)**, J-I-M 24, A-K-L-M 23, G-H-I-M 23, A-D-E-F 22. Slacks: D, E, F = 3; G, H, K = 2; I, J = 1.
+- **Example (TJ):** A6, B(A)4, C(B)7, D(A)2, E(D)4, F(E)10, G2, H(G)10, I(H,J)6, J13, K(A)9, L(C,K)3, M(I,L)5. Paths: **A-B-C-L-M = 25 (CP)**, J-I-M 24, A-K-L-M 23, G-H-I-M 23, A-D-E-F 22. Slacks: D, E, F = 3; G, H, K = 2; I, J = 1.
 
 > **CLA:** Primary purpose of calculating slack:
 > - **Identify which activities can be safely delayed or rescheduled without affecting the project deadline** ✓
@@ -713,6 +797,7 @@ $$\text{Slack} = LF - EF = LS - ES$$
 > - **Resources must be carefully managed across multiple paths to avoid delays** ✓
 
 **How to solve this problem type (project network caselet):**
+
 1. From the predecessor table, write each activity's **immediate successors** (reverse the arrows). Activities with no predecessor = **start activities**; activity with ≥2 predecessors = **merge point**; the merge point feeding the finish = **final merge point**; activity with ≥2 successors = burst point.
 2. **Forward pass:** $ES = 0$ for start activities; $EF = ES + t$; at a merge, $ES = \max(EF \text{ of predecessors})$. Project duration = largest EF.
 3. **Backward pass:** $LF$ of end activity = project duration; $LS = LF - t$; at a burst, $LF = \min(LS \text{ of successors})$.
@@ -745,8 +830,11 @@ $$\text{Slack} = LF - EF = LS - ES$$
 **PYQ:** Which set of activities most needs close monitoring to avoid cumulative delays?
 
 > *Why: list path lengths; every zero-slack path is critical.*
+>
 > $A\text{-}B\text{-}E\text{-}G\text{-}H\text{-}J = 2+3+3+6+3+2 = 19$
+>
 > $A\text{-}C\text{-}G\text{-}H\text{-}J = 2+6+6+3+2 = 19$
+>
 > **Answer = Both A→B→E→G→H→J and A→C→G→H→J** ✓
 
 > **PYQ:** Activity F has a slack of 1 week. Best explanation:
@@ -755,7 +843,9 @@ $$\text{Slack} = LF - EF = LS - ES$$
 **PYQ:** If activity C is delayed by 2 weeks, effect on project duration?
 
 > *Why: C is on critical path A-C-G-H-J (slack 0), so the full delay passes to the finish.*
+>
 > $19 + 2 = 21$
+>
 > **Answer = Increases by 2 weeks** ✓
 
 > **PYQ:** J depends on H and I. If I is delayed 3 weeks but has 7 weeks slack, impact?
@@ -802,9 +892,13 @@ $$\text{Slack} = LF - EF = LS - ES$$
 **PYQ:** If the manager can crash only one activity to cut completion time most effectively (options B, G, J, F), best candidate?
 
 > *Why: crash only critical activities; J is critical AND lies on every path, so its reduction is not capped by a parallel path becoming critical.*
+>
 > $\text{CP} = B\text{-}D\text{-}F\text{-}I\text{-}J = 4+5+3+5+3 = 20$
+>
 > $\text{G: slack 6 (not critical)}; \text{ B, F: critical but next path A-C-E-I-J} = 17 \text{ limits the gain to 3 weeks}$
+>
 > **Answer = J** ✓
+>
 > *(Never crash a slack activity like G: zero time saved.)*
 
 **CLA network caselet:** A–8; B(A)–3; C(A)–6; D(A)–4; E(B)–5; F(B)–4; G(C,E)–6; H(D)–6; I(F)–6; J(D)–4; K(G,H,I)–3; L(J,K)–3.
@@ -812,9 +906,13 @@ $$\text{Slack} = LF - EF = LS - ES$$
 **CLA:** Identify the critical path.
 
 > *Why: enumerate all paths, longest = critical.*
+>
 > $A\text{-}B\text{-}E\text{-}G\text{-}K\text{-}L = 8+3+5+6+3+3 = 28$
+>
 > $A\text{-}B\text{-}F\text{-}I\text{-}K\text{-}L = 27; \ A\text{-}C\text{-}G\text{-}K\text{-}L = 26; \ A\text{-}D\text{-}H\text{-}K\text{-}L = 24; \ A\text{-}D\text{-}J\text{-}L = 19$
+>
 > **Answer = A → B → E → G → K → L (28 weeks)** ✓
+>
 > *(Bank explanation prints A-D-J-L = 15; correct is 8+4+4+3 = 19. Key unaffected.)*
 
 > **CLA:** If A is delayed by 2 weeks:
@@ -826,13 +924,15 @@ $$\text{Slack} = LF - EF = LS - ES$$
 **CLA:** F is delayed by 3 weeks and has slack of only 1 week. Project finish?
 
 > *Why: slack absorbs 1 week; the excess passes through.*
+>
 > $3 - 1 = 2 \text{ weeks late}; \ A\text{-}B\text{-}F\text{-}I\text{-}K\text{-}L = 27 + 3 = 30$
+>
 > **Answer = Extended by at least 2 weeks** ✓
 
 > **CLA:** L has Finish-to-Start links with J and K. J on time, K delayed 4 weeks. Earliest L can start?
 > - **After K finishes** ✓
 
-**CLA mini-network (image data):** A–3 (none); B(A)–2; C(A)–4; D(B,C)–3 (days).
+**CLA mini-network:** A–3 (none); B(A)–2; C(A)–4; D(B,C)–3 (days).
 
 > **CLA:** Correct network diagram:
 > - **A → B → D and A → C → D** ✓ *(A branches to B and C, both merge into D)*
@@ -840,14 +940,19 @@ $$\text{Slack} = LF - EF = LS - ES$$
 **CLA:** Early start and early finish of D?
 
 > *Why: ES at a merge = max EF of predecessors.*
+>
 > $EF_B = 3 + 2 = 5; \ EF_C = 3 + 4 = 7$
+>
 > $ES_D = \max(5, 7) = 7; \ EF_D = 7 + 3 = 10$
+>
 > **Answer = ES = 7, EF = 10** ✓
 
 **CLA:** Slack of B? Critical path?
 
 > $A\text{-}C\text{-}D = 3+4+3 = 10; \ A\text{-}B\text{-}D = 3+2+3 = 8$
+>
 > $\text{Slack}_B = LS - ES = 5 - 3 = 2$
+>
 > **Answer = Slack of B = 2 days; critical path = A → C → D** ✓
 
 ---
@@ -863,9 +968,14 @@ $$\text{Slack} = LF - EF = LS - ES$$
 
 $$\text{Net gain of crashing 1 week} = \text{Indirect (overhead) saving per week} - \text{Crash cost of the cheapest way to cut every critical path by 1 week}$$
 
-- **Crashing rules:** crash **only critical-path activities**; pick the **lowest crash cost per week**; when several critical paths exist, cut **each** by 1 unit (look for a shared activity); recompute paths after every step; **stop when crash cost > overhead saving** or activities hit crash time.
+- **Crashing rules:**
+  - Crash **only critical-path activities**.
+  - Pick the **lowest crash cost per week**.
+  - When several critical paths exist, cut **each** by 1 unit (look for a shared activity).
+  - Recompute paths after every step.
+  - **Stop when crash cost > overhead saving** or activities hit crash time.
 
-**Course example (TJ):** network above (CP 25), crash costs per week: B 700 (to 2), C 500 (to 5), F 500 (to 7), H 200 (to 8), I 700 (to 4), J 400 (to 10), K 500 (to 6), L 300 (to 2); A, D, E, G, M cannot be crashed; overhead saving ₹1,000/week.
+**Example (TJ):** network above (CP 25), crash costs per week: B 700 (to 2), C 500 (to 5), F 500 (to 7), H 200 (to 8), I 700 (to 4), J 400 (to 10), K 500 (to 6), L 300 (to 2); A, D, E, G, M cannot be crashed; overhead saving ₹1,000/week.
 
 | Step | Critical path(s) | Crash | Cost | Net gain | Duration |
 |---|---|---|---|---|---|
@@ -884,27 +994,34 @@ $$\text{Net gain of crashing 1 week} = \text{Indirect (overhead) saving per week
 > **CLA:** Why crash only critical-path activities, not those with slack?
 > - **Only critical-path activities determine project duration and therefore indirect-cost savings** ✓
 
-**CLA crashing data (image):** A 3 → 2 days (cost 400); B(A) 2 → 1 (350); C(A) 4 → 2 (800); D(B,C) 3 → 2 (450). Normal CP A-C-D = 10, A-B-D = 8.
+**CLA crashing data:** A 3 → 2 days (cost 400); B(A) 2 → 1 (350); C(A) 4 → 2 (800); D(B,C) 3 → 2 (450). Normal CP A-C-D = 10, A-B-D = 8.
 
 **CLA:** Project time saved if only A is crashed by 1 day? If only B is crashed by 1 day?
 
 > *Why: A lies on every path (incl. the critical one); B lies only on the non-critical path with 2 days slack.*
+>
 > $\text{Crash A: } A\text{-}C\text{-}D = 2+4+3 = 9 \Rightarrow 1 \text{ day saved}$
+>
 > $\text{Crash B: } A\text{-}B\text{-}D = 3+1+3 = 7, \text{ CP still } 10 \Rightarrow 0$
+>
 > **Answer = A: 1 day; B: zero days** ✓
 
-**CLA quiz network (End-of-Module-2):** A–6 (crash 5); B–4 (3); C(A)–5 (NA); D(B)–3 (NA); E(C)–4 (2); F(D)–4 (2); G(C)–4 (3); H(D)–9 (6); I(E,F)–2 (NA); J(G,H,I)–3 (2). Paths: **A-C-E-I-J = 20 (CP)**, B-D-H-J = 19, A-C-G-J = 18, B-D-F-I-J = 16.
+**CLA network caselet (crash limit in brackets; NA = cannot be crashed):** A–6 (crash 5); B–4 (3); C(A)–5 (NA); D(B)–3 (NA); E(C)–4 (2); F(D)–4 (2); G(C)–4 (3); H(D)–9 (6); I(E,F)–2 (NA); J(G,H,I)–3 (2). Paths: **A-C-E-I-J = 20 (CP)**, B-D-H-J = 19, A-C-G-J = 18, B-D-F-I-J = 16.
 
 **CLA:** Activity E is crashed by exactly 1 week (4 → 3). Effect on the schedule?
 
 > *Why: recompute paths through E, then compare with the next-longest path.*
+>
 > $A\text{-}C\text{-}E\text{-}I\text{-}J = 6+5+3+2+3 = 19$
+>
 > $B\text{-}D\text{-}H\text{-}J = 4+3+9+3 = 19$
+>
 > **Answer = Duration falls by 1 week (20 → 19) with two critical paths: A–C–E–I–J and B–D–H–J** ✓
 
 **CLA:** F is delayed by exactly 2 weeks. Effect on project duration?
 
 > $\text{Slack}_F = 20 - (4+3+4+2+3) = 20 - 16 = 4 \geq 2$
+>
 > **Answer = Project duration remains unchanged** ✓
 
 > **CLA:** Which strategy most effectively reduces project duration here?
@@ -913,7 +1030,9 @@ $$\text{Net gain of crashing 1 week} = \text{Indirect (overhead) saving per week
 **CLA:** A is crashed 6 → 5 weeks for ₹5,000 extra direct cost, cutting duration by 1 week; overheads ₹6,000/week. Impact on total cost?
 
 > *Why: compare indirect saving with added direct cost.*
+>
 > $\text{Net} = 6{,}000 - 5{,}000 = +1{,}000$
+>
 > **Answer = Total cost decreases because indirect savings (₹6,000) exceed added direct cost (₹5,000)** ✓
 
 ---
@@ -1055,7 +1174,7 @@ $$Q_{EOQ} = \sqrt{\frac{2DS}{H}} \qquad \text{Reorder point } ROP = d \times L \
 | **H ↑** | **EOQ ↓** (demand unaffected) |
 | **ROP** | Same daily demand → **longer lead time = higher ROP** |
 
-- **Textbook example:** D = 10,000; S = 200; unit cost 400; H = 16% × 400 = **64**. EOQ = √(2 × 10,000 × 200 / 64) = **250**; orders = **40**; 320 working days → **order every 8 days**; ordering 8,000 + holding 125 × 64 = 8,000 → **total 16,000**.
+- **Example:** D = 10,000; S = 200; unit cost 400; H = 16% × 400 = **64**. EOQ = √(2 × 10,000 × 200 / 64) = **250**; orders = **40**; 320 working days → **order every 8 days**; ordering 8,000 + holding 125 × 64 = 8,000 → **total 16,000**.
 
 > **CLA:** In the EOQ model, when the unit cost of carrying inventory increases: *(asked twice)*
 > - **EOQ decreases** ✓
@@ -1063,33 +1182,47 @@ $$Q_{EOQ} = \sqrt{\frac{2DS}{H}} \qquad \text{Reorder point } ROP = d \times L \
 **CLA:** Annual demand 40,000 units at ₹450 each; ordering cost ₹600; carrying cost ₹100/unit/yr. Optimal order quantity?
 
 > *Why: EOQ balances ordering and holding; unit price does not enter.*
+>
 > $Q = \sqrt{\frac{2 \times 40{,}000 \times 600}{100}} = \sqrt{4{,}80{,}000} = 692.8$
+>
 > **Answer = 693 units** ✓
 
 **CLA:** Daily demand 200 units, lead time 2 days, 25 working days/month; ordering cost ₹300; carrying cost ₹150/unit/yr. How frequently should orders be placed?
 
 > *Why: annualise demand (H is annual), find EOQ, then divide by daily demand.*
+>
 > $D = 200 \times 25 \times 12 = 60{,}000$
+>
 > $Q = \sqrt{\frac{2 \times 60{,}000 \times 300}{150}} = \sqrt{2{,}40{,}000} = 489.9$
+>
 > $Q / d = 489.9 / 200 = 2.45$
+>
 > **Answer = Every 2.45 working days** ✓
+>
 > *(Lead time affects WHEN (ROP = 400), not how often.)*
 
 **CLA:** Excel Toys: 4 t/day, 250 days/yr, ₹2,000/t, ordering ₹2,000/order, carrying ₹400/t/yr. Total annual holding cost of the EOQ plan?
 
 > $D = 4 \times 250 = 1{,}000 \text{ t}$
+>
 > $Q = \sqrt{\frac{2 \times 1{,}000 \times 2{,}000}{400}} = \sqrt{10{,}000} = 100 \text{ t}$
+>
 > $\text{Holding} = \frac{100}{2} \times 400 = 20{,}000$
+>
 > **Answer = ₹20,000** ✓
+>
 > *(Check: ordering = 10 × 2,000 = 20,000 = holding.)*
 
 **CLA:** Excel Toys reduces ordering cost by 20%. New EOQ?
 
 > $S = 0.8 \times 2{,}000 = 1{,}600$
+>
 > $Q = \sqrt{\frac{2 \times 1{,}000 \times 1{,}600}{400}} = \sqrt{8{,}000} = 89.44$
+>
 > **Answer = 89.44 tonnes** ✓
 
 **How to solve this problem type (two-supplier EOQ / ROP caselet):**
+
 1. **Compare suppliers:** unit price and lead time only. e.g. S2 = **lower price, longer lead time** → "lower-cost, longer lead-time supplier".
 2. **Annual demand:** $D = d \times 365$ (use the days given; 100 × 365 = 36,500; 80 × 365 = 29,200).
 3. **Ordering cost S per supplier** = every cost incurred **once per order**: vehicle trip / transport per order for S1, staff visit / staff time per order for S2. "Phone call free" or "no order-processing charge" does **not** make S = 0. $H$ = holding cost per kg per **year** (same for both).
@@ -1106,25 +1239,33 @@ $$Q_{EOQ} = \sqrt{\frac{2DS}{H}} \qquad \text{Reorder point } ROP = d \times L \
 **PYQ:** Annual demand for rice?
 
 > $D = 100 \times 365 = 36{,}500$
+>
 > **Answer = 36,500 kg** ✓
 
 **PYQ:** Order quantity that minimises total annual inventory cost from S1?
 
 > *Why: the ₹100 vehicle trip is incurred per order, so it is the ordering cost S.*
+>
 > $Q = \sqrt{\frac{2 \times 36{,}500 \times 100}{2}} = \sqrt{36{,}50{,}000} = 1{,}910.5$
+>
 > **Answer = 1,910 kg** ✓
+>
 > *(Taking S = 0 because "the phone call is free" is the trap.)*
 
 **PYQ:** Order quantity that minimises total annual inventory cost from S2?
 
 > $Q = \sqrt{\frac{2 \times 36{,}500 \times 81}{2}} = \sqrt{29{,}56{,}500} = 1{,}719.4$
+>
 > **Answer = 1,720 kg** ✓
 
 **PYQ:** For which supplier will the reorder point be higher, and why?
 
 > *Why: ROP = daily demand × lead time; demand is the same.*
+>
 > $ROP_{S1} = 100 \times 5 = 500 \text{ kg}; \ ROP_{S2} = 100 \times 8 = 800 \text{ kg}$
+>
 > **Answer = Supplier S2, because longer lead time requires more inventory to cover demand** ✓
+>
 > *(Follow-up if asked: TAC S1 = 3,65,000 + √(2 × 36,500 × 100 × 2) ≈ ₹3,68,821; TAC S2 = 3,46,750 + √(2 × 36,500 × 81 × 2) ≈ ₹3,50,189 → S2 cheaper.)*
 
 **PYQ (Caselet): Bakery flour** – 80 kg/day, 365 days; holding ₹4/kg/yr. **S1:** ₹20/kg, no order-processing charge but **transport ₹144 per order/trip**, lead time **4 days**. **S2:** ₹19/kg, free delivery, staff time **₹100 per order**, lead time **7 days**.
@@ -1135,24 +1276,31 @@ $$Q_{EOQ} = \sqrt{\frac{2DS}{H}} \qquad \text{Reorder point } ROP = d \times L \
 **PYQ:** Annual demand for flour?
 
 > $D = 80 \times 365 = 29{,}200$
+>
 > **Answer = 29,200 kg** ✓
 
 **PYQ:** EOQ from S1?
 
 > $Q = \sqrt{\frac{2 \times 29{,}200 \times 144}{4}} = \sqrt{21{,}02{,}400} = 1{,}450$
+>
 > **Answer = 1,450 kg** ✓
 
 **PYQ:** If the bakery buys from S2 at EOQ, average inventory is:
 
 > *Why: average cycle inventory in EOQ = Q/2.*
+>
 > $Q_{S2} = \sqrt{\frac{2 \times 29{,}200 \times 100}{4}} = \sqrt{14{,}60{,}000} = 1{,}208.3$
+>
 > $Q/2 = 604.2$
+>
 > **Answer = 604 kg** ✓
+>
 > *(1,208 is the EOQ itself, not the average.)*
 
 **PYQ:** Which supplier has the higher reorder point, and why?
 
 > $ROP_{S1} = 80 \times 4 = 320 \text{ kg}; \ ROP_{S2} = 80 \times 7 = 560 \text{ kg}$
+>
 > **Answer = S2, because lead time is longer** ✓
 
 ---
@@ -1182,7 +1330,7 @@ $$Q_{EPQ} = \sqrt{\frac{2DS}{H\left(1 - \frac{\bar{d}}{\bar{c}}\right)}}$$
 | **Sensitivities** | D ↑ or S ↑ → EPQ ↑; H ↑ → EPQ ↓; **capacity $\bar{c}$ ↑ → EPQ ↓** |
 | **EPQ ≥ EOQ** | For the same D, S, H, since $1 - \bar{d}/\bar{c} < 1$ |
 
-- **Course example:** D = 60,000/yr, 300 days → $\bar{d}$ = 200/day; $\bar{c}$ = 1,000/day; S = ₹6,000; H = ₹12. EPQ = √(2 × 60,000 × 6,000 / (12 × 0.8)) = **8,660**; set-up cost = holding cost ≈ **₹41,570**; run time = 8,660 / 1,000 = **8.66 days**.
+- **Example:** D = 60,000/yr, 300 days → $\bar{d}$ = 200/day; $\bar{c}$ = 1,000/day; S = ₹6,000; H = ₹12. EPQ = √(2 × 60,000 × 6,000 / (12 × 0.8)) = **8,660**; set-up cost = holding cost ≈ **₹41,570**; run time = 8,660 / 1,000 = **8.66 days**.
 
 > **CLA:** In the EPQ model, which statement is TRUE?
 > - **Production and demand occur simultaneously** ✓
@@ -1196,9 +1344,13 @@ $$Q_{EPQ} = \sqrt{\frac{2DS}{H\left(1 - \frac{\bar{d}}{\bar{c}}\right)}}$$
 **CLA:** GreenTech: annual demand 48,000; production rate 2,40,000/yr; set-up ₹1,800/run; holding ₹10/unit/yr; 300 days. Optimal production lot size?
 
 > *Why: in-house production with simultaneous consumption → EPQ; the d/c ratio can use annual rates.*
+>
 > $1 - \frac{48{,}000}{2{,}40{,}000} = 1 - 0.2 = 0.8$
+>
 > $Q = \sqrt{\frac{2 \times 48{,}000 \times 1{,}800}{10 \times 0.8}} = \sqrt{2{,}16{,}00{,}000} = 4{,}647.6$
+>
 > **Answer = 4,648 units** ✓
+>
 > *(Plain EOQ gives 4,157, the trap when the (1 − d/c) factor is forgotten.)*
 
 ---
@@ -1226,7 +1378,7 @@ $$Q_{EPQ} = \sqrt{\frac{2DS}{H\left(1 - \frac{\bar{d}}{\bar{c}}\right)}}$$
 
 ### Six Sigma: Need, PPM and DPMO
 
-| Item | Course content |
+| Item | Content |
 |---|---|
 | **Six sigma** | Mechanism to deliver **near-zero defects** using **principles of process control**; disciplined, structured, a trajectory to an unambiguous destination; pioneered by **Motorola and GE**; **Mumbai dabbawalas** (2,00,000 tiffins/day) cited at six-sigma level |
 | **Defect** | **Unacceptable state** of a product/service **for a customer**; six sigma makes it an **extraordinarily rare event** |
@@ -1248,7 +1400,7 @@ $$DPMO = \frac{d}{k \times n} \times 10^6$$
 > - **Quality issues** ✓
 >
 > **CLA:** "Manufacturing firms measure defects in terms of defects per million opportunities."
-> - **True** ✓ *(bank key; course pairs PPM with manufacturing and DPMO with services)*
+> - **True** ✓ *(bank key; PPM is used in manufacturing and DPMO in services)*
 
 ---
 
@@ -1394,7 +1546,12 @@ $$DPMO = \frac{d}{k \times n} \times 10^6$$
 | **Variable based** | Detailed measurement (length, diameter, **weight, time**) | Expensive, time-consuming; **wealth of information** | **X̄ chart** (mean), **R chart** (dispersion) |
 
 - **Example (admission time, VOC 20 ± 6 min):** count cases over 26 min (7 of 100 = 7%) → attribute; record actual times (24.95, 21.87, …) → variable.
-- **Steps to set up a control chart:** (1) choose characteristic, (2) choose measurement method, (3) choose chart, (4) **decide sampling plan**, (5) collect data & **establish control limits**, then plot & analyse.
+- **Steps to set up a control chart:**
+  1. Choose characteristic.
+  2. Choose measurement method.
+  3. Choose chart.
+  4. **Decide sampling plan**.
+  5. Collect data & **establish control limits**, then plot & analyse.
 
 | Situation (bank questions) | Chart |
 |---|---|
@@ -1464,13 +1621,17 @@ $$UCL_R = D_4\bar{R} \qquad LCL_R = D_3\bar{R}$$
 **CLA:** D₃ = 0 and D₄ = 2.114 for n = 5; R̄ = 4. Control limits for the R chart?
 
 > $UCL_R = 2.114 \times 4 = 8.456; \ LCL_R = 0 \times 4 = 0$
+>
 > **Answer = LCL = 0, UCL = 8.456** ✓
 
 **CLA:** A₂ = 0.577, R̄ = 4, X̄̄ = 25. UCL and LCL of the X̄ chart?
 
 > *Why: X̄ limits use A₂ × R̄ around the grand mean.*
+>
 > $A_2\bar{R} = 0.577 \times 4 = 2.308$
+>
 > $UCL = 25 + 2.308 = 27.308; \ LCL = 25 - 2.308 = 22.692$
+>
 > **Answer = UCL = 27.3, LCL = 22.7** ✓
 
 ---
@@ -1492,9 +1653,11 @@ $$UCL_p = \bar{p} + 3\sigma_p \qquad LCL_p = \max(0, \ \bar{p} - 3\sigma_p) \qqu
 **CLA:** p̄ = 0.05, n = 100. Formula for σₚ?
 
 > $\sigma_p = \sqrt{\frac{0.05(1 - 0.05)}{100}}$
+>
 > **Answer = √[0.05(1 − 0.05)/100]** ✓
 
 **How to solve this problem type (p-chart sample conclusion):**
+
 1. Convert the named sample's **count** to a **proportion**: $p_i = \text{defectives}_i / n$ (n = units per sample).
 2. If limits are given, use them. If not: $\bar{p} = \text{total defectives} / (m \times n)$ for m samples, $\sigma_p = \sqrt{\bar{p}(1-\bar{p})/n}$, $UCL = \bar{p} + 3\sigma_p$, $LCL = \max(0, \bar{p} - 3\sigma_p)$.
 3. Compare: $LCL \le p_i \le UCL$ → **within limits** (in control, common-cause variation only); $p_i > UCL$ → above UCL (assignable cause); $p_i < LCL$ → below LCL.
@@ -1503,15 +1666,21 @@ $$UCL_p = \bar{p} + 3\sigma_p \qquad LCL_p = \max(0, \ \bar{p} - 3\sigma_p) \qqu
 **PYQ:** (Feb 2026) p-chart, 20 samples of 100; stated total 215, p̄ = 0.1075, UCL = 0.20, LCL = 0.015. Sample 18 has 15 defectives. Conclusion?
 
 > *Why: plot the sample's proportion, not its count, against the limits.*
+>
 > $\sigma_p = \sqrt{0.1075 \times 0.8925 / 100} = 0.0310; \ UCL = 0.1075 + 0.0929 = 0.200; \ LCL = 0.015$ ✓ (stated limits consistent with p̄)
+>
 > $p_{18} = 15/100 = 0.15; \ 0.015 < 0.15 < 0.20$
+>
 > **Answer = Sample 18 lies within the control limits** ✓
+>
 > *(The printed table actually sums to 202 (p̄ = 0.101, limits 0.191 / 0.011); sample 18 is inside either way.)*
 
 **PYQ:** (Jun 2026) p-chart, 20 samples of 90; stated total 206, p̄ = 0.1144, UCL = 0.200, LCL = 0.027. Sample 20 has 9 defectives. Conclusion?
 
 > $p_{20} = 9/90 = 0.10; \ 0.027 < 0.10 < 0.200$
+>
 > **Answer = Sample 20 lies within the control limits** ✓
+>
 > *(Recomputed from p̄ = 0.1144, n = 90: σ = 0.0336, UCL = 0.215, LCL = 0.014; the table sums to 202. The point is inside under every version, so the key holds. Don't compare the count 9 with the limits.)*
 
 ---
@@ -1534,12 +1703,15 @@ $$\bar{c} = \frac{\sum c_i}{m} \qquad \sigma_c = \sqrt{\bar{c}} \qquad UCL_c = \
 **CLA:** Average defect count per unit c̄ = 9. Control limits?
 
 > $UCL = 9 + 3\sqrt{9} = 9 + 9 = 18$
+>
 > $LCL = 9 - 9 = 0$
+>
 > **Answer = UCL = 18, LCL = 0** ✓
 
 **CLA:** Textile problem: average defects per unit = 4. UCL using 3-sigma limits?
 
 > $UCL = \bar{c} + 3\sqrt{\bar{c}} = 4 + 3\sqrt{4} = 10$
+>
 > **Answer = 4 + 3√4** ✓
 
 > **CLA:** A point above the UCL in a c-chart indicates:
@@ -1622,12 +1794,16 @@ $$C_p = \frac{USL - LSL}{6\sigma} \qquad C_{pk} = \min\left(\frac{USL - \mu}{3\s
 > **PYQ:** Correct statement about Cpk:
 > - **Higher Cpk indicates the process is closer to target and within specs** ✓
 
-**Q:** (Course case, Shakti Foods capability) Mean 0.500 kg, σ = 0.006 kg, specs 0.490–0.510 kg; later mean drifts to 0.505 kg with the same σ. Capability before and after?
+**Q:** (Shakti Foods capability case) Mean 0.500 kg, σ = 0.006 kg, specs 0.490–0.510 kg; later mean drifts to 0.505 kg with the same σ. Capability before and after?
 
 > *Why: original process is centred → Cp; shifted process is off-centre → Cpk (min of the two sides).*
+>
 > $C_p = \frac{0.510 - 0.490}{6 \times 0.006} = \frac{0.020}{0.036} = 0.556$
+>
 > $C_{pk} = \min\left(\frac{0.510 - 0.505}{0.018}, \frac{0.505 - 0.490}{0.018}\right) = \min(0.278, 0.833) = 0.278$
+>
 > **Answer = Original ≈ 0.56; changed ≈ 0.28** ✓
+>
 > *(Off-centring halves capability even though σ is unchanged; remedy: re-centre the mean to 0.500 kg or reduce σ.)*
 
 ---
@@ -1664,7 +1840,7 @@ $$C_p = \frac{USL - LSL}{6\sigma} \qquad C_{pk} = \min\left(\frac{USL - \mu}{3\s
 
 ---
 
-### Case Video: Mumbai Dabbawalas (Graded Assessment 4)
+### Case: Mumbai Dabbawalas
 
 - Deliver **home-cooked meals** to office workers (**2,00,000 tiffins/day** home → office → home) with **six-sigma-level reliability** through **manual coordination, decentralised logistics**, a simple coding system, **standard work and continuous improvement** (no automation/IT).
 

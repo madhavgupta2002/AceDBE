@@ -3,7 +3,7 @@
 | Final exam | Detail |
 |------------|--------|
 | **Pattern** | 10 MCQs + 25 multi-select (exact match) + 30 caselet MCQs; 120 min; 100 marks |
-| **Sources** | Lecture concepts + Robbins & Judge pre-reading (topics marked *Robbins pre-reading*) |
+| **Sources** | Core people-management concepts + Robbins & Judge (topics marked *Robbins pre-reading*) |
 
 ---
 
@@ -51,7 +51,7 @@
 | **Attitudes and beliefs** (middle) | Judgments and convictions | Harder |
 | **Values** (core) | Basic convictions about right and important | **Hardest** |
 
-- **Onion metaphor (the professor's choice):** peel one layer and there is another underneath.
+- **Onion metaphor:** peel one layer and there is another underneath.
 - **Iceberg metaphor:** the small **visible tip = behaviour**; most of the person (beliefs, values) sits **hidden below the water**, so the tip can mislead you.
 - **Why managers need this:** to diagnose employee problems, understand motivation, give feedback that changes behaviour, and tap people's strengths.
 
@@ -70,7 +70,7 @@
 
 - **Behaviour = the external, visible actions of an individual:** how a person talks, walks and engages with a group, plus height, weight, looks, voice, gestures and mannerisms.
 - **Snap judgments:** we infer things about strangers (at a station or airport) from behaviour alone. This is where **biases** come from.
-- **Professor's example:** she labelled a man (now her best friend) "intolerant" after seeing him be firm, almost rude, with a colleague. Years later she learned that colleague had **messed up a project twice**.
+- **Example:** a woman labelled a man (now her best friend) "intolerant" after seeing him be firm, almost rude, with a colleague. Years later she learned that the colleague had **messed up a project twice**.
 - "**I misunderstood you**" = I judged you on your behaviours alone.
 - **Managers must reflect on their own behaviours**, because how they come across matters.
 
@@ -174,7 +174,13 @@
 | **Vikram** | **Recently promoted from within** (structured internal hiring); values **process discipline and visibility**: daily updates, documentation, fewer "distractions" |
 | **Flashpoint** | Rebukes Rohan publicly at a sprint review, then DMs a warning; Rohan feels humiliated and **escalates to HR** |
 
-- **Lenses on the case:** a difference of opinion that facts could settle; a **clash of personalities** (attitudes, beliefs, values); a **conflict of social roles** (peer turned manager); a **power** play; an **absence of clear norms and standards**. At its core: **differences in perception**.
+- **Lenses on the case:**
+  - A difference of opinion that facts could settle
+  - A **clash of personalities** (attitudes, beliefs, values)
+  - A **conflict of social roles** (peer turned manager)
+  - A **power** play
+  - An **absence of clear norms and standards**
+- At its core: **differences in perception**.
 - **Root problem:** a tendency to **evaluate rather than listen with understanding**.
 - **How to retrieve it:** Vikram (as the manager) steps in first. He makes clear the issue is **not personal**, discusses the **lack of norms, rules and principles**, and gets Rohan to **agree on standards and norms** together with the team.
 
@@ -194,7 +200,7 @@
 
 ### Factors Influencing Perception: Perceiver, Target, Situation
 
-| Factor | Elements | Lecture example |
+| Factor | Elements | Example |
 |---|---|---|
 | **Perceiver** | **Attitudes, motives, interests, past experience, expectations** (plus personality and beliefs) | Search engines and social feeds show more of what you like; someone expecting luck notices lotteries |
 | **Target** | **Novelty, motion, sound, size** (very big or very small), **background, contrast**, **similarity to our likes** | Moving jewellery billboard; ads louder than the programme; laptop ads appear everywhere once you want a laptop |
@@ -207,31 +213,34 @@
 
 > **PYQ:** Extremely attractive or unattractive individuals are most likely to be noticed in a group. Why?
 > - **We don't look at targets in isolation** ✓
+>
 > *(Not: past experience, personality, timing of the observation)*
 >
 > **PYQ:** A committee of nine conservative auditors plus one boisterous, casually dressed marketing director over-attributes both successes and friction to the director. Explanation?
 > - **Because we do not observe targets in isolation, the director's extreme distinctiveness against the group background creates high perceptual salience, so observers over-index on their actions** ✓
+>
 > *(Not: selective perception, self-serving bias, Pygmalion effect)*
 >
 > **PYQ:** A board of eleven 60-year-old male financiers adds a 28-year-old female tech entrepreneur. They scrutinise her comments intensely, blame disagreements on her "generational background" and recall her errors vividly. Which concepts apply? (Select all)
 > - **Extreme perceptual salience due to her stark contrast against the group's demographic and professional background** ✓
 > - **Tokenism and distinctiveness make observers over-index on, stereotype and remember the actions of a highly salient individual** ✓
+>
 > *(Not: her self-serving bias; contrast effect "against a standard rubric")*
 
 ---
 
 ### Attribution Theory: Distinctiveness, Consensus, Consistency
 
-- **Attribution = how we give meaning to behaviour.** We ask: is this behaviour **internally caused** (by the person) or **externally caused** (by the situation)? The lecture calls this "Fundamental Attribution theory".
+- **Attribution = how we give meaning to behaviour.** We ask: is this behaviour **internally caused** (by the person) or **externally caused** (by the situation)? This is also called "Fundamental Attribution theory".
 
-| Cue | Question asked (lecture) | Internal attribution if | External attribution if |
+| Cue | Question asked | Internal attribution if | External attribution if |
 |---|---|---|---|
 | **Distinctiveness** | Does the person behave the same way **in different situations / across activities**? | **Low** (a general pattern) | **High** (unusual for this situation) |
 | **Consensus** | Do **other people** behave the same way in this situation? | **Low** | **High** |
 | **Consistency** | Does the person behave the same way **over time**? | **High** | **Low** |
 
-- **Lecture example:** a friend who is **always on time** comes late once → **external** (no auto/bus, traffic, an emergency). A friend who is **habitually late** → **internal** ("part of his personality").
-- **Rohan (applied in lecture):** the same behaviour shows **across activities** (update delays, distracting humming) → general characteristic. It is also **consistent over time** → attributed **internally** to Rohan.
+- **Example:** a friend who is **always on time** comes late once → **external** (no auto/bus, traffic, an emergency). A friend who is **habitually late** → **internal** ("part of his personality").
+- **Rohan (applied):** the same behaviour shows **across activities** (update delays, distracting humming) → general characteristic. It is also **consistent over time** → attributed **internally** to Rohan.
 - **Use all three cues together.** No single cue decides the attribution.
 
 > **CLA:** According to fundamental attribution theory, when judging behaviour we usually ask:
@@ -242,6 +251,7 @@
 >
 > **CLA:** A usually punctual colleague arrives 20 minutes late one day, flustered; you think "something serious must have happened." Which information pattern drives this external judgment?
 > - **High distinctiveness, low consensus, low consistency** ✓
+>
 > *(Low consistency (late only once, for a usually punctual person) is the decisive external cue)*
 >
 > **CLA:** "As long as consistency is high, always treat behaviour as caused by the individual." Best critique?
@@ -249,7 +259,8 @@
 >
 > **CLA:** Evaluating Rohan, the instructor first checks whether he behaves the same way across different activities. This refers to:
 > - **Distinctiveness** ✓
-> *(Bank key says Consistency; but the lecture defines consistency as "over time" and asks "Is Rohan behaving this way across activities" under distinctiveness)*
+>
+> *(Some answer keys show Consistency; correct is Distinctiveness, because consistency means the same behaviour over time, while the same behaviour across activities is distinctiveness.)*
 >
 > **CLA:** Applying distinctiveness and consistency, Rohan's behaviour is attributed to:
 > - **Internal factors (the person)** ✓
@@ -287,6 +298,7 @@
 > **PYQ:** An auditor labels a branch manager "cognitively deficient and unmotivated" over a 35% revenue drop, ignoring that the state closed the main highway to the store all quarter. She has committed: (Select all)
 > - **The Fundamental Attribution Error: over-indexing on internal, dispositional flaws while discounting massive external, situational constraints** ✓
 > - **A social perception distortion: failing to evaluate the target (the manager) within its true background context (the highway closure)** ✓
+>
 > *(Not: self-serving bias; "cognitive filtering from an organic structure")*
 >
 > **CLA:** A student listens attentively to friends he likes and dismisses classmates he dislikes. Best strategy to reduce this bias?
@@ -298,9 +310,9 @@
 
 - **Motivate = "to move, to activate."** What motivates a person is **personal and unique**, and often a **combination** of factors.
 - $\text{Performance} = f(\text{Motivation}, \text{Ability}, \text{Environment/Opportunity})$. **Take away any one and performance does not happen.**
-- Theories are simple ways to explain complex relationships. (The professor says no exam question will ask you to reproduce a theory.)
+- Theories are simple ways to explain complex relationships.
 
-| Type | Question answered | Theories covered | Focus |
+| Type | Question answered | Theories | Focus |
 |---|---|---|---|
 | **Content theories** | **What** motivates (needs, motives) | Maslow, Alderfer ERG, McClelland, Herzberg | The **individual** |
 | **Process theories** | **How** motivation occurs (mechanisms, sequences) | Equity, Organisational Justice, Vroom Expectancy, Skinner Reinforcement | The **environment** (social comparison, policies, rewards) |
@@ -324,7 +336,7 @@
 
 ### McClelland's Theory of Needs
 
-| Need | Contribution (lecture) | Typical profile |
+| Need | Contribution | Typical profile |
 |---|---|---|
 | **Need for Achievement (nAch)** | Drives **success and growth** | Thrives on **high personal responsibility, moderate risk, frequent performance feedback**; suits technical tasks with clear, rapid milestones and personal accountability |
 | **Need for Affiliation (nAff)** | Builds **effective relationships** | Wants harmony and avoids conflict, so **not** suited to hard negotiation with failing vendors |
@@ -342,11 +354,13 @@
 > **PYQ:** Who would thrive in an assignment with high personal responsibility, moderate risks and frequent performance feedback? (Select all)
 > - **Joel** ✓
 > - **An employee who possesses a high nAch** ✓
+>
 > *(Not: Gita (nPow), Feroze (nAff))*
 >
 > **PYQ:** Choosing a temporary replacement to manage the department, which profiles fit the "Managerial Motive"? (Select all)
 > - **Priya** ✓
 > - **Gita** ✓
+>
 > *(Managerial Motive = high nPow + low nAff; Not: Deep, Joel)*
 
 **Caselet — Same five employees, turnaround task force:** A 3-month task force must navigate corporate politics, hold failing vendors accountable, make unpopular personnel cuts without letting relationships interfere, and operate with full autonomy and accountability resting on the leader.
@@ -354,6 +368,7 @@
 > **PYQ:** Which placement strategies are theoretically sound? (Select all)
 > - **Joel gets the sub-task of re-engineering the product's core technical architecture, with clear, rapid milestones and personal accountability for the code's performance** ✓
 > - **Priya chairs the task force: her "Institutional Manager" profile (high nPow, low nAff) lets her make tough choices without needing social approval** ✓
+>
 > *(Not: Deep managing politics because low nPow/nAff makes him "objective"; Feroze as chief negotiator with vendors)*
 
 ---
@@ -376,15 +391,23 @@
 
 - **Startups:** people join on **low salaries** because they get **motivators** (growth, autonomy) even though **hygiene is low**.
 - **Large MNCs:** they provide all the **hygiene** factors, yet graduates **quit within a year** ("boring, not growing").
-- **Applications:** **job rotation**, and **job enrichment** (combine tasks, form natural work units, make the role client-centred, integrate responsibilities, widen scale and scope, **open feedback channels**).
+- **Applications:**
+  - **Job rotation**
+  - **Job enrichment**:
+    - Combine tasks
+    - Form natural work units
+    - Make the role client-centred
+    - Integrate responsibilities
+    - Widen scale and scope
+    - **Open feedback channels**
 
 > **PYQ:** A manager using Herzberg finds employees neither fully dissatisfied nor fully satisfied. Which scenario fits?
 > - **Hygiene factors at an acceptable level but motivators absent → "no dissatisfaction, but low satisfaction"** ✓
+>
 > *(Not: "high satisfaction despite complaints" or "moderate satisfaction with moderate complaints": the stem's "neither dissatisfied nor satisfied" means hygiene fine + motivators absent)*
 >
 > **PYQ:** Engineers get pay 20% above market, pristine conditions and excellent healthcare, but repetitive legacy work with no growth, recognition or advancement. Their motivational state?
 > - **No job dissatisfaction, but low job satisfaction** ✓
->
 >
 > **CLA:** An MNC offers excellent pay, security and facilities, yet graduates leave within a year ("boring, not growing"). Best conclusion?
 > - **Hygiene factors like salary and conditions eliminate dissatisfaction but do not by themselves create strong, sustained motivation** ✓
@@ -396,7 +419,7 @@
 
 ### Equity Theory
 
-- **Lecture case:** you earn Rs. 50,000 as an executive assistant; a colleague with the same title and tasks earns Rs. 60,000. How motivated are you now?
+- **Case:** you earn Rs. 50,000 as an executive assistant; a colleague with the same title and tasks earns Rs. 60,000. How motivated are you now?
 - **Core idea:** we don't live in isolation. We compare our **outcomes and inputs** with those of a **select set of referent others** (not everyone). **Others' outcomes can motivate or demotivate us.**
 - If the referent turns out to have **higher digital skills and prior experience**, the inequity feels less intense. It may even push you to pick up new skills.
 - **Intensity of the felt inequity → strength of the reaction.**
@@ -416,6 +439,7 @@
 > **PYQ:** When does an employee perceive inequity despite high effort? (Select all)
 > - **They believe their outcomes are disproportionately low relative to their inputs (under-reward)** ✓
 > - **They compare their inputs/outcomes with a peer of similar effort but different results** ✓
+>
 > *(Not: attributing it to market conditions or poor supervisor communication rather than actual disparities)*
 
 ---
@@ -424,7 +448,7 @@
 
 - **Justice theory extends equity theory.** Equity looks only at **outcomes (= distributive justice)**. Justice also covers **procedures** and **manager–employee interactions**.
 
-| Justice type | Meaning | Lecture example | Result |
+| Justice type | Meaning | Example | Result |
 |---|---|---|---|
 | **Distributive (outcome)** | Perceived fairness of the **final outcome** | I put in effort and got promoted | **Decision satisfaction** |
 | **Procedural** | Fairness of the **procedures** used to reach the decision | Rigorous **top-talent identification process** (top 10%); not promoted, but the process was fair: "my bad luck" | **System satisfaction** |
@@ -450,7 +474,7 @@ $$M = E \times I \times V$$
 | **Valence (V)** | Value of the reward | Do I value that outcome? | Match rewards to what employees want; keep them **fair**; **offer a choice** (e.g. an Amazon coupon) |
 
 - **Multiplicative:** if **any one is zero, motivation collapses**.
-- **Lecture example:** a quiz in your favourite subject, in a format you excel at, with a distinction within reach → you give it your best shot.
+- **Example:** a quiz in your favourite subject, in a format you excel at, with a distinction within reach → you give it your best shot.
 - **Don't loosely label people "not motivated."** Everyone is motivated; what differs is what motivates them, how much, and when.
 
 > **CLA:** Which statement about Vroom's model is most accurate?
@@ -459,6 +483,7 @@ $$M = E \times I \times V$$
 > **PYQ:** Employees believe faulty equipment makes a very high benchmark impossible even at 80 hours/week, and they find the luxury-vacation prize unappealing (they prefer cash). Motivational state? (Select all)
 > - **Near zero because Valence is zero or negative (they don't value the reward)** ✓
 > - **Near zero because Expectancy is zero (effort cannot lead to performance)** ✓
+>
 > *(Not: instrumentality "locked at 1.0"; valence raised by luxury status)*
 
 ---
@@ -466,13 +491,13 @@ $$M = E \times I \times V$$
 ### Skinner's Reinforcement Theory
 
 - **Behaviour is shaped by its consequences.** The external environment can be built to **modify behaviour**.
-- **Lecture case:** a professor wants students to stop skipping lectures.
+- **Case:** a professor wants students to stop skipping classes.
 
 | Type | Mechanism | Purpose | Attendance example |
 |---|---|---|---|
 | **Positive reinforcement** | **Give a reward** | Increase desired behaviour | Bonus points or visible recognition for 90%+ attendance |
 | **Negative reinforcement** | **Remove something unpleasant** | Increase desired behaviour | Regular attendees are excused from extra tutorials/remedials |
-| **Positive punishment** | **Add something unpleasant** | Reduce behaviour | Fines or extra work for missing lectures |
+| **Positive punishment** | **Add something unpleasant** | Reduce behaviour | Fines or extra work for missing classes |
 | **Negative punishment** | **Remove something pleasant** | Reduce behaviour | Made ineligible for the course or extracurriculars |
 
 | Reinforcement schedule | Meaning |
@@ -534,7 +559,13 @@ $$M = E \times I \times V$$
 | **Rational model** | **Define the problem → identify decision criteria → weight the criteria → develop alternatives → evaluate alternatives.** Assumes complete understanding of the decision, knowledge of **all** choices, **no biases**, and an aim to **optimise** |
 | **Bounded rationality** | People **satisfice rather than optimise**: they make **"good enough"** decisions, not optimal ones |
 
-- **Constraints behind bounded rationality:** limited time, energy and effort; limited **information-processing capacity**; uncertain **information quality**; errors and biases; **time shortage**; personality traits (unwillingness to share information, **failure to seek new information**, ignoring information, fixating on a few parameters).
+- **Constraints behind bounded rationality:**
+  - Limited time, energy and effort
+  - Limited **information-processing capacity**
+  - Uncertain **information quality**
+  - Errors and biases
+  - **Time shortage**
+  - Personality traits (unwillingness to share information, **failure to seek new information**, ignoring information, fixating on a few parameters)
 - **Examples of non-rational choices:** buying a smartwatch you don't need; paying a **brand premium** when competitors share the same supply chain.
 
 > **CLA:** With 30 minutes to staff an urgent client request, a manager picks the employee she remembers doing well last month, without checking records. This is:
@@ -568,7 +599,7 @@ $$M = E \times I \times V$$
 
 ### Biases in Decision Making, See–Seek–Use–Share and Nudges
 
-| Bias | Definition | Lecture example |
+| Bias | Definition | Example |
 |---|---|---|
 | **Self-serving bias** | Successes credited to **internal** factors (skill, effort); failures blamed on **external** ones (luck, circumstances) | You get a C-minus and blame hard questions, poor teaching and unfair grading |
 | **Confirmation bias** | Tendency to **search for, interpret, favour and recall** information that **confirms prior beliefs and values** | Preferring to hire **left-handers** because Da Vinci, Hendrix and others were creative left-handers; friends who look and think like us |
@@ -584,7 +615,7 @@ $$M = E \times I \times V$$
 | **See** | **Ask questions: the 4 Ws and H** (who, what, when, where, how); get an **outside perspective** from people far from the problem |
 | **Seek** | **Seek disconfirming evidence avidly**; get diverse perspectives, not just people who think like you |
 | **Use** | Use cognition and emotions to view the decision **from each stakeholder's perspective**; use networks and relationships |
-| **Share** | **Explicitly ask for feedback**; share the dilemma (the professor posts problems on **WhatsApp groups**, where disconfirmation is the most powerful part) |
+| **Share** | **Explicitly ask for feedback**; share the dilemma (for example, by posting problems on **WhatsApp groups**, where disconfirmation is the most powerful part) |
 
 - **Information reaching leaders is often filtered or toned down**, so gather it from **multiple people and sources**.
 - **Biases can't be eliminated; you can only be mindful and so be less biased.** **Creativity** (brainstorming, seeking input) aids decision making.
@@ -614,6 +645,7 @@ $$M = E \times I \times V$$
 
 > **PYQ:** Rashmi, a flight-reservation executive, takes extra hotel-reservation training and reads travelogues every evening, eager to learn. Big Five dimension?
 > - **Openness to experience** ✓
+>
 > *(Not: extroversion, agreeableness, conscientiousness; the cue is curiosity and desire for novelty)*
 >
 > **PYQ:** True about people with positive core self-evaluations?
@@ -621,10 +653,12 @@ $$M = E \times I \times V$$
 >
 > **PYQ:** Dev, a meticulous, highly conscientious analyst, drops sharply in performance after a shift to an agile setup with changing goals and ambiguous roles. Best explanation?
 > - **A strong trait (conscientiousness) can become maladaptive in environments needing frequent, unstructured pivots, turning his usual strengths into a liability** ✓
+>
 > *(Not: low openness, collapsed CSE, reduced intrinsic satisfaction)*
 >
 > **PYQ:** Those with a ______ personality identify opportunities, show initiative and persevere until meaningful change occurs, compared to those with ______, which hurts job search.
 > - **Proactive; low self-efficacy** ✓
+>
 > *(Not: high self-monitoring, high Mach, narcissist)*
 >
 > **PYQ:** Kabir maintains a flawless image, decodes the CEO's preferences and mirrors leadership's opinions, but avoids risky positions. Tara identifies bottlenecks, starts an unprompted supply-chain overhaul and persists despite pushback. Kabir = high ___ with low ___; Tara = highly ___ profile.
@@ -633,6 +667,7 @@ $$M = E \times I \times V$$
 > **PYQ:** Director X: 99th percentile self-monitoring, 5th proactive. Director Y: 5th self-monitoring, 95th proactive. Likely behaviour during a transition? (Select all)
 > - **Director Y relentlessly identifies bottlenecks, leads new cross-functional projects and fights to change broken policies, unconcerned if his blunt style alienates senior leadership** ✓
 > - **Director X reads social cues expertly and tailors his political alignment to please the winning faction, but fails to initiate any creative structural innovation** ✓
+>
 > *(Trap: the options swap X and Y)*
 
 ---
@@ -667,13 +702,14 @@ $$M = E \times I \times V$$
 |---|---|
 | **Narcissism** | Needs **continuous, extreme admiration**; **entitled** to elite privileges; **grandiose**; reacts with **intense defensive anger to criticism** |
 | **Machiavellianism (high Mach)** | **Pragmatic**, keeps **cold emotional distance**, **manipulates** political alliances; "**the end justifies the means**" |
-| **Psychopathy** | The third Dark Triad trait (not described further in the course) |
+| **Psychopathy** | The third Dark Triad trait |
 | **Combined (high Narcissism + Mach)** | **Effective in the short term** at aggressive political deals, but builds a **toxic, self-serving culture over time** |
 
 > **PYQ:** An executive candidate scores extremely high on Narcissism and Machiavellianism, moderate on Psychopathy. Expected behaviour if hired? (Select all)
 > - **Requires continuous, extreme admiration, feels entitled to elite privileges and reacts with intense defensive anger to criticism** ✓
 > - **Highly pragmatic, emotionally distant from staff, manipulates political alliances on "the end justifies the means"** ✓
 > - **Effective in the short term at aggressive political deals, but creates a toxic, self-serving culture over time** ✓
+>
 > *(Not: deep, empathetic, altruistic mentorship networks)*
 
 ---
@@ -698,6 +734,7 @@ $$M = E \times I \times V$$
 
 > **PYQ:** Candidate B gives a brilliant interview; Candidate C follows immediately with a solid, competent one and is rated "mediocre and structurally weak." Which perceptual error?
 > - **The Contrast Effect: Candidate C was judged against Candidate B's extraordinary standard rather than an objective rubric** ✓
+>
 > *(Not: projection, halo effect, selective perception)*
 
 ---
@@ -711,6 +748,7 @@ $$M = E \times I \times V$$
 > **PYQ:** A designer who creates typography for free out of passion is promoted with a high salary, strict daily quotas and software-tracked hours. Outcome under CET? (Select all)
 > - **The shift from an internal to an external locus of causality can turn a passion into a structured chore, reducing spontaneous creativity** ✓
 > - **His intrinsic motivation will likely drop because heavy extrinsic rewards and rigid control make him feel less in control of his creative behaviour** ✓
+>
 > *(Not: surveillance supports autonomy; motivation "doubles")*
 
 ---
@@ -728,15 +766,18 @@ $$M = E \times I \times V$$
 > - **Providing challenging objectives with clear targets** ✓
 > - **Ensuring adequate salary while setting specific performance goals** ✓
 > - **Offering recognition when goals are achieved** ✓
+>
 > *(Not: ignoring working conditions to focus only on goals)*
 >
 > **PYQ:** A division head combines Herzberg's Two-Factor Model with Locke's goal-setting theory. Which actions fit both? (Select all)
 > - **Keep base pay, office safety and policies at an optimal level while working with employees to lock in ambitious career-growth objectives** ✓
 > - **Design highly challenging, specific, rigorous targets and explicitly celebrate the employee's mastery on completion** ✓
+>
 > *(Not: slashing pay below market while scaling up praise; stripping task significance/autonomy)*
 >
 > **PYQ:** A "Zero Noise, Max Comfort" policy upgrades AC, ergonomic chairs and safety, but assembly-line jobs stay automated, rigid and lack autonomy, skill variety and recognition. Correct Herzberg + JCM mapping?
 > - **Hygiene factors are optimised, so "no dissatisfaction"; but core job characteristics lack meaningfulness and autonomy, leaving employees completely unmotivated** ✓
+>
 > *(Not: comfort upgrades are motivators; comfort fulfils task significance; hygiene deficient)*
 
 ---
@@ -962,7 +1003,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 
 ### Group Roles, Group Biases and Group Decision Techniques (Robbins pre-reading)
 
-| Concept | Meaning (as tested) |
+| Concept | Meaning |
 |---------|---------------------|
 | **Role conflict** | **Incompatible expectations** within the job (CEO: "be creative" vs manager: "follow the manual") |
 | **Role ambiguity** | Confusion about **which expectation/protocol to prioritise** |
@@ -976,6 +1017,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 > **PYQ:** A new employee is told by the CEO to "be creative" but by the direct manager to "follow the manual exactly". The employee is experiencing: (Select all) (role-conflict family; the other two are the 2 AM message PYQs under *Workplace Stress*)
 > - **Role ambiguity** ✓
 > - **Role conflict** ✓
+>
 > *(Not: role overload, inter-role conflict)*
 >
 > **PYQ:** Milton Farms: diverse hires only for legal compliance; owner's cousin promoted as branch manager over three suitable candidates from other cultures. This is:
@@ -996,41 +1038,51 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 | **JCM core characteristics** | **Skill variety, task identity, task significance, autonomy** (+ feedback/recognition) drive **critical psychological states** (experienced meaningfulness) → intrinsic satisfaction; **low growth-need strength** employees respond weakly to enriched jobs | — |
 
 - **Mechanistic shift (tall, siloed, high formalisation):** fragmented work → **task identity falls**; rules/centralised approvals → **autonomy falls**; critical psychological states drop. Extra vertical layers do **NOT** raise meaningfulness.
-- **NOT arguments against:** a competitor's success with rotation; employees bored/underutilised (that supports rotation); training time under 2 hours; employees frustrated by monotony (supports enrichment).
+- **NOT arguments against:**
+  - A competitor's success with rotation
+  - Employees bored/underutilised (that supports rotation)
+  - Training time under 2 hours
+  - Employees frustrated by monotony (supports enrichment)
 
 > **PYQ:** Which factors argue against the immediate implementation of a job rotation programme? (Select all) (three rotation + one enrichment)
 > - **The organisation is entering its peak busy season with critical project deadlines** ✓
 > - **Primary focus for the next month is maximising immediate, short-term productivity** ✓
 > - **Training and transition time for new roles will significantly disrupt current workflows** ✓
+>
 > *(Not: a competitor reported higher engagement after rotation)*
 >
 > **PYQ:** Healthcare company considering mandatory rotation of specialised surgical nurses and admin staff. Strong arguments against immediate launch? (Select all)
 > - **Admin staff are suffering acute emotional exhaustion and change fatigue after a software overhaul** ✓
 > - **Surgical roles need highly specialised, non-interchangeable competencies where minor errors carry catastrophic risk** ✓
 > - **The surgical unit faces a severe understaffing crisis and a surge in trauma cases** ✓
+>
 > *(Not: admin roles overlap so switching takes under 2 hours)*
 >
 > **PYQ:** Factory facing a 30% demand surge; manager considers rotating specialised technicians to unfamiliar cells to break monotony. Powerful arguments against now? (Select all)
 > - **Supervisory hours to monitor, safety-audit and correct rotating staff strain an already stretched management tier** ✓
 > - **Peak busy season where maximising immediate throughput is the absolute priority** ✓
 > - **Transition/training time to master a new station causes a temporary multi-day productivity dip** ✓
+>
 > *(Not: employees vocalising boredom — that supports rotation)*
 >
 > **PYQ:** Strong arguments against immediately launching job enrichment (vertical expansion of planning, execution, evaluation)? (Select all)
 > - **Employees have very low growth-need strength and seek stability, clear direction and routine work** ✓
 > - **Workforce lacks the technical competence and decision-making skills for managerial responsibilities without extensive training** ✓
 > - **Middle managers fear losing authority and are likely to sabotage the redistribution** ✓
+>
 > *(Not: employees frustrated by monotonous roles lacking autonomy)*
 >
 > **PYQ:** Which arrangements give employees greater control of their schedule? (Select all)
 > - **Flextime** ✓
 > - **Compressed work week** ✓
+>
 > *(Not: recognition programmes, job enlargement)*
 >
 > **PYQ:** An organisation moves from organic/flat to a mechanistic, tall structure with silos and high formalisation. Likely changes in employees' internal experience (JCM)? (Select all) (JCM also in the "Zero Noise" PYQ and the job-enrichment GNS PYQ)
 > - **A drop in the critical psychological states required for high intrinsic work satisfaction** ✓
 > - **Task identity declines as workers handle small, fragmented pieces of work in rigid silos** ✓
 > - **Autonomy plummets due to standardised rules, formalisation and centralised approvals** ✓
+>
 > *(Not: meaningfulness surges from more vertical layers)*
 
 ---
@@ -1041,8 +1093,8 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 
 ### The Manager: Definition, PODSCORB and Manager vs Leader
 
-| Concept | What the lecture says |
-|---------|-----------------------|
+| Concept | Key points |
+|---------|------------|
 | **Traditional definition** | Manager = **an individual who gets goals achieved through other people** (not comprehensive) |
 | **PODSCORB** (historical role, fits manufacturing) | **P**lanning, **O**rganising, **D**irecting, **S**taffing, **CO**ordinating, **R**eporting, **B**udgeting; **Coaching is NOT in PODSCORB** |
 | **Modern, expanded role** | Beyond PODSCORB: **coach, mentor, trainer, support**; give feedback (incl. negative), **one-on-ones on career aspirations**, sit on interviews, lead training to build skill and culture |
@@ -1092,12 +1144,12 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 
 ### People Management: Science, Art and Craft
 
-| View | Meaning | Lecture example |
+| View | Meaning | Example |
 |------|---------|-----------------|
 | **Not "common sense"** | Treating it as common sense means we don't give it the attention it deserves; few managers get **formal people-management training**: organisations emphasise **technical/functional training** over people and human behaviour | "Common sense is most uncommon" |
 | **Science** | Has **rules, statements, hypotheses, a context; principles apply across contexts** | Delegation and conflict resolution are sciences |
 | **Art** | Lets you bring **individual personality and strengths**; **two managers, two different styles, both equally effective** (same outcome) | Why two managers in the same situation differ |
-| **Craft** (professor's final view) | Science + art = your **signature**: how much of yourself is present as you lead; like a painter recognisable by style and strokes | Unique signature style |
+| **Craft** (the integrated view) | Science + art = your **signature**: how much of yourself is present as you lead; like a painter recognisable by style and strokes | Unique signature style |
 
 - **Unintended outcome of activity trap:** you forget to ask **how you are adding value to yourself** ("if you can't add value to yourself, how will you be valuable for anyone else?").
 
@@ -1135,7 +1187,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 - **NASSCOM study (2016–17)** on leadership competencies in the age of digital disruption (interviews, surveys, focus groups); three questions: what is changing externally, how it impacts the organisation internally, implications for employees.
 - **Finding:** regardless of **sector, nation or business**, the same external changes impact **all organisations; only the degree/intensity varies**.
 
-| Five external changes | Examples from lecture |
+| Five external changes | Examples |
 |-----------------------|----------------------|
 | **1. Regulatory context** (most important; national + international, soft + hard) | Privacy rules for tech, higher chemical-industry norms |
 | **2. Demographics of customers and employees** | Changing customer preferences/values/buying; ageing vs young workforces; changing employee aspirations; employer brand; Great Resignation |
@@ -1164,7 +1216,8 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 >
 > **CLA:** Which traditional organisational mindsets are being challenged by the changing external context?
 > - **Silos, excessive focus on goals, and weak interdepartmental coordination** ✓
-> *(Bank key "Hierarchical structure and centralised decision-making" is not in the lecture; the lecture lists silos, excessive focus on targets/goals, weak coordination, routinisation.)*
+>
+> *(Some answer keys show "Hierarchical structure and centralised decision-making"; that is not one of the challenged mindsets, which are silos, excessive focus on targets/goals, weak coordination and routinisation.)*
 >
 > **CLA:** Internal risk when managers keep a traditional execution mindset in a shifting context?
 > - **Persistence of outdated goals and siloed behaviour despite contextual misalignment** ✓
@@ -1207,10 +1260,17 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 
 - **Delegation = the heart of being an effective manager** = **the process of assigning responsibility (NOT activity) to a team member**, and holding people accountable.
 - **Responsibility vs activity:** "clean up my slide deck" (activity) vs "prepare a slide deck" (responsibility). **Task is a subset of responsibility**; doing all tasks ≠ outcome delivered (studio example: cleaner, technician, camera person all did their jobs, but **no one checked the studio booking**).
-- **Delegation involves:** giving clarity and the **bigger picture**, seeing the world beyond tasks, understanding your perspective, providing **support**, and **transferring tacit knowledge**; meeting **unstated expectations**. Delegation is about **trust, ownership and responsibility**.
+- **Delegation involves:**
+  - Giving clarity and the **bigger picture**
+  - Seeing the world beyond tasks
+  - Understanding your perspective
+  - Providing **support**
+  - **Transferring tacit knowledge**
+  - Meeting **unstated expectations**
+- Delegation is about **trust, ownership and responsibility**.
 - **Fear of first-time managers:** losing expertise; reports getting better/replacing them. A report replaces you only **if you stop growing after delegating**; freed time must go to **higher priorities**. Not delegating = **plateauing**.
 
-| Do NOT delegate | Why (lecture) |
+| Do NOT delegate | Why |
 |-----------------|---------------|
 | **Anything you should be doing yourself**: long-term implications for the team, **existing or emerging strategy**, new ideas/proposals, **anything needing inputs from multiple stakeholders** to be processed for a decision, **unclear/ambiguous outcomes** | You must do the information processing and have a point of view when your manager calls |
 | **Tasks you don't like doing** | Sets a wrong example; reports copy it; kills the **discipline of walking the talk**; 30–40% of any job is unliked anyway |
@@ -1219,7 +1279,8 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 
 > **CLA:** Which of the following should NOT be delegated? (Tasks you don't like / Responsibilities needing input from multiple stakeholders / Tasks with tight deadlines unless delegated to an expert)
 > - **All of the above** ✓
-> *(Bank key "Tasks with tight deadlines unless delegated to an expert" alone; the lecture lists all three as do-not-delegate.)*
+>
+> *(Some answer keys show only "Tasks with tight deadlines unless delegated to an expert"; correct is all of the above, because all three are do-not-delegate items.)*
 >
 > **CLA:** Delegating only disliked tasks creates a culture where reports copy the avoidance, undermining:
 > - **The discipline of walking the talk despite unliked duties** ✓
@@ -1258,7 +1319,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 
 ### Who Should I Delegate To?
 
-| Consideration | Lecture point |
+| Consideration | Key point |
 |---------------|---------------|
 | **Expertise** | First question: who has the **required expertise**? (no-brainer only if no constraints) |
 | **Authority vs expertise** | In bureaucracies, decisions sit with **positions**; the person **with authority may not be the person with expertise** → clarity of outcomes and responsibility matters even more |
@@ -1347,7 +1408,8 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 
 > **CLA:** Why are peer relationships challenging to manage compared with team members or managers?
 > - **Peers may be as competent or more competent than you** ✓
-> *(Bank key "Peers have critical interdependencies" contradicts the lecture: peers do NOT have critical interdependencies with you, so reciprocity is low.)*
+>
+> *(Some answer keys show "Peers have critical interdependencies"; that is wrong, because peers do NOT have critical interdependencies with you, so reciprocity is low.)*
 >
 > **CLA:** Cross-functional conflicts between your reports and a peer's team escalate. Practical peer management demands:
 > - **Understanding pain points and mitigating them beyond task focus** ✓
@@ -1355,6 +1417,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 > **CLA:** Important strategies for managing peer relationships? (Select all that apply)
 > - **Understanding your peer's strengths and weaknesses** ✓
 > - **Building social connections beyond tasks** ✓
+>
 > *(Not: leveraging authority and power; viewing peers as competitors.)*
 
 ---
@@ -1379,6 +1442,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 > - **Understanding the activities and challenges faced by team members** ✓
 > - **Identifying the strengths of each individual** ✓
 > - **Planning how to communicate and hold meetings** ✓
+>
 > *(Not: leveraging authority to establish dominance.)*
 >
 > **CLA:** Your best friend is now a direct report. To maintain professional boundaries:
@@ -1413,19 +1477,21 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 > - **To ensure personal job satisfaction** ✓
 > - **Because your goals are symbiotically related to your boss's goals** ✓
 > - **Because it directly impacts organisational performance** ✓
+>
 > *(Not: to appease your boss and curry favours.)*
 >
 > **CLA:** Recommended strategies for managing a boss effectively? (Select all that apply)
 > - **Knowing your boss's priorities** ✓
 > - **Presenting problems along with solutions** ✓
 > - **Keeping your boss informed to avoid surprises** ✓
+>
 > *(Not: always agreeing with your boss's opinions.)*
 
 ---
 
 ### Leadership Theories (Robbins pre-reading)
 
-| Theory / concept | Core idea (as tested) | Exam cue |
+| Theory / concept | Core idea | Key cue |
 |------------------|-----------------------|----------|
 | **Situational leadership: follower readiness** | **Low competence + low confidence** (unskilled and hesitant) → **highly specific, step-by-step instructions + close supervision** ("telling") | New tech, workers lack skill |
 | | **Capable but apprehensive** → **participative**: **two-way communication, involve in decisions** to build confidence | Competent but risk-averse managers |
@@ -1436,34 +1502,39 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 | **Transactional** | **Contingent reward**, **management by exception** (distractors) | |
 | **Passive-avoidant** | Distractor | |
 | **Attribution theory of leadership** | Leadership is a **label/perception observers attribute**; success credited to the leader even when the cause is **external** | Board credits CEO's "divine insight" after competitor's bankruptcy |
-| **Stewardship / servant behaviour** | **Succession planning**, training successor leaders who share values but **develop own styles**; organisation's legacy over personal control (NOT personalised charisma, self-serving influence) | Links to lecture: delegation builds **second line of leadership** |
+| **Stewardship / servant behaviour** | **Succession planning**, training successor leaders who share values but **develop own styles**; organisation's legacy over personal control (NOT personalised charisma, self-serving influence) | Links to delegation, which builds a **second line of leadership** |
 | **LMX (leader–member exchange)** | **In-group** (autonomy, coaching, elite projects, social access) → **higher OCB and job satisfaction** | |
 | | **Out-group** (formal transactional directives, compliance monitoring) → **psychological withdrawal, CWB, turnover intentions**; **perceived relational injustice** → **fragmented unit performance** | NOT: out-group boosts intrinsic motivation to outperform |
 
 > **PYQ:** Veteran aerospace engineers, highly motivated, advanced degrees, prefer no supervision, on a high-stakes ambiguous project. Which leader actions are redundant or diminish performance? (Select all that apply) (two expert-team PYQs + Sarah's two readiness PYQs below)
 > - **Providing specific, step-by-step instructions on how to perform tasks** ✓
 > - **Spending significant time on emotional support and "cheerleading" for routine tasks** ✓
+>
 > *(Not: setting challenging goals and expressing confidence; involving them in technical decisions.)*
 >
 > **PYQ:** World-class infectious-disease experts form an emergency task force for an unmapped pathogen. Per path-goal and situational leadership, which interventions damage performance? (Select all that apply)
 > - **Extensive emotional "cheerleading" sessions on routine administrative reporting tasks** ✓
 > - **Micro-detailed schedules and step-by-step instructions for daily lab samples** ✓
+>
 > *(Not: involving them in resource-allocation and strategy decisions; setting challenging milestones and expressing complete trust.)*
 >
 > **PYQ:** New department head splits her team of eight into an in-group (autonomy, coaching, elite projects, social lunches) and an out-group (formal directives, compliance monitoring). Predictable LMX outcomes? (Select all that apply)
 > - **Out-group: higher psychological withdrawal, escalating CWB and turnover intentions** ✓
 > - **Unit performance becomes fragmented, driven by perceived relational injustice** ✓
 > - **In-group: significantly higher OCB and job satisfaction** ✓
+>
 > *(Not: out-group maximises intrinsic motivation and outperforms the in-group.)*
 
 **Caselet — Legacy Motors Turnaround:** New CEO Sarah takes over a 70-year-old unionised auto plant moving to EVs. Assembly workers are seasoned artisans but lack EV/battery skills and resist; mid-level managers are competent but paralysed by fear of mistakes. Small bonus budget, but a clear inspiring vision.
 
 > **PYQ:** Workers are proficient in old methods but "unskilled and hesitant" on EV tech. How should Sarah approach them initially?
 > - **Provide highly specific, step-by-step technical instructions and monitor the floor closely** ✓
+>
 > *(Not: delegate all decisions to union reps; rapport only; high targets assuming skills transfer)*
 >
 > **PYQ:** Mid-level managers are "capable but apprehensive" in the risk-heavy environment. What should Sarah emphasise?
 > - **Increase two-way communication and involve them in decision-making to build their confidence** ✓
+>
 > *(Not: harsher penalties for errors; withdrawing entirely; a "telling" style)*
 >
 > **PYQ:** Sarah holds town halls questioning industry myths and asks workers to imagine "transportation" rather than "cars". This is:
@@ -1475,7 +1546,7 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 > **PYQ:** Sarah trains "Successor Leaders" who share her values but develop their own styles. She is focused on:
 > - **Stewardship and servant-based behaviour** ✓
 
-| Crisis-leadership concept | Meaning (as tested) |
+| Crisis-leadership concept | Meaning |
 |---------------------------|---------------------|
 | **Leadership paradox** | **External accountability** (public ownership) **+ internal shift to directive, streamlined action** |
 | **Directive style in a crisis** | Prioritises **execution speed over consensus**; cuts protracted deliberation |
@@ -1504,14 +1575,14 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 
 ### Power and Politics (Robbins pre-reading)
 
-| Power base | Type | Effect (as tested) |
+| Power base | Type | Effect |
 |------------|------|--------------------|
 | **Legitimate** (formal authority, e.g., to hire, fire, discipline) | **Formal / position** | **Unstable**: depends entirely on holding the position in the hierarchy; positional power yields **compliance or resistance** |
 | **Coercive** | **Formal** | **Most likely to produce resistance** (not commitment); frequent use does **NOT** maximise OCB |
 | **Expert** (specialised knowledge, track record, niche experience) | **Personal** | With referent: **stronger driver of deep, long-term commitment** than formal power |
 | **Referent** (admiration; approachable, supportive mentoring) | **Personal** | **Does NOT dissolve immediately** on transfer to another department/industry (it is not tied to industry knowledge) |
 
-| Political tactic / concept | Meaning (as tested) |
+| Political tactic / concept | Meaning |
 |----------------------------|---------------------|
 | **Coalition building** | Informal **lateral alliances** with influential peers across functions → **pluralistic support**, pooled influence to overcome resistance |
 | **Social proof** | Unanimous, vocal support from respected peers makes **dissent politically untenable** ("boxed in") |
@@ -1524,11 +1595,13 @@ $$\text{Inputs} \rightarrow \text{Conversion Process} \rightarrow \text{Outputs}
 > - **Her personal power bases (expert/referent) are more effective for long-term employee commitment than her formal power** ✓
 > - **Legitimate power is often the most unstable because it relies entirely on position in the hierarchy** ✓
 > - **Coercive power is a formal base most likely to result in resistance rather than compliance or commitment** ✓
+>
 > *(Not: she would immediately lose referent power if moved to a department where her niche experience is irrelevant.)*
 >
 > **PYQ:** Operations director with formal authority to hire, fire and discipline, a legendary problem-solving reputation, and admired supportive mentoring. Which statements about her power profile are accurate? (Select all that apply)
 > - **Her personal power bases are stronger drivers of deep employee commitment than her formal position power** ✓
 > - **Relying primarily on formal legitimate power is unstable because it depends on keeping her specific position in the hierarchy** ✓
+>
 > *(Not: coercive power is her most stable tool and maximises OCB; referent power dissolves immediately on moving to a new industry.)*
 
 **Caselet — The Battle for the Sustainability Budget:** Head of Sustainability Elena Rossi needs a large budget increase for a "Green-First" carbon-neutrality policy, opposed by a fiscally strict CFO. Over months she builds informal alliances with the heads of Marketing and R&D, frames sustainability as brand differentiation and innovation with data and case studies; at the board meeting her allies' united advocacy boxes the CFO in.
@@ -1627,7 +1700,8 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 >
 > **CLA:** Correct progression triggered by communication barriers / of ineffective communication?
 > - **Misunderstanding → Confusion → Defensiveness → Mistrust → Conflict** ✓
-> *(The Batch 1 CLA bank keys "Confusion → Misunderstanding → ..." here; the lecture states the cycle as "misunderstanding leading to confusion, moving to defensiveness, leading to mistrust and finally, a full-blown conflict".)*
+>
+> *(Some answer keys show "Confusion → Misunderstanding → ..."; that order is wrong, because misunderstanding leads to confusion, which moves to defensiveness, leading to mistrust and finally a full-blown conflict.)*
 >
 > **CLA:** In the meeting-minutes example, which action would best have prevented escalation?
 > - **Explicitly clarifying responsibility and confirming understanding upfront** ✓
@@ -1636,7 +1710,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Communication in Organisations: Filtering, Overload, Non-verbal Cues (Robbins pre-reading)
 
-| Concept | Meaning (as tested) |
+| Concept | Meaning |
 |---------|---------------------|
 | **Information filtering** | Intermediaries in the hierarchy refine/alter a message as it passes down ("cultural integration" became "cost-cutting") |
 | **Selective perception (middle managers)** | Interpret directives through their own local interests |
@@ -1648,22 +1722,26 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **PYQ:** A CEO's merger directive passes VPs → managers → front line; "cultural integration" becomes "cost-cutting". Contributing factors? (Select all)
 > - **Information filtering** ✓
 > - **Selective perception by middle management** ✓
+>
 > *(Not: grapevine distortion, channel richness)*
 >
 > **PYQ:** The opposing negotiator says "We are very interested" with arms tightly crossed, avoiding eye contact, foot tapping. Conclusions? (Select all)
 > - **Non-verbal communication contradicts the verbal message** ✓
 > - **The negotiator may be experiencing anxiety or discomfort** ✓
+>
 > *(Not: "definitely lying"; not "only the verbal message matters")*
 >
 > **PYQ:** In an appraisal an employee says "I welcome this feedback" with clenched jaw, white-knuckled fists, torso leaning toward the exit. Conclusions? (Select all)
 > - **The non-verbal kinesic cues heavily contradict the verbal message, indicating possible defensiveness or unexpressed resentment** ✓
 > - **True emotional states leak more reliably through involuntary physical cues than through managed verbal declarations** ✓
+>
 > *(Not: take the words at face value because speech carries most emotional meaning; "definitely lying and planning sabotage")*
 >
 > **PYQ:** A PM gets 300 emails, 50 Slack messages and 10 urgent pings daily and misses deadlines. Likely consequences? (Select all)
 > - **The manager will begin to filter information poorly** ✓
 > - **Vital information will be ignored or lost in the noise** ✓
 > - **Significant stress and burnout** ✓
+>
 > *(Not: efficiency rises with data volume)*
 
 ---
@@ -1672,7 +1750,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 - **Difficult conversation:** one you **put off** — **anxiety** about phrasing without hurting, **uncertain reception**, consequences (turnover, morale).
 
-| Category (7 course cases) | Example |
+| Category (seven cases) | Example |
 |---------------------------|---------|
 | **Performance — subjective** | Performs poorly despite coaching (coaching is associated with **behavioural change**) |
 | **Performance — objective with attitudinal issue** | High performer, meets targets, but **rude/disrespectful** |
@@ -1695,7 +1773,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **CLA:** A star member hits targets but is rude and withholds information. Category?
 > - **Performance-related: objective high performance with attitudinal issues** ✓
 >
-> **CLA:** Which of the seven session examples is an ethical issue?
+> **CLA:** Which of the seven example cases is an ethical issue?
 > - **An employee sharing more than necessary information with a client** ✓
 >
 > **CLA:** Why is coaching associated with the performance-related case?
@@ -1816,7 +1894,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### The Conflict Process and Structural Causes (Robbins pre-reading)
 
-| Stage / concept | Meaning (as tested) |
+| Stage / concept | Meaning |
 |-----------------|---------------------|
 | **Stage I: Potential opposition — structural variables** | **Goal incompatibility** (split rewards: speed vs safety, volume vs cost, novelty vs predictability); **interdependence** (one unit can't succeed without the other); **jurisdictional ambiguity** (unclear final say / veto) |
 | **Personal variables** | Personalities — **NOT** structural |
@@ -1832,39 +1910,46 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **PYQ:** A software team argues heatedly about which language is most efficient, then ships more robust, bug-free code than teams that agreed at once. True statements? (Select all) (two debate PYQs + the Global Logistics task-conflict PYQs below)
 > - **Functional conflict, because it improves the quality of decisions** ✓
 > - **Task conflict, which is often beneficial in non-routine activities** ✓
+>
 > *(Not: process conflict; not "dysfunctional because time-consuming")*
 >
 > **PYQ:** Sprint team debates Python vs Rust, losing a week, but ends with 40% fewer security vulnerabilities. True statements? (Select all)
 > - **Task conflict, highly beneficial in complex, non-routine cognitive activities** ✓
 > - **Functional conflict, because it enhanced the quality of the decision and output** ✓
+>
 > *(Not: process conflict; "dysfunctional by definition" because of the delay)*
 >
 > **PYQ:** Abhoy dismisses Jordan's budget proposal because he finds Jordan "arrogant"; Jordan turns defensive and refuses to share resources. What is occurring? (Select all) (escalation and stages; third is the "refuse to speak" behaviour-stage PYQ below)
 > - **The conflict has shifted from the task level to the relationship level** ✓
 > - **It is becoming dysfunctional because it centres on personalities** ✓
 > - **Focus moved to cognition and personalisation, where emotions influence behaviour** ✓
+>
 > *(Not: "perceived conflict" without emotional impact)*
 >
 > **PYQ:** VP Finance rejects a proposal calling the VP Marketing an "arrogant hype-artist"; she slams her laptop, withholds data, plots budget cuts. What is occurring? (Select all)
 > - **Escalation from task conflict into personal relationship conflict** ✓
 > - **Stage II (cognition and personalisation): internalised anxiety, hostility, frustration drive aggressive behaviour** ✓
 > - **Deeply dysfunctional conflict focused on personal retaliation** ✓
+>
 > *(Not: "purely functional" conflict)*
 >
 > **PYQ:** Sales is rewarded on order volume, Production on cost efficiency and waste minimisation; constant conflict. Structural causes? (Select all) (with the airline, innovation-team, Global Logistics and semiconductor-interdependence PYQs)
 > - **Goal incompatibility between the two units** ✓
 > - **Interdependence — one unit cannot succeed without the other** ✓
+>
 > *(Not: personal variables; jurisdictional ambiguity not indicated)*
 >
 > **PYQ:** Airline: Operations rewarded on turnaround speed, Maintenance on zero-tolerance slow inspections; ongoing feud. Primary structural causes? (Select all)
 > - **Interdependence — operations cannot release flights without maintenance clearance** ✓
 > - **Split reward structures systematically engineer goal incompatibility** ✓
+>
 > *(Not: personal variables; not jurisdictional ambiguity from missing role definitions)*
 >
 > **PYQ:** Innovation team (measured on breakthroughs/patents) vs Mass Production team (cycle time, unit cost); production blocks innovative designs. Structural factors? (Select all)
 > - **Interdependence: innovation can't realise goals unless production allocates factory bandwidth** ✓
 > - **Jurisdictional ambiguity: no clear final veto over "production ready"** ✓
 > - **Goal incompatibility: novelty metrics vs predictability and cost-minimisation metrics** ✓
+>
 > *(Not: sharing too much technical data)*
 
 **Caselet — Global Logistics "Digital Transformation Deadlock":** Operations (rewarded on speed and cost) wants to launch an AI routing system now; IT Security (rewarded on risk mitigation) wants months of patching; the two department heads stop speaking and company morale drops.
@@ -1878,8 +1963,9 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **PYQ:** The department heads' refusal to speak to each other means the conflict has moved into which stage?
 > - **Behaviour** ✓
 >
-> **PYQ:** The CEO makes the teams find a solution satisfying both speed requirements and security protocols without compromise. She encourages: (integrative win-win; the Jun repeat is "positions to interests" under *Founders' Conflict*)
+> **PYQ:** The CEO makes the teams find a solution satisfying both speed requirements and security protocols without compromise. She encourages: (integrative win-win; see also "positions to interests" under *Founders' Conflict*)
 > - **Collaborating** ✓
+>
 > *(Not: compromising, accommodating, competing)*
 >
 > **PYQ:** The task conflict here would only be functional if:
@@ -1893,11 +1979,11 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Founder as People Manager: Early Stage vs Scaling
 
-| Stage | How people management works | Lecture detail |
+| Stage | How people management works | Detail |
 |-------|-----------------------------|----------------|
 | **Idea / proof-of-concept** | **Personal, informal**: influencing, **identifying the right people who complement your weaknesses**, playing to your strengths | First hires = classmates, past peers, co-founders from your networks; small groups of 6, 8, 10 people |
 | **Scaling** | Personal capability must transform into **formal, organised systems and processes** of HRM | ~12–15 people: attendance record; ~20: leave tracking, on-time salaries, payroll software, part-time accountant |
-| **Key claim** | "All entrepreneurs are people managers" = **true**; but are all entrepreneurs **effective HR managers**? = the starting point of the module | Founders' footprints (good, bad and ugly) **outlive the founder**; be an **institution builder, not just a wealth creator** |
+| **Key claim** | "All entrepreneurs are people managers" = **true**; but are all entrepreneurs **effective HR managers**? = the starting point for founders | Founders' footprints (good, bad and ugly) **outlive the founder**; be an **institution builder, not just a wealth creator** |
 
 > **CLA:** At the early stage of a startup, entrepreneurs primarily demonstrate people management skills by:
 > - **Influencing and identifying the right people who complement their strengths** ✓
@@ -1934,7 +2020,12 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | Organisation built | **Efficient** | **Effective** |
 
 - **Early stage = both roles;** as the firm scales it is **almost impossible to be dominantly good at both**; ask "what am I *dominantly*?"; your **time use in a day** is the indicator.
-- **Owner's responsibilities:** vision and mission understood by **every employee**; identify and **groom high-quality individual contributors and managers**; set up **systems and processes** for a high-performance organisation; articulate culture and **align culture with structure**; **measure the organisation for sustainability**.
+- **Owner's responsibilities:**
+  - Vision and mission understood by **every employee**
+  - Identify and **groom high-quality individual contributors and managers**
+  - Set up **systems and processes** for a high-performance organisation
+  - Articulate culture and **align culture with structure**
+  - **Measure the organisation for sustainability**
 
 | **Drucker** (*The Practice of Management*): manager's goal = **making people productive** via five functions |
 |------|
@@ -2043,7 +2134,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Organisation Structure: Definition and Alignment with Strategy
 
-| Concept | Lecture points |
+| Concept | Key points |
 |---------|----------------|
 | **Starting point of structure** | The moment you bring in the **first person** and **assign/allocate responsibilities** (keeping some with yourself) |
 | **Evolution** | Grouping people doing similar activities → **functional departments** (finance, admin, sales, production) by 25–30 people |
@@ -2061,7 +2152,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Vertical Linkages, Silos and Horizontal Integration
 
-| Concept | Lecture points |
+| Concept | Key points |
 |---------|----------------|
 | **Vertical linkages** | Cascading goals through **functions, geographies, key accounts**; growth happens through **verticalisation**; **efficiency through departmentalisation** |
 | **Structural challenges of verticalisation** | (1) **Delayed decision-making**; (2) **decisions lacking in quality**; (3) **unable to respond innovatively**; (4) **goals not met** and **cross-functional conflict** |
@@ -2087,7 +2178,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Organisational Culture: Shared Programming
 
-| Concept | Lecture points |
+| Concept | Key points |
 |---------|----------------|
 | **Definition** | **Set of shared beliefs, assumptions and norms** shared by members; scholars call it **"shared programming"** understood by members |
 | **Experienced, hard to describe** | Like how guests are treated in two family homes; with customers/vendors you can "smell" differences: how business is conducted, what's acceptable, how people speak in meetings, what earns **praise vs censure** |
@@ -2103,7 +2194,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Building Culture: Founder's Footprints and Tone at the Top
 
-| Concept | Lecture points |
+| Concept | Key points |
 |---------|----------------|
 | **Three mechanisms that create culture** | (1) **Who we select**; (2) how we **induct and socialise**; (3) how we **reward/recognise** acceptable and **punish** unacceptable behaviours; they reinforce each other |
 | **Tone at the top** | What the founder does: how you seek information, give feedback, set work norms, penalise, review, communicate is **seen, watched and internalised** = **leading by example** |
@@ -2124,7 +2215,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### From People Management to Strategic HRM: The HR Mindset
 
-| Concept | Lecture points |
+| Concept | Key points |
 |---------|----------------|
 | **Transition** | From **people management** ("me and my trusted people decide") to **HRM**: **systems, processes and managerial depth** for recruitment, selection, interviewing, performance evaluation, compensation reviews and **exits** |
 | **People challenges never end** | Growth adds **more** people or **different (diverse)** people |
@@ -2267,14 +2358,18 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Entrepreneur Success vs Enterprise Success
 
-| Concept | Lecture points |
+| Concept | Key points |
 |---------|----------------|
 | **Initial stage** | **Enterprise success = entrepreneur success** (founder is the key player) |
 | **At scale** | With outside hires and a leadership team accountable for the vision, **enterprise success is independent of entrepreneur success** |
 | **Test question** | "**In your absence, does the business run business as usual?**" If yes, the enterprise is successful, and **you are no longer needed for BAU**: what are you contributing to growth? (vision is **beyond you**) |
 | **Manager trap** | Excess focus on profitability → enterprise goes **only to the limit of the entrepreneur**; set **criteria to assess yourself independent of the enterprise** |
 
-- **Four dimensions of performance management (this lecture series):** (1) **organisational performance management**, (2) **planning and goal setting**, (3) **individual goals with review and coaching**, (4) **measuring employee performance**.
+- **Four dimensions of performance management:**
+  1. **Organisational performance management**
+  2. **Planning and goal setting**
+  3. **Individual goals with review and coaching**
+  4. **Measuring employee performance**
 
 > **CLA:** Sarah's export business runs "business as usual" when she steps away. What does this imply?
 > - **The enterprise is successful; Sarah must move from managing BAU to contributing to growth through a vision "beyond her"** ✓
@@ -2286,6 +2381,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Organisational performance management** ✓
 > - **Planning and goal setting** ✓
 > - **Measuring employee performance** ✓
+>
 > *(Not: financial management and budgeting)*
 
 ---
@@ -2314,7 +2410,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Performance Management Process: Cascading Goals and the Goal Sheet
 
-| Concept | Lecture points |
+| Concept | Key points |
 |---------|----------------|
 | **Performance management process** | **Cascading** the five organisational dimensions across departments, units and levels **until every employee carries their own aligned goals**, tasks, roles and behaviours = basis of a **performance culture** |
 | **Three dimensions of the PM process** | (1) **Planning and goal setting**; (2) **coaching and feedback**; (3) **evaluation and assessment** |
@@ -2345,7 +2441,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Coaching, Feedback, Evaluation and Assessment
 
-| Stage | Lecture points |
+| Stage | Key points |
 |-------|----------------|
 | **Coaching and feedback** | **Starts from the founder** (coach leadership team, who coach their people); this year's goals > last year's → need resources and stretched capability |
 | **Constraints** | **Organisational**: no resource/tool/equipment, manager moved to another division; **Personal**: don't understand the **new technology, software or code** |
@@ -2373,7 +2469,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Leaving the legacy** | **Entrepreneurial effectiveness** + **enterprise effectiveness** |
 | **Wellbeing** | You are entrepreneur, manager, owner **and** husband/wife, father/mother, son/daughter → **evaluate life holistically** |
 
-| Self-awareness point | Lecture detail |
+| Self-awareness point | Detail |
 |----------------------|----------------|
 | **Self-awareness drops when scaling** | Very high at start-up (selling the idea); at scale founders **stop reflecting on how they come across** and what they stand for |
 | **"What got you here will be the cause of your downfall"** | Do a **SWOT** of yourself |
@@ -2393,7 +2489,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Living Your Legacy: Managerial Effectiveness
 
-| Dimension | Lecture detail |
+| Dimension | Detail |
 |-----------|----------------|
 | 1. **Don't expect others to think like you** | "If they did, they would be where you are" |
 | 2. **Over-communicate vision, purpose, values** | Say it **100 times** (leaders who did it 200–300 times); if you don't talk passionately, why would others feel as deeply? |
@@ -2415,7 +2511,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 - **Context:** founders get **little direct feedback** (people feel they lack the founder's accomplishments) → **low self-awareness**; "a **marathon, not a 100-metre dash**".
 
-| Dimension | Lecture detail |
+| Dimension | Detail |
 |-----------|----------------|
 | 1. **Active listening** | Ask more questions, **encourage opposite views**, **hold your judgment**; inability to listen = **one of the biggest casualties of why entrepreneurs can't scale** |
 | 2. **Manage anger and intolerance** | You think 2–3 steps ahead; others need a **learning curve**; intolerance is picked up even if unsaid (texting during someone's idea = "you don't value it"; founder stopped carrying his phone into meetings) |
@@ -2438,7 +2534,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Leaving Your Legacy
 
-| Concept | Lecture points |
+| Concept | Key points |
 |---------|----------------|
 | **Forms** | Family runs the business; hand over to a **professional management team** and stay owner; or **sell** |
 | **What legacy is NOT** | Growing from 1 to 10 people or 1 to 100 customers |
@@ -2467,7 +2563,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Structure Elements and Decentralisation (Robbins pre-reading)
 
-| Element | Meaning (as used in exam items) |
+| Element | Meaning |
 |---------|--------------------------------|
 | **Work specialisation** | Narrow, expert focus per job |
 | **Departmentalisation** | Grouping into functional departments (Risk, Legal, Sales) |
@@ -2488,12 +2584,14 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **It empowers lower-level managers to provide more detailed input** ✓
 > - **It allows faster tactical responses to localised problems** ✓
 > - **It reduces the feeling of alienation among frontline employees** ✓
+>
 > *(Not: ensures everyone strictly follows the "big picture" strategy)*
 >
 > **PYQ:** Multinational consumer-goods firm: every local price change needs signed HQ approval; CEO decentralises pricing to regions. Which accurately justify and analyse the shift? (Select all that apply)
 > - **Decentralisation moves decision authority closer to the point of action, accelerating tactical response to local market threats** ✓
 > - **It reduces frontline alienation and enhances job satisfaction through empowerment** ✓
 > - **It reduces the cognitive load on top executives, letting them focus on macro, long-term strategy** ✓
+>
 > *(Not: automatically ensures 100% identical corporate identity across divisions)*
 
 ---
@@ -2515,19 +2613,21 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **High levels of decentralisation** ✓
 > - **Low formalisation** ✓
 > - **Wide spans of control to encourage autonomy** ✓
+>
 > *(Not: strict departmentalisation)*
 >
 > **PYQ:** A pharmaceutical company wants to become more innovative. Which structural and cultural variables should it foster? (Select all that apply)
 > - **High tolerance for risk and conflict** ✓
 > - **Low vertical differentiation (flat structure)** ✓
 > - **Focus on ends rather than means** ✓
+>
 > *(Not: high formalisation and strict rules)*
 
 ---
 
 ### Structural Types: Simple, Matrix, Team, Virtual, Boundaryless (Robbins pre-reading)
 
-| Structure | Key features (from exam items) | Risk / requirement |
+| Structure | Key features | Risk / requirement |
 |-----------|-------------------------------|--------------------|
 | **Simple** | CEO has total control | Not the answer for volatile, complex environments |
 | **Matrix** | **Dual reporting** (geographic divisions + functional/product units); lateral communication, resource sharing | **Institutionalises conflict**: needs **dual budgeting and shared metrics**, managers with **high EI and lateral communication skills**, **conflict-resolution capacity** (not instant re-centralisation) |
@@ -2539,12 +2639,14 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **PYQ:** A startup runs as a Virtual Organisation, outsourcing manufacturing to China, IT to India and marketing to a London boutique. Primary advantages of this "small core" structure? (Select all that apply)
 > - **Maximum flexibility to adapt to market changes** ✓
 > - **Significant savings by reducing permanent staff and physical overhead** ✓
+>
 > *(Not: total control over partners' processes; clear long-term career paths)*
 >
 > **PYQ:** Global electronics firm's dual-reporting matrix is crippled by infighting between regional VPs and product leads. What must leadership realise? (Select all that apply) (matrix/team structure and unity of command; with GlobalBank's team-structure PYQ and LHV Pank's chain-of-command PYQ)
 > - **It must rely on formal dual-budgeting systems and clear, shared performance metrics to force collaboration** ✓
 > - **The matrix will fail if key managers lack high emotional intelligence and strong lateral communication skills** ✓
 > - **A matrix intentionally institutionalises conflict; success needs strong conflict-resolution skills rather than eliminating disagreement** ✓
+>
 > *(Not: instantly re-centralise authority to a single vertical line at any debate)*
 
 **Caselet — The "Agile" Transformation of GlobalBank:** A century-old bank suffers a silo mentality: months-long decisions needing approvals from Risk, Legal and the Regional VP stifle innovation against fintechs. The CEO pushes a boundaryless, team-based structure for collaboration and speed.
@@ -2560,6 +2662,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 >
 > **PYQ:** Which action most effectively eliminates "vertical boundaries"?
 > - **A 360-degree performance appraisal where subordinates evaluate their managers** ✓
+>
 > *(Not: more middle-management layers, a strict scalar chain, more job specialisation)*
 >
 > **PYQ:** With high volatility (market shifts) and high complexity (regulation), how does Robbins' contingency theory suggest balancing the structure?
@@ -2603,24 +2706,27 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Selection processes that identify and hire people with matching values** ✓
 > - **Top management behaving in ways that reinforce the values** ✓
 > - **Socialisation programmes to help new employees adapt** ✓
+>
 > *(Not: ignoring "fit" to ensure a variety of opinions)*
 >
 > **PYQ:** Founder of an aerospace think tank wants its collaborative, high-risk "Moonshot Innovation" culture to survive her retirement. Which practices sustain it? (Select all that apply)
 > - **Incoming C-suite explicitly models vulnerability, discusses personal technical failures and rewards bold, non-fatal mistakes** ✓
 > - **Selection rubrics that filter out highly risk-averse applicants regardless of technical proficiency** ✓
 > - **Intense, structured socialisation that trains newcomers out of traditional bureaucratic habits** ✓
+>
 > *(Not: individualised, variable socialisation letting new hires challenge baseline values immediately)*
 >
 > **PYQ:** Consulting firm's 6-week bootcamp: MBA associates isolated together, identical daily modules, strict collective milestones, past habits stripped for a unified "Playbook Style". The firm is deploying: (Select all that apply)
 > - **An institutionalised strategy with Collective, Formal and Sequential socialisation components** ✓
 > - **A design that minimises role innovation, ensuring predictability, conformity and standardised behaviour** ✓
+>
 > *(Not: random/informal peer modelling; individualised, variable strategy)*
 
 ---
 
 ### Founders' Conflict and Governance
 
-| Concept | Meaning (from exam items) |
+| Concept | Meaning |
 |---------|--------------------------|
 | **Horizon problem** (agency problem) | Preference for **quick returns (dividends)** conflicts with **long-term growth (reinvestment)** needs |
 | **Ex-ante governance failure** | Ambiguous operating agreement → **governance vacuum** where power is set by **personal influence, not institutional procedure** |
@@ -2653,8 +2759,8 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### People Management vs HRM: The Traffic-Signal Analogy
 
-| Concept | What the lecture says |
-|---------|-----------------------|
+| Concept | Key points |
+|---------|------------|
 | **People management** | Day-to-day work with your team: **assign work, delegate, review performance, keep healthy relationships** with peers and stakeholders |
 | **HRM** | The **policies, practices and systems** of the organisation that shape how you do people management |
 | **Why a manager cannot hire alone** | Must write to HR, have a **job description**, run an interview/test, **document the assessment**, keep HR in the loop. If 100 managers hired and promoted whoever they wanted = **anarchy**. HRM ensures **fairness, consistency and compliance** |
@@ -2670,6 +2776,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 >
 > **CLA:** Why can't line managers independently hire or promote without involving HR?
 > - **HRM ensures fairness, consistency and regulatory compliance across the organisation** ✓
+>
 > *(Not: "HR has final authority on all hiring")*
 
 ---
@@ -2686,7 +2793,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Strategic deployment of a highly committed and capable workforce** | Strategies are carried out only by people; **commitment + capability** together deliver strategic direction |
 | **Integrated array of cultural, structural, personnel techniques** | Organisation design, structure, culture and HRM practices **working as one system** |
 
-- **"Resource" has an exploitative connotation.** The professor proposes line managers think of it as **Human Capital Management**.
+- **"Resource" has an exploitative connotation.** Line managers are better off thinking of it as **Human Capital Management**.
 - **Strategy implementation happens largely through HRM policies and practices.**
 
 > **CLA:** According to Storey (1995), HRM achieves competitive advantage primarily through:
@@ -2700,13 +2807,19 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 >
 > **CLA:** After a merger, employees of both firms resist new cultural norms and strategy execution fails. Which integrated action aligns design, structure, culture and practices?
 > - **Use HRM policies holistically, combining cultural, structural and personnel techniques to deploy a highly committed workforce across the employee life cycle** ✓
+>
 > *(Not: separate policies for legacy staff, structure-only changes, or terminating resistors)*
 
 ---
 
 ### Key Aspects of HRM: People as Cost vs Asset
 
-**Four things to remember about HRM:** (1) **no two organisations have the same HRM system**; (2) HRM is **strategic and long-term**; (3) you are building **human capital** that shows commitment and competence; (4) HRM is a **system of interventions**, not just a policy or practice.
+**Four things to remember about HRM:**
+
+1. **No two organisations have the same HRM system**
+2. HRM is **strategic and long-term**
+3. You are building **human capital** that shows commitment and competence
+4. HRM is a **system of interventions**, not just a policy or practice
 
 | | **People as a cost** | **People as an asset / capital** |
 |---|---|---|
@@ -2726,6 +2839,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 >
 > **CLA:** "Transactions, costs or value creators?" Which principle best guides line managers in growing economies that need continuous innovation?
 > - **Cultivate people as dynamic value creators: build commitment to organisational beliefs, harness engagement for innovation, develop social capital through grooming and novel contributions** ✓
+>
 > *(Not: treat everyone as cost to cut the 70–80% wage burden)*
 
 ---
@@ -2734,7 +2848,13 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 **HR strategy = strategy for the HR function** (carried out by the HR department **and** line managers), aligned to business strategy.
 
-- **HR strategies:** recruitment, selection, performance management, compensation and benefits / rewards and recognition, training and development, internal communication.
+- **HR strategies:**
+  - Recruitment
+  - Selection
+  - Performance management
+  - Compensation and benefits / rewards and recognition
+  - Training and development
+  - Internal communication
 
 | **Recruitment** | **Selection** |
 |---|---|
@@ -2743,7 +2863,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 **Chain:** **HR strategies** + **employee attributes** → **employee behaviours** → **HR outcomes** → **business (financial) outcomes**
 
-| Link | Examples from the lecture |
+| Link | Examples |
 |------|---------------------------|
 | **Employee attributes** | What employees **have** (skills, abilities, competencies) and **feel** (motivation, drive, engagement) |
 | **Behaviours** (what employees do) | How they treat customers, support colleagues, **punctuality**, ideas and innovation; or absence, resigning |
@@ -2760,6 +2880,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 >
 > **CLA:** Cost-leadership retailer recruits aggressively on social media, yet absenteeism is high and service poor. How should HR strategy be refined?
 > - **Integrated HR strategies (recruitment to attract qualified applicants, targeted selection to reject mismatches, performance management, training, pay, communication) that turn employee attributes into positive behaviours and HR outcomes, then business results** ✓
+>
 > *(Not: more recruitment alone; recruitment ≠ selection)*
 
 ---
@@ -2775,7 +2896,9 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Processes** | **How** practices are translated into action | How to apply (intranet portal?), what to submit, how communication goes out; **nomination ≠ selection** |
 
 - **Alignment enables HR outcomes; misalignment disables HR outcomes**, and HR outcomes drive business outcomes.
-- **Line manager's role:** (1) **contributor** at the level of **practices and processes**; (2) **influencer** who gives HR **feedback** to change **programs and policies**.
+- **Line manager's role:**
+  1. **Contributor** at the level of **practices and processes**
+  2. **Influencer** who gives HR **feedback** to change **programs and policies**
 - Effective HRM needs alignment of **HR, line managers and senior leaders** across all five Ps.
 
 > **CLA:** Which best illustrates the link between philosophy and policies?
@@ -2791,9 +2914,21 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Four HRM Roles of a Functional Manager and Managing Selection
 
-**Four roles:** manage **selection**, **performance**, **careers and development**, **discipline**. All four are **culture-building**: they signal what behaviours are acceptable, what people are welcome, and what is unacceptable.
+**Four roles:**
 
-**Selection process has four aspects:** (1) the **job** (expectations), (2) the **person** (attributes), (3) **selection methods**, (4) the **interview**.
+1. Manage **selection**
+2. Manage **performance**
+3. Manage **careers and development**
+4. Manage **discipline**
+
+All four are **culture-building**: they signal what behaviours are acceptable, what people are welcome, and what is unacceptable.
+
+**Selection process has four aspects:**
+
+1. The **job** (expectations)
+2. The **person** (attributes)
+3. **Selection methods**
+4. The **interview**
 
 | Element | Key points |
 |---------|-----------|
@@ -2824,6 +2959,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 >
 > **CLA:** What principle optimises selection for organisational signalling in talent wars?
 > - **Basic rules: introduce self, start comfortably with open-ended questions, simulate the job, candidate speaks 2/3, no hypotheticals, physical and psychological comfort, dignity even if rejected** ✓
+>
 > *(Not: interrupt to probe, show interviewer expertise, keep candidates waiting)*
 >
 > **CLA:** Interviewer keeps interrupting and answers most questions himself to show expertise. Which C is violated?
@@ -2836,10 +2972,12 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 > **PYQ:** Which, if true, would strengthen Laura's argument?
 > - **Gaining the support of corporate giants would comprise a large part of the job** ✓
+>
 > *(Not: extensive climate reports, expert presentations on renewables, negligible R&D experience: these favour Ahmed's knowledge view)*
 >
 > **PYQ:** Which, if true, would weaken Laura's argument?
 > - **Anirudh was unable to communicate clearly why he was right for the job** ✓
+>
 > *(Not: poor written conceptual test; that supports Ahmed, it does not undercut Laura's interpersonal claim)*
 
 ---
@@ -2888,7 +3026,19 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Mid-career** | **Interpersonal** (communicate, understand, motivate; **conflict resolution and negotiation** due to interdependencies) plus conceptual |
 | **Senior management** | **Conceptual** (big picture, abstract, beyond your function) and **diagnostic** (cause and effect, optimal solutions, reading uncertainty, competitors, stakeholders) |
 
-**High-potential (HiPo) indicators:** solid **past performance in a variety of roles**; **high learning agility**; **demonstrated commitment**; **high aspiration**; **willingness to lead** (raise your hand); **tolerance for ambiguity**; **curiosity**; **openness to feedback**; **self-awareness**. Rate only **high / low**. Have the **courage to call someone low potential**. **Do not confuse potential with performance.**
+**High-potential (HiPo) indicators:**
+
+- Solid **past performance in a variety of roles**
+- **High learning agility**
+- **Demonstrated commitment**
+- **High aspiration**
+- **Willingness to lead** (raise your hand)
+- **Tolerance for ambiguity**
+- **Curiosity**
+- **Openness to feedback**
+- **Self-awareness**
+
+Rate only **high / low**. Have the **courage to call someone low potential**. **Do not confuse potential with performance.**
 
 **Performance–Potential matrix** (axes are **moderate / high**, not low, because it is for **succession planning**; low/low people may be exited or given jobs that match their competence, outside the succession radar)
 
@@ -2933,7 +3083,13 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | Burns anyone | **Impersonal**: regardless of who (or whose relative) it is |
 | Same heat morning or evening | **Consistent** over time |
 
-**Principles of natural justice:** (1) **No one should be a judge in their own cause** (if involved, step away); (2) **no one is guilty unless proved**, with a **reasonable opportunity to be heard**; (3) **every explanation and decision is disclosed** to the party. Be **fair and be seen to be fair**.
+**Principles of natural justice:**
+
+1. **No one should be a judge in their own cause** (if involved, step away)
+2. **No one is guilty unless proved**, with a **reasonable opportunity to be heard**
+3. **Every explanation and decision is disclosed** to the party
+
+Be **fair and be seen to be fair**.
 
 | Disciplinary process step | Detail |
 |---------------------------|--------|
@@ -3000,6 +3156,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 >
 > **CLA:** All goals are strictly numeric; morale and collaboration decline. Most likely cause?
 > - **The absence of qualitative goals has undermined behavioural and cultural alignment** ✓
+>
 > *(Not: "goals are not SMART")*
 >
 > **CLA:** Why consider interdependencies when setting goals?
@@ -3029,7 +3186,10 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Performer** | **Quick tracking and monitoring**; focus on doing better, high-impact results and **disabling behaviours** (e.g. ambitious person **rubbing stakeholders the wrong way**): give incidents, don't exaggerate the negative |
 | **Expert / high potential** (self-sufficient) | **Recognition, praise**, and **exploring career journeys and aspirations** |
 
-- **Fundamental principles:** ask how they think they **fared** (what went right, what didn't, what could be better); **listen mindfully** ("no one died of listening"); give **balanced feedback**.
+- **Fundamental principles:**
+  - Ask how they think they **fared** (what went right, what didn't, what could be better)
+  - **Listen mindfully** ("no one died of listening")
+  - Give **balanced feedback**
 - **Frequency:** quarterly, **at least four times a year**.
 - Coaching is also an **opportunity for the manager to grow**.
 
@@ -3040,6 +3200,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Stock taking and reviewing progress** ✓
 > - **Reclassifying and reprioritising goals** ✓
 > - **Discussing enabling and disabling performance factors** ✓
+>
 > *(Not: focusing only on positive feedback)*
 >
 > **CLA:** Manager uses uniform directing/teaching for a novice, an aggressive performer and a self-sufficient expert, skipping stock taking. Adaptive coaching?
@@ -3077,6 +3238,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 >
 > **CLA:** Team perceives bias from undocumented episodes, no psychological comfort, arguing without closure. What does the obligation to be fair require?
 > - **Prepare in advance through quarterly coaching to avoid surprises, identify behaviours and expectations, give feedback on actions and their impact, and use the 3 Cs as a moral responsibility** ✓
+>
 > *(Not: treat fairness as being "nice")*
 
 ---
@@ -3107,7 +3269,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 - **Insight 1:** every organisation has an **HR strategy aligned to its business strategy**.
 - **Insight 2:** HRM practices let organisations be effective and **continuously create value for stakeholders**.
-- **Bridge to next module:** the **changing nature of the workplace** changes how HR strategies are conceptualised.
+- **Looking ahead:** the **changing nature of the workplace** changes how HR strategies are conceptualised.
 
 > **CLA:** Scaling tech firm adopts remote-hybrid work, but HR practices remain rigid and office-centric, hurting global hiring and retention. Optimal approach?
 > - **Align HR strategy to business strategy so practices add value and reflect how the changing workplace affects stakeholder value** ✓
@@ -3127,12 +3289,14 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Individual task outcomes (total sales volume)** ✓
 > - **Behaviours (promptness in filing reports, teamwork)** ✓
 > - **Citizenship behaviour (helping colleagues with their clients)** ✓
+>
 > *(Not: traits such as "good attitude" or "being confident")*
 >
 > **PYQ:** Hospital redesigning physician appraisal to be legally defensible: which are valid criteria? (Select all)
 > - **Cross-departmental tumour boards and mentoring junior residents (behaviours)** ✓
 > - **Voluntarily covering night shifts or writing unprompted safety protocols (citizenship)** ✓
 > - **Patient recovery rates, readmissions, charts completed within 24 hours (task outcomes)** ✓
+>
 > *(Not: empathetic disposition / natural aura of authority = traits)*
 
 ---
@@ -3147,7 +3311,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Peer appraisal** | Peers have a **more intimate view of daily performance** than remote managers (but are **not** 100% objective) |
 | **Availability heuristic** | Rating on the **most visible / easily available information** (e.g. instant email replies) while ignoring work quality |
 | **Distractors** | Contrast error, similarity error, central tendency error |
-| **Lecture contrast** | Lecture: annual goals mostly set by the **immediate manager, often with the skip-level manager**; MBO: **joint** manager–employee |
+| **Contrast with MBO** | Conventional appraisal: annual goals mostly set by the **immediate manager, often with the skip-level manager**; MBO: **joint** manager–employee |
 
 **Caselet — CloudScale remote-work appraisal:** A fully remote firm where managers do not monitor daily activity uses **MBO**: clear, measurable goals set collaboratively, judged on results rather than activity.
 
@@ -3182,6 +3346,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Ensure the training environment matches the work environment** ✓
 > - **Provide opportunities to practise the new skill immediately** ✓
 > - **Support the trainee with a "culture of transfer" back at the office** ✓
+>
 > *(Not: massed practice instead of spaced practice)*
 
 ---
@@ -3193,13 +3358,14 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Strategic marginalisation** | Quietly removing someone from key accounts and resources to **neutralise an institutional risk** without scandal or lawsuit |
 | **Operational camouflage** | Presenting a personnel action as routine ("**realignment of project needs**") to avoid scrutiny |
 | **Why not immediate dismissal** | A lawsuit's **public discovery process** could expose the firm's internal vulnerability (client poaching) |
-| **Main ethical criticism** | Puts **firm reputation above the employee's dignity and due process**; links to lecture **natural justice** (right to be heard, decisions disclosed, fair and seen to be fair) |
-| **Power and process (bank answer)** | **Leaders often subvert standard HR processes to protect the collective interest** |
+| **Main ethical criticism** | Puts **firm reputation above the employee's dignity and due process**; links to **natural justice** (right to be heard, decisions disclosed, fair and seen to be fair) |
+| **Power and process** | **Leaders often subvert standard HR processes to protect the collective interest** |
 
 **Caselet — Talent War, Julian and Sofia:** Star consultant Julian secretly poaches clients despite a non-compete. Partner Sofia avoids dismissal, quietly moves his key clients to others "for project realignment", cuts his access to data and tools; after three months he resigns.
 
 > **PYQ:** Sofia's leadership strategy is best characterised as: (all five Julian caselet PYQs test this one concept)
 > - **Strategic marginalisation to mitigate institutional risk** ✓
+>
 > *(Not: transparent restructuring, passive-aggressive resolution, diplomatic mediation)*
 >
 > **PYQ:** Framing the reassignment as a "realignment of project needs" is which tactic?
@@ -3264,7 +3430,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | **Cognitive effects** | GPS dependence affects spatial navigation; short-form content shrinks **attention span**; constant phone checks = **attention fragmentation + recovery cost**; constant availability kills **deep focus and reflection** → poorer decisions |
 | **Using AI well** | Lack of **domain understanding** weakens AI-dependent output; best policy = **use AI after independent problem framing** |
 
-> **CLA:** Central paradox of technology highlighted in the module?
+> **CLA:** Central paradox of technology?
 > - **Technology enhances effectiveness while simultaneously weakening the very human capabilities required to work effectively with it** ✓
 >
 > **CLA:** A student relies entirely on generative AI without prior analysis; performance declines. Most plausible explanation?
@@ -3305,7 +3471,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **CLA:** Lesson from the East India Company and early HSBC/Citibank entry into India?
 > - **High-performing global organisations have demonstrated long-term commitment to navigating diverse geographical and cultural landscapes** ✓
 >
-> **CLA:** Why does the module cite the East India Company and pre-independence multinationals?
+> **CLA:** Why are the East India Company and pre-independence multinationals cited?
 > - **To show globalisation is a long-standing phenomenon, not a recent trend** ✓
 
 ---
@@ -3336,7 +3502,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Hofstede's Cultural Dimensions: Indian Perspective
 
-- Framework has **6 dimensions** (original 4 + long-term orientation, indulgence); course focuses on the first four.
+- Framework has **6 dimensions** (original 4 + long-term orientation, indulgence); the first four are detailed below.
 
 | Dimension | Meaning | India | Trade-off / implication |
 |-----------|---------|-------|------------------------|
@@ -3411,7 +3577,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **CLA:** Best description of the relationship between ethics and organisational decision-making?
 > - **Ethical dilemmas arise because most managerial decisions involve trade-offs** ✓
 >
-> **CLA:** Distinction most consistent with the course's explanation of ethics?
+> **CLA:** Distinction most consistent with the standard explanation of ethics?
 > - **Ethics prescribes both what must be avoided and what ought to be done** ✓
 >
 > **CLA:** Core position on ethics versus legality?
@@ -3441,7 +3607,11 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | The company **will condone/protect** it because it helps the firm | — |
 
 - **Warning excuses:** "I didn't know it was wrong", "it won't hurt anyone", "everyone does it", "only way to get the job done".
-- **Personal ethical compass:** recognise it as unethical **without rationalisation**; listen to friends/peers who say it doesn't sound right; ask **"What is the worst that will happen if this is found out?"**; then the three tests.
+- **Personal ethical compass:**
+  1. Recognise it as unethical **without rationalisation**
+  2. Listen to friends/peers who say it doesn't sound right
+  3. Ask **"What is the worst that will happen if this is found out?"**
+  4. Then apply the three tests
 
 | Test | Question |
 |------|----------|
@@ -3459,7 +3629,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ### Building an Ethical Culture and Ethical Leadership (Robbins pre-reading)
 
-| Lever | Effect (as tested) |
+| Lever | Effect |
 |-------|--------------------|
 | **Visible role model** | Leadership models ethical behaviour |
 | **Ethics training / workshops** | Clear guidance on ethics |
@@ -3471,19 +3641,21 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Be a visible role model for ethical behaviour** ✓
 > - **Provide ethical training and workshops** ✓
 > - **Visibly punish unethical acts** ✓
+>
 > *(Not: reward results regardless of methods)*
 >
 > **PYQ:** Krish finds the company overcharged a client who didn't notice; he reports it, refunds, and explains the lapse to all staff. Leadership qualities shown? (Select all)
 > - **Acting in alignment with personal values even when it is costly** ✓
 > - **Building trust through the honest sharing of information** ✓
 > - **Focusing on the long-term ethical health of the organisation over short-term profit** ✓
+>
 > *(Not: using position power to force compliance)*
 
 ---
 
 ### Organisational Change: Lewin, Resistance and Tactics (Robbins pre-reading)
 
-| Concept | Meaning (as tested) |
+| Concept | Meaning |
 |---------|---------------------|
 | **Lewin's three steps** | **Unfreezing** (prepare people, show the need, overcome status-quo inertia) → **Movement** → **Refreezing** |
 | **Force-field analysis** | Reach the desired state by **increasing driving forces**, **decreasing restraining forces**, or **combining both** — never ignore restraining forces |
@@ -3496,6 +3668,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > - **Increase the driving forces (incentives for using AI)** ✓
 > - **Decrease the restraining forces (address fear of job loss)** ✓
 > - **Combine increasing driving forces and decreasing restraining forces** ✓
+>
 > *(Not: ignore restraining forces to keep momentum)*
 
 **Caselet — BlueJet Airlines cultural erosion:** A "Family First" airline with casual attire, intercom jokes and high empowerment gets a CEO from a legacy carrier who imposes formal uniforms, timed bathroom breaks and a 500-page manual; within a year flight attendants strike and customer satisfaction plummets.
@@ -3505,18 +3678,22 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 >
 > **PYQ:** The flight attendants' strike represents which source of resistance to change? (resistance and co-optation)
 > - **Organisational: threat to established power relationships** ✓
+>
 > *(Not: habit, fear of the unknown, structural inertia)*
 >
 > **PYQ:** Which step of Lewin's model did the CEO likely skip?
 > - **Unfreezing** ✓
+>
 > *(Not: movement, refreezing, "evaluation")*
 >
 > **PYQ:** The CEO invites the union leader onto the board but gives no real power. This is:
 > - **Co-optation** ✓
+>
 > *(Not: education, participation (real involvement), coercion)*
 >
 > **PYQ:** How could the CEO have used socialisation to make the change more effective?
 > - **Orientation programmes that explain the "why" behind the new professional standards** ✓
+>
 > *(Not: firing everyone, ignoring the old culture, more divestiture)*
 
 ---
@@ -3639,7 +3816,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | Quadrant | Type | Action |
 |----------|------|--------|
 | **Q1: Urgent + Important** | Deadlines, crises (assignment due at noon) | **Do now** (ideally earlier) |
-| **Q2: Important, Not Urgent** | Learning, growth, course reading, planning | **Schedule — the focus area**; prevents Q1 crises; neglected for lack of urgency |
+| **Q2: Important, Not Urgent** | Learning, growth, study reading, planning | **Schedule — the focus area**; prevents Q1 crises; neglected for lack of urgency |
 | **Q3: Urgent, Not Important** | Some calls, emails, weekend plans | **Delegate** |
 | **Q4: Not Urgent, Not Important** | Surfing, binge-watching | **Eliminate / reduce mindfully** |
 
@@ -3649,7 +3826,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **CLA:** Why does Quadrant 2 demand scheduling for personal development? / Why focus most on "Important but Not Urgent"?
 > - **These activities drive long-term growth and learning but are neglected for lack of urgency — schedule them proactively to avoid Q1 crises** ✓
 >
-> **CLA:** Speaker's main argument about time wasters in "Not Urgent, Not Important"?
+> **CLA:** Main argument about time wasters in "Not Urgent, Not Important"?
 > - **Reduce them mindfully since they consume valuable time without contributing to effectiveness or growth** ✓
 
 ---
@@ -3752,14 +3929,14 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 > **CLA:** Why does personal resilience supersede continuous learning? / What distinguishes resilience from other attributes?
 > - **It integrates perspective (reframing), emotion regulation, purpose/values, networks and physical energy — self-examination beyond acquired skills** ✓
 >
-> **CLA:** The professor connects resilience with reflection by suggesting:
+> **CLA:** Resilience and reflection are connected by:
 > - **Journaling can record, reframe and examine emotional and ethical experiences that strengthen resilience** ✓
 
 ---
 
 ### Workplace Stress (Robbins pre-reading)
 
-| Concept | Meaning (as tested) |
+| Concept | Meaning |
 |---------|---------------------|
 | **Physiological symptoms** | Bodily reactions: **heart palpitations** |
 | **Psychological symptoms** | Anxiety and similar mental states |
@@ -3889,7 +4066,6 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 
 ## RAPID-FIRE: Most Repeated Q&A Patterns
 
-
 | Question Pattern | Answer |
 |------------------|--------|
 | Split rewards (speed vs safety, volume vs cost, novelty vs predictability); scale-driven disruption | **Goal incompatibility + interdependence** (+ jurisdictional ambiguity only if no clear veto); NOT personal variables ✓ |
@@ -3946,7 +4122,7 @@ $$\text{Misunderstanding} \rightarrow \text{Confusion} \rightarrow \text{Defensi
 | Shielding juniors from executive scrutiny | **Psychological safety** ✓ |
 | CFO "boxed in" by united peers | **Social proof** ✓ |
 | Not in PODSCORB | **Coaching** ✓ |
-| What NOT to delegate (lecture) | **Disliked tasks, multi-stakeholder decisions, tight deadlines unless to an expert: all of these** ✓ |
+| What NOT to delegate | **Disliked tasks, multi-stakeholder decisions, tight deadlines unless to an expert: all of these** ✓ |
 | First step when promoted over peers | **Strong conversation with your own manager** ✓ |
 | Communication barrier cycle | **Misunderstanding → confusion → defensiveness → mistrust → conflict** ✓ |
 | Favourites' errors brushed off | **Selective perception** ✓ |

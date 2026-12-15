@@ -1,6 +1,6 @@
 # DIGITAL MARKETING STRATEGY (MK41x): COMPLETE EXAM REVISION SYSTEM
 
-**Final exam pattern:** 40 MCQs + 5 subjective questions · 120 minutes · 100 marks · no negative marking. Marks per subjective question are not stated in the paper metadata, so the model answers below are sized at about 180–250 words each.
+**Final exam pattern:** 40 MCQs + 5 subjective questions; 120 minutes; 100 marks; no negative marking. Marks per subjective question are not specified, so the model answers below are sized at about 180–250 words each.
 
 ---
 
@@ -51,7 +51,7 @@ $$\text{Positioning} = \text{Targeting} + \text{Differentiation}$$
 - **Pricing inputs (3):** **cost** (internal) + **competitors** (external) + **customer willingness to pay**. Price is set only after the features are decided.
 - **Brand equity** = all associations (assets and liabilities). Its metrics are **perceived quality, market share, brand awareness, price premium, associations**.
 - **RevPAR index** (hotels): an index of **110** means the hotel sells at a **10% premium** to its peers, and **95** means it sells below the average.
-- *(Text.txt also phrases the process as "creating, communicating, capturing value". In MCQs use the lecture's 4 stages.)*
+- *(The same process is sometimes phrased as "creating, communicating, capturing value". For MCQs use the 4 stages above: choose, provide, communicate, sustain.)*
 
 > **PYQ:** A firm segments a market, selects a narrow target group and designs its offering for unmet needs despite competitors serving the same group. This reflects which strategic logic?
 > - **Differentiation through positioning** ✓
@@ -103,7 +103,7 @@ $$\text{Optimal Value Proposition} = \text{Customer Value} \cap \text{Collaborat
 | **Company resources** | Tangible (factories, capital) vs intangible (people, relationships, brand equity, IP). "Competition is largely won by **operant resources**" (knowledge-based, hard to imitate), not by operand physical assets |
 | **Market value map** | A "**snapshot** of a business": it can be called a **business model**, because it covers both strategy and tactics |
 
-| Tactic | Course detail |
+| Tactic | Detail |
 |---|---|
 | **Brand ≠ product** | A brand spans products (Titan → Titan Eye Plus, Tanishq, Mia). A trusted parent eases entry into new categories (Tata Sampann) |
 | **Price** | Decide a *level* (premium / popular / low cost), not an exact number |
@@ -111,7 +111,7 @@ $$\text{Optimal Value Proposition} = \text{Customer Value} \cap \text{Collaborat
 | **Communication to influencers** | Painters, contractors and designers (Asian Paints Royale) |
 | **Value alignment** | Design value (product, service, brand, price, incentives) · **Deliver value (distribution)** · Communicate value |
 
-- **Showrooming:** experience the product in a physical store, then buy online (the M1 lecture describes it as: search online → visit store → check the online price → buy online).
+- **Showrooming:** experience the product in a physical store, then buy online (sequence: search online → visit store → check the online price → buy online).
 - **Webrooming:** research online, then go to the store to touch, feel and buy (Atomberg saw both once it went omnichannel).
 
 > **CLA:** Customers value affordability, collaborators value volume stability and the firm values scale efficiencies. Which overlap is most critical for long-term competitiveness?
@@ -159,7 +159,7 @@ $$\text{Optimal Value Proposition} = \text{Customer Value} \cap \text{Collaborat
 | **Outcome 2: customer value (created by customers for the firm)** | Customers you spend to acquire and retain become **profitable**, so **revenue and profitability grow** |
 | **Outcome 3: firm value** | Sales, profits → valuation or market cap (a **unicorn** is a private firm valued above **USD 1 billion**) |
 | **Digital Marketing Framework (Kannan & Li 2017)** | 5 blocks: environment (with customer behaviour), company (research → action), outcomes, **marketing strategy**, and a **Digital Technologies box with arrows to every other block** |
-| **Customer journey (L08)** | Awareness → consideration/evaluation → decision → **usage experience** → **sharing** (reviews, WOM) → repeat/loyalty, and the cycle continues |
+| **Customer journey** | Awareness → consideration/evaluation → decision → **usage experience** → **sharing** (reviews, WOM) → repeat/loyalty, and the cycle continues |
 | **Augmented product (smart fridge)** | Core benefit (keep food fresh) + service (7–10-year compressor warranty) + digital layer (camera, reorders, recipes, usage data to the firm) |
 
 > **PYQ:** Why are marketing-mix decisions considered "action" rather than "analysis"?
@@ -212,12 +212,12 @@ The cycle runs **marketing research → strategy (STP) → action (4P/7P) → ba
 
 Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → Transformation**
 
-| Capability | Meaning | Course example |
+| Capability | Meaning | Example |
 |---|---|---|
 | **Data-driven marketing** | Decisions "driven by data, not by opinions, prejudices, biases" | **Coca-Cola**: fans made over 120,000 images in 11 days with no paid ads |
 | **Predictive marketing** | **Forecast future trends and individual customer behaviour** | **JetBlue**: saved 280 seconds per chat and 73,000 agent hours a quarter |
 | **Contextual marketing** | Tailored to the changing environment and customer context | **Seedtag**: ad creative matched to page context |
-| **Augmented marketing** | Captivating content, AR/VR experiences | **RizzGPT** AR glasses (the lecturer questions the ethics) |
+| **Augmented marketing** | Captivating content, AR/VR experiences | **RizzGPT** AR glasses (ethically questionable) |
 | **Agile marketing** | Decentralised cross-functional teams build and test fast | **Mitsui Chemicals + IBM Watson**: product dictionary expanded about tenfold |
 
 | Transformation | Example |
@@ -342,14 +342,14 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 | **CRM: 3 retention pillars** | **Experience** (dominant; no substitute) · **tactical incentives** (temporary) · **relationship building** (email open rates of 20–30%) |
 | **UGC and ethics** | "Customers will figure out the reality"; fairness to delivery staff, pickers and farmers earns the "benefit of the doubt" |
 | **Tata backing** | Endorser brand "BigBasket, A Tata Enterprise": an aura of trust, but a "double-edged sword" of higher expectations |
-| **Guest lecture** | **Positioning** = a rational statement of who you are; **branding** = how you express it. 4 brand metric types: input, campaign, mind, business. Performance levers: objective, **event hygiene**, creative diversity, **incrementality**. **90%+ of monthly revenue from existing customers**. Errors of **omission** (missing a trend) hurt more than errors of commission |
+| **Further points** | **Positioning** = a rational statement of who you are; **branding** = how you express it. 4 brand metric types: input, campaign, mind, business. Performance levers: objective, **event hygiene**, creative diversity, **incrementality**. **90%+ of monthly revenue from existing customers**. Errors of **omission** (missing a trend) hurt more than errors of commission |
 
 > **PYQ:** A digital CRM system enhances customer care by:
 > - **Storing and managing customer data for personalized service** ✓ *(BigBasket: agents get the "full context"; bots plus humans, NOT a replacement for human agents)*
 
 ---
 
-### Other Expert Interviews (from the long notes; their transcripts are not in the course export)
+### Other Expert Interviews
 
 | Expert | Takeaway |
 |---|---|
@@ -432,12 +432,12 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 |---|---|---|
 | **Traditional linear funnel** | Need recognition → information search → evaluation of alternatives → purchase → post-purchase evaluation | Still used |
 | **Circular CDJ** | **Trigger → initial consideration set → active evaluation → moment of purchase → post-purchase experience → loyalty loop / next trigger** | Abundant information plus shifting triggers and criteria mean "brands **enter and exit the consideration set at any point** up to the purchase" |
-| **Course journey cycle** | Awareness → consideration → evaluation → purchase → post-purchase → **share** (positive or negative) → come back | "This is where you can influence customers on digital platforms" |
+| **Digital journey cycle** | Awareness → consideration → evaluation → purchase → post-purchase → **share** (positive or negative) → come back | "This is where you can influence customers on digital platforms" |
 
 - **Awareness set** = the 3–5 brands that come to mind; **consideration set** = the 2–3 evaluated seriously.
 - **"Good journeys fuel growth":** in Pay-TV and auto insurance, satisfaction with the end-to-end journey (three key journeys on a 10-point scale) correlates with faster revenue growth.
 - Brand success "depends upon the **user experience**", and that experience is **omnichannel**.
-- **CX (Text.txt):** "how customers think, feel and perceive a brand across all interactions, not just during the purchase".
+- **CX:** "how customers think, feel and perceive a brand across all interactions, not just during the purchase".
 
 > **PYQ:** A firm relies on digital touchpoints to influence awareness, evaluation, purchase and post-purchase sharing. Which concept best captures this integrated view?
 > - **Customer journey** ✓ *(stage-by-stage, awareness → sharing; brand equity, market sensing and value proposition are not the stage view)*
@@ -446,7 +446,7 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 
 ### Journey Stages & Touchpoints
 
-| Touchpoint owner | Course examples |
+| Touchpoint owner | Examples |
 |---|---|
 | **Brand-owned** (most control) | Website, app, social handles, branch, the hotel itself |
 | **Partner-owned** | DSA (direct sales agent) for an HDFC card, travel agent, OTA |
@@ -581,7 +581,7 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 - **Origin:** **Jan Carlzon**, CEO of **SAS (Scandinavian Airlines)**, late 1980s, after deregulation. A moment of truth is a point "**where the customer makes a judgment about the quality of the service**". Customers remember the very positive and the very negative moments, not the whole journey.
 - **Startup CRM map (alternate framing):** ZMOT = pre-purchase; FMOT = purchase, use and service experience; SMOT = post-service period (follow-up emails, talking to friends). "There is no fine demarcation."
 - **Malavika Harita's framing:** P&G proposed the first, second and third moments; **Google added ZMOT**; the "**final moment of truth**" (product in hand) is make-or-break for repeat purchase.
-- **Text.txt's alternate definition** of the 4-step model: customer **identity, goals, actions and emotions, pain points**.
+- **Alternate definition** of the 4-step model: customer **identity, goals, actions and emotions, pain points**.
 
 > **CLA/PYQ:** The Zero Moment of Truth emphasises / primarily occurs when customers:
 > - **Search for information before purchase** ✓
@@ -615,7 +615,7 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 | **FMOT** | **Load speed**, aesthetics consistent with the brand, search experience, **online–offline integration** (order online, pick up in store), payments (UPI, one-click), web–app compatibility, a clear **return policy** |
 | **SMOT** | UGC volume and recency, balanced reviews, a **loyalty programme** that drives WOM, how-to and unboxing videos, FAQs |
 
-- **Assignment logic:** rate each step, list the pain points, and propose interventions or **alternative paths** (phone unreachable → chatbot; chatbot fails → CSR call).
+- **Evaluation logic:** rate each step, list the pain points, and propose interventions or **alternative paths** (phone unreachable → chatbot; chatbot fails → CSR call).
 
 ---
 
@@ -628,7 +628,12 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 | **Outcome data** | Booked or not, **total session time**, **clicks before purchase** |
 
 - **Method:** "You don't ask the customer, you simply **observe the behaviour**", then run **cluster analysis** (3, 4, 5, 6 clusters; the segment shares shift as data layers are added).
-- **Learnings:** (1) "**There's nothing called an average customer**": heterogeneity matters. (2) **Data-driven personas surpass traditional survey/interview personas on relevance, accuracy and applicability**. (3) Segment of one in B2B; micro-segments in B2C. (4) Two critical decisions: **which data** and **what level of granularity**. (5) Managers and data scientists iterate between granularity and business applicability.
+- **Learnings:**
+  1. "**There's nothing called an average customer**": heterogeneity matters.
+  2. **Data-driven personas surpass traditional survey/interview personas on relevance, accuracy and applicability**.
+  3. Segment of one in B2B; micro-segments in B2C.
+  4. Two critical decisions: **which data** and **what level of granularity**.
+  5. Managers and data scientists iterate between granularity and business applicability.
 
 > **PYQ (Subjective):** Discuss the role of customer understanding in digital marketing. How does analysing audience behaviour deepen engagement and improve campaign efficiency? Support your answer with examples of how different data types (e.g. search behaviour, social engagement) inform marketing decisions.
 > - **Core anchor:** "There's nothing called an average customer". Understanding heterogeneous customers lets the firm fit the 4 Ps and its spending to real segments, which avoids wasted reach.
@@ -656,7 +661,7 @@ Framework: **Action (tech tools) → Capabilities (strategic, hard to copy) → 
 | **Monappa: growth marketing** | Digital stitched the funnel end to end ("the medium became the advertiser and the product"). "What could be tracked became the discipline." This created the **growth marketer** role (marketing, sales, service and product converge) |
 | **Monappa: best practice** | "**High value actions** and **customer lifetime value**… not every click is equal… P&L is built on downstream value, not on cost of click." Customer service and delivery staff drive **brand love and trust**; a crore-rupee IPL campaign is wasted by one bad experience (a 360° view of CX) |
 | **Monappa: automation** | Segment queries by type. Routine ones ("**where's my stuff / where's my money**", "what's my balance") → order tracking, instant wallet refunds, real-time alerts. Complex ones (fraud, lost deliveries) → empathetic humans. Complaints are **negative value actions (NVAs)** with a P&L cost |
-| **Behavioural-economics nudges** *(Monappa session in the long notes; not in the transcript export)* | Mental accounting (loyalty coins), loss aversion (free trials, limited-time offers), social proof (ratings), saliency (sale takeovers), commitment (milestone rewards), lottery effect (scratch cards), framing ("No Cost EMI", 3.99 pricing) |
+| **Monappa: behavioural-economics nudges** | Mental accounting (loyalty coins), loss aversion (free trials, limited-time offers), social proof (ratings), saliency (sale takeovers), commitment (milestone rewards), lottery effect (scratch cards), framing ("No Cost EMI", 3.99 pricing) |
 
 > **PYQ:** A campaign generates strong impressions and clicks but attracts customers who churn quickly. Which metric should the firm prioritise?
 > - **Customer lifetime value** ✓
@@ -716,7 +721,7 @@ Marketing communication is a **subset of "communicate value"**, and digital is a
 
 ### The 6Ms Framework for Communication Planning
 
-| M | Question | Course example |
+| M | Question | Example |
 |---|---|---|
 | **Mission** | What is the objective (with a timeframe)? | Raise awareness from **30% to 45%** in 3–6 months; raise favourable attitude from 20% to 25%; raise action from 5% to 7.5% |
 | **Market** | For whom? Define a **persona**; in B2B, the user / buyer / payer in the DMU | Young urban couples and gift buyers |
@@ -725,7 +730,7 @@ Marketing communication is a **subset of "communicate value"**, and digital is a
 | **Money** | Total budget and allocation across media (and, for inbound, budget for content and SEO) | Budget mainly on digital promotion |
 | **Metrics / Measurement / Measures** | How will impact be assessed? It **must connect to the mission** (awareness metric for an awareness mission; sales for a conversion mission), and enables **reallocation from what isn't working** | Track reach, engagement and sales |
 
-- "6Ms is something we will use in **every campaign, every communication plan**", for outbound, inbound content and Atomberg alike.
+- The **6Ms** apply to **every campaign and every communication plan**: outbound, inbound content and Atomberg alike.
 
 > **PYQ:** Which component of the 6M framework specifically addresses accountability and learning in inbound marketing?
 > - **Measures (metrics / measurement)** ✓ *(Media = the vehicle, Money = the budget, Market = the persona; only Measures links results back to the mission)*
@@ -749,8 +754,14 @@ Marketing communication is a **subset of "communicate value"**, and digital is a
 |---|---|
 | **Two models** | **Bottom-up communication matching model** (map channels to the stages of the consumer decision journey) + **top-down communication optimization model** (all channels: advertising, sales promotion, events, PR, online/social, mobile, direct/database, personal selling) |
 | **Expanded CDJ** | Needs/wants → knowledge → consideration → search/learning → liking/trust → willingness to pay → commit/buy → consume/satisfaction → loyalty → engagement → **advocacy**, with a go/no-go decision at every stage |
-| **Factors in consumer processing** | **Consumer** (motivation, ability, opportunity) · **situational** (time, place) · **communication**: **modality characteristics** (text vs audio vs video), **source** credibility (commercial vs personal), brand/product info, **executional characteristics** |
+| **Factors in consumer processing** | Three groups: consumer, situational and communication factors (listed below the table) |
 | **Communication outcomes** | Create **awareness and salience**, convey detailed information, create imagery and personality, build trust, elicit emotions, inspire action, instil loyalty, connect people |
+
+**Factors in consumer processing:**
+
+- **Consumer:** motivation, ability, opportunity
+- **Situational:** time, place
+- **Communication:** **modality characteristics** (text vs audio vs video), **source** credibility (commercial vs personal), brand/product info, **executional characteristics**
 
 > **CLA:** A fitness-app startup finds that commuters with very limited time scroll past its ads. Which factor should it focus on most to improve communication effectiveness?
 > - **Enhancing modality and executional characteristics for quick processing** ✓
@@ -765,9 +776,15 @@ Marketing communication is a **subset of "communicate value"**, and digital is a
 | Part | Content |
 |---|---|
 | **1. Analytics inputs** | Consumers, personas, competitors, context, collaborators, public data (census, category data) |
-| **2. POEM media** | **Paid** (search, display, shopping, paid social, affiliate, e-commerce ads) · **Owned** ("channels created and controlled by the brand": website, blogs, apps, social handles) · **Earned** (users, customers, press and public sharing content: positive WOM, reviews, PR; stimulated by viral and social marketing) |
+| **2. POEM media** | **Paid, owned and earned** media (listed below the table) |
 | **3. Analysis questions** | **Descriptive** (what happened) · **diagnostic** (why) · **predictive** (what will happen) · **prescriptive** (what to do) |
 | **4. Measurement models** | Response models (campaign impact) and **marketing mix models (MMM)**, which isolate the impact of product, price, promotion and place together, offline and online |
+
+**POEM media:**
+
+- **Paid:** search, display, shopping, paid social, affiliate, e-commerce ads
+- **Owned:** "channels created and controlled by the brand" (website, blogs, apps, social handles)
+- **Earned:** users, customers, press and public sharing content (positive WOM, reviews, PR), stimulated by viral and social marketing
 
 | Paid-media pricing | Basis |
 |---|---|
@@ -813,35 +830,46 @@ $$\text{ROA / ROAS (margin basis)} = \frac{\text{Ad Return (net)}}{\text{Media s
 - **Communication objectives = attitude components:** cognitive (think) → affect (feel) → action (buy).
 - **Consumer dimensions in Google Ads:** behaviour (conversion names, campaign, ad group, keyword), acquisition, audience (demographics, location, **in-market**, interests), plus technology dimensions (device, OS).
 
-**Course example: display (Google network).** Spend USD 181,159; 98 million impressions; 29,537 clicks; 1,347 purchases; margin USD 500.
+**Example: display (Google network).** Spend USD 181,159; 98 million impressions; 29,537 clicks; 1,347 purchases; margin USD 500.
 
-> *Why: the net-margin return formula from the lecture.*
+> *Why: return is net margin, i.e. purchases × margin minus the total media spend.*
+>
 > $\text{CPM} = 181{,}159/98\text{M} \times 1000 = 1.84$; $\text{CTR} = 0.03\%$; $\text{TCR} = 1{,}347/29{,}537 = 4.56\%$
+>
 > $\text{Return} = 1{,}347 \times 500 - 181{,}159 = 673{,}500 - 181{,}159 \approx 492{,}341$
+>
 > **ROA ≈ 271%** (each dollar spent generated USD 2.71 of margin) ✓
 
-**Course example: search (Google).** Spend USD 123,000; 1.8 million impressions; 72,894 clicks; 788 bookings; net revenue per booking USD 1,000.
+**Example: search (Google).** Spend USD 123,000; 1.8 million impressions; 72,894 clicks; 788 bookings; net revenue per booking USD 1,000.
 
 > $\text{CTR} \approx 4.04\%$; $\text{CPC} = 123{,}000/72{,}894 \approx 1.69$; $\text{Net} = 788{,}000 - 123{,}000 = 665{,}000$
+>
 > **Return ≈ 540%** (USD 5.40 per dollar) ✓ *(ROI can be computed by channel or by keyword; automatic bidding uses it; recommended analysis is longitudinal.)*
 
-**CLA:** A startup's display campaign has 2,000,000 impressions, 1,000 clicks and 50 purchases. What are the CTR and TCR?
-
+> **CLA:** A startup's display campaign has 2,000,000 impressions, 1,000 clicks and 50 purchases. What are the CTR and TCR?
+>
 > *Why: CTR = clicks / impressions; TCR = purchases / clicks.*
+>
 > $\text{CTR} = 1{,}000/2{,}000{,}000 = 0.05\%$; $\text{TCR} = 50/1{,}000 = 5\%$
+>
 > **Answer = CTR 0.05%, TCR 5%** ✓
 
-**CLA:** A display campaign reports media spend USD 50,000, 200 purchases and margin USD 400 per purchase. What are the display ad return and the ROA?
-
-> *Why: the course return formula nets the media spend out of total margin.*
+> **CLA:** A display campaign reports media spend USD 50,000, 200 purchases and margin USD 400 per purchase. What are the display ad return and the ROA?
+>
+> *Why: the return formula nets the media spend out of total margin (purchases × margin minus the total media spend).*
+>
 > $\text{Total margin} = 200 \times 400 = 80{,}000$
+>
 > $\text{Return} = 80{,}000 - 50{,}000 = 30{,}000$; $\text{ROA} = 30{,}000/50{,}000 = 60\%$
+>
 > **Answer = Return USD 30,000; ROA 60%** ✓
-> *(The practice bank's key, "Return 80,000; ROA 160%", uses gross margin without subtracting spend. That contradicts the lecture formula "purchases into margin minus the total media spent".)*
+>
+> *(Some answer keys show "Return 80,000; ROA 160%", which uses gross margin without subtracting spend. The correct return is purchases × margin minus the total media spend, so 30,000 and 60%.)*
 
-**CLA:** A fintech startup gets 50,000 impressions, 5,000 clicks (10% CTR) but only 50 sign-ups. What does this most clearly indicate?
-
+> **CLA:** A fintech startup gets 50,000 impressions, 5,000 clicks (10% CTR) but only 50 sign-ups. What does this most clearly indicate?
+>
 > *Why: the high CTR shows the ad and targeting work; the 1% click-to-sign-up rate shows the leak happens after the click.*
+>
 > **The conversion funnel has friction after the click** ✓
 
 > **CLA:** When a firm prioritises efficiency over effectiveness in media planning, the primary decision variable becomes:
@@ -877,11 +905,14 @@ $$\text{Actual CPC of rank-1 ad: } P_1 = \frac{B_2 \times Q_2}{Q_1}$$
 
 where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ is your quality score.
 
-**Course example:** W, X, Y, Z bid USD 4, 3, 2, 1 with quality scores 1, 3, 6, 8, competing for 3 slots.
+**Example:** W, X, Y, Z bid USD 4, 3, 2, 1 with quality scores 1, 3, 6, 8, competing for 3 slots.
 
 > *Why: rank by bid × QS, then pay the minimum needed to keep the position.*
+>
 > Ad Rank: W = 4, X = 9, **Y = 12**, Z = 8 → order **Y, X, Z** (W, the highest bidder, is **not shown**)
+>
 > $P_Y = 9/6 = 1.50$; $P_X = 8/3 = 2.67$; $P_Z = 4/8 = 0.50$
+>
 > **You never pay more than your bid; a higher QS lowers your CPC** ✓ *(SEO and landing-page quality matter more than bidding high.)*
 
 > **CLA:** Quality score in paid search primarily reflects:
@@ -908,8 +939,15 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 | **Lookalike audience** | Find people similar to your **most valuable customers** (demographics, psychographics, purchase history) |
 | **Geotargeting / geofencing** | Show ads on the mobiles of people who live in or are temporarily within a radius (a food court targeting mall visitors), then retarget for offline conversion |
 | **Creative** | **Placement** (start with automatic placements) and **format** (carousel, single image or video, collection) |
-| **Bid strategies** | **Lowest cost** (default; most results for the budget) · **cost cap** (stay within a benchmark cost per action) · **bid cap** (never exceed a bid) · **target cost** (results close to a goal cost) |
+| **Bid strategies** | Four options: lowest cost, cost cap, bid cap and target cost (listed below the table) |
 | **Ad auction** | Total value = advertiser bid × estimated action rate + user value (the consumer experience) |
+
+**Bid strategies:**
+
+- **Lowest cost:** the default; most results for the budget
+- **Cost cap:** stay within a benchmark cost per action
+- **Bid cap:** never exceed a bid
+- **Target cost:** results close to a goal cost
 
 | Measurement method | Detail |
 |---|---|
@@ -936,7 +974,7 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 
 ### Attribution Models
 
-| Model | Credit rule (course example: USD 100 sale) | Use / bias |
+| Model | Credit rule (example: USD 100 sale) | Use / bias |
 |---|---|---|
 | **First click** | 100% to the first touch (Facebook) | Measures awareness / acquisition channels; **overvalues awareness-stage channels** |
 | **Last click** | 100% to the final touch (email) | Shows the best **bottom-of-funnel** transitions; **ignores earlier / upper-funnel touchpoints** |
@@ -1023,12 +1061,21 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 | Phase | 6M view |
 |---|---|
 | **Origin** | Founded 2012 by two IIT Bombay alumni as a tech consultancy (ISRO, BARC). In 2015 it entered fans with **BLDC motors (saves up to 65% energy)**. Its first segment was **B2B: ceramics makers in Morbi, Gujarat** (heavy fan use for drying). That segment was too small, so it pivoted to B2C |
-| **Phase 1 (2016–19): D2C, digital-first** | **Mission:** awareness and product-market fit · **Market:** affluent, young, tech-savvy urban households and inverter users · **Message:** energy efficiency, smart, stylish, premium (about ₹3,000–3,500 vs ₹1,500–2,000 budget fans) · **Media:** Google, social, YouTube, Amazon/Flipkart ads, SEO · **Money:** low budget, high ROI · **Metrics:** conversions, reviews (amplify positive, fix negative); contact centre to assist sales |
+| **Phase 1 (2016–19): D2C, digital-first** | Digital-first launch; the 6M plan is listed below the table |
 | **Problem** | Own website under 5% of sales; **80% of fan purchases happen offline** |
 | **Phase 2 (2019–22): omnichannel** | Mumbai pilot in electrical shops → FMCG-style distribution; "**Why Not**" campaign (YouTube first, **TV by 2022**). Market now includes **dealers and retailers**; message "challenge the status quo"; metrics: dealer uptake, offline leads, **webrooming and showrooming** conversions |
 | **2022 status** | About USD 80 million revenue; **20% of the premium segment, 6% of the total market**; about 75% of revenue offline; 15,000 outlets in 150 towns (leaders have 70–75k) |
 | **Challenges** | BLDC not patented, so Crompton, Usha and Bajaj copied it; **channel price conflict** (online discounts upset retailers, so different SKUs for each channel); inventory vs stock-outs; not yet profitable |
 | **Consumers vs channel partners** | Consumers: aspirational, lifestyle tone; social, search, YouTube, TV; awareness → conversion. Partners: factual, business tone (margins, growth, exclusivity); targeted display, email, webinars, in-person meetings; sales per outlet |
+
+**Phase 1 (2016–19) 6M plan:**
+
+- **Mission:** awareness and product-market fit
+- **Market:** affluent, young, tech-savvy urban households and inverter users
+- **Message:** energy efficiency, smart, stylish, premium (about ₹3,000–3,500 vs ₹1,500–2,000 budget fans)
+- **Media:** Google, social, YouTube, Amazon/Flipkart ads, SEO
+- **Money:** low budget, high ROI
+- **Metrics:** conversions, reviews (amplify positive, fix negative); contact centre to assist sales
 
 ---
 
@@ -1310,10 +1357,33 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 | **B2B content** | Long cycles (**6–18 months**), user ≠ purchaser, a **buying council** with hidden buyers and influencers. **Top of funnel = "what and why"**; **bottom of funnel = "how"** (integration, adoption, change management); Patagonia's "why" is sustainability |
 | **Internal communications** | Sales and pre-sales are the "feet on the street". **60–80% of research is done online** before talking to sales, so salespeople must **tell the same story** buyers read online |
 | **Thought leadership and AI** | Cuts through the "**sea of sameness**"; builds trust; shapes the buyer's view; firms add an **experiential flavour** ("we did this for 10 other companies"). Use AI for productivity (summaries, grammar, formats, data cleaning) but **never outsource your thinking**: a Gen-AI white paper offers no unique insight |
-| **Best practices** | (1) **Clarify purpose** (marketing-led content vs **content-led marketing**) → (2) **know the audience and their intent** (long-tail, GEO) → (3) **optimise discoverability** (SEO/GEO; embedded, not hacked) → (4) channels and formats (platform by audience; short video plus long-form for big B2B decisions) → (5) **measurement** (long-term: CLV, retention, brand authority; short-term metrics for in-flight optimisation) |
+| **Best practices** | Five steps, from clarifying purpose to measurement (listed below the table) |
 | **Content strategy framework** | Editorial strategy, experience, structure (CMS/delivery), process (content engine, calendar) |
-| **4 skills of a content marketer** | **Content creation** · **marketing context** (channels, audience, success measures) · **business strategy** (industry, B2B/B2C, pain points) · **technology/platform** (mobile scroll vs desktop research) |
-| **5 things to remember** | Clarity of purpose ("**writing = thinking**") · an aggregate experience (a continuum, not an episode) · non-interruptive and organic · accessible (the buyer is human; no jargon) · optimised for the platform |
+| **4 skills of a content marketer** | Content creation, marketing context, business strategy and technology/platform (listed below the table) |
+| **5 things to remember** | Purpose, aggregate experience, non-interruptive, accessible and platform-optimised (listed below the table) |
+
+**Best practices (5 steps):**
+
+1. **Clarify purpose** (marketing-led content vs **content-led marketing**)
+2. **Know the audience and their intent** (long-tail, GEO)
+3. **Optimise discoverability** (SEO/GEO; embedded, not hacked)
+4. **Channels and formats** (platform by audience; short video plus long-form for big B2B decisions)
+5. **Measurement** (long-term: CLV, retention, brand authority; short-term metrics for in-flight optimisation)
+
+**4 skills of a content marketer:**
+
+- **Content creation**
+- **Marketing context** (channels, audience, success measures)
+- **Business strategy** (industry, B2B/B2C, pain points)
+- **Technology/platform** (mobile scroll vs desktop research)
+
+**5 things to remember:**
+
+- Clarity of purpose ("**writing = thinking**")
+- An aggregate experience (a continuum, not an episode)
+- Non-interruptive and organic
+- Accessible (the buyer is human; no jargon)
+- Optimised for the platform
 
 > **CLA:** A campaign aims to increase trust among informed prospects in a competitive category. The MOST appropriate content strategy is:
 > - **Thought leadership reports and analyses** ✓
@@ -1357,7 +1427,10 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 - **POEM:** a social presence spans **paid, owned and earned** media. Build "a reasonable digital presence across all of these". The funnel "**influences the choice of digital media**".
 - **Targeting:** "The **objective of targeting is to increase the efficiency of campaigns**… reach **more qualified segments**". **Increase sharpness as you move down the funnel.**
 - **Targeting layers (narrowing):** online audience → **content targeting** (site categories, keywords) → **profile targeting** (demographic, geographic, geotargeting) → **behavioural targeting** ("a specific state of mind, identified from **online behaviour**", i.e. a highly qualified audience) → purchase.
-- **3 dimensions of campaign design:** **purpose** (sale / traffic / awareness) × **audience relationship with the ad** (proactive / interactive / passive) × **level of targeting**. Proactive + sale + high targeting → SEM, coupons, retargeting. Interactive + traffic → social recommendations, experience videos, comparison sites. Passive + awareness → broad display, viral videos.
+- **3 dimensions of campaign design:** **purpose** (sale / traffic / awareness) × **audience relationship with the ad** (proactive / interactive / passive) × **level of targeting**. Typical combinations:
+  - Proactive + sale + high targeting → SEM, coupons, retargeting.
+  - Interactive + traffic → social recommendations, experience videos, comparison sites.
+  - Passive + awareness → broad display, viral videos.
 - **History:** pre-industrial business was "all social" → mass production, communication and distribution removed it → digital brings one-to-one back. "**Humans are hardwired to be social**". "It's not being on social, it's about **being social**."
 
 > **PYQ:** A marketer integrates paid, owned and earned media across the stages of the customer journey. The main strategic benefit is:
@@ -1412,7 +1485,10 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 
 - **Accept that consumers are re-empowered:** communication is "no longer a monologue… not a broadcast". Consumers create and share both positive and negative content.
 - **Transform business processes into social processes** (NOT just running traditional campaigns on social channels). A social process means "**engaging human passion, reciprocity and a sense of fairness**".
-- **Examples:** **Best Buy** (Twelpforce answers tweets; Geek Squad blog: listen, engage, communicate); **Domino's Australia "Pizza Mogul"** (create, share and earn from your own pizza; gamified leaderboard); **Fiskars "Fiskateers"** (a 360-year-old craft brand with an invitation-only community whose blogger UGC is seen as more authentic).
+- **Examples:**
+  - **Best Buy:** Twelpforce answers tweets; the Geek Squad blog: listen, engage, communicate.
+  - **Domino's Australia "Pizza Mogul":** create, share and earn from your own pizza; gamified leaderboard.
+  - **Fiskars "Fiskateers":** a 360-year-old craft brand with an invitation-only community whose blogger UGC is seen as more authentic.
 
 > **CLA:** Why is social media considered distinct from traditional broadcast media?
 > - **Two-way interaction capability** ✓
@@ -1541,9 +1617,16 @@ where $B_2, Q_2$ are the bid and quality score of the next-ranked ad and $Q_1$ i
 |---|---|
 | **Customer engagement marketing (firm-initiated)** | → **customer engagement** (voluntary resource contribution: time, effort, ideas) |
 | **Firm performance** | **Increased revenues or reduced costs** |
-| **Moderator: customer-owned resources** | **Network assets** (size and strength of connections) · **persuasion capital** (ability to influence) · **knowledge stores** (product and category expertise) · **creativity** (quality UGC). Not every customer has these |
+| **Moderator: customer-owned resources** | Four resources (listed below the table); not every customer has these |
 | **Tenet 1** | Engagement depends on **product experience** (good experience + positive brand associations) and on **engagement initiatives**: **task-based** (write or share a review) vs **experiential** (Harley-Davidson rides) |
 | **Tenet 2** | Engagement is routed through **psychological ownership** (task-based) or **self-transformation** (experiential) |
+
+**Customer-owned resources (moderator):**
+
+- **Network assets:** size and strength of connections
+- **Persuasion capital:** ability to influence
+- **Knowledge stores:** product and category expertise
+- **Creativity:** quality UGC
 
 > **CLA:** A fitness app encourages users to create playlists, share progress and customise plans; users who create and share stay engaged longer and renew more. What best explains the performance gain?
 > - **Customer-owned resources strengthen the impact of customer engagement on firm performance** ✓
@@ -1654,9 +1737,16 @@ $$\text{CEV} = f(\text{CLV}, \text{CRV}, \text{CIV}, \text{CKV})$$
 | **Value of each customer (LTV)** | **Average bill value × purchase frequency × estimated engagement period** (tenure, and how long the customer will stay) |
 | **Relevant value per customer** | An offer or proposition aligned with what they want and with the brand (e.g. a personal shopper or next-day alteration delivery for the **most valuable customers**) |
 | **Customer context** | Location, personal milestones, festivals and social events, time of day or week |
-| **Business objectives** | **Headroom analysis** (potential to grow the relationship, e.g. from ₹10–12k to ₹15–20k a year) · **channel penetration** (move online-only buyers to stores and vice versa) · **category penetration** · **format penetration** (Spar → Home Centre offers) |
+| **Business objectives** | Headroom analysis and channel, category and format penetration (listed below the table) |
 | **Retention and value** | Value proposition per segment (range, price), fulfilment, shopping experience (webrooming and showrooming), post-sale service, aligned with brand purpose |
 | **Engagement framework** | **Triggers based on the customer journey + data** → objectives (**reduce churn, win back**, increase penetration and spend) → **predictive models for "next best engagement"** (customised content, offer, experience; best medium and time) → **measure the response** |
+
+**Business objectives:**
+
+- **Headroom analysis:** potential to grow the relationship (e.g. from ₹10–12k to ₹15–20k a year)
+- **Channel penetration:** move online-only buyers to stores and vice versa
+- **Category penetration**
+- **Format penetration:** Spar → Home Centre offers
 
 - **Customer-centricity** = putting the customer at the centre of all business decisions, not just marketing's.
 
@@ -1704,7 +1794,7 @@ $$\text{CEV} = f(\text{CLV}, \text{CRV}, \text{CIV}, \text{CKV})$$
 
 ### Customization, Mass Customization & Co-production
 
-| Customization type (Gilmore & Pine 2×2) | Product changed? | Representation changed? | Course example | When suitable |
+| Customization type (Gilmore & Pine 2×2) | Product changed? | Representation changed? | Example | When suitable |
 |---|---|---|---|---|
 | **Collaborative** | **Yes** | **Yes** | **Paris Miki / Lenskart** (custom lens and frame plus virtual try-on) | Customers can't easily articulate needs, so the firm **conducts a dialogue** with each customer. This needs the **highest customer–firm interaction** |
 | **Adaptive** | No | No | **Lutron** lighting (the user programmes "party" or "reading" scenes) | A **standard but customisable product** the user alters; customers want different performance on different occasions |
@@ -1714,7 +1804,10 @@ $$\text{CEV} = f(\text{CLV}, \text{CRV}, \text{CIV}, \text{CKV})$$
 - **Wealth-management example:** decision rights are split between firm and customer (KARVY does everything; ICICI Direct gives the customer most activities). **Customization needs customers to share information.**
 - **Mass customization** = individually designed products "**at a cost comparable to mass production**" through process agility, flexibility and integration (**standardisation with flexibility**).
 - **Co-production** = the firm-side strategy to meet customization: "**customer competence co-opted**". Customers **actively participate** in creating the core offering (inventiveness, co-design, shared production), i.e. they **share information or effort**.
-- **3 elements of mass customization:** **elicitation** (getting customer specifics: menus, measurements, prototype reactions) · **process flexibility** (production technology that fabricates to the given specification) · **logistics** (keep each item's identity and deliver to the right customer, as with Dell).
+- **3 elements of mass customization:**
+  - **Elicitation:** getting customer specifics (menus, measurements, prototype reactions)
+  - **Process flexibility:** production technology that fabricates to the given specification
+  - **Logistics:** keep each item's identity and deliver to the right customer, as with Dell
 - **Limits:** needs highly flexible production, an elaborate elicitation system, strong direct logistics, and **enough customers willing to pay a premium**.
 - **Co-production typology:** stage of customer activation (design → production → assembly → distribution → usage) × type of input (information or expertise vs physical or mental effort), ranging from adaptive customization up to co-design and collaborative customization.
 
@@ -1780,10 +1873,16 @@ $$\text{CEV} = f(\text{CLV}, \text{CRV}, \text{CIV}, \text{CKV})$$
 
 | Framework | Content |
 |---|---|
-| **MARACA (HubSpot)** | **MA = market availability** (size: potential customers and revenue) · **RA = real-time analytics** (traction: local traffic, leads, close and retention rates; Asana spots 100 free users at one company and pitches enterprise licences) · **CA = customer addressability** (ease of entry: local payments, localisation, distribution, legal needs) |
+| **MARACA (HubSpot)** | Market availability, real-time analytics and customer addressability (listed below the table) |
 | **Unilever International (UI)** | Captures "**white spaces**": non-core brands, under-served segments, new channels (airports, cruises, duty-free) and small geographies (islands). A 15-member Singapore team ran 100+ markets, mostly digitally: **UI 1.0 doubled turnover from USD 250M to 500M (2012–16)**, UI 2.0 reached **USD 1bn (2019)**, UI 3.0 aims for 2bn, all without creating new brands |
 | **OIEO framework (emerging markets, JAMS)** | **Owned media, Inbound, Earned, Organic search**. Firm-initiated (paid, owned, inbound) vs **market-initiated** (earned social, organic search). Findings: **owned media is strongly linked to new sales**; earned social is positive but low; **paid media elasticities are on average negative**; **inbound plays a critical role** in sales and acquisition (especially B2B); there are feedback loops between media and outcomes |
 | **B2C vs B2B digital marketing** | B2C: end of chain, brand building, journey. B2B: the **value chain / intermediaries**, lead segmentation, subscriber engagement, **lead nurturing and content delivery** |
+
+**MARACA (HubSpot):**
+
+- **MA = market availability:** size (potential customers and revenue)
+- **RA = real-time analytics:** traction (local traffic, leads, close and retention rates; Asana spots 100 free users at one company and pitches enterprise licences)
+- **CA = customer addressability:** ease of entry (local payments, localisation, distribution, legal needs)
 
 > **CLA:** In the Ansoff diagram (existing products × new markets cell marked "?"), what is the "?"?
 > - **Market Development** ✓
@@ -1925,10 +2024,12 @@ where $f$ = the supplier firm's offering and CIB = **customer incentive to buy**
 - **Decision rule:** the customer buys from you if **your CIB > the CIB of the next-best alternative**, so a pricier offering can win (a Volvo truck at ₹1.2 crore vs a Tata at ₹90 lakh). Qualitative benefits (brand, safety, track record) are listed as **placeholders**.
 - **Customer Value Analysis (Bradley Gale):** customers "**buy on value**" (quality relative to price; quality = all non-price attributes). Exceptional value = **market-perceived quality** (superior on what matters, shaped by communication) + **overall cost leadership** (low cost of quality). Plot the **market-perceived quality ratio (x-axis)** against the **relative price ratio (y-axis)**: the **better-value** quadrant is high quality / low relative price; the **worse-value** quadrant is low quality / high price; the **fair-value line** runs between them. Method: served market → 3 non-price criteria with weights summing to 100 → score competitors A, B, C from 1–10 → price satisfaction score → plot.
 
-**CLA:** A manufacturer evaluates a new machine. Annual productivity benefit = ₹1,20,000; maintenance and operating costs = ₹70,000. What is the value of the offering?
-
+> **CLA:** A manufacturer evaluates a new machine. Annual productivity benefit = ₹1,20,000; maintenance and operating costs = ₹70,000. What is the value of the offering?
+>
 > *Why: B2B value = benefits − costs other than price.*
+>
 > $\text{Value} = 1{,}20{,}000 - 70{,}000 = 50{,}000$
+>
 > **Answer = ₹50,000** ✓ *(Subtract the price from this to get CIB.)*
 
 ---
@@ -2016,10 +2117,17 @@ where $f$ = the supplier firm's offering and CIB = **customer incentive to buy**
 | **Low difficulty** | **Shop** (every purchase is a shopping expedition; make suppliers compete) | **Leverage** |
 | **High difficulty** | **Manage risk** (split 80/20 or 70/30 for assured supply of commoditised items) | **Partnership** |
 
-- **4 relationship questions (both sides):** What can you do for me? How do you perceive me? What will you do for me compared with others? How and what variations are possible?
-- **Changing purchasing paradigms:** global competitiveness, technology enablers, industry restructuring (domestic → **global sourcing**), TQM. The shift is from **transaction orientation to relationship orientation**, driven by declining markets (airlines squeezing suppliers), competitive intensity, **reverse marketing** (start from end users and partner with suppliers, as with Tata Ace) and operational efficiency (JIT, zero inventory).
+- **4 relationship questions (both sides):**
+  1. What can you do for me?
+  2. How do you perceive me?
+  3. What will you do for me compared with others?
+  4. How and what variations are possible?
+- **Changing purchasing paradigms:** global competitiveness, technology enablers, industry restructuring (domestic → **global sourcing**) and TQM. The shift is from **transaction orientation to relationship orientation**, driven by:
+  - declining markets (airlines squeezing suppliers)
+  - competitive intensity
+  - **reverse marketing** (start from end users and partner with suppliers, as with Tata Ace)
+  - operational efficiency (JIT, zero inventory)
 - **Japanese auto components (Toyota, Suzuki, Honda):** relationships average **22 years**; the major customer buys about half the supplier's output; 26% of supply-development effort goes to a single customer. The result is win-win.
-- *(The linked Sheth "Supplier Relationships" reading opens to a website homepage in the export, not the article.)*
 
 ---
 
@@ -2038,9 +2146,15 @@ where $f$ = the supplier firm's offering and CIB = **customer incentive to buy**
 | Case | Key facts |
 |---|---|
 | **Tata Steel: from control to CVM** | Founded 1907 in Jamshedpur. **Control era** (cost-plus pricing, rationing, ~80 years) → **transactional** (1992–2000; low-cost producer) → **collaborative** (2000+; segment focus, branding) → **comprehensive need fulfilment** (2004+; integrative negotiation, "shared destiny"). In 2000, the top 200 of 2,000 customers (10%) gave **85% of sales**. **Customer Value Management:** grow with select customers, **escape the commodity trap with a non-price agenda**, capture about 10% of revenue. Prerequisites: industry leader (Mahindra, Godrej), long-term culture, maturity (BPR/ERP), desire for a shared destiny. Joint study teams; **system-cost philosophy** |
-| **Tata Steel digital (about USD 12 bn)** | **Aashiyana** (B2C, about 20% of sales: home-builder e-commerce, design ideas, material estimator, service providers, dealer locator) · **DigECA** (emerging corporate accounts / SMEs, about 20%: lead management, lost-sale analysis, NPS for distributors) · **Compass** (B2B, about 60%: enquiry, PO, order tracking, **geo-tracking** in transit, "almost like an Amazon experience") |
+| **Tata Steel digital (about USD 12 bn)** | Three platforms: Aashiyana, DigECA and Compass (listed below the table) |
 | **TCS (2018, about USD 16 bn)** | **75% from existing clients** (same client + same service, plus same client + new service), 25% from new clients. A UK retailer grew from USD 14–15M to about 150M in 9 years through multiple services (ADM, assurance, enterprise solutions, digital). "**Repeat business costs only 20% of new business**" |
 | **Infosys** | Top 10 clients (under 1% of 1,200) = about 20% of revenue; **97–98.5% repeat business**; a revenue pyramid (USD 100M+ clients, USD 50–100M, …) |
+
+**Tata Steel digital platforms:**
+
+- **Aashiyana** (B2C, about 20% of sales): home-builder e-commerce, design ideas, material estimator, service providers, dealer locator
+- **DigECA** (emerging corporate accounts / SMEs, about 20%): lead management, lost-sale analysis, NPS for distributors
+- **Compass** (B2B, about 60%): enquiry, PO, order tracking, **geo-tracking** in transit, "almost like an Amazon experience"
 
 > **PYQ:** Account-based marketing focuses primarily on:
 > - **Deepening relationships with selected accounts** ✓
@@ -2065,13 +2179,21 @@ where $f$ = the supplier firm's offering and CIB = **customer incentive to buy**
 | **Coordination** | External (many buyers across functions and geographies) and internal (sales, marketing, tech support, logistics, top management); incentives, goals, teamwork |
 | **Post-COVID shift** | Pre-2020, B2B reps spent **84% of their time travelling** and meeting in person. Now **70%+ of decision-makers favour digital self-service**, but fully digital buying causes dissatisfaction, so **hybrid**: top of funnel digital and self-serve, middle with some interaction, bottom of funnel with a human |
 | **Client expectations** | Reps **meet clients online** (LinkedIn, webinars, Twitter) and act as **thought leaders sharing insights**, not product features; know the client's domain; **solution selling** |
-| **5-step B2B digital playbook** | (1) a cross-functional global **GTM team** → (2) **outcome-based content** on client problems → (3) push content through digital platforms (LinkedIn, webinars) → (4) **integrate demand generation with field sales** (hand over qualified leads) → (5) **measure** content usage, **lead quality**, revenue impact and **LTV** |
+| **5-step B2B digital playbook** | Five steps from a cross-functional GTM team to measurement (listed below the table) |
 | **Outcomes vs challenges** | Faster engagement, better alignment, high-quality leads, lower cost vs **resistance from regional and sales teams**; needs leadership buy-in |
 | **Growth analytics (McKinsey)** | In a VUCA world, use descriptive and predictive analytics for customer-level cross-sell and upsell, sales-force allocation and pricing. **Expert users report 10–20% higher revenue growth**; firms scale in 18–24 months. Best practices: find value, plan with a central value proposition (prioritise **resonating** benefits), activate omnichannel (**10+ touchpoints**), empower sellers, manage performance, build foundations. "Not just generating insights but **embedding them in day-to-day sales execution**" |
 
+**5-step B2B digital playbook:**
+
+1. A cross-functional global **GTM team**
+2. **Outcome-based content** on client problems
+3. Push content through digital platforms (LinkedIn, webinars)
+4. **Integrate demand generation with field sales** (hand over qualified leads)
+5. **Measure** content usage, **lead quality**, revenue impact and **LTV**
+
 ---
 
-### Expert Interviews: B2B (from the long notes; their transcripts are not in the course export)
+### Expert Interviews: B2B
 
 | Expert | Takeaway |
 |---|---|
@@ -2094,7 +2216,17 @@ where $f$ = the supplier firm's offering and CIB = **customer incentive to buy**
 | **Open-loop (Visa / Mastercard)** | On a USD 100 spend: **interchange to issuer about 1.5%**, merchant acquirer about 0.3%, **network about 0.2%**; the merchant gets about 98 |
 | **Closed-loop (Amex / Discover)** | The network is also issuer and acquirer; higher merchant deduction (merchant gets about 97.55), so some merchants refuse the card |
 | **Priceless repositioning** | CMO **Raja Rajamannar** refocused on "**priceless possibilities**" that engage customers' passions (Priceless Cities, Surprises, Causes). Payment is the emotional low point of a journey, so the brand moved from "the best way to pay" to **experiences** |
-| **Digital Engine (7 steps, a circle)** | (1) **Emotional spark** (story-making: New Year's Eve, Hugh Jackman) → (2) **social engagement** (Facebook) → (3) **merchant and bank partner offers** → (4) **real-time optimisation** (testing offers, themes, ads) → (5) **amplify via programmatic buying** → (6) **network effect** (sharing) → (7) **performance measurement** (incremental transactions and leads: engaged vs lookalike cardholders, tracked longitudinally) |
+| **Digital Engine (7 steps, a circle)** | A seven-step cycle from emotional spark to performance measurement (listed below the table) |
+
+**Digital Engine (7 steps, a circle):**
+
+1. **Emotional spark** (story-making: New Year's Eve, Hugh Jackman)
+2. **Social engagement** (Facebook)
+3. **Merchant and bank partner offers**
+4. **Real-time optimisation** (testing offers, themes, ads)
+5. **Amplify via programmatic buying**
+6. **Network effect** (sharing)
+7. **Performance measurement** (incremental transactions and leads: engaged vs lookalike cardholders, tracked longitudinally)
 
 ---
 
@@ -2103,11 +2235,18 @@ where $f$ = the supplier firm's offering and CIB = **customer incentive to buy**
 | Topic | Content |
 |---|---|
 | **Context** | High-involvement PCs and tablets kept 3–5 years, with strong retail presence (branded stores, Croma, Reliance Digital) |
-| **Digital COE Charter: 4 pillars** | (1) **Social-media excellence** (ORM, social listening, Legion gaming community, CSR such as "Make in India") · (2) **discoverability and content experience** (lenovo.com, store locator) · (3) **e-commerce environment** (search coverage and conversion on Amazon, Flipkart and own site; test and learn; live commerce) · (4) **CRM automation and personalisation** (the "Northstar" programme) |
+| **Digital COE Charter: 4 pillars** | Four pillars (listed below the table) |
 | **CX tracking** | Brand **NPS** and **CSAT** trends with driver analysis; **32 metrics** in total |
 | **Project Zero Friction** | Measure CX through CSAT and NPS **in real time at 23 touchpoints** (web, contact centre, email, retail, service) |
 | **Digital for retail** | **Hyper-local targeting with Google My Business** (450+ stores and service centres mapped) to drive store walk-ins; digital is needed to target the right consumer, reach a segmented audience, design store-specific communication, and attribute store traffic |
 | **Tone of voice (TOV)** | The Lend Care team acts like "**a doctor**": respectful, helpful, eager to help, with no over-the-top enthusiasm. Measured on **humour, formality, respectfulness, emotiveness** (random samples of 50 responses scored) |
+
+**Digital COE Charter: 4 pillars:**
+
+1. **Social-media excellence** (ORM, social listening, Legion gaming community, CSR such as "Make in India")
+2. **Discoverability and content experience** (lenovo.com, store locator)
+3. **E-commerce environment** (search coverage and conversion on Amazon, Flipkart and own site; test and learn; live commerce)
+4. **CRM automation and personalisation** (the "Northstar" programme)
 
 ---
 
@@ -2215,7 +2354,11 @@ $$\text{Conversion Rate} = \frac{\text{Conversions (purchases, sign-ups, downloa
 $$\text{CLV} = \text{Total margin over the customer's tenure} - \text{CPA}$$
 
 - **Example:** ₹10,000 margin over 24 months − ₹1,000 CPA = **CLV of ₹9,000**.
-- **Levers to raise CLV:** **reduce CPA** (better targeting, cheaper channels) · **extend relationship duration** · **increase purchases per period** · **increase margin and order size**.
+- **Levers to raise CLV:**
+  - **Reduce CPA** (better targeting, cheaper channels)
+  - **Extend relationship duration**
+  - **Increase purchases per period**
+  - **Increase margin and order size**
 - **Amazon Prime:** about 200 million members; Prime members buy about **4× more** than non-members; fees generate about USD 20 bn.
 - **Diagnosing retention problems:** a poor value proposition, poor service (delays, unresponsive care), irrelevant communication. **Fixes:** strengthen CRM, run **cohort analysis**, personalise (birthday emails, **abandoned-cart reminders**, tailored discounts).
 - **Balance CPA against CLV:** "You don't want to acquire customers who are not profitable after the first purchase." Performance marketing "is not just about clicks; it's a cycle of value creation".
@@ -2240,8 +2383,17 @@ $$\text{CLV} = \text{Total margin over the customer's tenure} - \text{CPA}$$
 |---|---|
 | **The gap** | Firms put about **57% of the communication budget into digital** (CMO Survey 2022), yet **30%+ report low or no ROI** |
 | **Why the gap exists** | Digital marketing not integrated across the organisation (retail, hybrid); a steep analytics learning curve; **failure to turn data into actionable metrics** (vanity focus, no one stitching the journey together); complex multi-touch journeys with physical touchpoints; **third-party data loss due to privacy**; **over-reliance on outsourced agencies** |
-| **Closing the gap** | **Experimentation** (A/B tests and pilots, including business-model tests such as Tata Aashiyana) · cross-functional collaboration (CIO/CTO on tech, CFO on ROI; marketing in the C-suite) · a test-and-learn culture and shared KPIs tied to revenue and profit · growth focus (sales plus CSAT and NPS) · **first-party data** (about 2× incremental revenue, 1.5× efficiency) · **AI/ML** predictive targeting |
+| **Closing the gap** | Six levers: experimentation, cross-functional collaboration, test-and-learn culture, growth focus, first-party data and AI/ML (listed below the table) |
 | **MPM** | "A framework of metrics used to assess marketing performance within budget". Today **only about 40% of firms link marketing metrics to revenue**, which makes budgets harder to win and ignores brand equity |
+
+**Closing the gap:**
+
+- **Experimentation:** A/B tests and pilots, including business-model tests such as Tata Aashiyana
+- **Cross-functional collaboration:** CIO/CTO on tech, CFO on ROI; marketing in the C-suite
+- **A test-and-learn culture** and shared KPIs tied to revenue and profit
+- **Growth focus:** sales plus CSAT and NPS
+- **First-party data:** about 2× incremental revenue, 1.5× efficiency
+- **AI/ML** predictive targeting
 
 | 5 essentials of MPM | Meaning / example |
 |---|---|
@@ -2283,12 +2435,25 @@ $$\text{CLV} = \text{Total margin over the customer's tenure} - \text{CPA}$$
 | Theme | Key points |
 |---|---|
 | **Philosophy** | Move from gut feel to **data-driven decisions**: optimise spend, personalise, allocate scarce resources |
-| **Data types** | **Zero-party** (knowingly shared: forms, a phone number for delivery) · **first-party** (behaviour on owned properties: browsing, purchases; accurate and owned) · **second-party** (a partner's data in co-campaigns, e.g. an airline with a card company) · **third-party** (aggregators; high volume, less precise) |
+| **Data types** | Four types: zero-party, first-party, second-party and third-party (listed below the table) |
 | **Analysis techniques** | Traditional **regression** (causal) · ML: **clustering (k-means)**, **predictive modelling** (lookalike prospects), **market basket analysis**, text, image and emoji mining (sentiment; Netflix thumbnails). Decathlon search keywords separate "newbie" from "pro" hikers; Ralph Lauren found "family stylists" |
 | **Enhancing CX** | **Win at transitions** (Huggies at the diaper-size change); **recommendation engines** solve the "infinite digital shelf" (about **30–50%** of e-commerce sales come from recommendations); **micro-segmentation** with "Lego-block" modular creatives (habit- vs deal-driven, solo vs group); dynamic creative optimisation |
 | **In-flight optimisation** | **UTM tagging** links media servers to web servers (full-funnel view). **Don't optimise for CTR alone**: the "crying baby" vaccine ad had low CTR but high conversion because the parent's problem was live. **CRO tools** (Hotjar scroll and click maps). A **campaign tear-down** by a fresh team finds where the thread breaks between ad promise and landing page ("why wait for the tear-down?") |
-| **Budget allocation: 3 models** | **Attribution** (tactical, daily; credit across touchpoints) · **media mix models (MMM)** (strategic, annual, regression; includes seasons and branch counts) · **incrementality via digital twins** (test vs a "dark" control at market or audience level; Google and Meta offer twins) |
+| **Budget allocation: 3 models** | Attribution, media mix models and incrementality via digital twins (listed below the table) |
 | **Must-remember** | Form hypotheses → test with **A/B splits** → optimise the funnel on business-critical KPIs, not vanity metrics |
+
+**Data types:**
+
+- **Zero-party:** knowingly shared (forms, a phone number for delivery)
+- **First-party:** behaviour on owned properties (browsing, purchases); accurate and owned
+- **Second-party:** a partner's data in co-campaigns, e.g. an airline with a card company
+- **Third-party:** aggregators; high volume, less precise
+
+**Budget allocation: 3 models:**
+
+- **Attribution:** tactical, daily; credit across touchpoints
+- **Media mix models (MMM):** strategic, annual, regression; includes seasons and branch counts
+- **Incrementality via digital twins:** test vs a "dark" control at market or audience level; Google and Meta offer twins
 
 ---
 
@@ -2405,7 +2570,6 @@ $$\text{CLV} = \text{Total margin over the customer's tenure} - \text{CPA}$$
 | **ROMI** | **Incremental benefits ÷ marketing cost** |
 
 ---
-
 
 ## RAPID-FIRE: Most Repeated Q&A Patterns
 

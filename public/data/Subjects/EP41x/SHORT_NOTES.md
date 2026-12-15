@@ -1,4 +1,4 @@
-## MODULE 0: Introduction to the Course
+## MODULE 0: Introduction
 
 ---
 
@@ -12,7 +12,7 @@
 | **Swimming analogy** | Theory outside the pool helps (strokes, breathing), but **you learn only in the water**. So work on a real idea seriously, as an **experiment** |
 
 - **NOT** a trait you must be born with: entrepreneurship can be learned through principles and methods.
-- Traits myth: most entrepreneurs still believe in "hustle, risk-taking propensity", or which college (IIT/IIM) you went to. Per the course that is **not true**, an "urban legend".
+- Traits myth: most entrepreneurs still believe in "hustle, risk-taking propensity", or which college (IIT/IIM) you went to. This is **not true**: an "urban legend".
 
 > **CLA:** Why is understanding scientific methods important for entrepreneurs?
 > - **It helps reduce heartache and resource wastage during venture development** ✓
@@ -25,7 +25,7 @@
 ### Assignment Brief: Pick One Real Idea
 
 - **Pick one real startup idea** and work on it all year. If it stops working, **start again** (that is entrepreneurship).
-- Goal: develop an idea, make it real, and **get paying customers** during the course. Success or failure is irrelevant; the learning is what counts (CV, interviews).
+- Goal: develop an idea, make it real, and **get paying customers** within the year. Success or failure is irrelevant; the learning is what counts (CV, interviews).
 - **No good or bad idea:** developing it systematically tells you whether it is good. Don't go around asking "is this a good idea?"
 - A good idea is **not very complex**. Feature-thinking means **solution thinking**, the route by which solution-focused companies failed.
 - **Problem before idea:** "even before an idea, we think up of a problem", and a **very large** one that many people have. Then whittle it down.
@@ -72,7 +72,7 @@
 
 - Key line: **"We fall in love with the solution and not the problem."**
 - Other failure cases to analyse: **Webvan** (Silicon Valley), Juicero.
-- "90% of startups fail" (Module 1); the Module 2 reading says 95%.
+- Commonly quoted failure rates: **90% to 95%** of startups fail.
 
 ---
 
@@ -122,14 +122,14 @@
 
 - **Structure:** "We believe **[customer segment]** has a problem with **[pain / job]** and will **[action, e.g. join/pay]** if offered **[solution]**."
 - **Example:** "We believe students will pay ₹200 a month for a focused study app."
-- **Zoojoo.be meditation test (as told by Prof):** a Reddit meditation post offered lifetime access for USD 75 with only 2 features. About 100 to 200 people paid (Module 2 telling: about 150).
+- **Zoojoo.be meditation test:** a Reddit meditation post offered lifetime access for USD 75 with only 2 features. About 100 to 200 people paid (often cited as about 150).
 - Unpack each part of the CPS triad into **micro-hypotheses**, then **test the riskiest first**: the one that invalidates the others if it fails.
 - **NOT** the one giving the data you like to hear (**confirmatory bias**). Test via interviews, MVPs, prototypes.
 
 > **CLA:** What is the primary purpose of applying hypothesis testing in entrepreneurship?
 > - **To validate business ideas scientifically before investing resources** ✓
 >
-> **CLA:** What triad does the course suggest for framing hypotheses in startups?
+> **CLA:** What triad is suggested for framing hypotheses in startups?
 > - **Customer, problem, solution (CPS)** ✓
 
 ---
@@ -163,7 +163,7 @@ $$\text{Profitable business: Revenue streams (market side)} > \text{Cost structu
 
 ### BMC Block 1: Customer Segments
 
-| Segment type | Meaning | Course example |
+| Segment type | Meaning | Example |
 |---|---|---|
 | **Mass market** | No segmentation; everyone gets the same product | Apple (MacBook Air: few variants) |
 | **Niche market** | Small, specialised segment; good to start with | Telugu wedding catering (pickles, powders) |
@@ -178,7 +178,7 @@ $$\text{Profitable business: Revenue streams (market side)} > \text{Cost structu
 
 ### BMC Block 2: Value Proposition
 
-| Value proposition | Course example |
+| Value proposition | Example |
 |---|---|
 | **Newness** | Ethical investing (no animal-tested or unsustainable firms) |
 | **Performance** | Speed Post / FedEx vs normal post |
@@ -257,7 +257,7 @@ $$\text{Profitable business: Revenue streams (market side)} > \text{Cost structu
 - **Components:** demographics (age, occupation, income), **goals and motivations**, **pain points / frustrations**, **preferences**.
 - More detail is better. It tells you whom to interview: for "left-handed pregnant women" you don't ask a man.
 - BBA-DBE persona: a 17-year-old fresh out of school, wants contemporary industry-valued skills, disciplined, self-learner.
-- **"If everybody is your customer, nobody is your customer"** (Prof. Sachin). Chisel down to a starting segment.
+- **"If everybody is your customer, nobody is your customer"** Chisel down to a starting segment.
 - Money alone ≠ success: Facebook, Google, Instagram and WhatsApp came from startups, not incumbents. Incumbents **buy the winners** (Facebook bought Instagram/WhatsApp; Tata bought CaratLane and Big Basket).
 - Persona exists because **we fall in love with the solution, not the problem**. A problem is always a problem **for whom**. Example: the Woof "pet parent" persona.
 
@@ -268,7 +268,7 @@ $$\text{Profitable business: Revenue streams (market side)} > \text{Cost structu
 - **Stages:** **Awareness → Consideration → Purchase → Use → Post-use**.
 - Captures **pain points, emotional highs and lows, opportunities for improvement**.
 
-| Stage | Prof's vegetarian South India food tour (about 2005-06) |
+| Stage | Example: vegetarian South India food tour (about 2005-06) |
 |---|---|
 | Awareness | Advert in a Dutch alternative / fair-trade magazine; dinners at Robert John's house |
 | Consideration | Dissuaded people ("3 times spicier") to filter for 15-16 who truly fit; buyers were **not first-timers to India** |
@@ -316,7 +316,7 @@ $$\text{Profitable business: Revenue streams (market side)} > \text{Cost structu
 
 ### Module 1 Activities (feed the project)
 
-- Post on the forum why startups fail, why **Juicero** failed and why **Ziva** failed; define a business model in your own words.
+- Write a post on why startups fail, why **Juicero** failed and why **Ziva** failed; define a business model in your own words.
 - **Take 5 ideas → CPS triad for each → testable, falsifiable hypotheses** for customer, problem, solution.
 - Analyse major failures (India and abroad): **which hypotheses were untested or wrong?** Be critical but constructive.
 - Fill the **BMC template** (9 components) for your idea.
@@ -395,7 +395,7 @@ $$\text{Profitable business: Revenue streams (market side)} > \text{Cost structu
 | **Happy Hens** | Free-range eggs at about ₹25 vs ₹6 normal / ₹10 premium |
 | **Akshayakalpa** | New space in highly contested milk |
 | **GO DESi** (NSRCEL) | Imli pops: tamarind/jaggery lollipops, low sugar |
-| Prof's food tour | Experiential tourism (not followed up) |
+| Vegetarian South India food tour | Experiential tourism (not followed up) |
 
 - **How to find categories:** look at people **whose problems are not being addressed**. Example: incubators without childcare kept women founders away.
 - Categories bring committed, repeat customers and word of mouth, with you at the centre.
@@ -442,7 +442,7 @@ $$\text{Profitable business: Revenue streams (market side)} > \text{Cost structu
 | **Paper prototype** | **Usability, desirability** | Sketches (now iPads); early fintech app flows |
 | **Video MVP** | Explains the concept cheaply | Dropbox |
 | **Pre-order / pricing** | **Willingness to pay** | Zoojoo.be Reddit lifetime offer ("tested the wanters") |
-| **A/B test, smoke test** | Variants online | Covered in product management |
+| **A/B test, smoke test** | Variants online | Standard product-management techniques |
 
 | Choosing the MVP | Use |
 |---|---|
@@ -487,7 +487,7 @@ $$\text{Profitable business: Revenue streams (market side)} > \text{Cost structu
   - **Meesho:** "We would make all the mistakes again; we just wouldn't ask experts."
   - Experts' opinions are better informed, but still opinions.
 - **Validation does NOT come from friends, teammates, investors, or market research** (no questionnaires). It **comes from customers. Data trumps opinion.**
-  - Example: 10-minute delivery became the norm even though Prof would have rejected it.
+  - Example: 10-minute delivery became the norm even though it would have been dismissed as an idea.
 - Convert intuition and enthusiasm into **market-driven facts**: corroborate, pivot or abandon, via **falsifiable hypotheses**.
 
 | Concept | Meaning |
@@ -515,7 +515,7 @@ $$\text{Profitable business: Revenue streams (market side)} > \text{Cost structu
 
 ### Module 2 Activities (feed the project)
 
-- Watch the Dropbox video and discuss it; build a wine ERRC / utility matrix.
+- Study the Dropbox explainer-video MVP; build a wine ERRC / utility matrix.
 - Find a **local business that created a new category**, talk to them, write it up.
 - **Submission:** for your startup idea, **state one hypothesis → design an MVP → define a metric and success criteria**.
 
@@ -581,7 +581,7 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 | Bias | Meaning | Guard |
 |---|---|---|
 | **Confirmatory bias** | Hearing only what supports your hypothesis | **Seek disconfirming evidence** (prove yourself wrong) |
-| **False positives** | **Politeness** read as validation. India has high **power distance** (Prof's Netherlands contrast: the Dutch say it bluntly). "Says ₹1,000, pays only ₹150", or "I didn't want to disappoint you" | Separate politeness (noise) from signal; **ask for an email ID** (a phone number may be too personal) |
+| **False positives** | **Politeness** read as validation. India has high **power distance** (contrast the Netherlands, where people say it bluntly). "Says ₹1,000, pays only ₹150", or "I didn't want to disappoint you" | Separate politeness (noise) from signal; **ask for an email ID** (a phone number may be too personal) |
 | **Sunk cost fallacy** | Continuing because of **time/money already invested**, not because it works. Strong in India (failure stigma) → **"land of the living dead"** is tolerated | The day you see it isn't working, **cut losses and start afresh**; talk to customers, mentors and expert entrepreneurs for ideas |
 
 - Know your biases: feed interview notes to an LLM and ask "do you see evidence of bias?"
@@ -650,7 +650,7 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 | **What we learned** | Key insights that changed our understanding |
 | **Next steps** | Based on evidence and group discussion |
 
-- Indians tend to keep everything in memory ("rock stars"). **Be disciplined: document after every interview.** (Recall the ₹250 venture course.)
+- Indians tend to keep everything in memory ("rock stars"). **Be disciplined: document after every interview.**
 - **Decision after cards: Abandon / Pivot / Persevere** (double down), then loop **Build → Measure → Learn**.
 - "The Quick and the Dead" becomes **"the clever and the dead"**: the alert ones who take themselves out of the equation succeed.
 
@@ -678,12 +678,22 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 - **Market = a set of customers willing to pay** + simple, **repeatable** ways to reach and convert them (in 3, 6, 12 months).
   - These are **necessary, not sufficient**, questions.
 - **Food delivery:** players that subsidised users vs **Swiggy charging for a premium** (hot food on time). Subsidised usage ≠ market evidence.
-- **Sizing:** look around your city (parking: cars bought vs spots); wealth/estate planning (5 or 10 crore threshold; country comparisons); ask mentors "is this big enough for people to pay?"
+- **Sizing:**
+  - Look around your city (parking: cars bought vs spots).
+  - Wealth/estate planning (5 or 10 crore threshold; country comparisons).
+  - Ask mentors "is this big enough for people to pay?"
 - **India vs US software:** "India has never been a great market for software products" (exceptions: Tally, Zoho, Salesforce, Oracle). The US propensity to pay is **"not 1x, 2x, it's 1000x"**.
   - US/Europe/Australia: productivity is top of mind, higher propensity to pay, and **repeatability**.
   - Now: India is "good, not great", fine to test and grow to about USD 10 to 20 million.
-- **Three founder types who find markets:** industry insiders; those who see a **regulatory/structural change**; very young people with the **zeitgeist** (influencers).
-- **Unfair advantage:** "anything can be an unfair advantage" (his: video; **Physics Wallah** founder cracked JEE; students living the drone-delivery pain of a 200-acre campus; seniors or real-estate people for senior living).
+- **Three founder types who find markets:**
+  - Industry insiders.
+  - Those who see a **regulatory/structural change**.
+  - Very young people with the **zeitgeist** (influencers).
+- **Unfair advantage:** "anything can be an unfair advantage". Examples:
+  - His own: video.
+  - **Physics Wallah** founder: cracked JEE.
+  - Students: living the drone-delivery pain of a 200-acre campus.
+  - Seniors or real-estate people: senior living.
 - Nobody predicted Swiggy/Zomato, UPI, Ola, Ather. You learn by living the problem, best inside an **incubator**, where you can pivot and try markets.
 
 ---
@@ -691,7 +701,9 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 ### Rishikesh: Disciplined Discovery and Time-Boxed Experiments (Venture 2)
 
 - Venture 1 = "naivety josh". Venture 2 = a long ideation phase using hard lessons.
-- **Two questions:** (1) What is the market (geography or segment)? (2) **Who am I in this market** (enterprise, mid-size, SMB, consumer...)? "Just because you have a website, you're not a global company."
+- **Two questions:**
+  - What is the market (geography or segment)?
+  - **Who am I in this market** (enterprise, mid-size, SMB, consumer...)? "Just because you have a website, you're not a global company."
 - **75 to 100 recorded customer discovery calls**, replayed and analysed for **explicit and implicit problems**. Network and LinkedIn were **sources of leads, not judges**.
 - **Problem-first questions only:** "Is this a top-3 problem? Does your board talk about it? Does your CEO bang the table?" **No pitching** ("we weren't looking for: here's my solution").
 - Mixed answers ("I know it's a problem, not my problem today" vs "solve it, I'll buy") are **not the same as commitment**. Willingness to pay (USD 10, 1,000 or 100,000 a month?) was asked separately.
@@ -704,16 +716,19 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 
 - With about 50 aspects of sales operations, resist the **"one mother platform"**. Pick 1 or 2 problems (intuition + some data) = **entrepreneurial risk-taking**.
 - **"This is a hill I'll die on, stick to it"**, despite noise (rivals raising X million, getting into YC, big companies entering). Conviction rests on market belief, not effort spent.
-- Prof: competitors validate the market ("if nobody's following me, I'd be scared"); **"winner takes all" should be buried**.
+- Competitors validate the market ("if nobody's following me, I'd be scared"); **"winner takes all" should be buried**.
 - **Go narrow to go broad:** among 50 e-signature players plus DocuSign/Adobe, the wedge was **bulk e-signature connected to workflows** (1,000 students sign; reminders and filing are automatic).
   - It won on right pricing, support and experience.
   - Buyers won't rip out what works, so **solve one small unsolved problem, win trust, then expand**.
-- **Box vs Dropbox (Prof):** Box sells governance and security, bought for 5 years; Dropbox must re-ask every year. You can't be both, so pick the niche.
+- **Box vs Dropbox:** Box sells governance and security, bought for 5 years; Dropbox must re-ask every year. You can't be both, so pick the niche.
 - **Quick commerce:** began with about 10 everyday SKUs in 10 minutes, then expanded. Narrow, but real value.
-- **Corridor Principle** (cited in the session as a 1972 paper): only after entering the first corridor (picking the hill) do you see side doors and new opportunities.
+- **Corridor Principle** (from a 1972 paper): only after entering the first corridor (picking the hill) do you see side doors and new opportunities.
   - Examples: e-signature hierarchy (KYC, video, registered), then obligation trackers and income-share agreements.
   - **"A great market has many, many corridors."**
-- **Proof of value (behaviour, not praise):** photos of rooms of paper "that stopped the day we adopted you"; ops team "10x productive" without hiring; customers asking for **more**.
+- **Proof of value (behaviour, not praise):**
+  - Photos of rooms of paper "that stopped the day we adopted you".
+  - Ops team "10x productive" without hiring.
+  - Customers asking for **more**.
 
 ---
 
@@ -775,7 +790,7 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 - **Mindset: "not to execute on an idea, but to first find an idea to execute on."**
 - Also called **idea / venture engineering**, by analogy with product, GTM and UX engineering (all execution).
 - **Worst waste:** running with your first idea and realising **5 to 7 years later** it was wrong ("colossal waste of resource, time, opportunity"). Founders at ₹10 lakh a month for years: "quit and move on." Month 6 beats year 7.
-- Prof: this course is "step half" (talking to customers); most entrepreneurship focuses on bad ideas.
+- Talking to customers is "step half"; most entrepreneurship focuses on bad ideas.
 
 > **CLA:** During early-stage startups, what is a common source of wasted effort?
 > - **Creating complex solutions without validating customer problems** ✓
@@ -788,7 +803,7 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 - **MVP:** an app with **one foundation course + 50 locked "coming soon" course thumbnails**.
 - **Price test:** USD 15 for a **lifetime subscription**, deliberately not USD 2 to 3, so buyers must pause before entering card details.
 - Goal: 100 paid. Result: **about 750 paid subscribers in about 45 days** via Reddit, Quora and deal sites.
-- *(Prof's Module 1/2 telling of the Zoojoo.be meditation test: USD 75 lifetime, about 100 to 200 payers. Versions differ; the principle is the same: pre-payment on the promise.)*
+- *(Other accounts of the Zoojoo.be meditation test give USD 75 for lifetime access and about 100 to 200 payers. Versions differ; the principle is the same: pre-payment on the promise.)*
 
 ---
 
@@ -805,7 +820,7 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 | 5 | **Market dynamics** | Size, growth, ease of targeting, **ability to pay** (students depend on parents). Not in your control |
 
 - All are **equally important**; founders typically fail on one or two.
-- Prof: **gain must be multiples (2 to 3x), not fractions**, to beat switching cost (behavioural economics).
+- **Gain must be multiples (2 to 3x), not fractions**, to beat switching cost (behavioural economics).
 - **Payment on the promise validates 4 of 5** (urgency, acuteness, criticality, differential value). Market size needs separate study.
 - **Velocity of validation** reveals market size and demand.
 
@@ -821,7 +836,7 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 - **Passion:** it can be a deterrent **if it leads to attachment**, making it hard to change course when the problem is a dud.
   - Data-based choice means "I can go back and change it."
   - Be passionate about **solving problems and acquiring customers**, not about one idea.
-- Spend the first **3 to 6 months diverging, then converging** on one idea. Prof once had a class produce 75 ideas.
+- Spend the first **3 to 6 months diverging, then converging** on one idea. One class produced 75 ideas.
 - **Idea sources:** Product Hunt, Reddit, own past problems, trends and new tech (AI), **experts, mentors, communities**.
 
 > **CLA:** A founder feels deeply "passionate" about a specific idea and refuses to consider alternatives even when evidence shows limited urgency and a tiny market size. What is the key risk associated with this form of passion?
@@ -863,7 +878,7 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 - Rejected twice. Third try: a new team of **3 introverted, experienced coders + Pradyun as leader/organiser/presenter** ("I had no idea how to code... I could make a PPT, arrange the table and talk").
 - **Problem:** an NGO for rural children's education. They built an app matching **rural high-schoolers with college-student mentors** via an **ML interest-matching algorithm**, with a real backend and frontend.
 - Planned the 30 hours in 4-hour blocks, rehearsed the 4-minute pitch, used a joke to hold attention, and showed a **live demo when every other team showed a PPT**. They won.
-- Prof: leadership and presentation skills with "a bunch of geeks who could do well but can't go and speak."
+- Lesson: leadership and presentation skills complement "a bunch of geeks who could do well but can't go and speak."
 - **"I knew how to get things done by people who knew how to code."**
 - Later: a national hackathon (Election Commission, at IIIT Bangalore) on voter turnout for booth officers: **3rd place**.
 
@@ -892,12 +907,12 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 | Logic | Set a goal and **pre-plan** the means | Start from means: **who am I, what do I know, whom do I know** |
 | Kitchen analogy (Prof. Saras) | **Dad**: pre-plans everything | **Mom**: goes in and cooks something different with what's there |
 | Uncertainty | Plan the full path | "If we can do X and Y now, don't worry about Z; we'll figure out Z when we get there" |
-| In this course | **Hypothesis testing is causal** (Prof) | Pradyun "more often tries to think effectually" |
+| In practice | **Hypothesis testing is causal** | Pradyun "more often tries to think effectually" |
 
 - Effectuation = **iterative creation** from available means. It is **NOT** random trial and error, and does **not** ignore planning.
 - Pradyun's use of theory: **Lean Startup / The Startup Owner's Manual** are **manuals**; refer to the relevant chapter when stuck, not a strict sequence. Also Ben Horowitz, *The Hard Thing About Hard Things*.
 - Prof. Saras to Pradyun: "Why aren't you starting your own company? **Entrepreneurs don't wish to do things, they make it happen.**"
-- Prof's resources: Steve Blank's videos, YC Startup School, "How to Start a Startup" (Stanford).
+- Further resources: Steve Blank's videos, YC Startup School, "How to Start a Startup" (Stanford).
 
 > **CLA:** Which of the following statements is true about 'effectuation' and 'causal thinking'?
 > - **Effectuation involves iterative creation** ✓
@@ -910,7 +925,7 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 - **Cold outreach:** August to October, **10 to 15 people every day** by cold email and LinkedIn requests ("we can build something cool for you"), at 8 AM before work; the podcast guests too.
   - About 30 to 40 calls with NSRCEL founders; **none converted directly**.
   - The persistence plus network led to the anchor relationship: a virtual try-on demo impressed a client's mentor. He flew to Delhi for a same-day meeting, and the mentor was "impressed with the dedication". He is now partner, primary customer and mentor.
-- First money: ₹15,000 from Prof for a research site. First client via Prof's ex-student (commodity ML model). Prof: **"search is inefficient"**, so connections matter.
+- First money: ₹15,000 from a faculty member for a research site. First client via that faculty member's ex-student (commodity ML model). **"Search is inefficient"**, so connections matter.
 - **Alaiy** (Kannada for "wave"): a **product studio** translating vague requirements into tech that people use **and pay for**. It targets ₹100 to 1,000 crore firms with no in-house AI team. "We've established a **value exchange**."
 
 > **CLA:** How did cold emailing help Pradyun in launching his startup efforts?
@@ -934,11 +949,11 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 | Lesson | Detail |
 |---|---|
 | **1. Ask** | People fear asking. **"Just go and ask... say something stupid."** Technique: "What would it take for you to do X?" (TEDx talk; inviting Nikhil Kamath). Rejection becomes a funny story |
-| **Self-select in, NOT out** (Prof) | Don't rule yourself out because "someone is better" or "we lack resources." **Show up, take responsibility, commit to deliver, then say "I can do more."** Search is inefficient and attention is scarce, so whoever turns up and delivers gets the work. Influential people have small **"mosquito" problems** |
+| **Self-select in, NOT out** | Don't rule yourself out because "someone is better" or "we lack resources." **Show up, take responsibility, commit to deliver, then say "I can do more."** Search is inefficient and attention is scarce, so whoever turns up and delivers gets the work. Influential people have small **"mosquito" problems** |
 | **2. Break into closed circles** | Smart people hang out in small closed circles. **Figure out what you can trade** (jokes, charm, doing tasks). Prodigies keep breaking out of circles (Praggnanandhaa, Gukesh, Kohli); the top 1% circle is smallest |
 | **3. Responsibility** | **"Closing something is the hardest, and informing that you closed it."** Responsibility at 18 or 19 brings more work. People give responsibility **in steps** |
-| **Diversity, not hierarchy** (Prof) | Hang out with different sets of people; networks transcend the globe (the sweet-shop owner's cousin in Silicon Valley) |
-| **Trough, not crest** (Prof) | Don't surf the existing wave; go where the **next wave** will come, so knock on many doors |
+| **Diversity, not hierarchy** | Hang out with different sets of people; networks transcend the globe (the sweet-shop owner's cousin in Silicon Valley) |
+| **Trough, not crest** | Don't surf the existing wave; go where the **next wave** will come, so knock on many doors |
 | **Character** | Successes come with "cakes thrown at the face"; **failures are the only way to build character** |
 
 > **CLA:** According to Pradyun, why should entrepreneurs aim to "self-select in" rather than "self-select out"?
@@ -948,14 +963,14 @@ $$\text{Conversion rate} = \frac{\text{Visitors who complete the call to action}
 
 ## Final Project Submission
 
-| Item | Requirement (from course text) |
+| Item | Requirement |
 |---|---|
 | Exam | **No in-centre exam** |
 | Weight | **75% of total grades** = graded submissions |
 | Number | **5 submissions** (Assignments 1 to 5) |
 | Team | **Group work, 5 to 7 members** |
 | Platform | **Accubate** (log in with your IIMB email ID); Assignments 1 to 5 submitted there |
-| Timelines | Per the course activity-timeline table |
+| Timelines | Follow the activity-timeline table for each assignment |
 
 | Build the project from the module activities | Artefact |
 |---|---|

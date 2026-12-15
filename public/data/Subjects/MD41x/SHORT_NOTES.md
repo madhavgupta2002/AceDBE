@@ -4,15 +4,15 @@
 
 ### SMEs: Global and Indian Context
 
-| Metric | Value | Source in course |
+| Metric | Value | Source |
 |---|---|---|
-| **SMEs as share of all businesses (world)** | **About 90%** (course overview text says "nearly 95%") | United Nations |
+| **SMEs as share of all businesses (world)** | **About 90%** (some sources say "nearly 95%") | United Nations |
 | **Share of global employment** | **60 to 70%** | UN |
 | **Share of global GDP** | **Nearly half** | UN |
-| **MSMEs in India** | **More than 63 million** (Ishaan Ajay: about 6.5 crore) | Lecture |
-| **Employment by Indian MSMEs** | **Over 110 million** | Lecture |
-| **MSME share of India's GDP** | **About 30%** (vs about 90% globally, per Dr. Sumitra Chowdhury) | Interviews |
-| **MSME share of India's exports** | **About 40%** | Neeraja HS (Module 3) |
+| **MSMEs in India** | **More than 63 million** (Ishaan Ajay: about 6.5 crore) | Not specified |
+| **Employment by Indian MSMEs** | **Over 110 million** | Not specified |
+| **MSME share of India's GDP** | **About 30%** (vs about 90% globally, per Dr. Sumitra Chowdhury) | Expert interviews |
+| **MSME share of India's exports** | **About 40%** | Neeraja HS |
 | **Micro share of Indian MSMEs** | **98 to 99%** are micro (developed countries: 92 to 95%) | Ishaan Ajay |
 
 - SMEs are **NOT peripheral actors** but central to economic progress; their collective actions shape global outcomes.
@@ -46,7 +46,8 @@
 
 > **CLA:** Is it true that the MSME Act 2006 "has largely remained unchanged since its introduction, with the most recent updates implemented in 2020"?
 > - **False: the Act has undergone revisions, and the most recent thresholds were introduced in 2025** ✓
-> *(Bank key says True. The lecture says the Act "has undergone revisions to reflect changing economic realities with the most recent thresholds introduced in 2025.")*
+>
+> *(Some answer keys show True; it is False, because the Act has undergone revisions to reflect changing economic realities, with the most recent thresholds introduced in 2025.)*
 
 ---
 
@@ -66,7 +67,7 @@
 
 ### Core Terminology: Mitigation, Adaptation, Resilience
 
-| Term | Definition (course) | Course example |
+| Term | Definition | Example |
 |---|---|---|
 | **Climate mitigation** | A **human intervention to reduce emissions or enhance the sinks** of greenhouse gases | Reusable steel bottle or mug; SME saving energy, conserving water, recycling waste, planting trees (carbon sinks) |
 | **Climate adaptation** | In human systems, the **process of adjustment to actual or expected climate and its effects**, to **moderate harm or exploit beneficial opportunities** | **India's Millet Mission** (crops that survive harsh weather); better **wiper blades** for rescue vehicles in deluges; **flood monitors**, sirens, satellite data |
@@ -74,7 +75,7 @@
 
 - **Mitigation = tackles causes** (emissions). **Adaptation = manages effects** (minimise harm, seize opportunities).
 - "Climate mitigation **starts at home**", with the individual.
-- Humans faced **45 to 50 extra days of prolonged heat** in the past year (research cited in lecture).
+- Humans faced **45 to 50 extra days of prolonged heat** in the past year.
 - Dr. Sumitra Chowdhury: mitigation is **"netting out"**, which is where **net zero** comes from; resilience "actually means sustainability".
 
 > **CLA:** Which option best defines climate resilience?
@@ -92,8 +93,15 @@
 | **Circular economy** | A sustainable economic model in which products and materials are designed to be **reused, remanufactured, recycled, or recovered** | Big conglomerates **depend on SMEs** for reuse, remanufacture, recycling and recovery |
 | **Indigenous knowledge** | The **philosophies, values, skills and competencies** developed and experienced by societies with a **long history of interaction with their natural surroundings** | G20 (India's presidency) urged documenting **traditional knowledge systems** |
 
-- **Book:** *Media and Climate Change: Making Sense of Press Narratives* (Prof. Deepti Ganapathy), the prescribed text. **Ch. 6 (p. 71) "Creating Communities to Report on Climate Change"**; **p. 77, Table 6.1** = community responses to climate change in the **Western Ghats** (home to 50 million people).
-- **Table 6.1 responses:** longer heat spells (summer stretched from 2 to 4 months), sudden cloudbursts; communities respond by **changing crop varieties and rotation, migrating, skipping meals, selling assets, borrowing money**.
+- **Book:** *Media and Climate Change: Making Sense of Press Narratives* (Prof. Deepti Ganapathy). **Ch. 6 (p. 71) "Creating Communities to Report on Climate Change"**; **p. 77, Table 6.1** = community responses to climate change in the **Western Ghats** (home to 50 million people).
+- **Table 6.1 responses:**
+  - Climate changes: longer heat spells (summer stretched from 2 to 4 months) and sudden cloudbursts.
+  - Community responses:
+    - **changing crop varieties and rotation**
+    - **migrating**
+    - **skipping meals**
+    - **selling assets**
+    - **borrowing money**
 - SME opportunities: weather-indicator apps, flood monitors, crop storage, value chains and markets for climate-resilient crops.
 
 > **CLA:** A shoe brand takes back worn-out shoes, grinds soles into new rubber, reuses fabric for uppers, and repairs lightly used pairs for resale. Which concept is this?
@@ -110,7 +118,7 @@
 |---|---|---|
 | **Viksit Bharat 2047** | Developed-nation status by the **centenary of Independence**; three pillars: **economic prosperity, social inclusion, environmental sustainability** | **Engines of inclusive growth and innovation**; spread industry beyond metros; absorb the young workforce; tax and trade reforms integrate them into **global value chains** |
 | **Mission LiFE (Lifestyle for Environment)** | Introduced by PM Narendra Modi at **COP26, Glasgow, 1 November 2021**; a **mass movement** for **"mindful and deliberate utilization" instead of "mindless and destructive consumption"** | Sustainability is the job of **individuals and communities too**, not only governments; links personal choices with planetary outcomes |
-| **Panchamrit** | India's five COP26 climate commitments (details in Module 2) | Practical roadmap for SMEs |
+| **Panchamrit** | India's five COP26 climate commitments (listed in the Module 2 section) | Practical roadmap for SMEs |
 
 - **NITI LiFE handbook** has examples of individual and community commitments.
 - **COP = Conference of Parties**; the book has a chapter on COPs.
@@ -151,7 +159,7 @@
 | **International Solar Alliance** | Launched by India around the Paris deal | **120+ countries** (Dr. Chowdhury) |
 
 - **Net Zero to Net Hero:** India's bold COP26 declarations turned it from a **cautious actor into a proactive climate leader**. Lesson: SMEs can move from **reactive participants to proactive leaders**.
-- **Module 1 field activity:** visit a kirana store, bakery, tailoring unit or other MSME. Observe **energy, water, waste, packaging, disposal and sourcing**, then map what you see to **Mission LiFE** themes.
+- **Field activity:** visit a kirana store, bakery, tailoring unit or other MSME. Observe **energy, water, waste, packaging, disposal and sourcing**, then map what you see to **Mission LiFE** themes.
 
 ---
 
@@ -231,7 +239,7 @@
 
 ### Greenhouse Effect and Decarbonisation
 
-| Concept | Course definition |
+| Concept | Definition |
 |---|---|
 | **Greenhouse effect** | Burning coal, diesel, petrol releases gases (mainly **CO₂**) that **trap heat**, like a glass greenhouse; **the main cause of climate change** |
 | **Decarbonisation** | **Systematic reduction of greenhouse gas emissions, particularly CO₂**: shifting from fossil fuels to **renewables**, **improving efficiency**, **redesigning processes** to cut waste |
@@ -267,7 +275,13 @@
 ### Stakeholder Mapping
 
 - **Stakeholders** = individuals or groups who **have an interest in or are affected by** a business's decisions (owners want profit, employees fair wages, customers quality, communities responsible behaviour).
-- **Roles in sustainability:** stakeholders **set expectations**, **regulators enforce rules**, **financiers evaluate risks**, **NGOs and media advocate**, **international bodies shape policy**. Stakeholders both **drive and respond to** decarbonisation.
+- **Roles in sustainability:**
+  - stakeholders **set expectations**
+  - **regulators enforce rules**
+  - **financiers evaluate risks**
+  - **NGOs and media advocate**
+  - **international bodies shape policy**
+  - Stakeholders both **drive and respond to** decarbonisation.
 - **Why map:** **"Without mapping stakeholders, strategies and risks fail."** Mapping identifies **who must be engaged, what interests must be addressed, and where collaboration strengthens outcomes**.
 
 | Category | Examples |
@@ -293,7 +307,11 @@
 | **CII, FICCI** | Guidelines, training, certification |
 | **Sectoral clusters and alliances** | Textiles, renewables, manufacturing: pool resources, cut costs, speed innovation |
 
-- **Why SMEs need networks:** they lack the resources to act alone. Networks give **technical knowledge, funding, policy guidance, collaboration platforms**.
+- **Why SMEs need networks:** they lack the resources to act alone. Networks give:
+  - **technical knowledge**
+  - **funding**
+  - **policy guidance**
+  - **collaboration platforms**
 - **How to engage:** join associations and clusters, apply for schemes, align with SBTi.
 - **SBTi benefits:** international recognition, credibility with investors and customers, entry into supply chains.
 - **NSRCEL** (IIMB's incubator) and **Maruti Suzuki** called for SMEs to refurbish and reuse components for its circular economy.
@@ -319,7 +337,12 @@
 | **Financiers and investors** | Capital, risk assessment, **reward low-carbon practices** |
 | **Designers and innovators** | Reimagine products for **circularity** (repair, reuse, recycle) |
 
-- **Rooftop solar example:** engineers design it, managers integrate it, banks lend for it, policy subsidises it, and designers optimise the workspace around it.
+- **Rooftop solar example:**
+  - engineers design it
+  - managers integrate it
+  - banks lend for it
+  - policy subsidises it
+  - designers optimise the workspace around it
 
 ---
 
@@ -327,7 +350,7 @@
 
 - **Why sectoral:** decarbonisation **does not look the same in every industry**. Strategies must be tailored, affordable and effective for SMEs.
 
-| Sector | Challenges | Opportunities | Course example |
+| Sector | Challenges | Opportunities | Example |
 |---|---|---|---|
 | **Manufacturing** | Energy-intensive, fossil-reliant, waste, cost and knowledge gaps | Efficiency, renewables, cleaner fuels, **industrial symbiosis** (waste into resources) | Metal SME: **induction furnace cuts electricity about 30%**, rooftop solar, scrap segregated and sold, align with SBTi |
 | **Food and agriculture** | Emissions from cultivation, processing, packaging, transport; food waste gives off **methane** | Sustainable sourcing, efficient processing and **cold storage**, less packaging; **cutting food waste** is most impactful | Efficient refrigeration, local farmers, **composting**; canteen food-waste calculators (LiFE) |
@@ -371,8 +394,15 @@ $$\text{Carbon footprint} = \text{Scope 1} + \text{Scope 2} + \text{Scope 3}$$
 
 - **Scope 3 is often the largest** and the hardest to control. Swati Tewari puts its sources at **about 13**; the Siemens case mentions **15 category calculators**.
 - **SME status across the G20:** they are at the **very beginning** of the journey (LEDs, a few solar panels, less visible waste), **NOT full alignment**.
-- **Barriers:** limited finance, technical gaps in measurement, no **standardised reporting systems**.
-- **Opportunities:** lower bills and protection against rising fuel prices, differentiation, **preference in large-firm and government procurement**, large buyers financing SME rooftop solar.
+- **Barriers:**
+  - limited finance
+  - technical gaps in measurement
+  - no **standardised reporting systems**
+- **Opportunities:**
+  - lower bills and protection against rising fuel prices
+  - differentiation
+  - **preference in large-firm and government procurement**
+  - large buyers financing SME rooftop solar
 
 > **CLA:** Food SME: diesel delivery vehicles, electricity from a coal grid, packaging from an emitting supplier. Correct matching?
 > - **Diesel = Scope 1, grid electricity = Scope 2, supplier emissions = Scope 3** ✓
@@ -406,7 +436,7 @@ $$\text{Carbon footprint} = \text{Scope 1} + \text{Scope 2} + \text{Scope 3}$$
 
 ---
 
-### Pre-read: Scaling Zero-Emission Deliveries in India (CII, June 2025)
+### Report: Scaling Zero-Emission Deliveries in India (CII, June 2025)
 
 | Item | Key figure |
 |---|---|
@@ -420,7 +450,7 @@ $$\text{Carbon footprint} = \text{Scope 1} + \text{Scope 2} + \text{Scope 3}$$
 | **Corporate targets** | **Zomato and Swiggy: 100% EV deliveries by 2030** |
 | **Recommendations (sample)** | 4% ZEV loans, priority-sector lending status, **GST cut to 5%** on batteries and charging, battery passports, gig-worker EV skilling |
 
-- **EN-ROADS simulator** and **Project Drawdown** (also pre-reads) let you test which policy mix keeps warming below **1.5°C**.
+- **EN-ROADS simulator** and **Project Drawdown** let you test which policy mix keeps warming below **1.5°C**.
 
 ---
 
@@ -457,7 +487,13 @@ $$\text{Carbon footprint} = \text{Scope 1} + \text{Scope 2} + \text{Scope 3}$$
   - "**Read the village**": don't bring a solution looking for a problem.
   - **Compliance is an opportunity, not a burden**.
   - Make friends on the ground.
-- **Jackfruit unit measures:** water and electricity saving, rooftop solar, resilience to outages and rain, a migrant workforce, nutritious meals. Know-how came from **CFTRI Mysore**.
+- **Jackfruit unit measures:**
+  - water and electricity saving
+  - rooftop solar
+  - resilience to outages and rain
+  - a migrant workforce
+  - nutritious meals
+  - Know-how came from **CFTRI Mysore**.
 
 ---
 
@@ -470,13 +506,13 @@ $$\text{Carbon footprint} = \text{Scope 1} + \text{Scope 2} + \text{Scope 3}$$
 - Climate change is now a **material factor** in daily operations, not a distant risk.
 - SMEs have **limited financial reserves, fragile supply chains and narrow margins**. Unlike large firms, they **lack a buffer**.
 - Even **moderate** climate extremes (floods, heat waves, power or water cuts, erratic monsoon) can cause **big losses or closure**.
-- Adaptation and resilience are **prerequisites for survival**, not optional extras. Module 3 moves from **theory to practice**.
+- Adaptation and resilience are **prerequisites for survival**, not optional extras. The focus now moves from **theory to practice**.
 
 ---
 
 ### Climate Adaptation for SMEs
 
-- **Definition (Module 3):** **proactive adjustments enterprises make in response to anticipated risks from climate change**. It stresses **foresight and preparedness**, the opposite of reactive responses.
+- **Definition:** **proactive adjustments enterprises make in response to anticipated risks from climate change**. It stresses **foresight and preparedness**, the opposite of reactive responses.
 - **Cyclone scenario:** a coastal unit shut for 5 days. The foreign buyer asks why it didn't adjust to an **anticipated** event. You need a **business continuity plan**.
 
 | Form of adaptation | Example |
@@ -492,7 +528,10 @@ $$\text{Carbon footprint} = \text{Scope 1} + \text{Scope 2} + \text{Scope 3}$$
 | **Services** | Resilient IT with **secure data backup**, renewable-powered offices, **employee wellness in heat waves** |
 
 - **AI paradox:** a single ChatGPT prompt has a substantial carbon footprint because data centres need energy and cooling water. Assess the **life-cycle footprint**, avoid **greenwashing**, and use **renewable-powered cloud** and efficient algorithms.
-- Agricultural shocks spread through society: farmer suicides, children leaving school, women walking further for water.
+- Agricultural shocks spread through society:
+  - farmer suicides
+  - children leaving school
+  - women walking further for water
 
 > **CLA:** Which statement best explains climate adaptation for SMEs?
 > - **Forward-looking adjustments, including technological, operational and ecological strategies, to prepare for future climate risks** ✓
@@ -514,7 +553,12 @@ $$\text{Carbon footprint} = \text{Scope 1} + \text{Scope 2} + \text{Scope 3}$$
 | **Policy gap** | Ambitious on paper, **rarely practical incentives or on-ground guidance** |
 | **Short-termism** | Day-to-day survival overshadows climate preparedness |
 
-- **Remedy:** **financial instruments and subsidies, practical training, peer-to-peer learning networks, and risk-reducing policies**. Without them, adaptation stays **aspirational**.
+- **Remedy:**
+  - **financial instruments and subsidies**
+  - **practical training**
+  - **peer-to-peer learning networks**
+  - **risk-reducing policies**
+  - Without them, adaptation stays **aspirational**.
 
 > **CLA:** An SME owner lacks affordable loans, technical expertise and knowledge of government schemes. Which set of interventions overcomes the barriers to adaptation?
 > - **Access to affordable finance, technical guidance on suitable technologies, and government incentives** ✓
@@ -525,7 +569,11 @@ $$\text{Carbon footprint} = \text{Scope 1} + \text{Scope 2} + \text{Scope 3}$$
 
 - Adaptation **cannot fully shield** a firm from recurring or unforeseen crises. **Resilience** is the **indispensable counterpart**: the capacity to **recover, reorganise and keep functioning under stress**.
 - **Adaptation = foresight and proactive adjustment.** **Resilience = endurance, flexibility and renewal.**
-- **Resilience signals buyers value:** **backup energy, flood-safe layouts, mirrored data, multi-sourcing** (backup suppliers).
+- **Resilience signals buyers value:**
+  - **backup energy**
+  - **flood-safe layouts**
+  - **mirrored data**
+  - **multi-sourcing** (backup suppliers)
 - Neeraja HS: future-proofing means **planning for climate shocks, not just the financial business plan**.
 
 > **CLA:** The ability of an SME to withstand floods, heatwaves or supply-chain failures while continuing operations is called ______.
@@ -582,8 +630,16 @@ $$\text{Carbon footprint} = \text{Scope 1} + \text{Scope 2} + \text{Scope 3}$$
 | **Agri cold chains** | **Solar-hybrid systems** cut spoilage and stabilised margins during power cuts |
 
 - **Buyer clauses:**
-  - What they specify: **minimum renewable share, discharge norms, safe-chemical proof, business continuity plans for extreme events**.
-  - What they change: **procurement** (efficient machinery), **energy** (rooftop solar or a green power contract), **production** (less water and heat), **documentation** (**verifiable logs, third-party audits, corrective-action follow-ups**).
+  - What they specify:
+    - **minimum renewable share**
+    - **discharge norms**
+    - **safe-chemical proof**
+    - **business continuity plans for extreme events**
+  - What they change:
+    - **procurement** (efficient machinery)
+    - **energy** (rooftop solar or a green power contract)
+    - **production** (less water and heat)
+    - **documentation** (**verifiable logs, third-party audits, corrective-action follow-ups**)
   - **Benefits** of complying: preferred-supplier status, longer contracts, improvement programmes.
   - **Risks** of not complying: disqualification at prequalification, failed audits.
 - **Ripple effect:** one non-compliant sub-supplier disrupts assemblers, lengthens working-capital cycles and damages reputations. **Resilience and responsibility are strong market signals**: they lower contract risk and justify better terms.
@@ -596,7 +652,7 @@ $$\text{Carbon footprint} = \text{Scope 1} + \text{Scope 2} + \text{Scope 3}$$
 
 ---
 
-### Pre-read: Mastercard, "SMEs and Sustainability" (June 2024)
+### Report: Mastercard, "SMEs and Sustainability" (June 2024)
 
 | Item | Detail |
 |---|---|
@@ -652,9 +708,13 @@ $$\text{GAR (Green Asset Ratio)} = \frac{\text{Taxonomy-aligned on-balance-sheet
 **Q:** Kaizen at the car dealership: metal parts had been dumped with the waste oil. What was the monthly gain after adding a simple gauge or filter to separate the metal scrap?
 
 > *Why: cost economics. Separating the scrap cuts disposal cost and creates scrap revenue.*
+>
 > $\text{Old: disposal} = \text{Rs. }1{,}00{,}000$
+>
 > $\text{New: disposal} = \text{Rs. }80{,}000,\ \text{scrap sale} = +\text{Rs. }20{,}000 \Rightarrow \text{net cost} = \text{Rs. }60{,}000$
+>
 > **Monthly gain = ₹40,000** ✓
+>
 > *("The basic of sustainability is cost economics": less water, energy and material means a smaller bill.)*
 
 - **Net zero** = "a comprehensive approach towards **all the KPIs of the environment**" (energy, water, waste, raw materials), **NOT only carbon**.
@@ -694,7 +754,9 @@ $$\text{GAR (Green Asset Ratio)} = \frac{\text{Taxonomy-aligned on-balance-sheet
 | **Circular economy / zero waste** | Excess food goes to cattle, **cow dung goes back to the fields as manure** | One industry's waste is a neighbour's raw material; GST on metal and plastic scrap cut from 18% to 5% (as recalled) |
 
 - **"India has always been sustainable"**; we lost track "in this rat race of progress".
-- Other facts: an **RO filter wastes about 3 L per 1 L treated** (NCERT Grade 8 activity book); IIMB has a 66-acre green belt with 1,373 species.
+- Other facts:
+  - an **RO filter wastes about 3 L per 1 L treated** (NCERT Grade 8 activity book)
+  - IIMB has a 66-acre green belt with 1,373 species
 - **Sustainability is a competitive edge, not a cost** ("we will run out of materials").
 - **3 F's for founders:** **Flexible, Frugal, Future-proof**.
 - **Positioning:** "China plus one"; India is "**done being the back office of the world**" and is becoming an **R&D hub** and home to GCCs.
@@ -756,7 +818,7 @@ $$\text{GAR (Green Asset Ratio)} = \frac{\text{Taxonomy-aligned on-balance-sheet
 - **Book's appeal:** journalists, policy makers and scientists should **stop being spectators and become active producers** of news, with **proactive narratives, not doomsday voices**.
 - **Why media coverage matters:** it has **direct policy implications**. Ask **who benefits and who loses** from a narrative. Media must give facts in a **balanced and fair** way.
 
-> **CLA:** Pattern of climate reporting in Asia, per Module 4?
+> **CLA:** Pattern of climate reporting in Asia?
 > - **Coverage surges during extreme weather calamities or high-visibility global summits: episodic, event-driven, not sustained** ✓
 
 ---
@@ -796,7 +858,7 @@ $$\text{GAR (Green Asset Ratio)} = \frac{\text{Taxonomy-aligned on-balance-sheet
 
 ### Global Climate Governance: Definitions, MDGs to SDGs
 
-| Body or term | Course statement |
+| Body or term | Statement |
 |---|---|
 | **UNFCCC on adaptation** | Changes in **processes, practices and structures** to moderate potential damage or benefit from opportunities |
 | **IPCC on adaptation (2001 report)** | **Adjustment in natural or human systems** in response to **actual or expected climatic stimuli**, which moderates harm or exploits beneficial opportunities |
@@ -848,8 +910,9 @@ $$\text{GAR (Green Asset Ratio)} = \frac{\text{Taxonomy-aligned on-balance-sheet
 > - **Additional forest-related activities that protect the climate** ✓
 
 > **CLA:** According to *Media and Climate Change*, India's challenge is to link development and climate, keeping the **MDGs** as the framework. True or false?
-> - **False: the lecture says the SDGs (MDGs expired in 2015)** ✓
-> *(Bank key says True. The lecture says: "The challenge for developing nations like India is to establish that link between development and climate change, keeping the SDGs as a framework to enhance its transition towards a low carbon economy.")*
+> - **False: the framework is the SDGs (the MDGs expired in 2015)** ✓
+>
+> *(Some answer keys show True; it is False, because the book states: "The challenge for developing nations like India is to establish that link between development and climate change, keeping the SDGs as a framework to enhance its transition towards a low carbon economy.")*
 
 ---
 
@@ -932,7 +995,12 @@ $$\text{GAR (Green Asset Ratio)} = \frac{\text{Taxonomy-aligned on-balance-sheet
 
 ### Book Review: Media as an Actor, and Missing Voices
 
-- The book studies **Deccan Herald and Times of India** coverage of the **Western Ghats** over five years. It looks at frequency, article types, language, themes and accessibility.
+- The book studies **Deccan Herald and Times of India** coverage of the **Western Ghats** over five years. It looks at:
+  - frequency
+  - article types
+  - language
+  - themes
+  - accessibility
 - **The media is not a bystander:** it **contributes to the discourse**. It is **"an organizational actor whose output is sensitive to multiple political influences."**
 - **Digital gap:** disadvantaged groups in India **cannot join the climate conversation**, yet they have **the closest link to the environment** and **inherited knowledge**. They could be **effective advocates** if the media treated them as **reliable sources**.
 - **Media's predicament:** it is a **mediator between policy makers and environmentalists**. The book aims for **collective action** and **ecologically sensitive citizens**.
@@ -958,7 +1026,7 @@ $$\text{GAR (Green Asset Ratio)} = \frac{\text{Taxonomy-aligned on-balance-sheet
 
 ---
 
-### Course Takeaways: Building a Sustainable SME
+### Key Takeaways: Building a Sustainable SME
 
 | # | Question every SME founder must answer |
 |---|---|
@@ -999,7 +1067,10 @@ $$\text{Payback period} = \frac{\text{Extra investment}}{\text{Monthly saving}} 
 | **Per-piece wages**, dependence on middlemen | **Digital or SHG sales channels**; skill upgrades so workers can price their own work |
 | **Inputs from outside the city**, disrupted by heavy rain | Upstream and downstream risk awareness; local sourcing |
 
-- **Scope 3 in the project:** estimate **4 to 5 easy upstream sources** (raw-material transport, plantation, **employee commute**) and **1 to 2 downstream** (middleman, customer). Value-chain emissions may **exceed the SME's own**.
+- **Scope 3 in the project:**
+  - estimate **4 to 5 easy upstream sources** (raw-material transport, plantation, **employee commute**)
+  - estimate **1 to 2 downstream** sources (middleman, customer)
+  - Value-chain emissions may **exceed the SME's own**.
 - **"What is left behind is the whole SME"**: even Maruti Suzuki's sub-component vendors struggle.
 
 ---
@@ -1022,7 +1093,7 @@ $$\text{Payback period} = \frac{\text{Extra investment}}{\text{Monthly saving}} 
 - **Bridge:** **sustainable consultants** who keep SMEs profitable and circular.
 - Pitch to government bodies with **cost-saving or revenue-generating** ideas. Hyper-local is where climate problems get solved.
 
-| Course module | Garv's mapping |
+| Module | Garv's mapping |
 |---|---|
 | **Module 1** | **Mitigation, adaptation, resilience** (some problems can only be mitigated) |
 | **Module 2** | **Stakeholder mapping first** (know whom you solve for); sectoral analysis |
@@ -1039,7 +1110,7 @@ $$\text{Payback period} = \frac{\text{Extra investment}}{\text{Monthly saving}} 
 |---|---|
 | **Group** | **4 to 5 students**, self-formed (by city or region); groups final as of the 9 December deadline |
 | **Deliverables** | **One group video** plus **one individual reflection note (PDF) per member** |
-| **Video length** | **5 to 8 minutes** (instructions page); guidelines PDF says a "6-minute video" |
+| **Video length** | **5 to 8 minutes** (the guidelines PDF also mentions a "6-minute video") |
 | **Video upload** | One member uploads to **YouTube**, pastes the link in the Word template, converts to **PDF**, uploads to LMS. File name: **Rollnumber_Video_Submission** |
 | **Reflection** | **One page**, Times New Roman 12. File name: **Rollnumber_Self-Reflection_Submission** |
 | **Marks** | **75 total = 50 video (group) + 25 reflection (individual)** |
@@ -1051,20 +1122,20 @@ $$\text{Payback period} = \frac{\text{Extra investment}}{\text{Monthly saving}} 
 |---|---|
 | **Understanding the SME** | What it does, **size**, daily operations, **upstream and downstream** activities, **geographic challenges** (heat waves, water shortage, floods, bad roads, pollution, distance from suppliers or customers) |
 | **Sustainability problem** | One **ESG issue** in daily operations (energy, water, waste, packaging, worker wellbeing, supply delays); show its effect on **costs, productivity, safety, supply reliability, customer experience, extreme-weather coping**; link to **adaptation, resilience, fairness, responsible business** |
-| **Solutions** | **3 to 4 practical, simple, affordable** solutions with **short- and long-term benefits** tied to course ideas (reliable supplier, small energy or water cuts, waste handling, storage, staff conditions, alternative packaging) |
+| **Solutions** | **3 to 4 practical, simple, affordable** solutions with **short- and long-term benefits** tied to the module concepts (reliable supplier, small energy or water cuts, waste handling, storage, staff conditions, alternative packaging) |
 | **Video** | Introduce the SME, the issue, the upstream and downstream links, recommendations; use **infographics, bar graphs, maps, photos** |
-| **Reflection** | What surprised you, how **location** shapes challenges, how **upstream and downstream** factors drive decisions, **your preferred solution**, links to the course |
+| **Reflection** | What surprised you, how **location** shapes challenges, how **upstream and downstream** factors drive decisions, **your preferred solution**, links to the module concepts |
 
 - **Must:** pick an SME that is **truly local** to your region. Propose a solution you can **realistically pitch**; showing a **real-life intervention** adds value.
 
 | Rubric criterion | Max | Excellent looks like |
 |---|---|---|
 | **Understanding of the Enterprise** | 10 | Activities, size, upstream and downstream links, geographic challenges |
-| **Identification and Analysis of Issue** | 10 | Specific, relevant, justified, **linked to course concepts** |
+| **Identification and Analysis of Issue** | 10 | Specific, relevant, justified, **linked to module concepts** |
 | **Quality of Solutions** | 10 | **3 to 4** practical, SME-specific solutions with **short- and long-term benefits** |
 | **Engagement with the SME** | 10 | Evidence of **pitching** to the SME and a **real-life intervention or prototype** |
 | **Video Quality, Creativity, Visual Appeal** | 10 | Engaging, structured, effective visuals, **within time limit** |
-| **Reflection: Insight and Learning** | 10 | Deep personal learning linked to the SME and the course |
+| **Reflection: Insight and Learning** | 10 | Deep personal learning linked to the SME and the module concepts |
 | **Reflection: Analysis of Preferred Solution** | 10 | Well-reasoned case for impact and feasibility |
 | **Quality of Writing** | 5 | Clear, academic tone, **within one page** |
 
