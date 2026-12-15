@@ -365,209 +365,172 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
     </div>
   );
 
+  /** "28 January 2026" / "03 May 2025" → "28 Jan 2026" for the compact row name. */
+  const shortDate = (label: string) => label.replace(/\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/, m => m.slice(0, 3));
+
+  /** Every module that appears in any of these sets, in order; rows leave a blank slot for ones they lack so columns line up. */
+  const moduleSlots = (sets: SetWithModules[]) =>
+    allModules.filter(m => sets.some(s => s.modules.includes(m)));
+
+  const chipClass = 'h-7 min-w-8 px-1.5 text-[11px]';
+  const treeLine = 'absolute left-[7.5px] bg-slate-600 pointer-events-none';
+
   /**
-   * One card holding several sets as rows: batch siblings in Course Quizzes ("Module Quizzes" → Batch 1 / Batch 2)
-   * and all past papers in PYQ. The title circle selects every row; each row has its own circle, chips and actions.
+   * One set as a row: circle · name · module chips · History / CBT on the right.
+   * `nested` rows sit under a batch parent row and draw the tree connector.
    */
-  const renderGroupCard = ({
-    cardKey,
-    label,
-    countText,
-    sets,
-    rowLabel,
-  }: {
-    cardKey: string;
-    label: string;
-    countText: string;
-    sets: SetWithModules[];
-    rowLabel: (set: SetWithModules) => string;
-  }) => {
-    const full = sets.every(isSetFullySelected);
-    const partial = !full && sets.some(s => isSetFullySelected(s) || isSetPartiallySelected(s));
+  const renderRow = (
+    set: SetWithModules,
+    name: string,
+    slots: (string | number)[],
+    nested?: { last: boolean },
+    nameWidth = 'w-24 sm:w-32',
+  ) => {
+    const full = isSetFullySelected(set);
+    const partial = isSetPartiallySelected(set);
+    const hasHistory = setsWithHistory.has(setKey(set.bankType, set.bankName));
+    const showCbt = set.bankType === 'Exam' && !!onStartCbt;
     return (
-      <div key={cardKey} className="mb-4 sm:mb-6 p-3 sm:p-4 bg-surface-dark/40 border border-surface-border/40 rounded-xl">
+      <div key={getSetKey(set.bankName, set.bankType)} className="relative flex items-center gap-2">
+        {nested && (
+          <>
+            <span aria-hidden className={`${treeLine} w-px -top-1.5 ${nested.last ? 'bottom-1/2' : 'bottom-0'}`} />
+            <span aria-hidden className={`${treeLine} top-1/2 h-px w-[17px]`} />
+          </>
+        )}
         <button
-          onClick={() => toggleGroup(sets)}
+          type="button"
+          onClick={() => toggleSet(set)}
           aria-pressed={full}
-          className={`w-full text-left mb-2 sm:mb-3 flex items-center gap-2 text-sm sm:text-base ${full ? 'text-emerald-400' : partial ? 'text-yellow-400' : 'text-white'
-            } font-semibold hover:text-emerald-300 transition-colors`}
+          aria-label={`Select all of ${set.displayName}`}
+          className={`flex items-center gap-2 shrink-0 text-left hover:text-emerald-300 transition-colors ${full ? 'text-emerald-400' : partial ? 'text-yellow-400' : nested ? 'text-slate-400' : 'text-slate-200'}`}
         >
-          {selectionDot(full, partial, 'md')}
-          <span className="truncate">{label}</span>
-          <span className="text-xs font-medium text-slate-400 shrink-0">· {countText}</span>
+          {nested ? <span className="w-4 shrink-0" /> : <span className="w-4 flex justify-center shrink-0">{selectionDot(full, partial, 'sm')}</span>}
+          <span className={`${nameWidth} flex items-center gap-1.5 truncate font-semibold ${nested ? 'text-xs' : 'text-[13px]'}`}>
+            {nested && selectionDot(full, partial, 'sm')}
+            <span className="truncate">{name}</span>
+          </span>
         </button>
-        <div className="ml-4 sm:ml-6 flex flex-col gap-2">
-          {sets.map(set => {
-            const setFull = isSetFullySelected(set);
-            const setPartial = isSetPartiallySelected(set);
-            const hasHistory = setsWithHistory.has(setKey(set.bankType, set.bankName));
-            const showCbt = set.bankType === 'Exam' && !!onStartCbt;
-            return (
-              <div key={getSetKey(set.bankName, set.bankType)} className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-                <button
-                  type="button"
-                  onClick={() => toggleSet(set)}
-                  aria-pressed={setFull}
-                  aria-label={`Select all of ${set.displayName}`}
-                  className="flex items-center gap-2 shrink-0 rounded-full pr-1 hover:opacity-90"
-                >
-                  {selectionDot(setFull, setPartial, 'sm')}
-                  <span className={`inline-block min-w-[5.75rem] text-center px-2 py-0.5 rounded-full border text-2xs font-bold tracking-wide whitespace-nowrap ${setFull
-                    ? 'border-emerald-600/60 text-emerald-300 bg-emerald-950/40'
-                    : 'border-surface-border bg-surface-dark text-slate-400'
-                    }`}>
-                    {rowLabel(set)}
-                  </span>
-                </button>
-                {set.modules.map((module) => (
-                  <Chip
-                    key={module}
-                    active={isModuleSelected(set.bankName, set.bankType, module)}
-                    onClick={() => toggleModule(set.bankName, set.bankType, module)}
-                    className="px-2 sm:px-3"
-                  >
-                    {moduleLabel(module)}
-                  </Chip>
-                ))}
-                {(hasHistory || showCbt) && (
-                  <div className="ml-auto flex items-center gap-1.5">
-                    {hasHistory && (
-                      <button
-                        type="button"
-                        onClick={() => setHistoryFor(set)}
-                        aria-label={`See history for ${set.displayName}`}
-                        title="See history"
-                        className="flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-800/70 hover:bg-slate-700 border border-slate-600/60 text-slate-300 hover:text-white text-xs font-bold transition-colors"
-                      >
-                        <History className="w-3.5 h-3.5" /> History
-                      </button>
-                    )}
-                    {showCbt && (
-                      <button
-                        type="button"
-                        onClick={() => onStartCbt?.(set.bankName, set.exam_date || set.displayName)}
-                        aria-label={`Take ${set.displayName} as a CBT exam`}
-                        className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-violet-950/50 hover:bg-violet-600 border border-violet-700/50 text-violet-200 hover:text-white text-xs font-bold transition-colors"
-                      >
-                        <MonitorPlay className="w-3.5 h-3.5" /> CBT
-                      </button>
-                    )}
-                  </div>
-                )}
-              </div>
-            );
-          })}
+        <div className="flex flex-1 min-w-0 flex-wrap gap-1">
+          {slots.map(module =>
+            set.modules.includes(module) ? (
+              <Chip
+                key={module}
+                active={isModuleSelected(set.bankName, set.bankType, module)}
+                onClick={() => toggleModule(set.bankName, set.bankType, module)}
+                className={chipClass}
+              >
+                {moduleLabel(module)}
+              </Chip>
+            ) : (
+              <span key={module} aria-hidden className={`invisible inline-flex items-center border ${chipClass}`}>
+                {moduleLabel(module)}
+              </span>
+            ),
+          )}
         </div>
+        {(hasHistory || showCbt) && (
+          <div className="flex items-center gap-1.5 shrink-0">
+            {hasHistory && (
+              <button
+                type="button"
+                onClick={() => setHistoryFor(set)}
+                aria-label={`See history for ${set.displayName}`}
+                title="See history"
+                className="flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-800/70 hover:bg-slate-700 border border-slate-600/60 text-slate-300 hover:text-white text-xs font-bold transition-colors"
+              >
+                <History className="w-3.5 h-3.5" /> History
+              </button>
+            )}
+            {showCbt && (
+              <button
+                type="button"
+                onClick={() => onStartCbt?.(set.bankName, set.exam_date || set.displayName)}
+                aria-label={`Take ${set.displayName} as a CBT exam`}
+                className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-violet-950/50 hover:bg-violet-600 border border-violet-700/50 text-violet-200 hover:text-white text-xs font-bold transition-colors"
+              >
+                <MonitorPlay className="w-3.5 h-3.5" /> CBT
+              </button>
+            )}
+          </div>
+        )}
       </div>
     );
   };
 
-  const renderBatchGroup = (label: string, sets: SetWithModules[]) =>
-    renderGroupCard({
-      cardKey: `group:${label}`,
-      label,
-      countText: `${sets.length} batches`,
-      sets,
-      rowLabel: set => set.batchGroup?.batch ?? set.displayName,
-    });
+  /** Batch siblings ("Mid Term" → Batch 1 / Batch 2): a parent row that selects them all, then one nested row per batch. */
+  const renderBatchGroup = (label: string, sets: SetWithModules[], slots: (string | number)[]) => {
+    const full = sets.every(isSetFullySelected);
+    const partial = !full && sets.some(s => isSetFullySelected(s) || isSetPartiallySelected(s));
+    return (
+      <div key={`group:${label}`} className="flex flex-col gap-1.5">
+        <div className="relative flex items-center gap-2">
+          <span aria-hidden className={`${treeLine} w-px top-[calc(50%+6px)] -bottom-1.5`} />
+          <button
+            type="button"
+            onClick={() => toggleGroup(sets)}
+            aria-pressed={full}
+            aria-label={`Select every batch of ${label}`}
+            className={`flex items-center gap-2 text-left hover:text-emerald-300 transition-colors ${full ? 'text-emerald-400' : partial ? 'text-yellow-400' : 'text-slate-200'}`}
+          >
+            <span className="w-4 flex justify-center shrink-0">{selectionDot(full, partial, 'sm')}</span>
+            <span className="w-24 sm:w-32 truncate text-[13px] font-semibold">{label}</span>
+          </button>
+          <span className="text-[11px] text-slate-400">{sets.length} batches</span>
+        </div>
+        {sets.map((set, i) => renderRow(set, set.batchGroup?.batch ?? set.displayName, slots, { last: i === sets.length - 1 }))}
+      </div>
+    );
+  };
 
-  /** "28 January 2026" / "03 May 2025" → "28 Jan 2026" for the compact row badge. */
-  const shortDate = (label: string) => label.replace(/\b(January|February|March|April|May|June|July|August|September|October|November|December)\b/, m => m.slice(0, 3));
-
-  /** All past papers in one card, newest first; a single paper keeps its own card. */
-  const renderPapers = (sets: SetWithModules[]) =>
-    sets.length < 2
-      ? sets.map(renderSet)
-      : renderGroupCard({
-        cardKey: 'group:pyq',
-        label: 'Past papers',
-        countText: `${sets.length} papers`,
-        sets: [...sets].reverse(),
-        rowLabel: set => shortDate(set.displayName),
-      });
-
-  /** Sets in display order, with batch siblings folded into one group at the first one's position. */
-  const renderSetsGrouped = (sets: SetWithModules[]) => {
+  /** Course quizzes in display order, with batch siblings folded into one nested group at the first one's position. */
+  const renderCourseRows = (sets: SetWithModules[]) => {
+    const slots = moduleSlots(sets);
     const groups = new Map<string, SetWithModules[]>();
     for (const set of sets) {
       if (set.batchGroup) groups.set(set.batchGroup.label, [...(groups.get(set.batchGroup.label) ?? []), set]);
     }
     const rendered = new Set<string>();
-    return sets.map(set => {
-      if (!set.batchGroup) return renderSet(set);
-      const label = set.batchGroup.label;
-      if (rendered.has(label)) return null;
-      rendered.add(label);
-      const members = groups.get(label) ?? [set];
-      return members.length > 1 ? renderBatchGroup(label, members) : renderSet(set);
-    });
+    const rows: React.ReactNode[] = [];
+    for (const set of sets) {
+      const members = set.batchGroup ? groups.get(set.batchGroup.label) ?? [set] : [set];
+      if (members.length < 2) {
+        rows.push(renderRow(set, set.displayName, slots));
+      } else if (!rendered.has(set.batchGroup!.label)) {
+        rendered.add(set.batchGroup!.label);
+        rows.push(renderBatchGroup(set.batchGroup!.label, members, slots));
+      }
+    }
+    return rows;
   };
 
-  const renderSet = (set: SetWithModules) => {
-    const isFullySelected = isSetFullySelected(set);
-    const isPartiallySelected = isSetPartiallySelected(set);
-    const hasHistory = set.bankType !== 'Custom' && setsWithHistory.has(setKey(set.bankType, set.bankName));
+  /** Past papers, newest first. */
+  const renderPaperRows = (sets: SetWithModules[]) => {
+    const slots = moduleSlots(sets);
+    return [...sets].reverse().map(set => renderRow(set, shortDate(set.displayName), slots, undefined, 'w-[5.5rem]'));
+  };
 
+  /** One card per column; its title circle selects every set in the column. */
+  const renderColumn = (title: string, countText: string, sets: SetWithModules[], emptyText: string, rows: () => React.ReactNode) => {
+    const full = sets.length > 0 && sets.every(isSetFullySelected);
+    const partial = !full && sets.some(s => isSetFullySelected(s) || isSetPartiallySelected(s));
     return (
-      <div key={getSetKey(set.bankName, set.bankType)} className="mb-4 sm:mb-6 p-3 sm:p-4 bg-surface-dark/40 border border-surface-border/40 rounded-xl">
+      <div className="p-3 sm:p-4 bg-surface-dark/40 border border-surface-border/40 rounded-xl self-start w-full">
         <button
-          onClick={() => toggleSet(set)}
-          aria-pressed={isFullySelected}
-          className={`w-full text-left mb-2 sm:mb-3 flex items-center gap-2 text-sm sm:text-base ${isFullySelected ? 'text-emerald-400' : isPartiallySelected ? 'text-yellow-400' : 'text-white'
-            } font-semibold hover:text-emerald-300 transition-colors`}
+          type="button"
+          onClick={() => sets.length && toggleGroup(sets)}
+          disabled={sets.length === 0}
+          aria-pressed={full}
+          className={`w-full text-left mb-3 pb-2.5 border-b border-slate-700/40 flex items-center gap-2.5 ${full ? 'text-emerald-400' : partial ? 'text-yellow-400' : 'text-white'} hover:text-emerald-300 disabled:hover:text-white transition-colors`}
         >
-          {/* Circle that becomes a tick when selected */}
-          <div className={`w-4 h-4 rounded-full border-2 flex items-center justify-center shrink-0 ${isFullySelected
-            ? 'bg-emerald-600 border-emerald-500'
-            : isPartiallySelected
-              ? 'bg-yellow-600 border-yellow-500'
-              : 'bg-slate-800 border-slate-600'
-            }`}>
-            {isFullySelected && <Check className="w-3 h-3 text-white" />}
-            {isPartiallySelected && <span className="w-2 h-2 bg-yellow-300 rounded-full"></span>}
-          </div>
-          <span className="truncate">{set.displayName}</span>
+          {selectionDot(full, partial, 'md')}
+          <h2 className="text-base sm:text-lg font-bold truncate">{title}</h2>
+          {sets.length > 0 && <span className="text-xs font-medium text-slate-400 shrink-0">· {countText}</span>}
         </button>
-
-        {((set.bankType === 'Exam' && onStartCbt) || hasHistory) && (
-          <div className="mb-2 sm:mb-3 ml-4 sm:ml-6 flex flex-wrap gap-1.5">
-            {set.bankType === 'Exam' && onStartCbt && (
-              <button
-                type="button"
-                onClick={() => onStartCbt(set.bankName, set.exam_date || set.displayName)}
-                className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-violet-950/50 hover:bg-violet-600 border border-violet-700/50 text-violet-200 hover:text-white text-xs font-bold transition-colors"
-              >
-                <MonitorPlay className="w-3.5 h-3.5" /> CBT Exam
-              </button>
-            )}
-            {hasHistory && (
-              <button
-                type="button"
-                onClick={() => setHistoryFor(set)}
-                className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-800/70 hover:bg-slate-700 border border-slate-600/60 text-slate-300 hover:text-white text-xs font-bold transition-colors"
-              >
-                <History className="w-3.5 h-3.5" /> See history
-              </button>
-            )}
-          </div>
-        )}
-
-        {set.modules.length > 0 && (
-          <div className="flex flex-wrap gap-1.5 sm:gap-2 ml-4 sm:ml-6">
-            {set.modules.map((module) => {
-              const selected = isModuleSelected(set.bankName, set.bankType, module);
-              return (
-                <Chip
-                  key={module}
-                  active={selected}
-                  onClick={() => toggleModule(set.bankName, set.bankType, module)}
-                  className="px-2 sm:px-3"
-                >
-                  {moduleLabel(module)}
-                </Chip>
-              );
-            })}
-          </div>
+        {sets.length === 0 ? (
+          <p className="text-slate-400 text-sm">{emptyText}</p>
+        ) : (
+          <div className="flex flex-col gap-3.5">{rows()}</div>
         )}
       </div>
     );
@@ -594,6 +557,9 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
   }
 
   const allSelected = isAllSelected();
+  const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+  // Batch siblings shown as one nested group count once.
+  const courseItems = new Set(claSets.map(s => (s.batchGroup ? `group:${s.batchGroup.label}` : s.bankName))).size;
 
   return (
     <div className="w-full">
@@ -609,7 +575,7 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
                   key={`bulk-${module}`}
                   active={isActive}
                   onClick={() => toggleModuleAcrossAllSets(module)}
-                  title={`Select module ${module} in every course quiz and PYQ`}
+                  title={`Select module ${module} in every course quiz and past paper`}
                 >
                   {moduleLabel(module)}
                 </Chip>
@@ -673,31 +639,22 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
         </div>
       )}
 
-      {/* CLA and Exam Sets Side by Side */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 mb-6 sm:mb-8">
-        {/* CLA Sets */}
-        <div>
-          <h2 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4 text-white border-b border-slate-700/40 pb-2">
-            Course Quizzes
-          </h2>
-          {claSets.length === 0 ? (
-            <p className="text-slate-400 text-sm">No course quizzes available</p>
-          ) : (
-            renderSetsGrouped(claSets)
-          )}
-        </div>
-
-        {/* Exam Sets */}
-        <div>
-          <h2 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4 text-white border-b border-slate-700/40 pb-2">
-            PYQ
-          </h2>
-          {examSets.length === 0 ? (
-            <p className="text-slate-400 text-sm">No PYQs available</p>
-          ) : (
-            renderPapers(examSets)
-          )}
-        </div>
+      {/* Course quizzes and past papers side by side, one card each */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 mb-6 sm:mb-8 items-start">
+        {renderColumn(
+          'Course Quizzes',
+          plural(courseItems, 'set'),
+          claSets,
+          'No course quizzes available',
+          () => renderCourseRows(claSets),
+        )}
+        {renderColumn(
+          'Previous Year Papers',
+          plural(examSets.length, 'paper'),
+          examSets,
+          'No previous year papers available',
+          () => renderPaperRows(examSets),
+        )}
       </div>
 
       {historyFor && (
