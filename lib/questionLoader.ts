@@ -119,17 +119,29 @@ const BATCH_PREFIX = /^Batch\s+(\d+)\s+(.+)$/i;
  * and "<kind> · Batch 1" / "<kind> · Batch 2" when several batches have their own. "CLA" is shown as "Module Quizzes".
  */
 export function bankDisplayLabel(bankName: string, siblingNames: string[]): string {
+  const group = bankBatchGroup(bankName, siblingNames);
+  if (group) return `${group.label} · ${group.batch}`;
   const m = bankName.match(BATCH_PREFIX);
-  if (!m) return bankName;
+  return m ? shownKind(m[2].trim()) : bankName;
+}
+
+// "CLA" banks are the graded module quizzes; the site calls them that instead of the IIMB acronym.
+const shownKind = (kind: string) => (kind.toUpperCase() === 'CLA' ? 'Module Quizzes' : kind);
+
+/**
+ * When several batches have their own bank of the same kind ("Batch 1 CLA", "Batch 2 CLA"), the shared label and this
+ * bank's batch, so the selector can show them as one card with a row per batch. Null for a bank that stands alone.
+ */
+export function bankBatchGroup(bankName: string, siblingNames: string[]): { label: string; batch: string } | null {
+  const m = bankName.match(BATCH_PREFIX);
+  if (!m) return null;
   const kind = m[2].trim();
   const sameKind = (name: string) => {
     const s = name.match(BATCH_PREFIX);
     return s ? s[2].trim().toLowerCase() === kind.toLowerCase() : name.trim().toLowerCase() === kind.toLowerCase();
   };
   const others = siblingNames.filter(n => n !== bankName && sameKind(n));
-  // "CLA" banks are the graded module quizzes; the site calls them that instead of the IIMB acronym.
-  const shown = kind.toUpperCase() === 'CLA' ? 'Module Quizzes' : kind;
-  return others.length > 0 ? `${shown} · Batch ${m[1]}` : shown;
+  return others.length > 0 ? { label: shownKind(kind), batch: `Batch ${m[1]}` } : null;
 }
 
 // Load and convert questions for quiz
@@ -198,6 +210,8 @@ export interface SetWithModules {
   modules: (string | number)[];
   bankType: 'CLA' | 'Exam' | 'Custom';
   exam_date?: string; // Optional exam date for sorting
+  /** Set when other batches have their own bank of the same kind: shown together in one card. */
+  batchGroup?: { label: string; batch: string };
 }
 
 // Get all sets with their modules for a subject
@@ -211,6 +225,9 @@ export async function getSetsWithModules(
     const setsWithModules: SetWithModules[] = (entry[bankType] ?? []).map(bank => ({
       bankName: bank.bankName,
       displayName: bankType === 'Exam' ? bank.displayName : bankDisplayLabel(bank.bankName, siblings),
+      ...(bankType !== 'Exam' && bankBatchGroup(bank.bankName, siblings)
+        ? { batchGroup: bankBatchGroup(bank.bankName, siblings) as { label: string; batch: string } }
+        : {}),
       modules: [...bank.modules].sort(compareModules),
       bankType,
       exam_date: bank.exam_date,

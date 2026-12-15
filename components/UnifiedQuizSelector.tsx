@@ -336,6 +336,118 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
     onStartRevise({ sets, randomOrder });
   };
 
+  /** Select every batch's set in a group, or clear them all when every one is already fully selected. */
+  const toggleGroup = (sets: SetWithModules[]) => {
+    const allSelected = sets.every(isSetFullySelected);
+    setSelections((prev) => {
+      const next = new Map<string, Set<string | number>>();
+      prev.forEach((v, k) => {
+        if (!k.startsWith('Custom:')) next.set(k, v);
+      });
+      for (const set of sets) {
+        const key = getSetKey(set.bankName, set.bankType);
+        if (allSelected) next.delete(key);
+        else next.set(key, new Set<string | number>(set.modules.length ? set.modules : ['__ALL__']));
+      }
+      return next;
+    });
+  };
+
+  const selectionDot = (full: boolean, partial: boolean, size: 'md' | 'sm') => (
+    <div className={`${size === 'md' ? 'w-4 h-4' : 'w-3 h-3'} rounded-full border-2 flex items-center justify-center shrink-0 ${full
+      ? 'bg-emerald-600 border-emerald-500'
+      : partial
+        ? 'bg-yellow-600 border-yellow-500'
+        : 'bg-slate-800 border-slate-600'
+      }`}>
+      {full && size === 'md' && <Check className="w-3 h-3 text-white" />}
+      {partial && <span className={`${size === 'md' ? 'w-2 h-2' : 'w-1.5 h-1.5'} bg-yellow-300 rounded-full`}></span>}
+    </div>
+  );
+
+  /** One card for a kind of set that several batches have separately (e.g. Module Quizzes for Batch 1 and Batch 2). */
+  const renderBatchGroup = (label: string, sets: SetWithModules[]) => {
+    const full = sets.every(isSetFullySelected);
+    const partial = !full && sets.some(s => isSetFullySelected(s) || isSetPartiallySelected(s));
+    return (
+      <div key={`group:${label}`} className="mb-4 sm:mb-6 p-3 sm:p-4 bg-surface-dark/40 border border-surface-border/40 rounded-xl">
+        <button
+          onClick={() => toggleGroup(sets)}
+          aria-pressed={full}
+          className={`w-full text-left mb-2 sm:mb-3 flex items-center gap-2 text-sm sm:text-base ${full ? 'text-emerald-400' : partial ? 'text-yellow-400' : 'text-white'
+            } font-semibold hover:text-emerald-300 transition-colors`}
+        >
+          {selectionDot(full, partial, 'md')}
+          <span className="truncate">{label}</span>
+          <span className="text-xs font-medium text-slate-400 shrink-0">· {sets.length} batches</span>
+        </button>
+        <div className="ml-4 sm:ml-6 flex flex-col gap-2">
+          {sets.map(set => {
+            const setFull = isSetFullySelected(set);
+            const setPartial = isSetPartiallySelected(set);
+            const hasHistory = setsWithHistory.has(setKey(set.bankType, set.bankName));
+            return (
+              <div key={getSetKey(set.bankName, set.bankType)} className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                <button
+                  type="button"
+                  onClick={() => toggleSet(set)}
+                  aria-pressed={setFull}
+                  aria-label={`Select all of ${set.displayName}`}
+                  className="flex items-center gap-2 shrink-0 rounded-full pr-1 hover:opacity-90"
+                >
+                  {selectionDot(setFull, setPartial, 'sm')}
+                  <span className={`px-2 py-0.5 rounded-full border text-2xs font-bold tracking-wide ${setFull
+                    ? 'border-emerald-600/60 text-emerald-300 bg-emerald-950/40'
+                    : 'border-surface-border bg-surface-dark text-slate-400'
+                    }`}>
+                    {set.batchGroup?.batch}
+                  </span>
+                </button>
+                {set.modules.map((module) => (
+                  <Chip
+                    key={module}
+                    active={isModuleSelected(set.bankName, set.bankType, module)}
+                    onClick={() => toggleModule(set.bankName, set.bankType, module)}
+                    className="px-2 sm:px-3"
+                  >
+                    {moduleLabel(module)}
+                  </Chip>
+                ))}
+                {hasHistory && (
+                  <button
+                    type="button"
+                    onClick={() => setHistoryFor(set)}
+                    aria-label={`See history for ${set.displayName}`}
+                    className="flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-800/70 hover:bg-slate-700 border border-slate-600/60 text-slate-300 hover:text-white text-xs font-bold transition-colors"
+                  >
+                    <History className="w-3.5 h-3.5" /> History
+                  </button>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    );
+  };
+
+  /** Sets in display order, with batch siblings folded into one group at the first one's position. */
+  const renderSetsGrouped = (sets: SetWithModules[]) => {
+    const groups = new Map<string, SetWithModules[]>();
+    for (const set of sets) {
+      if (set.batchGroup) groups.set(set.batchGroup.label, [...(groups.get(set.batchGroup.label) ?? []), set]);
+    }
+    const rendered = new Set<string>();
+    return sets.map(set => {
+      if (!set.batchGroup) return renderSet(set);
+      const label = set.batchGroup.label;
+      if (rendered.has(label)) return null;
+      rendered.add(label);
+      const members = groups.get(label) ?? [set];
+      return members.length > 1 ? renderBatchGroup(label, members) : renderSet(set);
+    });
+  };
+
   const renderSet = (set: SetWithModules) => {
     const isFullySelected = isSetFullySelected(set);
     const isPartiallySelected = isSetPartiallySelected(set);
@@ -516,7 +628,7 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
           {claSets.length === 0 ? (
             <p className="text-slate-400 text-sm">No course quizzes available</p>
           ) : (
-            claSets.map(renderSet)
+            renderSetsGrouped(claSets)
           )}
         </div>
 
