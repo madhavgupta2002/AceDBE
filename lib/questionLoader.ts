@@ -115,8 +115,8 @@ const BATCH_PREFIX = /^Batch\s+(\d+)\s+(.+)$/i;
 
 /**
  * Display name of a bank among its siblings (same subject and bank type). Files stay "Batch 1 CLA", "Batch 2 CLA", …;
- * the site shows just "CLA" when only one batch has a bank of that kind (other batches share it unless stated),
- * and "CLA · Batch 1" / "CLA · Batch 2" when several batches have their own.
+ * the site shows just the kind when only one batch has a bank of that kind (other batches share it unless stated),
+ * and "<kind> · Batch 1" / "<kind> · Batch 2" when several batches have their own. "CLA" is shown as "Module Quizzes".
  */
 export function bankDisplayLabel(bankName: string, siblingNames: string[]): string {
   const m = bankName.match(BATCH_PREFIX);
@@ -127,7 +127,9 @@ export function bankDisplayLabel(bankName: string, siblingNames: string[]): stri
     return s ? s[2].trim().toLowerCase() === kind.toLowerCase() : name.trim().toLowerCase() === kind.toLowerCase();
   };
   const others = siblingNames.filter(n => n !== bankName && sameKind(n));
-  return others.length > 0 ? `${kind} · Batch ${m[1]}` : kind;
+  // "CLA" banks are the graded module quizzes; the site calls them that instead of the IIMB acronym.
+  const shown = kind.toUpperCase() === 'CLA' ? 'Module Quizzes' : kind;
+  return others.length > 0 ? `${shown} · Batch ${m[1]}` : shown;
 }
 
 // Load and convert questions for quiz

@@ -442,7 +442,7 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
                   key={`bulk-${module}`}
                   active={isActive}
                   onClick={() => toggleModuleAcrossAllSets(module)}
-                  title={`Select module ${module} in every CLA and exam set`}
+                  title={`Select module ${module} in every course quiz and PYQ`}
                 >
                   {moduleLabel(module)}
                 </Chip>
@@ -511,10 +511,10 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
         {/* CLA Sets */}
         <div>
           <h2 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4 text-white border-b border-slate-700/40 pb-2">
-            CLA
+            Course Quizzes
           </h2>
           {claSets.length === 0 ? (
-            <p className="text-slate-400 text-sm">No CLA sets available</p>
+            <p className="text-slate-400 text-sm">No course quizzes available</p>
           ) : (
             claSets.map(renderSet)
           )}
@@ -523,10 +523,10 @@ const UnifiedQuizSelector: React.FC<UnifiedQuizSelectorProps> = ({ subjectCode, 
         {/* Exam Sets */}
         <div>
           <h2 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4 text-white border-b border-slate-700/40 pb-2">
-            Exam
+            PYQ
           </h2>
           {examSets.length === 0 ? (
-            <p className="text-slate-400 text-sm">No Exam sets available</p>
+            <p className="text-slate-400 text-sm">No PYQs available</p>
           ) : (
             examSets.map(renderSet)
           )}
