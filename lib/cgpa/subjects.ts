@@ -117,14 +117,14 @@ const RAW_SUBJECTS: RawSubject[] = [
   { term: 7, code: 'ST71x', name: 'Family Business', credits: 1.5, batches: [1, 2] },
 
   // ── Year 3 · Term 8 (15) — common ───────────────────────────
-  { term: 8, code: '', name: 'Customer Relationship Management', credits: 3, batches: [1, 2] },
+  { term: 8, code: 'MK82x', name: 'Customer Relationship Management', credits: 3, batches: [1, 2] },
   { term: 8, code: '', name: 'Digital Design Tool 2', credits: 3, batches: [1, 2] },
   { term: 8, code: '', name: 'Corporate Finance', credits: 3, batches: [1, 2] },
   { term: 8, code: '', name: 'New Age Business Models', credits: 3, batches: [1, 2] },
   { term: 8, code: '', name: 'UI/UX Design', credits: 3, batches: [1, 2] },
 
   // ── Year 3 · Term 9 (15) — common ───────────────────────────
-  { term: 9, code: '', name: 'Commercial Environment of Business', credits: 3, batches: [1, 2] },
+  { term: 9, code: 'MD81x', name: 'Commercial Environment of Business', credits: 3, batches: [1, 2] },
   { term: 9, code: '', name: 'Ethics', credits: 3, batches: [1, 2] },
   { term: 9, code: '', name: 'Managing Digital Assets', credits: 1.5, batches: [1, 2] },
   { term: 9, code: '', name: 'Exponential Technologies', credits: 1.5, batches: [1, 2] },

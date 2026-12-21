@@ -507,7 +507,7 @@ export const SUBJECTS: Subject[] = [
     description: '',
     icon: 'MessageSquare',
     aliases: [
-      { batch: 1, code: '', term: 8 },
+      { batch: 1, code: 'MK82x', term: 8 },
       { batch: 2, code: '', term: 8 },
     ],
   },
@@ -545,7 +545,7 @@ export const SUBJECTS: Subject[] = [
     description: '',
     icon: 'Building2',
     aliases: [
-      { batch: 1, code: '', term: 9 },
+      { batch: 1, code: 'MD81x', term: 8 },
       { batch: 2, code: '', term: 9 },
     ],
   },

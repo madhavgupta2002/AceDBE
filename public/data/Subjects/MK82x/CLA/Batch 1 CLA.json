@@ -1,0 +1,218 @@
+{
+  "exam_metadata": {
+    "subject_name": "Customer Relationship Management",
+    "exam_date": "Batch 1"
+  },
+  "questions": [
+    {
+      "question_id": "CLA_M1_Q01",
+      "question_text": "Why do service businesses inherently exhibit greater customer orientation than traditional manufacturing firms?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Services are stored in inventory before final delivery",
+        "B": "Services are produced and consumed simultaneously by customers",
+        "C": "Services rely heavily on automated digital point-of-sale systems",
+        "D": "Services eliminate heterogeneity across different frontline employee interactions"
+      },
+      "correct_option_label": "B",
+      "explanation": "In services, production and consumption happen simultaneously, with no separation between them, so services have greater customer orientation inherently.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q02",
+      "question_text": "Which type of perceived risk involves a consumer worrying about what others will think of them when using a product in public?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Emotional risk",
+        "B": "Performance risk",
+        "C": "Social risk",
+        "D": "Financial risk"
+      },
+      "correct_option_label": "C",
+      "explanation": "Concern about how others will judge you for using a product is social risk.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q03",
+      "question_text": "At which stage of the customer journey does the primary role of Customer Relationship Management emerge?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "After the customer purchases and experiences the product",
+        "B": "When the customer first develops basic brand awareness",
+        "C": "While the customer narrows down the consideration set",
+        "D": "Before the customer begins evaluating competing product features"
+      },
+      "correct_option_label": "A",
+      "explanation": "CRM's role emerges only after the customer has bought and experienced the product, so that the next purchase cycle starts with you.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q04",
+      "question_text": "Why is it advantageous for a service organization when dissatisfied customers actively lodge formal complaints rather than remaining silent?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Silent customers usually promote positive brand advocacy online",
+        "B": "Resolving complaints quickly brings back most dissatisfied customers",
+        "C": "Complaining customers require fewer financial resources to retain",
+        "D": "Formal complaints guarantee immediate increases in average transaction size"
+      },
+      "correct_option_label": "B",
+      "explanation": "A complaint gives the firm a chance to recover; resolving it quickly wins back most dissatisfied customers, while silent ones simply leave.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q05",
+      "question_text": "A retail bank observes a sudden large deposit in a customer's savings account and immediately sends a personalized fixed-deposit offer. Which CRM benefit does this action primarily demonstrate?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Replacing customer-centric processes with automated mass media campaigns",
+        "B": "Outsourcing low-value retail accounts to third-party utility agencies",
+        "C": "Recording brand-building expenses directly on the company balance sheet",
+        "D": "Improving targeting and conversion through need-based customer communication"
+      },
+      "correct_option_label": "D",
+      "explanation": "An offer triggered by the customer's own behaviour is need-based communication, which improves targeting and conversion.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q06",
+      "question_text": "When customers stay loyal to an existing brand for expensive purchases to avoid post-purchase regret, which psychological benefit are they seeking?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Elimination of performance risk",
+        "B": "Maintenance of cognitive consistency",
+        "C": "Simplification of brand switching",
+        "D": "Expansion of alternative evaluation"
+      },
+      "correct_option_label": "B",
+      "explanation": "Sticking with a known brand avoids post-purchase dissonance, keeping the customer's beliefs and choices consistent.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q07",
+      "question_text": "How do direct-to-consumer brands use supply-side technological advances to lower customer prices compared to traditional packaged-goods firms?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "By removing intermediaries such as wholesalers and distributors",
+        "B": "By outsourcing residential customer billing to utility agencies",
+        "C": "By shifting production from make-to-order to make-to-stock models",
+        "D": "By converting marketing expenses into long-term balance-sheet assets"
+      },
+      "correct_option_label": "A",
+      "explanation": "Disintermediation cuts out the chain of C&F agents, distributors, stockists, wholesalers and retailers that adds significant cost to the customer's price.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q08",
+      "question_text": "Why do firms operating in countries with aging populations, such as Japan, shift their strategic focus toward increasing share of wallet?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Older consumers strongly prefer standard mass-produced goods over services",
+        "B": "Declining domestic populations eliminate competition from non-traditional market entrants",
+        "C": "Pensioners lack sufficient purchasing power to buy customized offerings",
+        "D": "Slowing population growth limits expansion of traditional product markets"
+      },
+      "correct_option_label": "D",
+      "explanation": "Japan's declining population has slowed growth for traditional products and services, so firms that stay must grow share of wallet, not share of market.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q09",
+      "question_text": "What underlying economic pattern causes a small fraction of retail customers to subsidize a large base of unprofitable customers?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Servicing costs rise exponentially while customer revenues decline linearly",
+        "B": "Customer revenues skew exponentially while servicing costs vary linearly",
+        "C": "Fixed operational expenses drop sharply for small retail accounts",
+        "D": "Profit margins remain uniform across heavy and light users"
+      },
+      "correct_option_label": "B",
+      "explanation": "The distribution of revenues is exponential while costs are distributed linearly, so a few high-revenue customers subsidise the rest.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q10",
+      "question_text": "When an e-commerce marketplace launches its own private-label clothing brands that compete directly against established apparel manufacturers selling on its platform, which competitive force is illustrated?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "An existing B2B customer becoming a competitor",
+        "B": "A substitute technology displacing traditional physical products",
+        "C": "A raw-material supplier integrating forward into retail",
+        "D": "A newly deregulated international entrant seeking scale"
+      },
+      "correct_option_label": "A",
+      "explanation": "Retailers' own labels (Shoppers Stop store labels, Amazon's labels) compete with the national brands they sell: a non-traditional competitor that was the brand's customer.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q11",
+      "question_text": "A parliamentary data-protection law forces social media platforms to obtain explicit user consent before processing personal information. What concept does this scenario demonstrate?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Disintermediation across wholesale, retail, and direct distribution channels",
+        "B": "Contextual interaction across political, technological, and legal environments",
+        "C": "Customer subsidization across high-margin and break-even account tiers",
+        "D": "Service inseparability across physical, digital, and human touchpoints"
+      },
+      "correct_option_label": "B",
+      "explanation": "The consent law is an interaction between a political decision, a technological platform and a regulation: contextual factors interacting.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q12",
+      "question_text": "A major public sector bank discovers that many middle-tier retail customers frequently visit physical branches for routine transactions, driving up servicing costs. What is the most appropriate CRM action?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Migrate routine customer transactions to low-cost digital channels",
+        "B": "Increase branch staffing to deliver personalized physical service",
+        "C": "Transfer unprofitable branch accounts to competing private banks",
+        "D": "Offer zero-balance savings accounts without cross-selling additional products"
+      },
+      "correct_option_label": "A",
+      "explanation": "Moving routine transactions to low-cost digital channels lowers the cost to serve middle-tier customers without losing them.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q13",
+      "question_text": "Why do non-traditional entrants typically target an incumbent firm's highest-tier customers first rather than pursuing its broader mass market?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Mass-market segments consistently generate higher profit margins than heavy user",
+        "B": "High-tier customers exhibit lower expectations regarding service quality and customization",
+        "C": "High-tier customers generate disproportionate revenues without incurring proportionally higher servicing costs",
+        "D": "Incumbent monopolies legally restrict new entrants from serving low-value accounts"
+      },
+      "correct_option_label": "C",
+      "explanation": "New entrants seek out the incumbent's most profitable customers (Airtel vs BSNL, Kingfisher vs Jet), whose revenues are exponential while serving costs rise only linearly.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q14",
+      "question_text": "Why do large established enterprises frequently fail to achieve expected business outcomes even after successfully deploying expensive CRM software?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Software-as-a-service platforms lack basic features for tracking customer transactions",
+        "B": "Start-up competitors hold exclusive patents on customer-centric organizational structures",
+        "C": "Frontline employees prefer manual spreadsheets over automated analytics dashboards",
+        "D": "Organizations preserve internal silos and rely on vanity metric"
+      },
+      "correct_option_label": "D",
+      "explanation": "Processes stay divided by silos, and firms show vanity metrics as proof of success even though the CRM has made little difference to customers or the business.",
+      "module": 1
+    },
+    {
+      "question_id": "CLA_M1_Q15",
+      "question_text": "Which strategy requires a firm entering a new international market to modify its offerings based on local consumer preferences?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Adapting products to local market needs",
+        "B": "Standardizing product lines across all global markets",
+        "C": "Maximizing capacity within domestic manufacturing facilities",
+        "D": "Eliminating physical dealership networks for online sales"
+      },
+      "correct_option_label": "A",
+      "explanation": "You can't take the same formula and product abroad; you have to adapt and customise it to the local market's needs.",
+      "module": 1
+    }
+  ]
+}
