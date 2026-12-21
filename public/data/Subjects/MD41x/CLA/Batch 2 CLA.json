@@ -213,6 +213,216 @@
       "correct_option_label": "C",
       "explanation": "Local news is a useful lead, but verify with original sources (ESG/BRSR frameworks, WRI, official data); Wikipedia is not an authentic source.",
       "module": 1
+    },
+    {
+      "question_id": "CLA_M2_Q01",
+      "question_text": "A rural women’s Self-Help Group (SHG) in Odisha produces raw millet grains, which suffer from low profit margins and post-harvest storage losses during monsoons. Based on the Odisha Millets Mission case study discussed in Module 2, which intervention would most effectively strengthen their economic sustainability?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Processing the millets into value-added products like ragi laddoos and cookies while linking with local Anganwadis and midday meal schemes",
+        "B": "Selling raw millet grains exclusively to international commodity traders without local processing",
+        "C": "Shifting away from millets entirely to cultivate water-intensive cash crops",
+        "D": "Relying solely on traditional open-air grain storage to avoid infrastructure costs"
+      },
+      "correct_option_label": "A",
+      "explanation": "The Odisha Millets Mission trained women's SHGs in value addition (ragi powder, laddoos, cookies, mudki), raising revenue through processing rather than selling raw grain.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q02",
+      "question_text": "Traditional wooden toy artisans in Channapatna face severe price competition from mass-produced, factory-made toys crafted from compressed sawdust and painted with synthetic dyes. Drawing from the module's handicrafts case studies, what strategic shift helps traditional artisans remain competitive?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Abandoning natural vegetable dyes in favor of cheaper chemical paints to lower retail prices",
+        "B": "Scaling up production exclusively for oversized decorative items aimed at luxury hotels",
+        "C": "Adapting designs into smaller, market-relevant souvenirs and leveraging raw material banks and \"One Station One Product\" railway stalls",
+        "D": "Eliminating all manual craftsmanship in favor of fully automated factory assembly lines"
+      },
+      "correct_option_label": "C",
+      "explanation": "Raw Materials Banks and One Station One Product stores help artisans survive by aligning products with market size and design needs.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q03",
+      "question_text": "An electrical switchgear manufacturer produces high volumes of thermoplastic scrap from Miniature Circuit Breakers (MCBs). Instead of paying for landfill disposal, the firm partners with a cement company that uses this scrap to produce blended cement. Which sustainability strategy does this cross-industry partnership best illustrate?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Carbon offset purchasing",
+        "B": "Scope 1 direct emission reduction",
+        "C": "Vertical supply chain integration",
+        "D": "Going beyond the value chain through industrial symbiosis and circularity"
+      },
+      "correct_option_label": "D",
+      "explanation": "The Siemens/blended cement case shows circularity (industrial symbiosis, turning one firm's waste into another's resource) as the biggest lever to decarbonise.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q04",
+      "question_text": "A local entrepreneur in the Western Ghats wants to build a sustainable jackfruit processing enterprise. Currently, jackfruit is only marketable for two months during the early monsoon, and farmers earn very little from raw fruit. Which combination of interventions addresses both seasonal perishability and low farmer returns?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Cutting down jackfruit trees to expand coffee and arecanut plantations for higher short-term cash returns",
+        "B": "Setting up cold storage facilities to extend shelf life and developing value-added products like jackfruit pulp, chips, and biogas from waste",
+        "C": "Exporting unprocessed whole jackfruits via air freight during the two-month monsoon window",
+        "D": "Encouraging farmers to sell raw jackfruit individually to local middlemen rather than forming a collective"
+      },
+      "correct_option_label": "B",
+      "explanation": "The Sakrepatna Jackfruit Forum built a cold supply chain to extend the selling season from 2 to 6 months and created 29 value-added products, including biogas from waste.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q05",
+      "question_text": "A small construction firm in an urban cluster wants to lower its embodied carbon footprint and operating costs without compromising structural quality. Based on the sectoral decarbonization strategies covered in Module 2, which set of actions should the firm prioritize?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Increasing the use of conventional clay bricks while installing diesel generators on-site",
+        "B": "Outsourcing all waste disposal to unregulated landfills while focusing solely on interior luxury finishes",
+        "C": "Adopting fly ash bricks and recycled aggregates, maximizing natural ventilation/daylight, and recycling concrete debris on-site",
+        "D": "Importing virgin steel and timber from overseas suppliers to reduce local resource strain"
+      },
+      "correct_option_label": "C",
+      "explanation": "Construction decarbonisation: low-carbon materials (fly ash bricks, recycled steel), natural ventilation design and waste segregation.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q06",
+      "question_text": "A small metalwork SME in an industrial cluster wants to reduce its energy intensity and integrate into global supply chains. It replaces old furnaces with energy-efficient induction furnaces, installs rooftop solar panels, and sells segregated metal scrap to recyclers. How does this align with the module's manufacturing decarbonization framework?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "It combines energy efficiency, renewable adoption, and circular material recovery to lower emissions and improve profitability",
+        "B": "It focuses purely on Scope 3 downstream customer behavior while ignoring factory-level energy use",
+        "C": "It relies entirely on purchasing carbon credits rather than altering manufacturing processes",
+        "D": "It qualifies the firm as a non-profit social enterprise exempt from environmental compliance"
+      },
+      "correct_option_label": "A",
+      "explanation": "Manufacturing decarbonisation: energy-efficient induction furnaces, rooftop solar and industrial symbiosis (turning waste into resources).",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q07",
+      "question_text": "A regional e-commerce retailer notices that frequent single-item express deliveries are driving up both fuel costs and carbon emissions. Which operational strategy aligns with the logistics and retail decarbonization pathways discussed in the course?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Expanding its fleet of diesel vans to speed up individual doorstep deliveries",
+        "B": "Switching from biodegradable packaging to multi-layered plastics to prevent transit damage",
+        "C": "Eliminating carbon labeling so customers are not discouraged from impulse buying",
+        "D": "Encouraging bundled orders, using route optimization software, piloting electric delivery vans, and adopting shared logistics platforms"
+      },
+      "correct_option_label": "D",
+      "explanation": "Logistics decarbonisation: route optimisation software, a shift to electric vehicles and shared logistics platforms.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q08",
+      "question_text": "A small garment exporter in Bengaluru sells to European retail brands. Management views environmental compliance as an unnecessary expense that hurts its thin profit margins. According to the \"On the Ground with Young Sustainability Leaders\" session, what is the biggest commercial risk of ignoring ESG standards?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "The Indian government will immediately revoke the company’s export license",
+        "B": "Hefty non-compliance penalties (up to ~40%) in mature export markets can wipe out India's cost advantage",
+        "C": "Domestic consumers will stop buying garments unless they carry international carbon labels",
+        "D": "Local trade associations like KASSIA and FICCI will expel the firm from regional clusters"
+      },
+      "correct_option_label": "B",
+      "explanation": "Non-compliance penalties in mature export markets can be large enough to wipe out India's cost advantage.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q09",
+      "question_text": "When categorizing stakeholders for a small manufacturing unit's decarbonization plan, which grouping correctly distinguishes internal stakeholders from sectoral stakeholders?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Internal: Local regulators and NGOs; Sectoral: Customers and community residents",
+        "B": "Internal: Government ministries and UNFCCC; Sectoral: Factory workers and middle management",
+        "C": "Internal: Employees and investors; Sectoral: Industry associations (like CII/FICCI) and academic incubators",
+        "D": "Internal: Commercial banks and financiers; Sectoral: Suppliers and retail consumers"
+      },
+      "correct_option_label": "C",
+      "explanation": "Internal stakeholders are employees, middle management and investors; sectoral stakeholders are industry associations such as CII, FICCI, NASSCOM, SIAM and KASSIA.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q10",
+      "question_text": "An IT services SME wants to start sustainability reporting to attract international clients, but its management feels overwhelmed by complex technical standards. Based on the practical four-step roadmap outlined in Module 2, what should the SME do first?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Measure essential baseline metrics like electricity consumption, fuel usage, and waste, and communicate small wins",
+        "B": "Immediately publish a full-scale SEBI BRSR report audited by international agencies",
+        "C": "Purchase carbon offsets equal to 100% of its historical emissions before tracking current energy use",
+        "D": "Wait until government regulations make sustainability reporting legally mandatory for small firms"
+      },
+      "correct_option_label": "A",
+      "explanation": "The roadmap starts with Measure What Matters (electricity, fuel, waste) and Report Small Wins, before gradually adopting BRSR/GRI.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q11",
+      "question_text": "In Bengaluru, a municipal mandate requiring large housing complexes to install in-house Sewage Treatment Plants (STPs) led to government-sponsored technician training programs, which in turn enabled ITI graduates to launch independent STP consultancy businesses. What broader principle of the sustainable entrepreneurship ecosystem does this illustrate?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Climate regulations inevitably burden small businesses and reduce local employment",
+        "B": "Decentralizing waste management eliminates the need for municipal water boards",
+        "C": "Only large corporations have the technical capacity to manage urban wastewater infrastructure",
+        "D": "Policy mandates paired with targeted skill development can turn environmental compliance into new entrepreneurial opportunities"
+      },
+      "correct_option_label": "D",
+      "explanation": "A policy push (BBMP/BWSSB water-scarcity mandates) combined with skill training turned compliance into new business opportunities.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q12",
+      "question_text": "A multidisciplinary team is hired to help a small textile dyeing unit transition to clean energy and low-emission operations. In this collaborative process, what is the specific role of managers compared to engineers?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Engineers secure green financing loans from banks, while managers draft national regulatory subsidies",
+        "B": "Engineers design and install the technical renewable systems, while managers integrate sustainability into business strategy, resource allocation, and daily operations",
+        "C": "Engineers enforce environmental compliance penalties, while managers design biodegradable fabrics",
+        "D": "Engineers conduct community stakeholder mapping, while managers manufacture solar photovoltaic cells"
+      },
+      "correct_option_label": "B",
+      "explanation": "Engineers develop the technical backbone and low-emission technologies; managers integrate sustainability into strategy and oversee resource allocation.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q13",
+      "question_text": "A small dairy and ghee processing unit organizes field visits for its employees to partner farms so they can witness the intensive labor and resources required to produce a single liter of milk. Which sustainability goal does this initiative primarily advance?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Reducing Scope 2 emissions from purchased grid electricity",
+        "B": "Replacing physical dairy production with synthetic cloud-based alternatives",
+        "C": "Promoting mindful, responsible consumption and minimizing food waste in line with Mission LiFE",
+        "D": "Meeting India's 500 GW non-fossil energy capacity target under Panchamrit"
+      },
+      "correct_option_label": "C",
+      "explanation": "Mission LiFE promotes mindful and deliberate utilisation instead of mindless and destructive consumption.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q14",
+      "question_text": "While researching sustainable business opportunities in a rural district, an aspiring entrepreneur wants to avoid designing a solution that local communities will reject. Based on the field advice shared by the Mahatma Gandhi National Fellows in Module 2, what should the entrepreneur do first?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Replicate a successful urban tech startup model without consulting local residents",
+        "B": "Rely exclusively on secondary government census data to select a product line",
+        "C": "Focus solely on export markets so local community preferences become irrelevant",
+        "D": "\"Read the village\" by spending time on the ground, observing local money flows, and listening to community aspirations before proposing solutions"
+      },
+      "correct_option_label": "D",
+      "explanation": "The fellows' advice is to read the village first: spend time on the ground and understand the community before proposing solutions.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q15",
+      "question_text": "Why do national bodies like the Confederation of Indian Industry (CII) bring representatives from diverse Indian sectors and MSMEs to global climate summits like COP?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "To request exemptions for Indian businesses from adopting any renewable energy targets",
+        "B": "To negotiate country-specific goals that protect domestic priorities like food security and small farmer livelihoods rather than adopting pathways dictated solely by developed nations",
+        "C": "To standardize global carbon taxes across all G20 agricultural cooperatives",
+        "D": "To replace the Ministry of MSME as the primary regulator of Indian industrial clusters"
+      },
+      "correct_option_label": "B",
+      "explanation": "Industry bodies bring Indian sectors to COP to argue for country-specific pathways that protect priorities like food security and small farmers.",
+      "module": 2
     }
   ]
 }
