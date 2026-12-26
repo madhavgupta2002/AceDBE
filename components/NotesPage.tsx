@@ -13,11 +13,15 @@ import styles from './NotesReader.module.css';
 
 const SETTINGS_KEY = 'ace_dbe_notes_reader';
 
+type NotesView = 'detailed' | 'short' | 'short-old';
+const NO_NOTES: Record<NotesView, string | null> = { detailed: null, short: null, 'short-old': null };
+const VIEW_LABELS: Record<NotesView, string> = { detailed: 'Detailed notes', short: 'Short notes', 'short-old': 'Short notes (old)' };
+
 export default function NotesPage({ subjectCode }: { subjectCode: string }) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const subject = getSubjectByCode(subjectCode);
-  const [notes, setNotes] = useState<{ detailed: string | null; short: string | null }>({ detailed: null, short: null });
+  const [notes, setNotes] = useState(NO_NOTES);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [settings, setSettings] = useState<ReaderSettings>(DEFAULT_READER_SETTINGS);
@@ -32,8 +36,13 @@ export default function NotesPage({ subjectCode }: { subjectCode: string }) {
   const contentsRef = useRef<HTMLDivElement>(null);
   const contentsButtonRef = useRef<HTMLButtonElement>(null);
 
-  const showShortNotes = !!notes.short && (searchParams.get('view') === 'short' || !notes.detailed);
-  const markdown = showShortNotes ? notes.short : notes.detailed;
+  // Show the requested version, or the closest one this subject has.
+  const requestedView = searchParams.get('view');
+  const viewOrder: NotesView[] = requestedView === 'short' ? ['short', 'short-old', 'detailed']
+    : requestedView === 'short-old' ? ['short-old', 'short', 'detailed']
+    : ['detailed', 'short', 'short-old'];
+  const view = viewOrder.find(option => notes[option]) ?? viewOrder[0];
+  const markdown = notes[view];
   const toc = useMemo(() => getNotesOutline(markdown ?? ''), [markdown]);
   const topHeadingLevel = useMemo(() => Math.min(...toc.map(heading => heading.level), 6), [toc]);
   const visibleToc = toc.filter(heading => heading.title.toLowerCase().includes(contentsSearch.toLowerCase().trim()));
@@ -43,12 +52,12 @@ export default function NotesPage({ subjectCode }: { subjectCode: string }) {
     let cancelled = false;
     setLoading(true);
     setError(null);
-    setNotes({ detailed: null, short: null });
-    Promise.all([loadNotes(subjectCode), loadShortNotes(subjectCode)])
-      .then(([detailed, short]) => {
+    setNotes(NO_NOTES);
+    Promise.all([loadNotes(subjectCode), loadShortNotes(subjectCode), loadShortNotes(subjectCode, 'SHORT_NOTES_OLD.md')])
+      .then(([detailed, short, shortOld]) => {
         if (cancelled) return;
-        setNotes({ detailed, short });
-        if (!detailed && !short) setError('Notes are not available for this subject yet.');
+        setNotes({ detailed, short, 'short-old': shortOld });
+        if (!detailed && !short && !shortOld) setError('Notes are not available for this subject yet.');
       })
       .catch(() => {
         if (!cancelled) setError("Couldn't load the notes. Check your connection and try again.");
@@ -134,9 +143,9 @@ export default function NotesPage({ subjectCode }: { subjectCode: string }) {
 
   const updateSettings = (patch: Partial<ReaderSettings>) => setSettings(current => ({ ...current, ...patch }));
 
-  const handleToggleNotes = (toShort: boolean) => {
+  const handleViewChange = (nextView: NotesView) => {
     const params = new URLSearchParams(searchParams.toString());
-    params.set('view', toShort ? 'short' : 'detailed');
+    params.set('view', nextView);
     router.replace(`/${subjectCode}/notes?${params.toString()}`, { scroll: false });
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
@@ -164,6 +173,26 @@ export default function NotesPage({ subjectCode }: { subjectCode: string }) {
     const copy = articleEl.cloneNode(true) as HTMLElement;
     copy.querySelectorAll('[data-reader-chrome]').forEach(element => element.remove());
     copy.querySelectorAll('details').forEach(answer => answer.setAttribute('open', ''));
+    // Answers are already open on paper, so the "Try it yourself" label has no use there.
+    copy.querySelectorAll('[data-kind="practice"] > .notes-callout-label').forEach(label => label.remove());
+    // Give each question its own block, so a page break can fall between questions instead of moving the whole group.
+    copy.querySelectorAll('blockquote').forEach(quote => {
+      let block = quote;
+      Array.from(quote.children).forEach(child => {
+        const startsQuestion = child.tagName === 'P' && /^\s*(?:PYQ|CLA|Q|Case)\b/.test(child.textContent ?? '');
+        if (startsQuestion && child !== quote.firstElementChild) {
+          const next = quote.cloneNode(false) as HTMLQuoteElement;
+          block.after(next);
+          block = next;
+        }
+        if (block !== quote) block.append(child);
+      });
+    });
+    // Print quotes keep newlines, so drop the one that follows each <br> or lines get double spacing.
+    copy.querySelectorAll('br').forEach(br => {
+      const next = br.nextSibling;
+      if (next?.nodeType === Node.TEXT_NODE) next.textContent = (next.textContent ?? '').replace(/^\n/, '');
+    });
     const renderedHtml = copy.innerHTML;
 
     const printWindow = window.open('', '_blank');
@@ -191,7 +220,8 @@ export default function NotesPage({ subjectCode }: { subjectCode: string }) {
           blockquote { border-left: 3px solid #6366f1; padding: 3px 8px; margin: 4px 0; background: #f8f8ff; font-style: italic; color: #333; }
           blockquote p { white-space: pre-line; }
           blockquote > *:last-child { margin-bottom: 0; }
-          table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 10px; page-break-inside: avoid; }
+          table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 10px; }
+          tr { page-break-inside: avoid; }
           th, td { border: 1px solid #d1d5db; padding: 3px 6px; text-align: left; color: #1a1a1a; }
           th { background: #f3f4f6; font-weight: 600; }
           thead { background: #f3f4f6; }
@@ -224,13 +254,13 @@ export default function NotesPage({ subjectCode }: { subjectCode: string }) {
           @media print {
             body { padding: 8mm 8mm; }
             h1, h2, h3, h4 { page-break-after: avoid; }
-            pre, table, blockquote { page-break-inside: avoid; }
+            pre, blockquote { page-break-inside: avoid; }
           }
         </style>
       </head>
       <body>
         <div class="title">${title}</div>
-        <div class="subtitle">${showShortNotes ? 'Short Notes' : 'Notes'}</div>
+        <div class="subtitle">${VIEW_LABELS[view]}</div>
         ${renderedHtml}
         <div class="footer">acedbe.in</div>
       </body>
@@ -285,8 +315,9 @@ export default function NotesPage({ subjectCode }: { subjectCode: string }) {
       <div ref={toolbarRef} className={styles.toolbar}>
         <div className={styles.toolbarInner}>
           <div className={styles.modeSwitch} role="group" aria-label="Notes version">
-            <button aria-pressed={!showShortNotes} disabled={!notes.detailed || loading} onClick={() => handleToggleNotes(false)}>Detailed<span className={styles.extraLabel}> notes</span></button>
-            <button aria-pressed={showShortNotes} disabled={!notes.short || loading} onClick={() => handleToggleNotes(true)}>Short<span className={styles.extraLabel}> notes</span></button>
+            <button aria-pressed={view === 'detailed'} disabled={!notes.detailed || loading} onClick={() => handleViewChange('detailed')}>Detailed<span className={styles.extraLabel}> notes</span></button>
+            <button aria-pressed={view === 'short'} disabled={!notes.short || loading} onClick={() => handleViewChange('short')}>Short<span className={styles.extraLabel}> notes</span></button>
+            {notes['short-old'] && <button aria-pressed={view === 'short-old'} onClick={() => handleViewChange('short-old')}>Short old</button>}
           </div>
           <div className={styles.readerControls}>
             <div className={styles.toneSwitch} role="group" aria-label="Reading background">
@@ -324,8 +355,8 @@ export default function NotesPage({ subjectCode }: { subjectCode: string }) {
         {!loading && markdown && <div className={styles.layout}>
           <aside className={styles.sidebar}>{contentsList(false)}</aside>
           <div className={styles.articleColumn}>
-            <article ref={articleRef} className={styles.article} aria-label={`${subject.name} ${showShortNotes ? 'quick revision' : 'detailed notes'}`} style={{ fontFamily: selectedFont.family, fontSize: `${settings.size}px` }}>
-              <div className={styles.prose}><NotesMarkdown key={`${subjectCode}-${showShortNotes}`} markdown={markdown} outline={toc} /></div>
+            <article ref={articleRef} className={styles.article} aria-label={`${subject.name} ${VIEW_LABELS[view].toLowerCase()}`} style={{ fontFamily: selectedFont.family, fontSize: `${settings.size}px` }}>
+              <div className={styles.prose}><NotesMarkdown key={`${subjectCode}-${view}`} markdown={markdown} outline={toc} /></div>
             </article>
             <div className={styles.articleFooter}><Button onClick={() => router.push(`/${subjectCode}`)}>Try a quiz <ChevronRight size={16} aria-hidden="true" /></Button><button onClick={() => window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' })}><ArrowUp size={14} aria-hidden="true" /> Back to top</button></div>
           </div>

@@ -1,4 +1,4 @@
-/** Fetches a subject's video playlists (videos.json) and whether it ships SHORT_NOTES.md. */
+/** Fetches a subject's video playlists (videos.json) and whether it ships short notes (current or old). */
 import { useState, useEffect } from 'react';
 
 export function useSubjectResources(subjectCode: string) {
@@ -11,8 +11,10 @@ export function useSubjectResources(subjectCode: string) {
       .then(data => setSubjectVideos(data))
       .catch(() => setSubjectVideos({}));
 
-    fetch(`/data/Subjects/${subjectCode}/SHORT_NOTES.md`, { method: 'HEAD' })
-      .then(res => setHasShortNotes(res.ok))
+    const hasFile = (file: string) => fetch(`/data/Subjects/${subjectCode}/${file}`, { method: 'HEAD' }).then(res => res.ok);
+    hasFile('SHORT_NOTES.md')
+      .then(found => found || hasFile('SHORT_NOTES_OLD.md'))
+      .then(setHasShortNotes)
       .catch(() => setHasShortNotes(false));
   }, [subjectCode]);
 

@@ -327,4 +327,5 @@
   .layout { display: block; max-width: none; }
   .article { padding: 0; border: 0; background: white; box-shadow: none; }
   .prose { max-width: none; }
+  .prose :global([data-kind='practice'] .notes-callout-label) { display: none; }
 }

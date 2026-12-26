@@ -22,9 +22,10 @@ export async function loadNotes(subjectCode: string): Promise<string | null> {
   }
 }
 
-export async function loadShortNotes(subjectCode: string): Promise<string | null> {
+/** `SHORT_NOTES.md`, or the previous version kept as `SHORT_NOTES_OLD.md`. */
+export async function loadShortNotes(subjectCode: string, file: 'SHORT_NOTES.md' | 'SHORT_NOTES_OLD.md' = 'SHORT_NOTES.md'): Promise<string | null> {
   try {
-    const response = await fetch(`/data/Subjects/${subjectCode}/SHORT_NOTES.md`);
+    const response = await fetch(`/data/Subjects/${subjectCode}/${file}`);
 
     if (!response.ok) {
       if (response.status === 404) {

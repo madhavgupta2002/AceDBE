@@ -2,539 +2,402 @@
 
 ---
 
-### What is Operations? Importance and Roles of OM
+### 1.1 What Operations Management Is & Organisational Layers
 
-| Term | Definition |
-|---|---|
-| **Operations system** | Several **activities** performed to **transform a set of inputs into useful output** using a **transformation process** involving **multiple stakeholders** |
-| **Operations Management (OM)** | A **systematic approach** to address all issues pertaining to an operations system |
-| **Common elements** | **Activities**, **people** doing them, **trading partners** (suppliers on one side, distributors/retailers on the other), all in **perfect alignment** to serve the customer **better than the competition** |
-| **Manufacturing vs service** | Mfg: raw material → processing → useful product. Service: customer comes in, issue addressed → **satisfied customer** goes out |
-| **Importance (industry view)** | OM is where **corporate strategy converts into action** in the three spheres of **cost, quality, delivery**; gives **competitive advantage**; without OM performance becomes **unpredictable** |
-| **Trade-offs** | **Quality, cost, delivery, flexibility** are in a "very tight trade-off" (better quality or faster delivery usually costs more) |
+An **operations system** runs activities through a **transformation process** to convert inputs into useful output, involving multiple stakeholders. It applies to both **manufacturing** (raw materials → goods) and **services** (customers → addressed needs). **Operations Management (OM)** aligns three components to beat competitors: **activities (tasks)**, **people**, and **trading partners** (suppliers, distributors, retailers). It turns strategy into action across **Cost**, **Quality**, and **Delivery**.
 
-- **Issues OM must address:**
-  - Right **capacity** for demand.
-  - **Quality assurance** with **predictability** and **early detection of impending problems** (e.g., machine vibrating now → defects half an hour later).
-  - **Productivity** of processes and people.
-  - A well-configured **supply chain**.
-- **Typologies differ:**
-  - L&T / BHEL = **turnkey projects**.
-  - Toyota = **mass production**.
-  - Reliance = **petrochemicals (process)**.
-- Recognise the typology first, then choose tools.
+| OM Layer | Role | Examples / Components |
+|----------|------|----------------------|
+| **Core Operations** | Actual transformation | • Fabrication, machining, assembly, testing<br>• Service delivery |
+| **Operations Support** | Enables core transformation | Planning, procurement/material, maintenance, IT, quality, costing, tooling, design, IE, marketing |
+| **Customer Layer** | Receives value | Ultimate customers, dealers, retailers |
+| **Supplier Layer** | Feeds inputs | Suppliers, sub-contractors, other service providers |
+| **Layer of Innovation** | Builds future capability | R&D, innovation strategy (links customer & core) |
 
-| Layer (linkage of operations with other functions) | Contents |
-|---|---|
-| **Customer layer** | Ultimate customer, dealers, retailers |
-| **Core operations layer** | Fabrication, machining, assembly, testing (mfg); **service delivery system** (services) |
-| **Operations support layer** | **Marketing, maintenance, quality, costing, planning, tooling, material, IT, design, IE** (procurement, planning, maintenance, IT) |
-| **Layer of innovation** | Innovation strategy, **R&D** |
-| **Supplier layer** | Sub-contractors, suppliers, other service providers |
+- **Four core OM questions:** right **capacity**? **supply chain** alignment? **productivity** improvement? **quality assurance** (including early detection before defects happen)?
 
-- Links: supplier layer ↔ firm via **materials** dept; customer layer ↔ firm via **marketing** and the **innovation layer**.
-
-> **CLA:** What is described as a common trade-off challenge in manufacturing operations?
-> - **Balancing quality, cost, delivery and flexibility** ✓
+> **CLA:** In operations management, what does the transformation process involve?
+> - **Converting inputs into outputs through activities involving multiple stakeholders** ✓\
+> *(Trap: outsourcing all production or cutting activities is NOT the definition.)*
 >
-> **CLA:** In OM, the transformation process involves:
-> - **Converting inputs into outputs through activities involving multiple stakeholders** ✓
+> **CLA:** What is a common trade-off challenge in manufacturing operations?
+> - **Balancing quality, cost, delivery, and flexibility** ✓\
+> *(Improving one, e.g., higher quality or faster delivery, often raises cost unless redesigned.)*
 >
-> **CLA:** One main reason organisations need to detect impending quality issues early:
-> - **To prevent future quality problems before they happen** ✓
+> **CLA:** What is a main reason organisations need to detect impending quality issues early?
+> - **To prevent future quality problems before they happen** ✓\
+> *(Example: detecting machine vibration early stops defects half an hour later.)*
 >
-> **CLA:** Role of the operations support layer:
-> - **Handles procurement, planning, maintenance and IT systems that support operations** ✓
+> **CLA:** Which best describes the role of the operations support layer?
+> - **Handles procurement, planning, maintenance, and IT systems that support operations** ✓\
+> *(Trap: customer interaction is Customer/Marketing; R&D alone is Layer of Innovation.)*
 
 ---
 
-### Alternative Configurations: Three Flow Systems
+### 1.2 Flow Systems & Operations Complexity
 
-| Feature | **Continuous / Streamlined flow** | **Intermittent flow** | **Jumbled flow** |
-|---|---|---|---|
-| **Volume / variety** | **High volume, low variety** | **Mid volume, mid variety** | **Very low volume (often 1), very high variety** |
-| **Flow** | Streamlined, equally spaced work stations, work split into stages | Complex flows; **batch processing** | **Non-standard, complex**, job-specific routes across shared resources |
-| **Examples** | **Automobile assembly** (100–200 stations), **fast-food joint**, petrochemicals, pharma | **Travel agency** (adventure/eco/personal), mobile tariffs, **DTH (500 channels)**, PET bottle grades, **restaurant** | **Flyover, metro network, airport terminal**, Boeing/Airbus assembly, **atomic power station**, multi-specialty hospital |
-| **Focus / issues** | **Ensure continuous flow**, **work/capacity balancing**, **maintenance management**, **good QA** (one breakdown or slightest quality error **halts the whole system**) | Flow & capacity balancing difficult; capacity estimation hard; PPC complex; vicious circle: paperwork → supervision → coordination → **long lead times** → poor delivery → **excess inventory** → high overheads | No scale benefits; **large uncertainty**; many entities; long time span; **resources shared** |
-| **Remedies** | Balance stations, maintain flow | **Manage the offering** (variety management, **modular designs, delayed differentiation**); **divide & rule** (sub-operating systems); manage **changeover** | **Sub-system thinking**, plan for uncertainty, **project management tools** |
+**Volume** and **variety** always trade off. Variety covers **4 dimensions**: products/models, processes, routing, and technology choices. **Complexity** depends on two factors:
 
-- **Discrete vs process (both continuous):** discrete (auto, restaurant) → **inventory between stages**; process (petrochemicals, pharma) → **very little inventory**, WIP is a function of technology.
-- **Volume and variety always trade off.** HV-LV → continuous; MV-MV → intermittent; LV-HV → jumbled. Trend is **towards mid-volume, mid-variety**.
-- **Convention:** machines **grouped by function** = **process (functional) layout**; high-variety configured/customised products → inventory sits in **raw materials and WIP** (not finished goods, which are risky to stock for many variants).
+1. **Volume–variety interaction** (sets flow type)
+2. **Number of stages** (few, some, many).
 
-**How to solve this problem type (manufacturing-firm caselet):**
+| Flow System | Volume / Variety | Layout & Routing | Examples (by stages) | Key Risk / Focus | OM Remedies |
+|-------------|------------------|------------------|-----------------------------|------------------|-------------|
+| **Streamlined (Continuous)** | High / Low | Balanced sequential line | • *Few:* fast food, no-frills airline<br>• *Some:* garments, auto (100–200 stations)<br>• *Many:* petrochemicals | Tiny error or breakdown halts whole line (low buffer) | Work balancing, maintenance, QA |
+| **Intermittent** | Mid / Mid | • Batches<br>• Functional / mixed | • *Few:* restaurant, travel agency, DTH<br>• *Some:* computers, PET bottles | Excess coordination, long lead times, WIP, paperwork | **Manage offerings** (modular design, **delayed differentiation**), **divide & rule**, smooth **changeovers** |
+| **Jumbled** | Low (often 1) / High | • **Process (functional) layout**<br>• Non-standard routes | • *Few:* eye hospital<br>• *Some:* full-fare airline, software<br>• *Many:* 10-storey multi-specialty hospital, airport, flyover, Boeing/Airbus | High uncertainty, many entities, shared resources, no scale economies | Sub-system thinking, **project management** tools |
 
-1. **Flow system:** read volume and variety cues. A catalogue of **many standard models with variants / add-ons, made in batches** on functionally grouped machines = **intermittent** (mid volume, mid variety; Feb key). **Each order configured after receipt, jobs wait and take non-standard routes** between departments, and "intermittent" is **not** among the options = **jumbled** (Jun key). Few models, very high volume, balanced stations = continuous / streamlined (never the answer for these firms).
-2. **Layout:** machines **arranged / grouped by function** → **process layout** (product layout = dedicated line for one product).
-3. **Inventory location:** high variety + customisation → stocking finished goods of every variant is risky → inventory piles up in **raw materials + WIP** (jobs queue between departments). Pick the option with **both** RM and WIP, not RM alone or FG.
-4. **Improvement action:** keep the variety (it is the firm's offering) and attack **lead time**: **set-up / changeover time reduction**, **lead-time reduction projects**, **supplier development**. Traps: discontinuing models, stopping in-house machining, stocking FG of all variants.
+- **Discrete vs Process (both Continuous):** **Discrete** has separate stages with possible WIP buffers (auto, fast food). **Process** flows continuously with minimal WIP (petrochemicals, pharma).
+- **Separating test — Intermittent vs Jumbled:** Are routings mostly shared/repeated in batches (**Intermittent**), or is each order custom-configured with unique routing (**Jumbled**)?
 
-> **CLA:** In a continuous flow system, the focus to ensure smooth operations is:
+> **CLA:** In a continuous flow system, what is the focus to ensure smooth operations?
 > - **Maintaining a streamlined flow and balancing workstations** ✓
 >
 > **CLA:** Why can a small quality error cause a major disruption in a continuous flow system?
-> - **Because it relies heavily on uninterrupted, balanced workstations** ✓
+> - **Continuous flow systems rely heavily on uninterrupted, balanced workstations** ✓\
+> *(Trap: they hold minimal buffers, NOT large inventory buffers.)*
 >
-> **CLA:** "Manage the Offerings" means managing the:
+> **CLA:** "Manage the Offerings" in intermittent flow systems means managing:
 > - **Varieties** ✓
 >
-> **CLA:** Example of an intermittent flow system:
-> - **Restaurant** ✓ *(car manufacturing / pharma = continuous)*
+> **CLA:** Which is an example of an Intermittent Flow System?
+> - **Restaurant** ✓\
+> *(Trap: car manufacturing and pharma are continuous/streamlined.)*
 >
-> **CLA:** Example of a jumbled flow system:
-> - **Construction of an atomic power station** ✓
+> **CLA:** Which is an example of a Jumbled Flow System?
+> - **Construction of an Atomic Power Station** ✓\
+> *(Trap: auto assembly, fertilizer, fast food are continuous/streamlined.)*
 
-**PYQ (Caselet): Material-handling equipment maker** – ~750 components per product, 5 plants with 700 machine tools, 50 welding units, 12 presses; **machines grouped by function**; welding, pressing and final assembly common to all variants; **~70 models** with sub-assembly variations (cover plates in aluminium/steel/polymer) and **optional add-ons per order**; large raw-material store.
+**PYQ (15 Feb 2026) — Material Handling Manufacturing Firm Case:** *Clues: "~70 different models", "700 machine tools, 50 welding units, 12 presses", "grouped by function", "welding, pressing, and final assembly… common across all product variants", optional add-ons.*
 
 > **PYQ:** Which operations system best describes the firm?
-> - **Intermittent flow system** ✓ *(wide variety, moderate volumes, functional grouping, batches; not continuous)*
+> - **Intermittent flow system** ✓\
+> *(Trap: Jumbled flow is tempting due to 70 models, but common core operations and repeated model batches point to intermittent flow.)*
 >
-> **PYQ:** Where is the maximum investment in inventory most likely?
-> - **Raw materials and work-in-progress** ✓
+> **PYQ:** Where is maximum investment in inventory most likely found?
+> - **Raw materials and work-in-progress** ✓\
+> *(High customisation makes holding finished goods risky.)*
 >
-> **PYQ:** Which combination best improves competitiveness on quality, delivery, flexibility and cost?
-> - **(B) and (C): invest in supplier development + implement lead-time reduction projects** ✓ *(discontinuing models sacrifices variety)*
+> **PYQ:** Which combination most effectively improves quality, delivery, flexibility, and cost?
+> - **Invest in supplier development AND implement lead-time reduction projects** ✓\
+> *(Avoid cutting product models — that sacrifices variety.)*
 
-**PYQ (Caselet): Precision pump maker** – 45 pump models, multiple motor sizes and casing materials; **most orders configured after order receipt**; machining, casting finishing, heat treatment, painting, final assembly **arranged by function**; jobs **wait between departments** because each order differs.
+**PYQ (21 Jun 2026) — Precision Pump Manufacturing Firm Case:** *Clues: "45 pump models", "configured after order receipt", "machining, casting finishing, heat treatment, painting, and final assembly", "arranged by function", "jobs wait between departments".*
 
 > **PYQ:** Which production system best describes this factory?
-> - **Jumbled flow system** ✓ *(options were jumbled / streamlined / continuous; configured-to-order with job-specific routings)*
+> - **Jumbled flow system** ✓\
+> *(Clue: "configured after order receipt" + "each order has different specifications" → non-standard routes.)*
 >
 > **PYQ:** Which layout is most likely used?
-> - **Process layout** ✓
+> - **Process layout** ✓\
+> *(Machines grouped by function = process layout; product layout is for high-volume standard lines.)*
 >
 > **PYQ:** Where is the highest inventory likely concentrated?
 > - **Raw materials and WIP** ✓
 >
-> **PYQ:** Which action would most improve delivery speed without harming variety?
-> - **Reduce machine setup times** ✓ *(quick changeovers → smaller batches → shorter lead time; stocking FG of all variants is costly)*
+> **PYQ:** Which action most improves delivery speed without harming variety?
+> - **Reduce machine setup times** ✓\
+> *(Faster changeovers cut batch sizes and lead time; stocking all variants balloons inventory.)*
 
 ---
 
-### Complexity of Operations Management
+### 1.3 Performance Measures, Order Qualifiers & Order Winners
 
-| Factor | Detail |
-|---|---|
-| **5 dimensions of variety** | **Products, models, processes, routing, technology choices** |
-| **Factor 1** | **Volume–variety interaction → type of flow** (continuous → intermittent → jumbled = more complex) |
-| **Factor 2** | **Number of stages** (few / some / many; more stages = more complex) |
-| **Least complex** | **Fast food** (few stages + continuous flow) |
-| **Most complex** | **Multi-specialty hospital** (many stages + jumbled flow) |
-| **In between** | Eye hospital (jumbled but few stages); petrochemicals (many stages but continuous) |
+**Operational choices** (e.g., cross-training, SOPs, automation, layout) directly shift performance metrics. **8 core metrics:**
 
----
+| Metric | Example Measures | IndiGo / Manufacturer Example |
+|--------|------------------|-------------------------------|
+| **Quality** | PPM, DPMO, Quality costs, **FPY** | Mfg A: **1,400 ppm** vs Mfg B: **8,900 ppm** |
+| **Cost** | Inventory (days), procurement, production | • IndiGo: 96 staff/plane<br>• Planes fly ~12 hrs/day |
+| **Delivery** | Order fulfilment time, **OTD index**, schedule adherence | Mfg A: 11 days vs Mfg B: 24 days |
+| **Flexibility** | No. of models / variations | • Mfg A: 45 models vs Mfg B: 28<br>• Check-in staff doubling as baggage handlers |
+| **Responsiveness** | Waiting time, delivery quote | • IndiGo: 4 bag handlers<br>• 20-min aircraft turnaround |
+| **Innovation** | No. of new models, patents | — |
+| **Learning** | Training time, suggestions/employee | — |
+| **Improvement** | NVA content | — |
 
-### Performance Measures and Operational Choices
+*(IndiGo: 96 employees/aircraft → Cost; 4 handlers → Responsiveness; check-in doubling as baggage → Cost, Flexibility, Responsiveness; 20-min turnaround → Responsiveness; 12 hrs/day → Cost.)*
 
-- **Inference:** operational choices (add a person/machine, change operating policy, refine supply practice) **eventually affect performance**; **performance metrics assess the impact** of these choices.
+- **How to prioritise metrics (3 dimensions):** customer needs (e.g., IRDA survey: "too expensive" 54.9% rural / 57.1% urban), competitor benchmarks (e.g., car delivery 2 weeks vs 3 days best), and emerging trends (expectations, tech, green ops).
+- **Separating test — Qualifier vs Winner:** Does it just get you onto the buyer's shortlist (**Order Qualifier** — e.g., tasty food, clean restaurant), or clinch the purchase (**Order Winner**)?
 
-| Measure | How measured |
-|---|---|
-| **Quality** | **PPM**, **DPMO**, quality costs, **FPY** (first pass yield) |
-| **Cost** | **Inventory (days)**, procurement cost, production cost |
-| **Delivery** | **Order fulfilment time**, **OTD (on-time delivery) index**, schedule adherence |
-| **Flexibility** | Response to immediate changes; **no. of models / service variations** |
-| **Responsiveness** | Variation of flexibility, key in services: **waiting time, delivery quote** |
-| **Innovation** | **No. of new models, patents** |
-| **Learning** | **Training time, suggestions per employee** |
-| **Improvement** | **NVA content** and its reduction over time |
-
-- Don't track all 8; **choose and prioritise** a few from the dashboard.
-
-| IndiGo fact | Measure affected |
-|---|---|
-| **96 employees per aircraft** (capacity decision) | **Cost** |
-| Four handlers stack bags in hold | **Responsiveness** |
-| **Check-in staff doubles as baggage handler** | **Responsiveness**, cost, flexibility |
-| Ground crew prepares aircraft in **20 minutes** | **Responsiveness** |
-| Planes fly **~12 hours/day** | Asset utilisation → **cost** |
-
-| Manufacturer A vs B | A | B | Measure |
-|---|---|---|---|
-| Volume (million) | 5 | 10 | base |
-| Employees | 35,000 | 1,20,000 | **Cost** |
-| Design to customer delivery | 27 months | 36 months | **Flexibility** |
-| No. of models | 45 | 28 | **Flexibility** |
-| Defects at assembly (ppm) | 1,400 | 8,900 | **Quality** |
-| Inventory (days) | 23 | 39 | **Cost** |
-| Order to delivery (days) | 11 | 24 | **Delivery / flexibility** |
-
-> **CLA:** Which IndiGo choice primarily impacts responsiveness?
-> - **Check-in staff doubling as baggage handlers** ✓
+> **CLA:** In a manufacturing firm — D1: hiring an extra technician for daily machine checks; D2: arranging machines to match one product's flow. Impact?
+> - **D1 – Increase in cost**<br>**D2 – Decrease in flexibility** ✓\
+> *(Trap: product-specific layout cuts flexibility, even though it streamlines one product.)*
 >
-> **CLA:** Defect rate at the assembly line (400 ppm vs 8,900 ppm) directly affects which metric?
+> **CLA:** In a service firm — D1: training for skill upgradation & multiskilling; D2: SOPs at key steps. Impact?
+> - **D1 – Increase in quality**<br>**D2 – Increase in delivery** ✓
+>
+> **PYQ:** In a service firm — D1: cross-training employees across departments; D2: installing self-service kiosks. Impact?
+> - **D1 increases flexibility**<br>**D2 increases speed** ✓
+>
+> **CLA:** Which IndiGo operational choice primarily impacts responsiveness?
+> - **Check-in staff doubling as baggage handlers** ✓\
+> *(Trap: staff per aircraft mainly hits cost.)*
+>
+> **CLA:** Defect rate (400 ppm vs 8,900 ppm) directly affects which performance metric?
 > - **Quality** ✓
-
-**Operational decision → impact pattern**: map each decision to the **one measure it most directly moves**, then pick the option where both D1 and D2 match.
-
-- Adding people/inspection = **cost ↑**.
-- Automation / SOPs / standard work = **quality ↑** and **speed (delivery) ↑**.
-- Multiskilling / cross-training = **flexibility ↑** (and quality ↑).
-- Dedicated product layout = **flexibility ↓**.
-
-> **PYQ:** D1: extra technician for daily machine inspections and preventive checks; D2: automated drilling machine replaces manual operation. Impact?
-> - **D1: increase in cost; D2: improvement in quality** ✓
 >
-> **CLA:** D1: hire an extra technician to check machines every day; D2: change machine layout to match a particular product. Impact?
-> - **D1: increase in cost; D2: decrease in flexibility** ✓
->
-> **CLA:** (Service) D1: training for skill upgradation and multiskilling; D2: SOPs at key process steps. Impact?
-> - **D1: increase in quality; D2: increase in delivery** ✓
->
-> **PYQ:** (Service) D1: cross-training employees across departments; D2: self-service kiosks. Impact?
-> - **D1 increases flexibility; D2 increases speed** ✓
-
----
-
-### Order Qualifiers and Order Winners
-
-| Term | Meaning | Example |
-|---|---|---|
-| **Order qualifiers** | Attributes customers **expect**; **basic measures** needed to get **shortlisted** | Restaurant: tasty food, clean environment, pleasing place |
-| **Order winners** | Attributes that **sufficiently motivate the customer to buy**; **clinch the deal** | — |
-
-- **How to identify important metrics (3 dimensions):**
-  1. Know **what customers want** (IRDA survey: "too expensive" 55–57% and "limited range" ~28–30% → cost, variety).
-  2. Analyse **existing offerings vs competitors** (car: firm's cost ₹7,00,000 vs best ₹5,40,000; delivery 2 weeks vs best 3 days → focus on cost and time).
-  3. Understand **emerging trends** (growing expectations, rapid technology, environment).
-- **Priorities for operations today:**
-  - Relate operations to customer/market.
-  - Tolerate **product proliferation**.
-  - Promote **learning**.
-  - Adopt **green** practices.
-
 > **CLA:** What are order qualifying attributes?
-> - **Basic performance measures that customers expect for shortlisting a firm's offering** ✓
+> - **Basic performance measures customers expect for shortlisting a firm's offering** ✓
 
 ---
 
-### Case: Narayana Health
+### 1.4 Process Analysis, Bottlenecks & Capacity
 
-- Model: **high-volume, low-cost, specialised cardiac care**.
-  - **Quality** from **specialisation and repetition**.
-  - **Cost** from **high equipment utilisation**, **frugal innovation** (reusing sterilised clamps) and **economies of scale**.
-  - **Speed** from **task specialisation** in pre-op/post-op.
+**4 building blocks needed:**
 
-> **CLA:** Primary strategic focus of Narayana Health:
-> - **Delivering affordable, high-volume, specialised cardiac care** ✓
->
-> **CLA:** What ensures quality without raising costs?
-> - **Specialisation of tasks and high surgery volumes per doctor** ✓
->
-> **CLA:** Compared to multispecialty hospitals, it maintains high clinical quality mainly by:
-> - **Specialising in specific procedures, increasing repetition and expertise** ✓
->
-> **CLA:** Which practice keeps costs low?
-> - **High equipment utilisation and frugal innovation (e.g., reusing surgical clamps)** ✓
->
-> **CLA:** Why are per-patient costs lower than at multispecialty hospitals?
-> - **Focused procedures allow better economies of scale** ✓
->
-> **CLA:** How does it improve delivery speed (time-to-surgery)?
-> - **Streamlining pre-op and post-op tasks via task specialisation** ✓
+1. **Activities**
+2. **Technological & logical constraints** (sequence)
+3. **Process times** (e.g., shirt mfg: 14 ops; insurance: Review 4 staff/35 min, Underwrite 2/26 min, Rate 6/70 min, Policy write 5/45 min)
+4. **Resources available**.
 
----
+$$\text{Station Capacity (units/hr)} = \frac{\text{Parallel Workers or Machines} \times 60}{\text{Process Time (min/unit)}}$$
 
-### Process Design: Building Blocks of Capacity Analysis
+$$\text{Process Capacity} = \min(\text{All Capacity-Constrained Stations})$$
 
-| Building block | Why needed |
-|---|---|
-| **1. Activities** | Building blocks that make up a process |
-| **2. Technological & logical constraints** | Dictate the **order** of steps (flow of activities) |
-| **3. Process time of each activity** | Extent to which **resources are consumed** (workload) |
-| **4. Resources at each stage** | Labour skills, machines, storage, fixtures, tools, computers |
+$$\text{Flow Rate } (R) = \min(\text{Demand}, \text{Process Capacity}) \qquad \text{Cycle Time (CT)} = \frac{1}{R}$$
 
-- Draw a **process flow diagram** first, then derive capacity measures. Examples: shirt (14 activities, cutting 1.25 … fold & pack 1.45 min); insurance policy (review 35 → underwriting 26 → rating 70 → policy writing 45 min).
+$$\text{Throughput Time} = \sum \text{Sequential Step Times} \qquad \text{Utilization} = \frac{R}{\text{Station Capacity}} \times 100\%$$
 
-> **CLA:** Why is it important to know the process time of each activity?
+$$\text{Idle Time per Cycle} = \text{CT} - \text{Station Process Time}$$
+
+**How to solve (5 steps):**
+1. Convert all times to matching units (minutes vs hours).
+2. Calculate each station's capacity (add parallel machines/workers)<br>**Skip** non-capacity-constrained stages like open-air drying.
+3. Smallest capacity = **bottleneck** (100% utilized, 0 idle time).
+4. Flow rate $R = \min(\text{Demand}, \text{Bottleneck Capacity})$.
+5. Use that **single** $R$ for every station's utilization.
+
+- **Separating test — Throughput Time vs Cycle Time:** Time for the *first* batch from start to finish (**Throughput Time** = sum of steps, e.g., 55 min) vs gap between consecutive finished units (**Cycle Time** = bottleneck time, e.g., 20 min).
+
+**Toy Reseller Example (1 unit each, 8-hr day):**
+
+| Stage | Time (min) | Capacity (pallets/hr) | Utilization at 3/hr | Idle Time (min) |
+|-------|------------|-----------------------|---------------------|-----------------|
+| Prepare | 8 | $60/8 = \mathbf{7.5}$ | $3/7.5 = \mathbf{40\%}$ | $20-8 = \mathbf{12}$ |
+| Pre-treat | 12 | $60/12 = \mathbf{5.0}$ | $3/5 = \mathbf{60\%}$ | $20-12 = \mathbf{8}$ |
+| **Paint (BN)** | **20** | $60/20 = \mathbf{3.0}$ | $3/3 = \mathbf{100\%}$ | $\mathbf{0}$ |
+| Dry *(non-constrained)* | 10 | Not relevant | Not relevant | Not relevant |
+| Inspect & Pack | 5 | $60/5 = \mathbf{12.0}$ | $3/12 = \mathbf{25\%}$ | $20-5 = \mathbf{15}$ |
+
+• *Throughput = $8+12+20+10+5 = \mathbf{55\text{ min}}$*<br>• *CT = **20 min***<br>• *Daily output = $8 \times 3 = \mathbf{24\text{ pallets/day}}$.*
+
+> **CLA:** Why is knowing process time for each activity important in capacity analysis?
 > - **To determine the workload and capacity of resources** ✓
 >
-> **CLA:** Part of the basic information needed to start capacity analysis:
+> **CLA:** Which is part of the basic information required to start a capacity analysis?
 > - **Technological and logical constraints** ✓
-
----
-
-### Throughput Time, Cycle Time and Bottleneck (Toy Example)
-
-**Toy reseller:** Prepare **8** → Pre-treat **12** → Paint **20** → Dry **10** → Inspect & pack **5** min; 1 unit of capacity per stage; unit of flow = **1 pallet (4 toys)**.
-
-$$\text{Throughput time} = \sum \text{process times along the flow}$$
-
-$$\text{Cycle time} = \text{time between successive outputs} = \text{bottleneck process time} = \frac{1}{\text{flow rate}}$$
-
-$$\text{Station capacity (per hour)} = \frac{60}{\text{process time (min)}} \times \text{units of capacity}$$
-
-| Symbol / term | Meaning |
-|---|---|
-| **Throughput time** (manufacturing lead time) | Time for the **first** unit to go through all steps = **response time for a rush order** with nothing in stock |
-| **Cycle time** | How often a unit comes out once the process runs continuously |
-| **Bottleneck** | Stage with the **lowest capacity** (here, longest time); **controls output**; **100% utilised, zero idle time**; "strength of the chain = weakest link" |
-| **Non-capacity constrained resource** | Stage that can hold any number of units (**Dry**: can stack 1,000 pallets) → never constrains capacity; skip its capacity/utilisation |
-
-- Throughput = 8+12+20+10+5 = **55 min** (order at 9:00 cannot be met before 9:55). Cycle time = **20 min** (batches exit at 55, 75, 95 …). Output = 60/20 = **3 pallets/hr** → 8-hr day = **24 pallets/day**.
-
-**CLA:** Toy process 8, 12, 20, 10, 5 min. Total throughput time for the first batch?
-
-> *Why: first batch must pass every stage in sequence, so add all times.*
 >
-> $8 + 12 + 20 + 10 + 5 = 55 \text{ min}$
+> **CLA:** The bottleneck in a process is the step that:
+> - **Has the lowest capacity** ✓
 >
-> **Answer = 55 minutes** ✓
+> **CLA:** Why is a stage like drying often a "non-capacity constrained resource"?
+> - **Drying can handle very large batches simultaneously without restricting system flow** ✓\
+> *(Still count its 10 min in throughput time, NOT in capacity/utilization/idle time.)*
 >
-> *(Do NOT multiply by stations or use the bottleneck; that is cycle time.)*
+> **CLA:** Toy process: Prepare 8 min, Pre-treat 12 min, Paint 20 min, Dry 10 min, Inspect/Pack 5 min. Which stage is the bottleneck?
+> - **Painting (20 min/pallet)** ✓
 
-> **CLA:** Which stage is the bottleneck in the toy process? *(asked twice, incl. "before adding capacity")*
-> - **Painting (20 min)** ✓
+**CLA:** Steps: Step 1 = 60 u/hr, Step 2 = 45 u/hr, Step 3 = 50 u/hr. Find (a) bottleneck and (b) overall capacity.
 
-**CLA:** Cycle time 20 min (painting bottleneck), 8-hour day. Maximum pallets per day?
+> *Why: Serial line output is capped by the lowest-capacity step.*\
+> $\min(60, 45, 50) = 45\text{ u/hr}$\
+> **Bottleneck = Step 2; Process capacity = 45 units/hour** ✓\
+> *(Trap: never sum capacities of sequential steps to get 155 u/hr.)*
 
-> *Why: output per hour = 60 / cycle time; scale to the working day.*
->
-> $60 / 20 = 3 \text{ pallets/hr}$
->
-> $3 \times 8 = 24 \text{ pallets/day}$
->
-> **Answer = 24 pallets per day** ✓
+**CLA:** Two parallel machines each make 20 u/hr. Find combined capacity.
 
-> **CLA:** Why is drying a "non-capacity constrained resource"?
-> - **Drying can handle very large batches simultaneously without restricting the flow** ✓
-
----
-
-### Capacity, Utilisation, Idle Time and the Bottleneck Rule
-
-$$\text{Line output (process capacity)} = \min(\text{station capacities}) = \text{bottleneck capacity}$$
-
-$$\text{Utilisation of a station} = \frac{\text{Line output per hour}}{\text{Station output (capacity) per hour}}$$
-
-$$\text{Idle time per cycle} = \text{Cycle time} - \text{Station process time}$$
-
-$$\text{Parallel resources: } C = \sum C_i \qquad \text{Batch resource: } C = \frac{\text{units per batch}}{\text{time per batch}}$$
-
-| Toy station | Time | Capacity/hr | Utilisation (at 3/hr) | Idle time/cycle |
-|---|---|---|---|---|
-| Prepare | 8 | 7.5 | **40%** | 12 |
-| Pre-treat | 12 | 5 | **60%** | 8 |
-| **Paint** | 20 | **3** | **100%** | **0** |
-| Dry | 10 | n/a | n/a | n/a |
-| Inspect & pack | 5 | 12 | **25%** | 15 |
-
-**How to solve this problem type (system capacity / bottleneck):**
-
-1. Put every station in the **same unit** (units per hour): capacity given directly, or $60 / \text{minutes per unit} \times$ units of capacity.
-2. **Parallel** machines/workers at one station: **add** them ($12 + 12 = 24$).
-3. **Serial** stations: system capacity = **minimum** of the station capacities. Never add serial stations.
-4. **Bottleneck = station with the lowest capacity** (it has the highest utilisation, 100%); not the first/last station, not the lowest-utilisation one.
-
-**PYQ:** A production line has three stations with capacities 6, 4 and 5 units/hour. Capacity of the overall system?
-
-> *Why: serial line output is limited by the slowest (bottleneck) station.*
->
-> $\min(6, 4, 5) = 4$
->
-> **Answer = 4 units per hour** ✓
->
-> *(15 = sum is the trap; capacities in series do NOT add.)*
-
-> **CLA/PYQ:** The bottleneck in a process (three-station line) is the step / station that:
-> - **Has the lowest capacity** ✓ *(not the first/last station, not lowest utilisation; bottleneck has the HIGHEST utilisation)*
-
-**PYQ:** A station has two parallel machines, each 12 units/hr, followed by a station of 18 units/hr. Overall process capacity?
-
-> *Why: parallel machines add; then take the minimum across serial stations.*
->
-> $\text{Station 1} = 12 + 12 = 24 \text{ units/hr}$
->
-> $\min(24, 18) = 18$
->
-> **Answer = 18 units/hour** ✓
->
-> *(12 = forgetting to add parallel machines; 30 = adding serial stations.)*
-
-**CLA:** Steps: 60, 45, 50 units/hr. Bottleneck? Overall capacity?
-
-> *Why: lowest capacity step limits the line.*
->
-> $\min(60, 45, 50) = 45$
->
-> **Answer = Step 2 is the bottleneck; process capacity = 45 units/hour** ✓
-
-**CLA:** Two machines in parallel, each 20 units/hr. Combined capacity?
-
-> $20 + 20 = 40$
->
+> *Why: Parallel resources add.*\
+> $20 + 20 = 40$\
 > **Answer = 40 units/hour** ✓
 
-**CLA:** A reactor holds 100 units and each batch takes 2 hours. Capacity per hour?
+**PYQ:** Station 1 has two parallel machines (12 u/hr each); Station 2 has 18 u/hr. Find overall process capacity.
 
-> *Why: batch resource capacity = units per batch / time per batch.*
->
-> $100 / 2 = 50$
->
+> *Why: Add parallel machines first, then take the minimum across serial stations.*\
+> $\text{Station 1} = 12 + 12 = 24\text{ u/hr}$\
+> $\text{Overall} = \min(24, 18) = 18$\
+> **Answer = 18 units/hour** ✓\
+> *(Trap: 24 ignores Station 2; 12 forgets parallel addition.)*
+
+**CLA:** A reactor holds 100 units; each batch takes 2 hours. Find capacity per hour.
+
+> *Why: Batch capacity = batch size ÷ batch time.*\
+> $100\text{ units} \div 2\text{ hours} = 50$\
 > **Answer = 50 units/hour** ✓
 
-> **CLA:** Bottleneck 40 units/hr, all other steps 60 units/hr. Which action increases total capacity?
-> - **Increase capacity of the bottleneck** ✓ *(adding workers at non-bottlenecks adds nothing)*
+**CLA:** Toy process (8, 12, 20, 10, 5 min): find (a) first-batch throughput time and (b) daily output for an 8-hour day.
 
-**CLA:** Cutting 30, Assembly 25, Painting 35, Packaging 40 units/hr. A second assembly line doubles assembly capacity. New bottleneck?
+> *Why: Throughput sums all sequential steps; daily output uses bottleneck capacity.*\
+> (a) $8 + 12 + 20 + 10 + 5 = \mathbf{55\text{ minutes}}$ ✓\
+> (b) $\text{Rate} = 60/20 = 3\text{ pallets/hr} \Rightarrow 8\text{ hr} \times 3 = \mathbf{24\text{ pallets/day}}$ ✓\
+> *(Trap: do not drop the 10-min drying time from throughput time; do not use 55 min for daily output.)*
 
-> *Why: recompute capacities after the change and take the new minimum (wandering bottleneck).*
->
-> $\text{Assembly} = 2 \times 25 = 50$
->
-> $\min(30, 50, 35, 40) = 30$
->
-> **Answer = Cutting** ✓
+**Q:** A three-stage process takes 5, 10, and 15 min/unit. At full capacity, find utilization of the 10-min stage.
+
+> *Why: Divide system flow rate (set by 15-min bottleneck) by the 10-min stage's capacity.*\
+> $\text{BN cap} = 60/15 = 4\text{ u/hr}$; $\text{10-min cap} = 60/10 = 6\text{ u/hr}$\
+> $\text{Util} = 4/6 = 66.7\%$\
+> **Answer = 66.7%** ✓\
+> *(Trap: using 10/15 gives the same ratio here, so always convert to capacities when workers > 1.)*
 
 ---
 
-### Increasing Output: Capacity Addition, Policy Change, Wandering Bottleneck
+### 1.5 Debottlenecking: Adding Capacity vs Policy Changes
 
-**Extra data:** Prepare = **4 min pallet set-up + 4 min per pallet**; paint booth can hold **up to 3 pallets** per 20-min load.
+Adding capacity to a bottleneck can shift the constraint to the next slowest station — the **wandering bottleneck**. So **doubling the bottleneck rarely doubles output**. Always check **operating policy changes** (e.g., batching) before buying new machines.
 
-| Scenario | Prepare | Pre-treat | Paint | I&P | Bottleneck | **Line output** |
-|---|---|---|---|---|---|---|
-| Existing (1 pallet, 1 booth) | 7.5 | 5 | 3 | 12 | Paint | **3/hr** |
-| **Add 2nd paint booth** | 7.5 | 5 | 6 | 12 | **Pre-treat** | **5/hr** (not 6) |
-| **Policy: 2 pallets/load** | 2 per 12 min = 10 | 5 | 6 | 12 | Pre-treat | **5/hr** |
-| **Policy: 3 pallets/load** | 3 × 60/16 = **11.25** | 5 | **9** | 12 | Pre-treat | **5/hr** |
-| **Hybrid: 3-pallet policy + 2nd pre-treat unit** | 11.25 | 10 | 9 | 12 | Paint | **9/hr (3×)** |
+*Toy example — Prepare = 4 min setup + 4 min/pallet; Paint booth holds up to 3 pallets:*
 
-- **Wandering bottleneck:** when capacity is added at the bottleneck, the bottleneck **shifts to another station**, so output rises only to the **new** bottleneck's level (3 → 5, not 6). Use the new bottleneck's output for **investment / payback** justification.
-- **Inferences:** capacity is **not** increased merely by adding units at the bottleneck (add physical capacity as a **last resort**); **process choices (operating policy)** also raise output, **without capital investment**; a **judicious combination** gives the biggest gain at least cost.
+| Scenario | Prepare (pallets/hr) | Pre-treat | Paint | New Bottleneck & Output |
+|----------|----------------------|-----------|-------|-------------------------|
+| Baseline (1 booth, batch 1) | 7.5 | 5 | 3 | **Paint → 3/hr** |
+| Add 2nd paint booth (batch 1) | 7.5 | 5 | $3+3=6$ | **Pre-treat → 5/hr** *(NOT 6)* |
+| Policy: 1 booth, batch 2 | $2\times60/(4+8)=10$ | 5 | $2\times60/20=6$ | **Pre-treat → 5/hr** *(no capex)* |
+| Policy: 1 booth, batch 3 | $3\times60/(4+12)=11.25$ | 5 | $3\times60/20=9$ | **Pre-treat → 5/hr** |
+| Hybrid: batch 3 + 2 Pre-treat | 11.25 | $5+5=10$ | 9 | **Paint → 9/hr** *(3× baseline)* |
 
-> **CLA:** Key implication of the "wandering bottleneck":
+> **CLA:** Bottleneck is 40 u/hr; all other steps are 60 u/hr. Which action increases total capacity?
+> - **Increase capacity of bottleneck** ✓
+>
+> **CLA:** Key implication of the "wandering bottleneck" when adding capacity at the bottleneck?
 > - **The bottleneck shifts to another station and affects the actual output increase** ✓
 >
-> **CLA:** Painting processes 3 pallets at a time (9 pallets/hr), preparation 11.25 pallets/hr, pre-treatment stays 5 pallets/hr. Where does the bottleneck shift?
-> - **To the pre-treatment stage** ✓ *(min(11.25, 5, 9, 12) = 5)*
->
-> **CLA:** Main advantage of changing an operating policy (batching in the booth) instead of adding equipment:
-> - **Increased output without additional capital investment in physical capacity** ✓
+> **CLA:** In the toy example, what is the primary advantage of changing operating policy (batching) instead of adding equipment?
+> - **Increased output without requiring additional capital investment in physical capacity** ✓
+
+**CLA:** Capacities: Cutting 30, Assembly 25, Painting 35, Packaging 40 u/hr. A second assembly line doubles Assembly. Find the new bottleneck.
+
+> *Why: Re-compare all stations after updating Assembly.*\
+> New Assembly $= 25 \times 2 = 50\text{ u/hr}$. Compare $(30, 50, 35, 40)$.\
+> **Answer = Cutting (30 u/hr)** ✓
+
+**CLA:** Toy line batches 3 pallets in Paint (now 9/hr) and Prepare becomes 11.25/hr; Pre-treat stays 5/hr. Where does the bottleneck shift?
+
+> *Why: Lowest updated capacity becomes the bottleneck.*\
+> $\min(11.25, 5, 9, 12) = 5\text{ pallets/hr}$\
+> **Answer = Pre-treatment stage** ✓
 
 ---
 
-### Worker-Paced System: Capacity, Flow Rate, Labour Measures
+### 1.6 Worker-Paced Systems: Labour Content, Utilization & Cost
 
-$$C_{\text{resource}} = \frac{1}{\text{process time per unit}} \times \text{no. of parallel workers} \qquad C_{\text{process}} = C_{\text{bottleneck}}$$
+When stations have multiple workers, the **longest single-worker time is NOT always the bottleneck** — check effective capacity per resource.
 
-$$\text{Flow rate} = \min(\text{Demand}, \text{Capacity}) \qquad \text{Cycle time} = \frac{1}{\text{Flow rate}}$$
+$$\text{Resource Capacity} = \frac{\text{Workers at Resource}}{\text{Time per Unit (min/unit)}} \quad (\text{units/min; } \times 60 \text{ for units/hr})$$
 
-$$\text{Labour content} = \sum \text{labour time per unit across all resources}$$
+$$\text{Labour Content} = \sum \text{Process Time per Unit Across All Stages} \quad (\text{min/unit})$$
 
-$$\text{Labour utilisation} = \frac{\text{Labour time used per hour}}{\text{Labour time available per hour}} = \frac{\text{Flow rate} \times \text{Labour content}}{\text{No. of workers} \times 60}$$
+$$\text{Labour Utilization} = \frac{\text{Hourly Output} \times \text{Labour Content}}{\text{Total Workers} \times 60} = \frac{\text{Labour Content}}{\text{CT} \times \text{Total Workers}}$$
 
-$$\text{Direct labour cost per unit} = \frac{\text{Wages paid per hour}}{\text{Output per hour}}$$
+$$\text{Direct Labour Cost per Unit} = \frac{\text{Total Workers} \times \text{Hourly Wage Rate}}{\text{Hourly Output}}$$
 
-| Symbol | Meaning |
-|---|---|
-| **Capacity** | Maximum output the system can give in a given time |
-| **Cycle time** | **Inter-departure time** of jobs leaving the system |
-| **Labour content** | Total labour time to produce **one unit** (independent of number of workers) |
-| **Labour utilisation** | Fraction of time workers are **busy** |
-| **Direct labour cost** | Rupees spent on labour per **unit** of output (idle time is also paid) |
+**How to solve (5 steps):**
+1. Convert every resource to capacity (units/min or units/hr).
+2. Bottleneck = lowest resource capacity<br>Set $R = \min(\text{Demand}, \text{BN})$.
+3. Compute $\text{CT} = 1/R$ (same time unit).
+4. Sum raw stage times (ignoring worker count) for **labour content**.
+5. Plug **hourly** output into utilization (divide by $\text{total workers} \times 60$) and cost/unit.
 
-**CLA caselet:** R1 = 10 min/unit, 2 workers; R2 = 6 min/unit, 1 worker; R3 = 16 min/unit, 3 workers; flow R1 → R2 → R3; demand very high; wage ₹500/hr.
+**CLA Case (Table 1):** R1:<br>• 10 min/unit, 2 workers<br>• R2: 6 min/unit, 1 worker<br>• R3: 16 min/unit, 3 workers. Very high demand<br>• Wage = Rs. 500/hr.
 
-**CLA:** Which resource is the bottleneck? Estimate process capacity.
+> *Why: Compare resource capacities ($w/t$), not raw times.*\
+> • $C_1 = 2/10 = \mathbf{1/5\text{ u/min}}$ (12/hr)<br>• $C_2 = \mathbf{1/6\text{ u/min}}$ (10/hr)<br>• $C_3 = \mathbf{3/16\text{ u/min}}$ (11.25/hr)\
+> **Bottleneck = Resource 2** ✓ *(Trap: R3 takes 16 min but has 3 workers, so effective time is 5.33 min.)*\
+> **Process capacity = 1/6 unit/min** ✓\
+> **Flow rate (high demand) = 1/6 unit/min (= 10 units/hr)** ✓\
+> **Cycle time = $1 \div (1/6) =$ 6 min/unit** ✓\
+> **Labour content = $10 + 6 + 16 =$ 32 min/unit** ✓\
+> **Labour utilization = $\dfrac{10 \times 32}{6 \times 60} = \dfrac{320}{360} =$ 88.88% (88.9%)** ✓ *(or $32/(6\times6)$)*\
+> **Direct labour cost = $\dfrac{6 \times \text{Rs. } 500}{10} =$ Rs. 300/unit** ✓
 
-> *Why: capacity per resource = workers / time; lowest is the bottleneck (NOT the longest per-worker time).*
->
-> $C_1 = 2/10 = 1/5 = 0.200 \text{ u/min}$
->
-> $C_2 = 1/6 = 0.167 \text{ u/min}$
->
-> $C_3 = 3/16 = 0.1875 \text{ u/min}$
->
-> **Answer = Resource 2 is the bottleneck; process capacity = 1/6 unit/minute (10 units/hr)** ✓
->
-> *(R2 has the SHORTEST time per unit (6 min) yet is the bottleneck because it has only one worker; R3 is a 16-min trap.)*
+**Q:**<br>• A worker-paced line has 3 resources taking 7, 11, and 12 min/unit<br>• 5 workers total<br>• Output = 8 u/hr<br>• Wage = Rs. 400/hr.<br>Find labour utilization.
 
-**CLA:** If demand is very high, what are flow rate and cycle time?
-
-> *Why: flow rate = min(demand, capacity) = capacity when demand is very high.*
->
-> $\text{Flow rate} = \min(\text{large}, 1/6) = 1/6 \text{ u/min}$
->
-> $\text{Cycle time} = 1/(1/6) = 6 \text{ min/unit}$
->
-> **Answer = Flow rate 1/6 unit/minute; cycle time 6 min/unit** ✓
-
-**CLA:** Estimate the average labour content.
-
-> $10 + 6 + 16 = 32 \text{ min/unit}$
->
-> **Answer = 32 min/unit** ✓
-
-**CLA:** If demand is very high, what is labour utilisation?
-
-> *Why: labour used per hour / labour available per hour.*
->
-> $\text{Available} = (2+1+3) \times 60 = 360 \text{ min/hr}$
->
-> $\text{Used} = 10 \text{ u/hr} \times 32 \text{ min/u} = 320 \text{ min/hr}$
->
-> $320 / 360 = 0.8889$
->
-> **Answer = 88.88%** ✓
->
-> *(Equivalent per cycle: 32 / (6 workers × 6 min) = 32/36.)*
-
-**CLA:** Wage ₹500/hr, demand very high. Cost of direct labour?
-
-> *Why: wages paid per hour / units produced per hour.*
->
-> $\text{Wages} = 6 \times 500 = \text{Rs. } 3{,}000 \text{ per hour}$
->
-> $\text{Output} = 10 \text{ units/hr}$
->
-> $3{,}000 / 10 = 300$
->
-> **Answer = ₹300 (per unit; the bank option prints "per hour")** ✓
->
-> *(32/60 × 500 = ₹266.67 is wrong: idle labour is still paid.)*
+> *Why: Compare labour minutes used per hour vs available per hour.*\
+> $\text{Labour content} = 7 + 11 + 12 = 30\text{ min/unit}$\
+> $\text{Used} = 8 \times 30 = 240\text{ min/hr}$; $\text{Available} = 5 \times 60 = 300\text{ min/hr}$\
+> $\text{Util} = 240/300 = 0.80$\
+> **Answer = 80%** ✓\
+> *(Trap: forgetting to multiply 8 by 30, or dividing by 60 instead of $5\times60$.)*
 
 ---
 
-### Little's Law (WIP, Flow Rate, Lead Time)
+### 1.7 Little's Law
 
-$$\text{Average WIP} = \text{Average flow rate (throughput)} \times \text{Average lead time (flow time)} \qquad I = R \times T$$
+$$\text{WIP} = \text{Flow Rate (Throughput)} \times \text{Lead Time (Flow Time)} \qquad (L = \lambda W)$$
 
-| Symbol | Meaning |
-|---|---|
-| $I$ (WIP) | Average number of units inside the process (work-in-process inventory) |
-| $R$ | Average flow rate / throughput (units per time) |
-| $T$ | Average lead time / flow time a unit spends in the process |
+- **Units rule:** Flow rate time unit (e.g., per **hour**) must match lead time unit (**hours**).
+- **Worked check:** $40\text{ units} = 8\text{ units/hr} \times 5\text{ hr}$.
 
-- Little's Law relates inventory, flow rate and flow time. Rearrange: $T = I / R$, $R = I / T$; keep time units consistent.
+> **PYQ:** Little's Law states that:
+> - **WIP = Throughput × Flow Time** ✓
 
-**How to solve this problem type (Little's Law calculation):**
+**PYQ:** Average WIP is 40 units and average flow rate is 8 units/hour. Find average lead time.
 
-1. Label the two given values: WIP $I$ (units), flow rate / throughput $R$ (units per time), lead time / flow time $T$ (time).
-2. Convert so the time units match (units/hour with hours, units/day with days).
-3. Missing WIP → $I = R \times T$; missing lead time → $T = I / R$; missing flow rate → $R = I / T$.
-4. Unit check: (units/hour) × hours = units; units ÷ (units/hour) = hours. The trap options are $R / T$ or $T / R$ (e.g. 10/5 = 2 units).
+> *Why: Rearrange Little's Law: $\text{Lead Time} = \text{WIP} \div \text{Flow Rate}$.*\
+> $\text{Lead Time} = \dfrac{40\text{ units}}{8\text{ units/hour}} = 5\text{ hours}$\
+> **Answer = 5 hours** ✓\
+> *(Trap: multiplying gives 320, wrong units.)*
 
-> **PYQ:** (Feb + Jun papers) Little's Law is expressed as:
-> - **Average WIP = Average flow rate × Average lead time** (WIP = Throughput × Flow time) ✓
+---
 
-**PYQ:** Flow rate 10 units/hr, average lead time 5 hours. Average WIP?
+### Other tested points
 
-> *Why: Little's Law, I = R × T.*
+> **CLA:** What is the primary strategic focus of Narayana Health?
+> - **Delivering affordable, high-volume, specialized cardiac care** ✓
 >
-> $I = 10 \times 5 = 50$
+> **CLA:** How does Narayana Health ensure high clinical quality without raising costs (vs multispecialty hospitals)?
+> - **Specialization of tasks and high surgery volumes per doctor (repetition builds expertise)** ✓
 >
-> **Answer = 50 units** ✓
+> **CLA:** Which operational practice helps Narayana Health keep costs low?
+> - **High equipment utilization and frugal innovation (e.g., reusing surgical clamps)** ✓
 >
-> *(2 units = dividing instead of multiplying.)*
+> **CLA:** Why are Narayana Health's per-patient costs typically lower than multispecialty hospitals?
+> - **Focused procedures allow better economies of scale** ✓
+>
+> **CLA:** How does Narayana Health improve delivery speed (time-to-surgery)?
+> - **Streamlining pre-op and post-op tasks via task specialization** ✓
 
-**PYQ:** Average WIP 40 units, average flow rate 8 units/hr. Average lead time?
+---
 
-> *Why: T = I / R.*
->
-> $T = 40 / 8 = 5$
->
-> **Answer = 5 hours** ✓
+## Quick Reference: Module 1
+
+| Situation | Formula / Answer |
+|-----------|-----------------|
+| Parallel machines / workers | **Add** their capacities |
+| Serial stations | **Minimum** station capacity (bottleneck) |
+| Batch reactor (units, time) | Units per batch $\div$ time per batch |
+| Open-air drying / huge room | • **Non-capacity constrained**<br>• Keep in throughput, drop from capacity/utilization |
+| Demand < capacity | Flow rate = **Demand** |
+| High demand | Flow rate = **Bottleneck capacity** |
+| Find lead time from WIP & rate | $\text{Lead Time} = \text{WIP} \div \text{Flow Rate}$ |
+| Standard, high volume | **Continuous flow** (balance workstations) |
+| Mid volume, batches, modular | **Intermittent flow** (delayed differentiation) |
+| Custom-built, unique routing | **Jumbled flow** (process layout, project tools) |
+
+### Sounds right, but wrong
+
+| Tempting Mistake | Correct Rule |
+|------------------|--------------|
+| Total capacity = sum of serial station capacities | Serial capacity = **minimum** (bottleneck) only |
+| Longest process time = bottleneck | • Bottleneck = **lowest effective capacity** ($w/t$)<br>• Check worker count |
+| Adding a 2nd bottleneck machine doubles output | Output rises only until the **wandering bottleneck** stops it (toy: 3 → 5, not 6) |
+| Cycle time = sum of all step times | • Sum = **throughput time** (55 min)<br>• Cycle time = **bottleneck gap** (20 min) |
+| Ignore drying in throughput time | • Count drying in **throughput time**<br>• Skip it for capacity/utilization/idle time |
+| Direct labour cost is Rs./hour | Hourly wages $\div$ hourly output = **Rs./unit** (Rs. 300/unit, not /hour) |
+| Cut product models to fix intermittent/jumbled firms | • Keep variety<br>• Use **setup reduction, supplier dev., lead-time cuts** |
+| Order qualifiers win the deal | • Qualifiers only **shortlist** you<br>• **Order winners** clinch the sale |
+
+## Key Decision Rules Summary
+
+| Rule | Detail |
+|------|--------|
+| **One flow rate rule** | • Compute $R = \min(\text{Demand}, \text{Bottleneck})$ once<br>• Use it for every utilization |
+| **Debottlenecking order** | Try zero-capex **policy changes** (batching) before buying new units |
+| **Inventory concentration** | High-variety/custom firms hold mostly **raw materials & WIP**, not finished goods |
+| **Unit-check rule** | • Convert min $\leftrightarrow$ hr before any ratio<br>• Keep $L = \lambda W$ in matching units |
+| **Worker-paced check** | • Labour content = sum of single-unit times<br>• Total available = $\text{all workers} \times 60$ min/hr |
+| **Complexity rule** | Complexity rises with higher variety (jumbled) and **more stages** |
 
 ---
 
@@ -542,498 +405,388 @@ $$\text{Average WIP} = \text{Average flow rate (throughput)} \times \text{Averag
 
 ---
 
-### Productivity Paradox
+### 2.1 The Productivity Paradox & Ground Rules
 
-- **Definition:** **internal/local performance looks good**, but **external results** (order winning, customer satisfaction, business growth) **remain poor**; apparent productivity gains in some areas do **not translate into business gains**.
+**Productivity paradox:** internal measures (*output ÷ input*) look strong, yet business results stay poor (falling ratings, flat growth, or **profitless turnover** — revenue up, profit down). Fix it by replacing *output* with **useful output** (only what helps win orders).
 
-- **Symptoms:**
-  - **High inventory but market shortages**.
-  - **Enough manpower but excessive delays**.
-  - CRM in place but slow response.
-  - **Low labour cost but not low cost of delivered products**.
-  - Large offerings but customers unhappy.
+| Paradox Case | Evidence | Real Lesson |
+|--------------|-----------------------|-------------|
+| **Company C** *(bad mfg system)* | Avg travel/item: A **347.8 m**, B **548.4 m**, C **959.2 m**, D **733.6 m** | Better products C & D failed from excess travel, high cost, long lead time |
+| **Company A — Standard** *(79 orders)* | • Scheduling **17.9 d (46.1%)**<br>• Production 3.8 d (7.7%) | • Shop floor was fine<br>• **Planning** dominated lead time |
+| **Company A — Special** *(13 orders)* | • Order handling **71.2 d (39.6%)** + scheduling **79.2 d (44.1%)** ≈ **84%** (~150/180 d)<br>• Production **1.7%** | Non-manufacturing steps killed competitiveness |
+| **Company D** *(bad org structure)* | Enquiry loops: branch → HQ → works → design ↔ process ↔ costing (**2 wk** intake) | Hand-offs lost orders before quoting |
 
-| Root of the paradox | Illustration |
-|---|---|
-| **Bad manufacturing system** | Company C: avg distance per item 348 m (A) to **959 m (C)** |
-| **Bad business process** | Company A: special orders, **order handling 71.2 days (39.6%) + scheduling 79.2 days (44.1%)**, production only 3.1 days |
-| **Bad organisation structure** | Company D: order intake 2 weeks via branch → HQ → design → planning → costing; customers closed deals with competitors |
+- **4 causes:**
+  1. **Local optima ≠ global optima** (piecemeal excellence)
+  2. **Supply chain** caps your productivity
+  3. Yesterday's **order winners** become today's **order qualifiers** (e.g., quality in the 1980s)
+  4. **Value migration** (changing demographics, markets, technology)
+- **3 ground rules:**
+  1. Only value-creating work adds productivity (rest is waste)
+  2. **The customer** defines value
+  3. Multiple entities co-create value
 
-| Item | Statement |
-|---|---|
-| **Inferences** | Excellent in some parameters but not in **order winning**; no business growth; **profitless turnover**; **piece-meal improvements are no good** |
-| **What contributes to productivity** | Output/input is a **local** measure; replace "output" with **"useful output"**; only improvements that contribute to **order winning** create useful output; order winning is decided by the **end customer** |
-
-**Causes:**
-
-1. **Piece-meal excellence** – **local optima ≠ global optima**.
-2. Productivity is **moderated by the supply chain**.
-3. **Yesterday's order winners become today's order qualifiers** (changing customer preferences, market change e.g. quality in the 80s, new technologies).
-
-| Principle | Statement |
-|---|---|
-| **Rule 1** | **What creates value alone contributes to productivity**; the rest is cost / waste |
-| **Rule 2** | **Locus of reference for value = the customer** |
-| **Rule 3** | **Multiple entities** contribute to value creation for the ultimate customer |
-
-> **CLA:** What best describes the productivity paradox?
-> - **Internal performance appears strong, but external results (customer satisfaction, market success) remain poor** ✓
+> **CLA:** What best describes the "productivity paradox"?
+> - **Internal performance appears strong, but external results (customer satisfaction / market success) remain poor** ✓
 >
-> **CLA:** Main reason focusing on local optima leads to a productivity paradox:
-> - **Local improvements may not contribute to overall organisational goals** ✓
+> **CLA:** Why does focusing on local optima cause a productivity paradox?
+> - **Local improvements may not contribute to overall organizational goals** ✓
 >
-> **CLA:** Who determines whether a product/service truly creates value?
+> **CLA:** Who determines whether a product or service truly creates value?
 > - **The end customer** ✓
 >
-> **CLA:** "Process improvement, if carried out wrongly, will lead to productivity paradox."
-> - **True** ✓
+> **CLA:** A process improvement exercise carried out wrongly will lead to the Productivity Paradox.
+> - **True** ✓\
+> *(Optimising non-value-adding or local metrics lifts internal numbers without helping customers.)*
 
 ---
 
-### Value Stream, Value Proposition and Non-Value-Adding Activities
+### 2.2 Value Stream & Non-Value Added (NVA) Activities
 
-| Term | Meaning |
-|---|---|
-| **Value proposition** | Product/service attribute **valued by a targeted customer** (conceptualised by some entity) |
-| **Value stream** | The **path/channel** through which value flows across multiple entities to the ultimate customer (like a waterway); competition is **value stream vs value stream** |
-| **Car value stream** | Design → ore mining/material → tiers of suppliers → manufacturing/assembly → logistics/FG → dealership → after-sales |
-| **Badly configured stream** | Company A: good product & manufacturing, **bad supply base**; Company B: unique service, **last-mile problem** (franchisees) |
-| **VA (value adding)** | Customer is **willing to pay** for it |
-| **NVA (non-value adding)** | Activities the customer **may not want to pay for** (waste) |
-| **NNVA (necessary but NVA)** | To be **eliminated eventually** as better systems develop (e.g., inspection) |
+- **Value proposition:** the attribute of a product or service valued by a target customer.
+- **Value stream:**
+  - The end-to-end channel through which value flows (e.g., *car:* design → mining → tiered suppliers → assembly → logistics → dealers → after-sales; *holiday package:* design → ticketing → resorts → local facilities → inter-destination travel/F&B)
+  - **Value streams compete**, not isolated firms
+- **Daily wasted-time survey:** phone calls **23 min**, meetings **26 min**, emails **16 min**, searching info **13 min**, system failures **48 min**.
+- **20/80 rule:** 20% of workers' activities cause 80% of waste.
 
-| NVA type | Manufacturing | Service |
-|---|---|---|
-| **Inventory related** | Accumulating inventory, waiting for material, stock verification, counting parts, **temporary storage, parts shortage** | Overflowing in-baskets, duplication, too much paperwork, pending decisions, too many people |
-| **Process related** | **Defects & rework, machine breakdowns**, watching the machine run | Late payments, service failure, late bids, orders taking too long |
-| **Planning related** | Looking for tools, carrying heavy pieces, **long-distance transfers**, **over-production & double handling** | Complicated office layouts, poorly planned meetings, extra signatures, teams without direction |
+| NVA Family | Manufacturing Examples | Service Examples |
+|------------|------------------------|------------------|
+| **Inventory** | Accumulating stock, waiting for material, stock counts/verification, temp storage, part shortages | Overflowing in-baskets/mailboxes, duplication, excess paperwork, incomplete info → pending decisions, too many people |
+| **Process** | Defects & rework, machine breakdowns, watching machine run | Late payments, wrong service delivery, late bid proposals, slow order fulfilment |
+| **Planning** | Looking for tools, carrying heavy pieces, long transfers, **overproduction** & double handling | Complex office layouts, bad meetings, repeated document handling, extra signatures, unclear team direction |
 
-- Office waste per day: unnecessary calls 23 min, meetings 26, emails 16, searching information 13, **system failures 48 min**; **20% of activities cause 80% of wasted time**.
-
-> **CLA:** Attribute of a product or service valued by a targeted customer is called:
+> **CLA:** The attribute of a product or service valued by a targeted customer is called:
 > - **Value proposition** ✓
 >
-> **CLA:** Activities a customer may not want to pay for are called:
+> **CLA:** Activities for which a customer may not want to pay are called:
 > - **Non-value adding activities** ✓
 >
-> **CLA:** Why do NVA activities harm productivity?
-> - **They do not contribute to customer-perceived value and add unnecessary cost and time** ✓
+> **CLA:** Why do non-value-adding activities harm productivity?
+> - **They add no customer-perceived value and add unnecessary cost and time** ✓
 
 ---
 
-### Lean Management: Muda/Mura/Muri, Two Pillars, Water-and-Rocks
+### 2.3 Lean Management, JIT & TQM Pillars
 
-| Term | Meaning |
-|---|---|
-| **Lean enterprise** | Defines value & value stream (concept → launch, order → delivery, RM → FG); continuing conference of all parties; **dredging all muda** |
-| **Muda / Mura / Muri** | **Waste / Unevenness / Excess (overburden)** |
-| **JIT (pillar 1)** | Systematically and **deliberately expose problems** (withdraw buffers) |
-| **TQM (pillar 2)** | Systematically and **sustainably solve problems** |
-| **JIT tools** | Manufacturing architecture changes, **set-up time reduction, small lot sizes, pull scheduling, Kanban** |
-| **TQM tools** | Process mapping / NVA analysis, continuous improvement, **Kaizen**, small-group improvement, **benchmarking, quality circles** |
-| **Outcome** | **"Less is more productive"** (Toyota 4 mn vehicles with 37,000 employees vs GM 8 mn with 8,50,000) |
+**Premise:** eliminate waste (*Muda*) to make value flow — **"less is, in fact, more productive"**. Lean is **relative** (no absolute lean). Japanese terms: **Muda** (waste), **Mura** (unevenness), **Muri** (excess).
 
-| Water analogy | Represents |
-|---|---|
-| **Ship sailing** | **Daily operation rate** |
-| **Water level** | **Inventory** (materials, **excess people, excess capacity, idle space**) |
-| **Rocks** | Problems: poor quality, defective material, breakdowns, bottlenecks, unrealistic schedules, lack of training, variable process times, inadequate information, behavioural constraints |
-| **Lean response** | Never pour water; **deliberately lower water → expose rocks → chisel them → repeat** |
+- **Japan vs U.S. (Toyota/Nissan vs GM):**
+  - 4M vs 8M vehicles
+  - **37,000 vs 850,000** employees (~23×)
+  - Detailed engineering **30% vs 81%**
+  - Purchasing staff **337 vs 6,000** (~18×)
+  - Upholstery suppliers **1 vs 25**
 
-- **Method for lean:** withdraw buffer deliberately → expose hidden problems → solve, attain smooth production → repeat.
+| Pillar | Water & Rocks Analogy | Core Action |
+|--------|-----------------------|-------------|
+| **Just-in-Time (JIT)** | Deliberately **lower the water** (water = inventory, excess staff/capacity/space) | Systematically **expose problems** (*rocks*: defects, breakdowns, bottlenecks, variable times, mgmt constraints) |
+| **TQM** | **Chisel the rocks** | Systematically & sustainably **solve problems** (both pillars must run together) |
+
+- **4 JIT elements:**
+  1. **Product-focused cells** (*internal chain of customers*, replacing functional layout)
+  2. **Pull scheduling / Kanban** (supermarket model — downstream demand triggers upstream supply)
+  3. **Setup time reduction** → smaller batches / single-piece flow
+  4. **Constant waste elimination** (remove Kanban containers step-by-step: 1,000 pcs = 10 × 100 containers → drop 1 → 900) + **supplier collaboration** for defect-free inputs
+
+> **CLA:** Which is **NOT** true in a JIT production environment?
+> - **Processing work-in-progress (WIP) in batches** ✓\
+> *(Trap: JIT targets single-piece flow or tiny lots, never large WIP batches.)*
+>
+> **CLA:** What is the primary goal of a Just-in-Time (JIT) system?
+> - **Produce goods based on demand and minimize waste** ✓
+>
+> **CLA:** Which is **NOT** associated with the Kanban system?
+> - **Assigning each employee a personal container for organizing tools and documents** ✓\
+> *(That is 5S "Set in order", NOT Kanban.)*
+>
+> **CLA:** [Select all] Which are components of a JIT system?
+> - **Set-up time reduction** **AND** **Quality Circles** **AND** **Pull scheduling** ✓\
+> *(Trap: Benchmarking is listed under Lean/TQM tools, not JIT; Quality Circles also belong to TQM.)*
+>
+> **CLA:** In a Kanban system, what does the number of containers between two stages represent?
+> - **The number of kanban cards controlling inventory flow** ✓
 
 ---
 
-### Elements of a JIT System and Kanban
+### 2.4 Process Mapping & 7-Step Improvement Methodology
 
-| JIT element | Detail |
-|---|---|
-| **Redesign the manufacturing system** | From **function-based** (all grinding together) to **product-focused** structure: an **internal chain of customers** (each preceding process tightly linked to the succeeding one) |
-| **Pull-based PPC** | Like a **supermarket**: shelf emptied → replenished from back store → back store triggers procurement; activity of each station **authorised by downstream demand** |
-| **Set-up time reduction** | Long set-up → large batch; short set-up → **small lots**, even **single-piece flow** (easy changeover) |
-| **Lot size reduction** | Follows set-up reduction |
-| **Inventory reduction (Kanban)** | 1,000 pcs → 10 standard containers of 100; remove one container periodically (1,000 → 900); **no. of containers = no. of Kanban cards** |
-| **Defect-free supplies** | **Supplier collaboration** |
+- **4 mapping methods (most → least reliable):**
+  1. **Customer order walkthrough** (actual data)
+  2. Collaborative brainstorming/charting
+  3. Bottom-up interviews
+  4. Executive judgement
+- **Sub-assembly case (81 activities, 1,680 hrs):**
+  - **Waiting** 53 (1,098 hrs, **65.4%**), **Moving** 18 (373 hrs, **22.2%**), **Adding Value** 5 (106 hrs, **6.3%**), **Adding Cost / rework** 5 (104 hrs, **6.1%**)
+  - *(Rework is **Adding Cost**, never Adding Value.)*
+- **3 categories:** **VA** (customer pays for it), **NVA** (eliminate), **Necessary but NVA (NNVA)** (keep temporarily, e.g., inspection, until better process control removes it).
+- **7 steps:**
+  1. Identify problem & scope
+  2. Define VA/NVA/NNVA
+  3. Measure (distance, time, staff, NVA)
+  4. Brainstorm
+  5. Prioritise (**low-hanging fruits** = quick wins, minimal approval, no system change; medium; long-term)
+  6. Get mandate & budget
+  7. Implement, measure & document
+- **Service-request case:** Baseline 79 steps, 1,850 m, avg **2.8 d** (range 2–6), rejects 4.6–8.7% → After: 22/25 ≤ 2 d (avg **1.1 d**), rejects **0%**, **17 NVA steps cut**.
 
-> **CLA:** Which statement is NOT true in a JIT environment?
-> - **Processing WIP in batches** ✓
->
-> **CLA:** Primary goal of JIT:
-> - **Produce goods based on demand and minimise waste** ✓
->
-> **CLA:** Which is NOT associated with Kanban?
-> - **Assigning each employee a personal container for tools and documents** ✓ *(that is 5S-type housekeeping)*
->
-> **CLA:** Number of containers between two stages in a Kanban system represents:
-> - **The number of Kanban cards controlling inventory flow** ✓
->
-> **CLA:** Components of a JIT system (multi-select):
-> - **Set-up time reduction, Quality circles, Pull scheduling** ✓ *(bank key A, C, D; benchmarking excluded. Quality circles are usually listed among the TQM tools, so the strict JIT elements are set-up reduction and pull scheduling)*
+> **CLA:** In process improvement, what represents "low-hanging fruits"?
+> - **Improvements implemented immediately with minimal approval and no major system change** ✓
 
 ---
 
-### Process Mapping, NVA Analysis and the Process Improvement Methodology
+### 2.5 Productivity Metrics & Visual Control Aids
 
-- **Process mapping:** list every step **chronologically**, then record time, resources and category. Codes: **WT = waiting, MV = moving, AV = adding value, AC = adding cost**.
+- **Traditional (scoreboard)** = financial, historical, control/incentives, top mgmt. **Productivity (ball's trajectory)** = operational, real-time, learning & improvement, **for everyone**.
 
-| Category (81-activity example) | No. | Hours | % |
-|---|---|---|---|
-| Waiting | 53 | 1,098 | **65.4** |
-| Moving | 18 | 373 | 22.2 |
-| **Adding value** | **5** | **106** | **6.3** |
-| Adding cost | 5 | 104 | 6.1 |
-| **Total** | 81 | **1,680** | 100 |
+$$\text{LT:WC} = \frac{\text{Total Lead Time}}{\text{Value-Adding Time}} \qquad \text{Process Speed to Sales Ratio} = \frac{\text{Process Speed}}{\text{Sales Rate}}$$
 
-- Alternatives to mapping: customer order walk-through, collaborative brainstorming, bottom-up interviews, executive judgement.
+- **Worked checks:** Sub-assembly **LT:WC** = $1,680 \div 106 = \mathbf{15.85}$ (ideal **1–2**; >5–10 unproductive). Perfection when Process Speed : Sales = **1** (no overproduction or shortfall).
+- **Improvement metrics:** *Local/Global:* schedule adherence, lead time, FPY, NVA content. *Global:* cost of quality, indirect:direct labour, LT:WC, days of inventory.
+- **Learning/innovation metrics:** *Local/Global:* suggestions/employee, training time, certified deliveries. *Global:* custom delivery quote, new-product intro time, next-gen dev time, avg **ECNs**.
+- **Visual control aids:**
+  - Achieve **data-driven**, **employee-centred**, **continuous** improvement in one shot
+  - Options: display boards, **Andon lights**, floor markings, colour coding (steel stack: red = safety stock, yellow = reorder, green = enough), **Kanban** cards, **Poka-Yoke**
+  - *Oil example:* gravity chute recovered **80%** of wasted oil
 
-| Step | 7-step process improvement methodology |
-|---|---|
-| **1** | Identify problem areas, **set project scope** (must lead to waste elimination, not productivity paradox) |
-| **2** | Agree definition of **VA / NVA / NNVA** |
-| **3** | Obtain measures: **distance, time, staff, NVA categories** |
-| **4** | **Brainstorm** improvement options |
-| **5** | **Prioritise**: **low-hanging fruits**, medium-term, long-term |
-| **6** | Present options, obtain **mandate and budget** |
-| **7** | **Implement, measure, document** |
-
-- **Service example:** 79 activities, 1,850 m, avg **2.8 days** (2–6), rejects 5.11/4.60/8.70% → after: avg **1.1 days**, **0% rejects**, **17 NVA steps eliminated**.
-
-> **CLA:** "Low-hanging fruits" in the improvement exercise are:
-> - **Improvements implementable immediately with minimal approval and no major system change** ✓
-
----
-
-### Performance Metrics for Productivity Improvement and Visual Controls
-
-$$\text{Lead time to work content ratio} = \frac{\text{Total lead time}}{\text{Value-adding work content}} = \frac{1{,}680}{106} = 15.85$$
-
-| Metric | Rule |
-|---|---|
-| **Lead time : work content** | Ideal **1 to 2 (≈2.5)**; 5–10+ = unproductive; **15.85 = very unproductive** |
-| **Process speed : sales rate** | **= 1 → perfection** (produce exactly what the market takes; no inventory waiting) |
-| **Measures for improvement** | Local/global: schedule adherence, lead time, **FPY**, NVA content. Global: **cost of quality, indirect:direct labour, lead time:work content, days of inventory** |
-| **Measures for learning/innovation** | Local/global: **suggestions/employee, training time/employee, certified deliveries**. Global: delivery quote for customised products, new product introduction time, next-generation development time, **no. of ECNs (engineering change notices)** |
-| **Traditional vs productivity metrics** | Traditional: control, top management, **financial**, tied to incentives. Productivity: **learning & improvement, for everyone, overwhelmingly operational** ("players need the trajectory of the ball, coaches need the scorecard too") |
-
-| Visual control aids | Detail |
-|---|---|
-| **Why** | Improvement works when **data-driven, employee-centred, continuous**; visual aids achieve **all three in one shot** |
-| **Visual control system** | Operational measurement system **maintained by operating personnel**, displayed prominently, monitored continuously (daily output, rejects, stoppages, schedule adherence, lead time) |
-| **Options** | Display boards, **Andon lights**, floor paintings, **colour coding**, **Kanban cards/signals**, **poka-yoke** |
-| **Example** | Oil-wastage board → operators built a gravity chute → **recovered 80%** of wasted oil |
-
-> **CLA:** A process reaches perfection (productivity view) when process speed to sales ratio is:
+> **CLA:** A process reaches perfection (productivity perspective) when process speed to sales ratio is:
 > - **1** ✓
 
 ---
 
-### Implementation Challenges in Lean
+### 2.6 Lean Implementation Challenges
 
-| Challenge | Cause / remedy |
-|---|---|
-| **Two features of improvement** | **Desire for excellence is cultural**, not technological; **God is in the details** (data-intensive, no quick fixes) |
-| **Starting trouble** | Transition from **knowledge to practice**; not knowing how/where to apply |
-| **Midway breakdown** | **Top management commitment missing** → **middle management faces pressures**; middle managers: not familiar with tools, "not my job", **no motivation**, **not empowered**, too busy, **can't communicate** with other areas |
-| **End-of-the-road syndrome** | "No more areas to apply" after shop floor is clean. Remedy: **step out of the shop floor** (offices, services), **step out of the organisation** (supply chain), **step out of the current mindset** (future value) |
-| **Traps** | Preach-practice gap, deficiency in stamina, leading is difficult, empowering is difficult, tunnel vision at top, crisis yet to blow over |
+Two truths: excellence is **cultural** (not tech); **"the God is in details"** (data-intensive, no shortcuts).
 
-> **CLA:** "In a manufacturing organisation, improvement is possible only on the shop floor."
-> - **False** ✓ *(that belief is the end-of-the-road syndrome)*
+| Stage / Challenge | Cause | Fix |
+|-------------------|-------|-----|
+| **1. Starting trouble** | Knowledge-to-practice gap (don't know how/where) | Pilot concrete tools |
+| **2. Midway breakdown** | • Top-mgmt support fades<br>• **Centralisation** leaves middle mgmt unempowered<br>• **Communication gap**<br>• Low motivation | Visible leadership, empowerment |
+| **3. End-of-the-road syndrome** | "We're done" after fixing shop floor | Step out of **(a) shop floor**, **(b) own org** (supply chain), **(c) current mindset** |
+
+> **CLA:** In manufacturing, improvement is possible only on the shop floor.
+> - **False** ✓ *(That mindset is the end-of-the-road syndrome.)*
 >
-> **CLA:** Midway breakdown in lean implementation can happen because of:
-> - **All of the above (lack of motivation, centralisation of authority, communication gap)** ✓
+> **CLA:** Midway breakdown in Lean implementation can happen because of:
+> - **Lack of motivation AND centralization of authority AND communication gap (All of the above)** ✓
 
 ---
 
-### Projects: Definition, Goals, Overruns, Life Cycle
+### 2.7 Project Management Basics & Life Cycle
 
-| Item | Content |
-|---|---|
-| **Operations vs projects** | Operations = **ongoing, repetitive** (DMRC running trains, ticketing, regular maintenance). Projects = **temporary, unique**, clear start and end (new corridors, route extensions, station upgrades, new signalling tech) |
-| **Goals** | **Delivery** (due date), **Cost** (budget), **Quality** (specs), **Flexibility** (adapt to changing requirements without hurting D, C, Q) |
-| **Overrun causes** | Inadequate preparation/planning, inaccurate estimates, lack of knowledge/technical talent, wrong site, inadequate infrastructure, regulatory changes, insufficient funding |
-| **Life cycle (S-curve, % completion vs time)** | **Slow start** (understand scope, mobilise) → **Quick momentum** (**most execution, productivity peaks**) → **Slow finish** (testing, integration, documentation, handover) |
+| Feature | Operations | Projects |
+|---------|------------|----------|
+| **Nature** | Ongoing, repetitive | **Temporary, unique** (defined start & end) |
+| **DMRC example** | Running trains, ticketing, regular maintenance | New corridors, extensions, station upgrades, new signalling/ticketing |
 
-> **CLA:** IIMB's annual fest "Vista" (keynotes, competitions, sponsorships) is best categorised as:
+- **4 goals:** **Delivery** (due date), **Cost** (budget), **Quality** (specs), **Flexibility** (adapt without hurting the other 3).
+- **Overrun causes:** poor planning, bad estimates, lack of talent/knowledge, wrong site, weak infra, regulatory changes, insufficient funding.
+- **S-curve (% complete vs time):**
+  1. **Slow start** (scope, learning, planning, mobilisation)
+  2. **Quick momentum** (bulk execution, peak productivity)
+  3. **Slow finish** (testing, integration, QC, docs, handover)
+
+> **CLA:** Hosting IIM Bangalore's annual fest "Vista" is best categorised as:
 > - **A project** ✓
 >
-> **CLA:** IT department maintaining campus Wi-Fi, uptime and helpdesk is:
+> **CLA:** IT department maintaining campus Wi-Fi and helpdesk support is best classified as:
 > - **An operation** ✓
 >
-> **CLA:** Phase with quick momentum where most work is done:
+> **CLA:** During which phase does a project experience quick momentum where most work is done?
 > - **Execution** ✓
 
 ---
 
-### Network Analysis (CPM): ES, EF, LS, LF, Slack, Critical Path
+### 2.8 Project Networks, CPM & Gantt Charts
 
-$$EF = ES + t \qquad ES = \max(EF \text{ of all immediate predecessors})$$
+$$\text{EF} = \text{ES} + t \qquad \text{LS} = \text{LF} - t \qquad \text{Slack} = \text{LF} - \text{EF} = \text{LS} - \text{ES}$$
 
-$$LS = LF - t \qquad LF = \min(LS \text{ of all immediate successors})$$
+**How to solve CPM (5 steps):**
+1. **Forward pass (L → R):**
+   - Start nodes $\text{ES} = 0$
+   - Otherwise $\text{ES} = \mathbf{\max}(\text{predecessors' EF})$
+2. Project duration = $\max(\text{EF})$ across end nodes.
+3. **Backward pass (R → L):**
+   - End nodes $\text{LF} = \text{duration}$
+   - Otherwise $\text{LF} = \mathbf{\min}(\text{successors' LS})$
+4. Compute **Slack** $= \text{LF} - \text{EF}$. Zero-slack nodes form the **critical path (CP)** (longest path).
+5. **Delay rule:** project delay $= \max(0,\ \text{activity delay} - \text{its slack})$. *Slack is **shared** along a path!*
 
-$$\text{Slack} = LF - EF = LS - ES$$
+- **Gantt chart:**
+  - Bars plotted on time axis
+  - Reveals **parallelism** (resource conflicts) and slack windows
 
-| Term | Meaning |
-|---|---|
-| **ES** | Earliest time an activity can start (after all predecessors finish) |
-| **EF** | Earliest finish = ES + duration |
-| **LS** | Latest start **without delaying project completion** |
-| **LF** | Latest finish **without delaying project completion** (successors) |
-| **Slack** | Time an activity can be **delayed without delaying the project** |
-| **Critical path** | **Longest path** = project duration; **slack = 0**; any delay on it delays the project; a network **can have multiple critical paths** |
-| **Merge point** | Activity with **two or more immediate predecessors** (must wait for the **latest** finishing one, Finish-to-Start) |
-| **Start activities** | No predecessor (start at time 0) |
+**Worked Network (A–M, 25 weeks):**
 
-- **Two methods:** forward + backward pass, **or** list every path and take the longest. **Gantt chart:** time on x-axis, activities on y-axis; critical activities run back-to-back; also shows **which activities run in parallel** (need parallel resources/teams).
-- **Example (TJ):** A6, B(A)4, C(B)7, D(A)2, E(D)4, F(E)10, G2, H(G)10, I(H,J)6, J13, K(A)9, L(C,K)3, M(I,L)5. Paths: **A-B-C-L-M = 25 (CP)**, J-I-M 24, A-K-L-M 23, G-H-I-M 23, A-D-E-F 22. Slacks: D, E, F = 3; G, H, K = 2; I, J = 1.
+| Act | Pred | $t$ | ES | EF | LS | LF | Slack |
+|-----|------|-----|----|----|----|----|-------|
+| **A** | — | 6 | 0 | 6 | 0 | 6 | **0** |
+| **B** | A | 4 | 6 | 10 | 6 | 10 | **0** |
+| **C** | B | 7 | 10 | 17 | 10 | 17 | **0** |
+| D | A | 2 | 6 | 8 | 9 | 11 | 3 |
+| E | D | 4 | 8 | 12 | 11 | 15 | 3 |
+| F | E | 10 | 12 | 22 | 15 | 25 | 3 |
+| G | — | 2 | 0 | 2 | 2 | 4 | 2 |
+| H | G | 10 | 2 | 12 | 4 | 14 | 2 |
+| I | H, J | 6 | 13 | 19 | 14 | 20 | 1 |
+| J | — | 13 | 0 | 13 | 1 | 14 | 1 |
+| K | A | 9 | 6 | 15 | 8 | 17 | 2 |
+| **L** | C, K | 3 | 17 | 20 | 17 | 20 | **0** |
+| **M** | I, L | 5 | 20 | 25 | 20 | 25 | **0** |
 
-> **CLA:** Primary purpose of calculating slack:
-> - **Identify which activities can be safely delayed or rescheduled without affecting the project deadline** ✓
+- **Critical path:** **A → B → C → L → M = 25 weeks**. *(All paths: ABCLM = 25, JIM = 24, GHIM = 23, AKLM = 23, ADEF = 22.)*
+
+> **CLA:** What is the primary purpose of calculating slack time?
+> - **Identify activities that can be delayed/rescheduled without affecting the project deadline** ✓
 >
-> **PYQ:** Correct interpretation of ES and LF:
-> - **ES = earliest an activity can start (after predecessors); LF = latest it can finish without delaying successors** ✓
+> **CLA:** In a 20-week network, activity F is delayed by 2 weeks, all else on schedule. Effect?
+> - **Project duration remains unchanged** ✓ *(2-week delay is within F's slack.)*
 >
-> **PYQ:** If multiple critical paths exist, the primary implication is:
+> **PYQ:** If multiple critical paths exist, what is the primary implication?
 > - **Resources must be carefully managed across multiple paths to avoid delays** ✓
-
-**How to solve this problem type (project network caselet):**
-
-1. From the predecessor table, write each activity's **immediate successors** (reverse the arrows). Activities with no predecessor = **start activities**; activity with ≥2 predecessors = **merge point**; the merge point feeding the finish = **final merge point**; activity with ≥2 successors = burst point.
-2. **Forward pass:** $ES = 0$ for start activities; $EF = ES + t$; at a merge, $ES = \max(EF \text{ of predecessors})$. Project duration = largest EF.
-3. **Backward pass:** $LF$ of end activity = project duration; $LS = LF - t$; at a burst, $LF = \min(LS \text{ of successors})$.
-4. $\text{Slack} = LS - ES = LF - EF$. Zero-slack activities form the **critical path(s)**; cross-check by listing every path and adding durations (longest = CP; ties = multiple CPs).
-5. Answer by type:
-   - **"Valid path"**: each consecutive pair must be a real predecessor → successor link.
-   - **"X finishes early / is delayed, what is affected first?"**: X's **immediate successors** (at a merge, they still wait for their other predecessors).
-   - **"X delayed by x weeks, project impact?"**: project delay $= \max(0, x - \text{slack}_X)$. On the CP (slack 0) the delay passes 1:1; within slack, no impact.
-   - **"Slack of s means?"**: X is not critical and can slip s weeks without delaying the project.
-   - **Multiple CPs**: monitor / resource-manage **all** of them.
-   - **"Crash one activity"**: only a **critical** activity helps; best is one on **every** path (e.g. the final merge activity), because crashing it cannot be capped by a parallel path becoming critical.
-
-**PYQ (Network caselet):** A–2; B(A)–3; C(A)–6; D(A)–4; E(B)–3; F(B)–8; G(C,E)–6; H(F,G)–3; I(D)–4; J(H,I)–2 (weeks).
-
-| Act | t | ES | EF | LS | LF | **Slack** |
-|---|---|---|---|---|---|---|
-| A | 2 | 0 | 2 | 0 | 2 | **0** |
-| B | 3 | 2 | 5 | 2 | 5 | **0** |
-| C | 6 | 2 | 8 | 2 | 8 | **0** |
-| D | 4 | 2 | 6 | 9 | 13 | **7** |
-| E | 3 | 5 | 8 | 5 | 8 | **0** |
-| F | 8 | 5 | 13 | 6 | 14 | **1** |
-| G | 6 | 8 | 14 | 8 | 14 | **0** |
-| H | 3 | 14 | 17 | 14 | 17 | **0** |
-| I | 4 | 6 | 10 | 13 | 17 | **7** |
-| J | 2 | 17 | 19 | 17 | 19 | **0** |
-
-- Paths: **A-B-E-G-H-J = 19**, **A-C-G-H-J = 19** (two critical paths), A-B-F-H-J = 18, A-D-I-J = 12. Project = **19 weeks**.
-
-**PYQ:** Which set of activities most needs close monitoring to avoid cumulative delays?
-
-> *Why: list path lengths; every zero-slack path is critical.*
 >
-> $A\text{-}B\text{-}E\text{-}G\text{-}H\text{-}J = 2+3+3+6+3+2 = 19$
+> **PYQ:** Activity F has a slack of 1 week. Best explanation?
+> - **F is not on any critical path and can be delayed by 1 week without affecting the project** ✓
 >
-> $A\text{-}C\text{-}G\text{-}H\text{-}J = 2+6+6+3+2 = 19$
->
-> **Answer = Both A→B→E→G→H→J and A→C→G→H→J** ✓
+> **PYQ:** Correct interpretation of ES and LF?
+> - **ES is earliest start without delaying predecessors**<br>**LF is latest finish without delaying successors** ✓
 
-> **PYQ:** Activity F has a slack of 1 week. Best explanation:
-> - **F is not on any critical path and can be delayed by 1 week without affecting the project** ✓ *(19 − 18 = 1)*
+**CLA Case — 12-Activity Network (A:8; B:3,C:6,D:4 follow A; E:5,F:4 follow B; G:6 follows C,E; H:6,J:4 follow D; I:6 follows F; K:3 follows G,H,I; L:3 follows J,K):**
 
-**PYQ:** If activity C is delayed by 2 weeks, effect on project duration?
+> *Why: Sum every valid path from start to finish; longest = critical path.*\
+> • A–B–E–G–K–L = $8+3+5+6+3+3 = \mathbf{28}$<br>• A–B–F–I–K–L = $\mathbf{27}$<br>• A–C–G–K–L = $\mathbf{26}$<br>• A–D–H–K–L = $\mathbf{24}$<br>• A–D–J–L = $\mathbf{19}$\
+> **Critical path = A → B → E → G → K → L (28 weeks)** ✓
+>
+> **CLA:** If A is delayed by 2 weeks: **All downstream critical activities delayed by at least 2 weeks** ✓\
+> **CLA:** K has predecessors G, H, I: **K must wait for the latest finishing one** ✓\
+> **CLA:** F (slack 1 wk) delayed by 3 wk: **Project finish extended by at least 2 weeks** ✓ *($27+3=30$ vs $28$)*\
+> **CLA:** L (Finish-to-Start on J, K); J on time, K delayed 4 wk: **Earliest L starts is after K finishes** ✓
 
-> *Why: C is on critical path A-C-G-H-J (slack 0), so the full delay passes to the finish.*
->
-> $19 + 2 = 21$
->
-> **Answer = Increases by 2 weeks** ✓
+**CLA Case — 4-Activity Network (A:3; B:2, C:4 follow A; D:3 follows B, C):**
 
-> **PYQ:** J depends on H and I. If I is delayed 3 weeks but has 7 weeks slack, impact?
-> - **No impact as long as the delay is within the slack** ✓
+> *Why: Forward pass max, backward pass min.*\
+> A:<br>• $[0,3]$<br>• B: $[3,5]$ *(LS 5, LF 7, slack 2)*<br>• C: $[3,7]$ *(slack 0)*<br>• D: $[7,10]$ *(slack 0)*\
+> • **Diagram = A → B → D and A → C → D** ✓<br>• **D: ES = 7, EF = 10** ✓<br>• **Slack of B = 2** ✓<br>• **CP = A → C → D (10 days)** ✓
 
-**PYQ (Network caselet):** A–3; B–4; C(A)–2; D(B)–5; E(C)–4; F(D)–3; G(C)–6; H(E)–2; I(E,F)–5; J(G,H,I)–3.
+**PYQ (15 Feb 2026) — 10-Activity Network (A:2; B:3,C:6,D:4 ← A; E:3,F:8 ← B; G:6 ← C,E; H:3 ← F,G; I:4 ← D; J:2 ← H,I):**
 
-| Act | t | ES | EF | LS | LF | **Slack** |
-|---|---|---|---|---|---|---|
-| A | 3 | 0 | 3 | 3 | 6 | **3** |
-| B | 4 | 0 | 4 | 0 | 4 | **0** |
-| C | 2 | 3 | 5 | 6 | 8 | **3** |
-| D | 5 | 4 | 9 | 4 | 9 | **0** |
-| E | 4 | 5 | 9 | 8 | 12 | **3** |
-| F | 3 | 9 | 12 | 9 | 12 | **0** |
-| G | 6 | 5 | 11 | 11 | 17 | **6** |
-| H | 2 | 9 | 11 | 15 | 17 | **6** |
-| I | 5 | 12 | 17 | 12 | 17 | **0** |
-| J | 3 | 17 | 20 | 17 | 20 | **0** |
+> *Why: Check all 4 paths.*\
+> • A–B–E–G–H–J = $2+3+3+6+3+2 = \mathbf{19}$<br>• A–C–G–H–J = $2+6+6+3+2 = \mathbf{19}$<br>• A–B–F–H–J = $\mathbf{18}$<br>• A–D–I–J = $\mathbf{12}$\
+> **Close monitoring = Both A→B→E→G→H→J AND A→C→G→H→J** ✓\
+> **C delayed 2 wk → Project duration increases by 2 weeks** ✓ *(C is critical, slack 0)*\
+> **I (slack 7 wk) delayed 3 wk → No impact (delay within slack)** ✓
 
-- Paths: **B-D-F-I-J = 20 (CP)**, A-C-E-I-J = 17, A-C-G-J = 14, A-C-E-H-J = 14. Project = **20 weeks**. Merge points: **I** (E, F) and **J** (G, H, I, final). Burst: C → E, G.
+**PYQ (21 Jun 2026) — 10-Activity Network (A:3, B:4; C:2 ← A; D:5 ← B; E:4,G:6 ← C; F:3 ← D; H:2 ← E; I:5 ← E,F; J:3 ← G,H,I):**
 
-> **PYQ:** Which activity is a merge point? (options F, E, G, I)
-> - **I** ✓ *(two predecessors E and F)*
->
-> **PYQ:** If D is completed early, which activity can begin earlier immediately?
-> - **F** ✓ *(D is F's only predecessor)*
->
-> **PYQ:** Which activity is the final merge point just before completion?
-> - **J** ✓ *(G, H, I converge)*
->
-> **PYQ:** If C is delayed by 2 weeks, which activities are directly affected first?
-> - **E and G** ✓ *(C's immediate successors; C has 3 weeks slack, so the project is not delayed)*
->
-> **PYQ:** Which activities have no predecessor?
-> - **A and B** ✓
->
-> **PYQ:** If F finishes early, the earliest likely benefit is:
-> - **I may start earlier** ✓ *(I also needs E, which finishes at week 9)*
->
-> **PYQ:** Which sequence is a valid path?
-> - **A → C → E → I → J** ✓ *(D follows B not A; E follows C not B; C follows A not B)*
+> • *Why: Paths — B–D–F–I–J = **20** (CP)*<br>• *A–C–E–I–J = 17*<br>• *A–C–G–J = 14*<br>• *A–C–E–H–J = 14.*\
+> **Merge point = I** ✓ | **D finishes early → F begins earlier immediately** ✓\
+> **Best single crash candidate = J** ✓ *(on CP and final merge point for all paths)*\
+> **Final merge point = J** ✓ | **C delayed 2 wk → E and G affected first** ✓\
+> **No predecessor = A and B** ✓ | **F finishes early → I may start earlier** *(if E is done)* ✓\
+> **Valid path = A → C → E → I → J** ✓
 
-**PYQ:** If the manager can crash only one activity to cut completion time most effectively (options B, G, J, F), best candidate?
+**Q:** In the A–M network (25 wk), H (normally 10 wk) starts at ES=2 but takes 13 wk. New project duration?
 
-> *Why: crash only critical activities; J is critical AND lies on every path, so its reduction is not capped by a parallel path becoming critical.*
->
-> $\text{CP} = B\text{-}D\text{-}F\text{-}I\text{-}J = 4+5+3+5+3 = 20$
->
-> $\text{G: slack 6 (not critical)}; \text{ B, F: critical but next path A-C-E-I-J} = 17 \text{ limits the gain to 3 weeks}$
->
-> **Answer = J** ✓
->
-> *(Never crash a slack activity like G: zero time saved.)*
-
-**CLA network caselet:** A–8; B(A)–3; C(A)–6; D(A)–4; E(B)–5; F(B)–4; G(C,E)–6; H(D)–6; I(F)–6; J(D)–4; K(G,H,I)–3; L(J,K)–3.
-
-**CLA:** Identify the critical path.
-
-> *Why: enumerate all paths, longest = critical.*
->
-> $A\text{-}B\text{-}E\text{-}G\text{-}K\text{-}L = 8+3+5+6+3+3 = 28$
->
-> $A\text{-}B\text{-}F\text{-}I\text{-}K\text{-}L = 27; \ A\text{-}C\text{-}G\text{-}K\text{-}L = 26; \ A\text{-}D\text{-}H\text{-}K\text{-}L = 24; \ A\text{-}D\text{-}J\text{-}L = 19$
->
-> **Answer = A → B → E → G → K → L (28 weeks)** ✓
->
-> *(Bank explanation prints A-D-J-L = 15; correct is 8+4+4+3 = 19. Key unaffected.)*
-
-> **CLA:** If A is delayed by 2 weeks:
-> - **All downstream activities on the critical path are delayed by at least 2 weeks** ✓
->
-> **CLA:** K has predecessors G, H, I. If any one is delayed:
-> - **K cannot start until all three finish; it waits for the latest-finishing one** ✓
-
-**CLA:** F is delayed by 3 weeks and has slack of only 1 week. Project finish?
-
-> *Why: slack absorbs 1 week; the excess passes through.*
->
-> $3 - 1 = 2 \text{ weeks late}; \ A\text{-}B\text{-}F\text{-}I\text{-}K\text{-}L = 27 + 3 = 30$
->
-> **Answer = Extended by at least 2 weeks** ✓
-
-> **CLA:** L has Finish-to-Start links with J and K. J on time, K delayed 4 weeks. Earliest L can start?
-> - **After K finishes** ✓
-
-**CLA mini-network:** A–3 (none); B(A)–2; C(A)–4; D(B,C)–3 (days).
-
-> **CLA:** Correct network diagram:
-> - **A → B → D and A → C → D** ✓ *(A branches to B and C, both merge into D)*
-
-**CLA:** Early start and early finish of D?
-
-> *Why: ES at a merge = max EF of predecessors.*
->
-> $EF_B = 3 + 2 = 5; \ EF_C = 3 + 4 = 7$
->
-> $ES_D = \max(5, 7) = 7; \ EF_D = 7 + 3 = 10$
->
-> **Answer = ES = 7, EF = 10** ✓
-
-**CLA:** Slack of B? Critical path?
-
-> $A\text{-}C\text{-}D = 3+4+3 = 10; \ A\text{-}B\text{-}D = 3+2+3 = 8$
->
-> $\text{Slack}_B = LS - ES = 5 - 3 = 2$
->
-> **Answer = Slack of B = 2 days; critical path = A → C → D** ✓
+> *Why: Compare delay vs H's slack of 2 weeks.*\
+> H ends at $2+13 = 15$ (was 12). I runs $15 \to 21$; M runs $21 \to 26$.\
+> **Answer = 26 weeks** ✓\
+> *(Trap: 28 adds all 3 late weeks, ignoring H's 2 weeks of slack.)*
 
 ---
 
-### Project Crashing: Time–Cost Trade-off
+### 2.9 Time–Cost Trade-offs & Crashing
 
-| Cost | Meaning | Behaviour as duration is shortened |
-|---|---|---|
-| **Direct cost** | Tied to activities: wages incl. **overtime / extra workforce**, equipment, material, **cost of accelerating** (air freight, specialists, rented machines) | **Rises** (curve slopes upward as duration falls) |
-| **Indirect cost** | **Overheads of keeping the project running**: site office, supervision, **utilities, PM staff salaries**, interest, insurance, depreciation, **opportunity cost** (late launch, penalties) | **Falls** (accumulates with duration) |
-| **Optimal duration** | Minimises **direct + indirect** | — |
-| **Crash time** | Shortest realistic duration; cannot go below it at any cost | — |
+- **Direct costs** (labour, overtime, extra equipment, air freight, specialists) **rise** as project duration shrinks.
+- **Indirect costs** (site office, utilities, supervision, mgmt salaries, interest, insurance, depreciation, opportunity cost/penalties) **fall** as project duration shrinks.
+- **Optimal duration:** minimum total cost (stop when cheapest crash > overhead saved/week).
 
-$$\text{Net gain of crashing 1 week} = \text{Indirect (overhead) saving per week} - \text{Crash cost of the cheapest way to cut every critical path by 1 week}$$
+**How to solve Crashing (5 steps):**
+1. List all paths (or run CPM) and find current **critical path(s)**.
+2. Only crash **critical** activities (if multiple CPs, **all** CPs must shrink by 1 week).
+3. Compare **shared** activity vs **separate** activities (pick the **cheapest** valid combo).
+4. Stop if crash cost **>** overhead saved/week.
+5. Update durations, re-list **all** paths (new CPs may appear), repeat.
 
-- **Crashing rules:**
-  - Crash **only critical-path activities**.
-  - Pick the **lowest crash cost per week**.
-  - When several critical paths exist, cut **each** by 1 unit (look for a shared activity).
-  - Recompute paths after every step.
-  - **Stop when crash cost > overhead saving** or activities hit crash time.
+**Crashing Example (A–M; overhead saved = Rs. 1,000/week):**
+*Crashable (min wk, Rs./wk): B (2, 700), C (5, 500), F (7, 500), H (8, 200), I (4, 700), J (10, 400), K (6, 500), L (2, 300). Cannot crash: A, D, E, G, M.*
 
-**Example (TJ):** network above (CP 25), crash costs per week: B 700 (to 2), C 500 (to 5), F 500 (to 7), H 200 (to 8), I 700 (to 4), J 400 (to 10), K 500 (to 6), L 300 (to 2); A, D, E, G, M cannot be crashed; overhead saving ₹1,000/week.
+| Step | Duration | Critical Path(s) | Cheapest Crash | Cost (Rs.) | Gain vs 1,000 | Updated Paths |
+|------|----------|------------------|----------------|------------|---------------|---------------|
+| 1 | 25 → **24** | ABCLM (25) | **L** (3→2) | 300 | **+700** | ABCLM **24**, JIM **24**, GHIM 23 |
+| 2 | 24 → **23** | ABCLM, JIM (24) | **C** (7→6) + **J** (13→12) | 500+400 = 900 | **+100** | ABCLM, GHIM, JIM **23** |
+| 3 | 23 → 22? | ABCLM, GHIM, JIM (23) | **C+H+J** *(cheaper than C+I = 1,200)* | 500+200+400 = 1,100 | **−100 (loss)** | **STOP at 23 wk** |
 
-| Step | Critical path(s) | Crash | Cost | Net gain | Duration |
-|---|---|---|---|---|---|
-| 1 | A-B-C-L-M (25) | **L** (cheapest of B, C, L) | 300 | **+700** | 24 |
-| 2 | A-B-C-L-M, J-I-M (24) | **C + J** | 900 | **+100** | 23 |
-| 3 | A-B-C-L-M, G-H-I-M, J-I-M (23) | C + J + H | 1,100 | **−100 → stop** | — |
+**Q:** Net saving from crashing the A–M project from 25 weeks to optimal duration?
 
-- **Optimal duration = 23 weeks** (total saving ₹800).
+> *Why: Sum positive net gains across steps until crash cost exceeds Rs. 1,000/wk.*\
+> Step 1: $1,000 - 300 = +700$. Step 2: $1,000 - 900 = +100$. Step 3: $-100$ (stop).\
+> **Answer = Rs. 800 (at 23 weeks)** ✓\
+> *(Trap: stopping at 24 wk gives 700; crashing one more week cuts profit to 700.)*
 
-> **CLA:** Electricity for a project administration office is a:
+> **CLA:** In a 20-week network, activity E crashed 4→3 weeks. Effect?
+> - **Duration drops 20→19 weeks, with two critical paths: A–C–E–I–J and B–D–H–J** ✓
+>
+> **CLA:** Which strategy most effectively reduces overall project duration?
+> - **Crashing activities on the critical path (e.g., A, C, or E)** ✓
+>
+> **CLA:** Why focus only on critical-path activities when crashing?
+> - **Only critical-path activities determine total duration and influence indirect cost savings** ✓
+>
+> **CLA:** What cost is electricity for an ongoing project admin office?
 > - **Indirect cost** ✓
 >
-> **CLA:** Why does the direct cost curve slope upward when a project is crashed?
+> **CLA:** Why does the direct cost curve slope upward when crashing?
 > - **Need for additional resources or overtime pay** ✓
->
-> **CLA:** Why crash only critical-path activities, not those with slack?
-> - **Only critical-path activities determine project duration and therefore indirect-cost savings** ✓
 
-**CLA crashing data:** A 3 → 2 days (cost 400); B(A) 2 → 1 (350); C(A) 4 → 2 (800); D(B,C) 3 → 2 (450). Normal CP A-C-D = 10, A-B-D = 8.
+**CLA:** Activity A crashed 6→5 weeks adds Rs. 5,000 direct cost, shortens project by 1 week; overhead = Rs. 6,000/week. Impact on total cost?
 
-**CLA:** Project time saved if only A is crashed by 1 day? If only B is crashed by 1 day?
+> *Why: Compare indirect saving vs added direct cost.*\
+> Net $= 6,000 - 5,000 = +1,000$ saving.\
+> **Total cost decreases (net saving Rs. 1,000)** ✓
 
-> *Why: A lies on every path (incl. the critical one); B lies only on the non-critical path with 2 days slack.*
->
-> $\text{Crash A: } A\text{-}C\text{-}D = 2+4+3 = 9 \Rightarrow 1 \text{ day saved}$
->
-> $\text{Crash B: } A\text{-}B\text{-}D = 3+1+3 = 7, \text{ CP still } 10 \Rightarrow 0$
->
-> **Answer = A: 1 day; B: zero days** ✓
+**CLA:**<br>• Network A:3 (min 2, 400), B:2 (min 1, 350), C:4 (min 2, 800), D:3 (min 2, 450)<br>• B,C ← A<br>• D ← B,C. Project time saved if crashing only (a) A by 1 day, (b) B by 1 day?
 
-**CLA network caselet (crash limit in brackets; NA = cannot be crashed):** A–6 (crash 5); B–4 (3); C(A)–5 (NA); D(B)–3 (NA); E(C)–4 (2); F(D)–4 (2); G(C)–4 (3); H(D)–9 (6); I(E,F)–2 (NA); J(G,H,I)–3 (2). Paths: **A-C-E-I-J = 20 (CP)**, B-D-H-J = 19, A-C-G-J = 18, B-D-F-I-J = 16.
+> *Why: CP is A–C–D (10 d); A–B–D is 8 d (B has 2 d slack).*\
+> (a) **A by 1 day → 1 day saved** *(10 → 9)* ✓\
+> (b) **B by 1 day → 0 days saved** *(non-critical)* ✓
 
-**CLA:** Activity E is crashed by exactly 1 week (4 → 3). Effect on the schedule?
+---
 
-> *Why: recompute paths through E, then compare with the next-longest path.*
->
-> $A\text{-}C\text{-}E\text{-}I\text{-}J = 6+5+3+2+3 = 19$
->
-> $B\text{-}D\text{-}H\text{-}J = 4+3+9+3 = 19$
->
-> **Answer = Duration falls by 1 week (20 → 19) with two critical paths: A–C–E–I–J and B–D–H–J** ✓
+## Quick Reference: Module 2
 
-**CLA:** F is delayed by exactly 2 weeks. Effect on project duration?
+| Situation | Action / Rule |
+|-----------|---------------|
+| Output/input up, orders flat | **Productivity paradox** — check *useful output* & value stream |
+| Adding safety stock | • **Pouring water** — hides problems<br>• **NOT** lean |
+| Rework step in process map | Tag **Adding Cost (AC)**, never Adding Value |
+| Perfect process speed : sales | **1** |
+| Forward pass / Backward pass | **Max** of predecessors' EF / **Min** of successors' LS |
+| Activity delayed beyond slack | Project delay = delay − slack |
+| Multiple critical paths | • Crash **all** CPs each week<br>• Compare shared vs separate options |
+| Crash cost > overhead saved | **STOP** crashing |
 
-> $\text{Slack}_F = 20 - (4+3+4+2+3) = 20 - 16 = 4 \geq 2$
->
-> **Answer = Project duration remains unchanged** ✓
+### Sounds right, but wrong
 
-> **CLA:** Which strategy most effectively reduces project duration here?
-> - **Crashing critical-path activities such as A, C or E** ✓
+| Tempting Mistake | Correct Rule |
+|------------------|--------------|
+| Higher output ÷ input = higher productivity | Only **useful output** (order-winning) counts |
+| Add inventory to protect against breakdowns | • Adding stock = **pouring water**<br>• JIT removes stock to expose rocks |
+| Personal tool container is Kanban | • Tool organisation is **5S**<br>• Kanban uses cards/containers to **pull** WIP |
+| Rework is value-adding because it fixes a part | • Rework is **Adding Cost (AC)**<br>• Customer won't pay for fixing mistakes |
+| Improvement stops at the shop floor | • That's **end-of-the-road syndrome**<br>• Expand to offices, supply chain, mindset |
+| Crash the cheapest activity in the network | • Crash only on the **critical path**<br>• Non-critical crashing saves **0 days** |
+| Slack belongs privately to each activity | Slack is **shared** along a path (if E uses 2 of 3, F has 1 left) |
+| Pick shared activity automatically with 2+ CPs | Always compare cost: **I = 700** vs **H + J = 600** (separate wins!) |
 
-**CLA:** A is crashed 6 → 5 weeks for ₹5,000 extra direct cost, cutting duration by 1 week; overheads ₹6,000/week. Impact on total cost?
+## Key Decision Rules Summary
 
-> *Why: compare indirect saving with added direct cost.*
->
-> $\text{Net} = 6{,}000 - 5{,}000 = +1{,}000$
->
-> **Answer = Total cost decreases because indirect savings (₹6,000) exceed added direct cost (₹5,000)** ✓
+| Rule | Detail |
+|------|--------|
+| **Customer defines value** | • VA = customer willing to pay<br>• NNVA = keep only until process control replaces it |
+| **Lower water, break rocks** | JIT (expose) + TQM (solve) must operate together with top-mgmt mandate |
+| **Low-hanging fruit first** | Prioritise quick wins needing minimal approval and no system redesign |
+| **CPM pass rule** | • Forward = **max EF**<br>• Backward = **min LS**<br>• CP = zero slack = longest path |
+| **Crashing rule (C-C-S)** | **C**ritical paths only → **C**heapest combo, 1 wk at a time → **S**top when cost > overhead |
 
 ---
 
@@ -1041,334 +794,315 @@ $$\text{Net gain of crashing 1 week} = \text{Indirect (overhead) saving per week
 
 ---
 
-### Supply Chain Components and Flows (Mother Dairy)
+### 3.1 Supply Chain Components & Dual Flows
 
-| Component | Mother Dairy example | SCM issues to address |
-|---|---|---|
-| **In-bound supply chain** (procurement) | Milk from **hundreds of cooperatives** in North Indian states → Patparganj plant | **Supplier development, strategic sourcing**, supply management |
-| **In-house supply chain** (manufacturing) | Homogenise, pasteurise; toned/double-toned/full-cream milk, **30+ ice-cream flavours**; 6,50,000 litres/day | **Master scheduling, MRP**, layout, materials handling |
-| **Out-bound supply chain** (distribution) | **~100 tankers → 600+ booths**, 200 manual containers, 400+ delivery agents, **850 retail shops** | **Warehousing, distribution & channel management** |
+A **supply chain** links all entities that source, transform, and deliver goods or services to the end customer.
 
-- **Information flow** starts at the **customer** and moves **upstream** (retailers → distributors → sales → planning → purchasing → suppliers).
-- **Material flow** starts at **suppliers** and moves **downstream** to the customer.
-- **Upstream** = towards raw-material suppliers; **downstream** = towards the ultimate customer.
-- **Supply chain structure** = entities involved, **relative positioning**, roles & responsibilities; determines nature and quantum of information/material flows. Illustration: **5 layers** (suppliers → factory → factory warehouse → distributors → retailers → customers), each adds review/transmit/transit delays (e.g., **26 days manufacturing**) → **lead time** in fulfilling orders.
-- Electronic marketplaces are **cutting layers**; retail chains complain of **excess pipeline inventory** and demand-management difficulty → both linked to structure.
+- **Information flow = UPSTREAM** (Customer → Retailer → Distributor → Sales/Planning → Purchasing → Suppliers).
+- **Material flow = DOWNSTREAM** (Suppliers → Stores → Factory → Warehouse → Distributors → Retailers → Customer).
+- **Position rule:**
+  - **Downstream** = closer to customer
+  - **Upstream** = closer to supplier
 
-> **CLA:** In a typical manufacturing supply chain, information flow usually starts at the:
+| Component | Core Decisions | Mother Dairy (650,000 L/day) | Hospital Example |
+|-----------|----------------|------------------------------|------------------|
+| **Inbound (Procurement)** | Supplier development, strategic sourcing, supply mgmt (multi-tier suppliers) | Raw milk from hundreds of cooperatives → Patparganj plant (East Delhi) | Medicines, equipment, consumables |
+| **In-house (Manufacturing)** | Master scheduling, **MRP**, layout, capacity, material handling | • Homogenising, pasteurising<br>• Milk packs (½ & 1 L), 30+ ice cream flavours | OTs, diagnostics, inpatient care |
+| **Outbound (Distribution)** | Warehousing, distribution, channel mgmt, **3PL / 4PL** *(skipped in turnkey)* | • ~100 tankers → 600 booths<br>• 200 loose-milk units<br>• 400+ agents<br>• 850 shops | Multi-city clinics & service network |
+
+> **CLA:** In a typical manufacturing supply chain, where does the flow of information usually start?
 > - **Customer** ✓
 >
-> **CLA:** Three main components of a supply chain:
-> - **Procurement (in-bound), Manufacturing (in-house), Distribution (out-bound)** ✓
+> **CLA:** Which correctly represents the three main components of a supply chain?
+> - **Procurement (In-Bound), Manufacturing (In-House), Distribution (Out-Bound)** ✓
 >
-> **CLA:** Activity typically associated with out-bound SCM:
-> - **Distribution** ✓ *(supplier development = in-bound; layout planning = in-house)*
+> **CLA:** Which activity is typically associated with Out-Bound Supply Chain management?
+> - **Distribution** ✓\
+> *(Trap: supplier development is Inbound; capacity layout is In-house.)*
 >
-> **CLA:** "A distributor is upstream compared to a factory."
-> - **False** ✓ *(distributor is downstream)*
+> **CLA:** A distributor in a supply chain is in an upstream position compared to a Factory.
+> - **False** ✓ *(The distributor sits closer to the customer, so it is **downstream**.)*
 >
-> **CLA:** Correct statement on flows:
-> - **Material flows downstream, information flows upstream** ✓
+> **CLA:** In supply chain terminology, which direction do material and information flow?
+> - **Material flows downstream, and information flows upstream** ✓
 
 ---
 
-### Bullwhip Effect
+### 3.2 Supply Chain Structure & Bullwhip Effect
 
-- **Definition:** **amplification of demand (order) fluctuations as they move upstream** in the supply chain.
-- **Beer game:** customer orders rise **4 → 8** crates/week; retailer peaks at **20**, wholesaler **45**, factory **67–68**; backlog peaks in different weeks (16 vs 17).
+**Supply chain structure** sets the entities, positions, roles, and resulting delays. In a **5-layer chain** *(RM supplier → factory → factory warehouse → distributor → retailer)*, every layer adds **information lag** (total 24 d: 7+2, 5+2, 1, 5+2) and **material lag** (total 46 d: 3+2, 1+26+1, 2+1+5, 1+1+2, 1).
 
-| Key observations | Causes (the more…, each layer…) | Methods to reduce |
-|---|---|---|
-| Downstream demand gets **amplified** upstream | More **layers** | **Minimise layers**: **3PL / 4PL**, **electronic markets / internet direct channels** |
-| **All levels** go through it (varying magnitudes) | More **delay** (information + transit) | **Cut delays**: lead-time reduction, **lower fixed ordering cost** (less batching) |
-| **Farther from end demand → greater amplitude** | Higher **rate of change** of demand | **Improve demand intelligence** (reduces rate of change) |
-| **Phase lag** between layers | Each layer **updates its own forecast**; orders at **different times** | Better forecast updates: **POS data, EDI, internet**; **share sales, capacity, inventory data** |
-| Demand mixed with **noise** | **Price fluctuations (promotions)**; **rationing of supply** (shortage gaming) | Better **demand planning**; **everyday low pricing (EDLP)** avoids surges |
+**Bullwhip effect:** small swings in end-customer demand amplify into huge order swings upstream.
 
-- **Immediate consequence:** **more inventory in the chain**.
+- **Beer Game (24 weeks):** End customer jumps **4 → 8** crates (Wk 5) → Retailer **~20** → Wholesaler **~45** → Factory to RM supplier **~67–68**.
+- **5 observations:**
+  1. Downstream demand **amplifies** upstream
+  2. Every layer is hit
+  3. Farther from customer = bigger amplitude
+  4. **Phase lag** (peaks occur in different weeks, e.g., Wk 16 vs Wk 17)
+  5. True demand gets mixed with **noise**
+- **Immediate consequence:** excess **inventory** (and skewed backlogs) across the chain.
 
-> **CLA:** The bullwhip effect refers to: *(asked twice)*
-> - **Increasing amplification of order/demand variations as they move upstream** ✓
+| Cause of Bullwhip | Remedy |
+|-------------------|--------|
+| **Too many layers** | • **3PL / 4PL** logistics<br>• Electronic markets / direct online channels |
+| **Lead-time delays & fixed ordering cost** *(batching)* | Cut lead times and lower fixed ordering costs |
+| **Independent forecasts & asynchronous ordering** | • Share **POS** data, **EDI**, sales/capacity/inventory data<br>• Centralised demand planning |
+| **Price fluctuations & promotions** | **Everyday low pricing (EDLP)** |
+| **Supply rationing** *(inflated orders)* | Transparent demand & allocation intelligence |
+
+> **CLA:** The Bullwhip Effect in supply chain management refers to:
+> - **Amplification of demand/order fluctuations as they move upstream in the supply chain** ✓
 >
-> **CLA:** Which is NOT a cause of the bullwhip effect?
-> - **Improved information sharing between supply chain partners** ✓ *(supply rationing, price fluctuations, forecasting errors ARE causes)*
->
-> **CLA:** Which is NOT a primary cause of the bullwhip effect?
-> - **Centralised forecasting and synchronised ordering across all layers** ✓
+> **CLA:** Which is **NOT** a cause of the Bullwhip Effect?
+> - **Improved information sharing / centralized forecasting and synchronized ordering across all layers** ✓\
+> *(Trap: supply rationing, price fluctuations, forecast errors, multiple layers, and delays all **cause** it.)*
 >
 > **CLA:** How can one reduce the bullwhip effect?
-> - **Collect point-of-sale data and share it with all parties** ✓
+> - **Collect point-of-sale (POS) data and share it with all parties in the supply chain** ✓\
+> *(Trap: price discounts **worsen** bullwhip via forward buying.)*
 >
-> **CLA:** Immediate consequence of bullwhip effect:
+> **CLA:** What is the immediate consequence of the Bullwhip effect?
 > - **More inventory in the chain** ✓
 
 ---
 
-### Types of Inventory
+### 3.3 Inventory Types, Decisions & Costs
 
-| Type | Driver | Purpose |
-|---|---|---|
-| **Seasonal** | External: demand fluctuations | **Absorb seasonality** in demand |
-| **Hedging** | External: **price fluctuations** | Hedge against international price swings, ensure availability at reasonable prices |
-| **Decoupling** | Internal: design | Split production into stages with inventory between them → **reduces complexity of production control** |
-| **Cyclic** | Internal: ordering patterns / operational policy | **Periodic replenishment** in lots of size Q (linked to "how much") |
-| **Pipeline** | Internal: **lead time** | Exists due to **lead time** in getting material (linked to "when") |
-| **Safety stock** | Uncertainty | Absorb fluctuations from **uncertain demand, supply quantity and lead time** |
+*Product profile:* innovative goods (e.g., iPhone 6, gaming laptop) vs functional goods (groceries, screwdriver set) require different supply chains.
 
-> **CLA:** Inventory used to address price fluctuations:
+| Inventory Type | Driver | Role / Example | Operational Focus? |
+|----------------|--------|-----------------------|--------------------|
+| **Seasonal** | External — demand peaks | Absorbs predictable demand surges | No |
+| **Hedging** | External — price swings | Protects against price rises (e.g., crude/aviation fuel) | No |
+| **Decoupling** | Internal — system design | Buffers between split stages (e.g., 10-stage line → 3 stages) | No |
+| **Cyclic** | Internal — ordering policy | Arises from batch/lot size $Q$ | **Yes** |
+| **Pipeline** *(in-transit)* | Internal — **lead time** | Stock moving through process (e.g., 2+3+1+1 = **7 days**) | **Yes** |
+| **Safety stock** | Internal — **uncertainty** | Cushion for demand, supply qty, lead-time, or quality risk | **Yes** |
+
+- **2 core inventory decisions:**
+  1. **How much?** → **Order Quantity ($Q$)**
+  2. **When?** → **Reorder Point (ROP)**
+- **3 inventory costs:**
+  - **Ordering ($S$):** finding/selecting suppliers, negotiating price/terms, placing & tracking orders, receiving, quality certification, stocking up.
+  - **Holding / Carrying ($H$):** interest on locked-up capital, storage (rent, insurance), obsolescence/damage, manpower/infra.
+  - **Shortage:** disruption, lost productivity, **lost goodwill / cancelled orders** *(hardest to measure directly)*.
+
+> **CLA:** If an organisation acquires a firm that supplies raw material, which cost reduces?
+> - **Ordering cost** ✓ *(Stock still must be stored, so carrying cost remains.)*
+>
+> **CLA:** The type of inventory used to address price fluctuations is:
 > - **Hedging inventory** ✓
 >
-> **CLA:** Inventory that exists due to lead time in business processes:
+> **CLA:** Inventory held due to lead time in business processes is called:
 > - **Pipeline inventory** ✓
-
----
-
-### Inventory Planning Decisions and Costs
-
-| Decision | Name |
-|---|---|
-| **How much to order?** | **Order quantity (Q)** |
-| **When to order?** | **Reorder point (ROP)** |
-
-| Cost | Includes | Behaviour |
-|---|---|---|
-| **Ordering cost (S)** | Finding suppliers, **negotiating**, price/payment/delivery terms, placing & monitoring order, receiving, quality certification, stocking; related manpower | Per order; total **falls** as Q rises |
-| **Carrying / holding cost (H)** | **Interest on locked-up capital**, storage (rent, insurance), **obsolescence, damage**; related manpower | Per unit per year; total **rises** as Q rises; often given as **% of unit cost** |
-| **Shortage cost** | Disruptions, productivity loss, **loss of goodwill** | Important but **hard to measure** |
-
-- **Objective:** minimise **ordering + holding** cost.
-
-> **CLA:** "How much" and "when" decisions aim to minimise:
+>
+> **CLA:** Inventory planning decisions (how much & when) aim to minimize which cost pair?
 > - **Ordering cost and holding cost** ✓
->
-> **CLA:** If an organisation acquires the firm supplying its raw material, which cost reduces?
-> - **Ordering cost** ✓ *(searching, negotiating, placing orders disappear; stock still must be carried)*
 
 ---
 
-### EOQ Model (Buy Strategy)
+### 3.4 Economic Order Quantity (EOQ) — Buy Model
 
-$$\text{No. of orders per year} = \frac{D}{Q} \qquad \text{Annual ordering cost} = \frac{D}{Q} \times S$$
+Assumes constant known demand, **instantaneous replenishment**, and no shortages.
 
-$$\text{Average inventory} = \frac{Q + 0}{2} = \frac{Q}{2} \qquad \text{Annual holding cost} = \frac{Q}{2} \times H$$
+$$\text{EOQ } (Q^*) = \sqrt{\frac{2DS}{H}} \qquad \text{Avg Inventory} = \frac{Q}{2} \qquad \text{ROP} = d \times L$$
 
-$$TAC = \frac{D}{Q} S + \frac{Q}{2} H + D \times C_s$$
+$$\text{TAC} = \frac{D}{Q}S + \frac{Q}{2}H + D \cdot C_s \qquad \text{Orders/yr} = \frac{D}{Q} \qquad \text{Order Interval} = \frac{\text{Working Days}}{D/Q} = \frac{Q}{d}$$
 
-$$Q_{EOQ} = \sqrt{\frac{2DS}{H}} \qquad \text{Reorder point } ROP = d \times L \qquad \text{Time between orders} = \frac{Q}{d}$$
+• *Symbols:* $D$ = annual demand (units/yr) $= d \times \text{working days/yr}$<br>• $d$ = daily demand<br>• $S$ = ordering cost (Rs./order)<br>• $H$ = annual holding cost (Rs./unit/yr; if %, $H = i \times C_s$)<br>• $C_s$ = unit purchase price<br>• $L$ = lead time (days).
 
-| Symbol | Meaning |
-|---|---|
-| $D$ | **Annual** demand (units/year) – must match the time unit of $H$ |
-| $S$ | Ordering cost per order (₹/order) – includes any **per-trip transport** cost |
-| $H$ | Holding cost per unit per year (= % × unit cost if given as a %) |
-| $C_s$ | Unit purchase cost (independent of Q in basic model) |
-| $d$ | Daily demand = $D$ / working days |
-| $L$ | Lead time (days) |
+**How to solve EOQ (5 steps):**
+1. Convert daily demand $d$ to **annual demand** $D$ using the **stated** working days (365, 320, or 300).
+2. Convert % holding cost into currency/unit/year ($H = i \times C_s$)<br>Otherwise ignore $C_s$ in EOQ.
+3. Compute $Q^* = \sqrt{2DS/H}$.
+4. **Self-check:** Annual ordering cost $(D/Q)S$ **must equal** annual holding cost $(Q/2)H$.
+5. Compute interval ($Q/d$ days), average inventory ($Q/2$), or ROP ($d \times L$) as asked.
 
-| EOQ properties | Detail |
-|---|---|
-| **At EOQ** | **Annual ordering cost = annual holding cost** |
-| **Cost curve** | **Boat shape with flat bottom** → model is **robust**; parameters need not be estimated very accurately |
-| **D ↑** | EOQ ↑ |
-| **S ↑** | EOQ ↑ (fewer, bulkier orders) |
-| **H ↑** | **EOQ ↓** (demand unaffected) |
-| **ROP** | Same daily demand → **longer lead time = higher ROP** |
+- **Key properties:**
+  - **Boat-shaped (flat-bottom)** total cost curve → model is **robust** to small errors
+  - Sensitivity: $D\uparrow \Rightarrow Q^*\uparrow$
+  - $S\uparrow \Rightarrow Q^*\uparrow$
+  - $H\uparrow \Rightarrow Q^*\downarrow$
+- **Worked check:** $D = 10,000$, $S = \text{USD } 200$, $C_s = \text{USD } 400$, $H = 16\% \times 400 = \text{USD } 64$, 320 days → $Q^* = \mathbf{250}$, 40 orders/yr, every **8 days**, ordering = holding = **USD 8,000**, total plan = **USD 16,000**.
 
-- **Example:** D = 10,000; S = 200; unit cost 400; H = 16% × 400 = **64**. EOQ = √(2 × 10,000 × 200 / 64) = **250**; orders = **40**; 320 working days → **order every 8 days**; ordering 8,000 + holding 125 × 64 = 8,000 → **total 16,000**.
+> **CLA:** In EOQ, when unit holding/carrying cost ($H$) increases, what happens to EOQ?
+> - **EOQ decreases** ✓ *(Demand is unaffected; $H$ is in the denominator.)*
 
-> **CLA:** In the EOQ model, when the unit cost of carrying inventory increases: *(asked twice)*
-> - **EOQ decreases** ✓
+**Q:** Distributor has $D = 10,000$/yr, $S = \text{USD } 200$, unit cost USD 400, $H = 16\%$ of cost (USD 64/unit/yr), 320 working days. Find EOQ and time between orders.
 
-**CLA:** Annual demand 40,000 units at ₹450 each; ordering cost ₹600; carrying cost ₹100/unit/yr. Optimal order quantity?
+> *Why: Apply EOQ formula, then divide working days by orders/year.*\
+> $\text{EOQ} = \sqrt{\dfrac{2 \times 10,000 \times 200}{64}} = \sqrt{62,500} = 250\text{ units}$\
+> $\text{Orders/yr} = 10,000 / 250 = 40 \Rightarrow 320 / 40 = 8\text{ working days}$\
+> **Answer = 250 units; every 8 working days** ✓\
+> *(Trap: 40 is orders/year, NOT days between orders.)*
 
-> *Why: EOQ balances ordering and holding; unit price does not enter.*
->
-> $Q = \sqrt{\frac{2 \times 40{,}000 \times 600}{100}} = \sqrt{4{,}80{,}000} = 692.8$
->
+**CLA:** $d = 200$/day, $L = 2$ days, 25 working days/month, $S = \text{Rs. } 300$, $H = \text{Rs. } 150$/unit/yr. Find order frequency.
+
+> *Why: Convert daily demand to annual demand first, then find cycle time $Q/d$.*\
+> $D = 200 \times 25 \times 12 = 60,000\text{ units/yr}$\
+> $\text{EOQ} = \sqrt{\dfrac{2 \times 60,000 \times 300}{150}} = \sqrt{240,000} \approx 489.9\text{ units}$\
+> $\text{Interval} = 489.9 / 200 \approx 2.45\text{ working days}$\
+> **Answer = Every 2.45 working days** ✓ *(Lead time 2 d is a distractor.)*
+
+**CLA:** Annual demand = 40,000 units, unit cost = Rs. 450, $S = \text{Rs. } 600$, $H = \text{Rs. } 100$/unit/yr. Find EOQ.
+
+> *Why: Unit cost Rs. 450 is irrelevant because $H$ is already in Rs./unit/yr.*\
+> $\text{EOQ} = \sqrt{\dfrac{2 \times 40,000 \times 600}{100}} = \sqrt{480,000} \approx 692.82$\
 > **Answer = 693 units** ✓
 
-**CLA:** Daily demand 200 units, lead time 2 days, 25 working days/month; ordering cost ₹300; carrying cost ₹150/unit/yr. How frequently should orders be placed?
+**CLA:** Excel Toys uses 4 t/day of HDPE, 250 days/yr, Rs. 2,000/t, $S = \text{Rs. } 2,000$/order, $H = \text{Rs. } 400$/t/yr. Find (a) annual holding cost at EOQ, and (b) new EOQ if $S$ drops 20%.
 
-> *Why: annualise demand (H is annual), find EOQ, then divide by daily demand.*
+> *Why: Compute $D = 4 \times 250 = 1,000$ t/yr.*\
+> (a) $\text{EOQ} = \sqrt{\dfrac{2 \times 1,000 \times 2,000}{400}} = 100\text{ t} \Rightarrow \text{Holding} = \dfrac{100}{2} \times 400 = \mathbf{\text{Rs. } 20,000}$ ✓\
+> (b) New $S = 2,000 \times 0.8 = \text{Rs. } 1,600 \Rightarrow \text{EOQ} = \sqrt{\dfrac{2 \times 1,000 \times 1,600}{400}} = \sqrt{8,000} = \mathbf{89.44\text{ tonnes}}$ ✓
+
+**PYQ (21 Jun 2026) — Bakery Flour Case:** $d = 80$ kg/day, 365 days/yr, $H = \text{Rs. } 4$/kg/yr. **S1:** Rs. 20/kg, $S = \text{Rs. } 144$ (transport), $L = 4$ d. **S2:** Rs. 19/kg, $S = \text{Rs. } 100$ (staff time; free delivery), $L = 7$ d.
+
+> **PYQ:** Compared with S1, S2 is: **Lower-cost, longer lead-time supplier** ✓ *(Rs. 19 vs 20; 7 d vs 4 d)*
 >
-> $D = 200 \times 25 \times 12 = 60{,}000$
->
-> $Q = \sqrt{\frac{2 \times 60{,}000 \times 300}{150}} = \sqrt{2{,}40{,}000} = 489.9$
->
-> $Q / d = 489.9 / 200 = 2.45$
->
-> **Answer = Every 2.45 working days** ✓
->
-> *(Lead time affects WHEN (ROP = 400), not how often.)*
-
-**CLA:** Excel Toys: 4 t/day, 250 days/yr, ₹2,000/t, ordering ₹2,000/order, carrying ₹400/t/yr. Total annual holding cost of the EOQ plan?
-
-> $D = 4 \times 250 = 1{,}000 \text{ t}$
->
-> $Q = \sqrt{\frac{2 \times 1{,}000 \times 2{,}000}{400}} = \sqrt{10{,}000} = 100 \text{ t}$
->
-> $\text{Holding} = \frac{100}{2} \times 400 = 20{,}000$
->
-> **Answer = ₹20,000** ✓
->
-> *(Check: ordering = 10 × 2,000 = 20,000 = holding.)*
-
-**CLA:** Excel Toys reduces ordering cost by 20%. New EOQ?
-
-> $S = 0.8 \times 2{,}000 = 1{,}600$
->
-> $Q = \sqrt{\frac{2 \times 1{,}000 \times 1{,}600}{400}} = \sqrt{8{,}000} = 89.44$
->
-> **Answer = 89.44 tonnes** ✓
-
-**How to solve this problem type (two-supplier EOQ / ROP caselet):**
-
-1. **Compare suppliers:** unit price and lead time only. e.g. S2 = **lower price, longer lead time** → "lower-cost, longer lead-time supplier".
-2. **Annual demand:** $D = d \times 365$ (use the days given; 100 × 365 = 36,500; 80 × 365 = 29,200).
-3. **Ordering cost S per supplier** = every cost incurred **once per order**: vehicle trip / transport per order for S1, staff visit / staff time per order for S2. "Phone call free" or "no order-processing charge" does **not** make S = 0. $H$ = holding cost per kg per **year** (same for both).
-4. **EOQ:** $Q = \sqrt{2DS/H}$ for each supplier. Unit price does **not** enter EOQ.
-5. **Average (cycle) inventory** $= Q/2$; orders per year $= D/Q$.
-6. **Reorder point:** $ROP = d \times L$ → same $d$, so the **longer lead-time supplier has the higher ROP**. Reason = longer lead time, not price or order size.
-7. **Which supplier is cheaper overall (if asked):** $TAC = D \times C + \sqrt{2DSH}$ (purchase cost + ordering + holding at EOQ); the price gap usually dominates.
-
-**PYQ (Caselet): Restaurant rice** – 100 kg/day, 365 days; holding ₹2/kg/yr. **S1:** ₹10/kg, phone order free but **vehicle trip ₹100 per order**, lead time **5 days**. **S2:** ₹9.50/kg, staff visit **₹81 per order**, free delivery, lead time **8 days**.
-
-> **PYQ:** Compared to S1, S2 is:
-> - **A lower-cost, longer lead-time supplier** ✓
-
-**PYQ:** Annual demand for rice?
-
-> $D = 100 \times 365 = 36{,}500$
->
-> **Answer = 36,500 kg** ✓
-
-**PYQ:** Order quantity that minimises total annual inventory cost from S1?
-
-> *Why: the ₹100 vehicle trip is incurred per order, so it is the ordering cost S.*
->
-> $Q = \sqrt{\frac{2 \times 36{,}500 \times 100}{2}} = \sqrt{36{,}50{,}000} = 1{,}910.5$
->
-> **Answer = 1,910 kg** ✓
->
-> *(Taking S = 0 because "the phone call is free" is the trap.)*
-
-**PYQ:** Order quantity that minimises total annual inventory cost from S2?
-
-> $Q = \sqrt{\frac{2 \times 36{,}500 \times 81}{2}} = \sqrt{29{,}56{,}500} = 1{,}719.4$
->
-> **Answer = 1,720 kg** ✓
-
-**PYQ:** For which supplier will the reorder point be higher, and why?
-
-> *Why: ROP = daily demand × lead time; demand is the same.*
->
-> $ROP_{S1} = 100 \times 5 = 500 \text{ kg}; \ ROP_{S2} = 100 \times 8 = 800 \text{ kg}$
->
-> **Answer = Supplier S2, because longer lead time requires more inventory to cover demand** ✓
->
-> *(Follow-up if asked: TAC S1 = 3,65,000 + √(2 × 36,500 × 100 × 2) ≈ ₹3,68,821; TAC S2 = 3,46,750 + √(2 × 36,500 × 81 × 2) ≈ ₹3,50,189 → S2 cheaper.)*
-
-**PYQ (Caselet): Bakery flour** – 80 kg/day, 365 days; holding ₹4/kg/yr. **S1:** ₹20/kg, no order-processing charge but **transport ₹144 per order/trip**, lead time **4 days**. **S2:** ₹19/kg, free delivery, staff time **₹100 per order**, lead time **7 days**.
-
-> **PYQ:** Compared with S1, S2 is:
-> - **Lower-cost, longer lead-time supplier** ✓
-
-**PYQ:** Annual demand for flour?
-
-> $D = 80 \times 365 = 29{,}200$
->
-> **Answer = 29,200 kg** ✓
-
-**PYQ:** EOQ from S1?
-
-> $Q = \sqrt{\frac{2 \times 29{,}200 \times 144}{4}} = \sqrt{21{,}02{,}400} = 1{,}450$
->
-> **Answer = 1,450 kg** ✓
-
-**PYQ:** If the bakery buys from S2 at EOQ, average inventory is:
-
-> *Why: average cycle inventory in EOQ = Q/2.*
->
-> $Q_{S2} = \sqrt{\frac{2 \times 29{,}200 \times 100}{4}} = \sqrt{14{,}60{,}000} = 1{,}208.3$
->
-> $Q/2 = 604.2$
->
-> **Answer = 604 kg** ✓
->
-> *(1,208 is the EOQ itself, not the average.)*
-
-**PYQ:** Which supplier has the higher reorder point, and why?
-
-> $ROP_{S1} = 80 \times 4 = 320 \text{ kg}; \ ROP_{S2} = 80 \times 7 = 560 \text{ kg}$
->
-> **Answer = S2, because lead time is longer** ✓
+> *Why: Annualise demand, then apply EOQ, avg inventory = $Q/2$, and ROP = $d \times L$.*\
+> $D = 80 \times 365 = \mathbf{29,200\text{ kg}}$ ✓\
+> $\text{EOQ}_{S1} = \sqrt{\dfrac{2 \times 29,200 \times 144}{4}} = \sqrt{2,102,400} \approx \mathbf{1,450\text{ kg}}$ ✓\
+> $\text{EOQ}_{S2} = \sqrt{\dfrac{2 \times 29,200 \times 100}{4}} = \sqrt{1,460,000} \approx 1,208.3\text{ kg} \Rightarrow \text{Avg inv}_{S2} = \dfrac{1,208.3}{2} \approx \mathbf{604\text{ kg}}$ ✓\
+> $\text{ROP}_{S1} = 80 \times 4 = 320\text{ kg}$; $\text{ROP}_{S2} = 80 \times 7 = 560\text{ kg}$ → **S2, because lead time is longer** ✓\
+> *(Trap: forgetting $1/2$ for average inventory gives 1,208 kg instead of 604 kg.)*
 
 ---
 
-### EPQ Model (Make Strategy)
+### 3.5 Economic Production Quantity (EPQ) — Make Model
 
-$$\text{Production run time } t = \frac{Q}{\bar{c}} \qquad \text{Max inventory} = (\bar{c} - \bar{d})\, t = Q\left(1 - \frac{\bar{d}}{\bar{c}}\right)$$
+Used for **in-house production** where items are **produced and consumed simultaneously** (**gradual replenishment** at daily rate $\bar{c} > \bar{d}$). Inventory builds at $\bar{c} - \bar{d}$ for $t$ days, then falls at $\bar{d}$.
 
-$$\text{Average inventory} = \frac{Q}{2}\left(1 - \frac{\bar{d}}{\bar{c}}\right) \qquad \text{Annual set-up cost} = \frac{D}{Q} S$$
+$$\text{EPQ } (Q^*) = \sqrt{\frac{2DS}{H\left(1 - \dfrac{\bar{d}}{\bar{c}}\right)}} \qquad t = \frac{Q^*}{\bar{c}} \qquad I_{\max} = Q\left(1 - \frac{\bar{d}}{\bar{c}}\right) \qquad \text{Avg Inv} = \frac{I_{\max}}{2}$$
 
-$$TAC = \frac{D}{Q} S + H \frac{Q}{2}\left(1 - \frac{\bar{d}}{\bar{c}}\right) + D \times C_m$$
+$$\text{TAC} = \frac{D}{Q}S + \frac{Q}{2}\left(1 - \frac{\bar{d}}{\bar{c}}\right)H + D \cdot C_m$$
 
-$$Q_{EPQ} = \sqrt{\frac{2DS}{H\left(1 - \frac{\bar{d}}{\bar{c}}\right)}}$$
+• *Symbols:* $S$ = setup cost/run<br>• $\bar{c}$ = daily production capacity<br>• $\bar{d}$ = daily demand ($D / \text{working days}$)<br>• $C_m$ = unit manufacturing cost<br>• $t$ = production run time/cycle (days).
 
-| Symbol | Meaning |
-|---|---|
-| $S$ | **Set-up / production run cost** per run |
-| $\bar{d}$ | Daily demand rate = D / working days |
-| $\bar{c}$ | Daily production capacity (must exceed $\bar{d}$) |
-| $C_m$ | Unit manufacturing cost |
-| $H$ | Holding cost per unit per year (% of $C_m$ if given as %) |
+**How to solve EPQ (4 steps):**
+1. Convert $D$ and $C$ to matching daily rates ($\bar{d}$, $\bar{c}$) and compute $(1 - \bar{d}/\bar{c})$. *(You can also use annual $D/C$.)*
+2. Plug $H_{\text{eff}} = H(1 - \bar{d}/\bar{c})$ into the EOQ formula (**always gives EPQ > EOQ**).
+3. Self-check: annual setup cost $(D/Q)S$ = annual holding cost $\frac{Q}{2}(1 - \bar{d}/\bar{c})H$.
+4. Run time $t = Q^*/\bar{c}$ (do **NOT** divide by $\bar{d}$ — that gives the *full cycle*).
 
-| EPQ vs EOQ | Detail |
-|---|---|
-| **Replenishment** | EOQ = **instantaneous** (whole lot arrives); EPQ = **gradual** (built up at $\bar{c} - \bar{d}$ per day) |
-| **When used** | EPQ = **produced in-house and consumed simultaneously** |
-| **Sensitivities** | D ↑ or S ↑ → EPQ ↑; H ↑ → EPQ ↓; **capacity $\bar{c}$ ↑ → EPQ ↓** |
-| **EPQ ≥ EOQ** | For the same D, S, H, since $1 - \bar{d}/\bar{c} < 1$ |
-
-- **Example:** D = 60,000/yr, 300 days → $\bar{d}$ = 200/day; $\bar{c}$ = 1,000/day; S = ₹6,000; H = ₹12. EPQ = √(2 × 60,000 × 6,000 / (12 × 0.8)) = **8,660**; set-up cost = holding cost ≈ **₹41,570**; run time = 8,660 / 1,000 = **8.66 days**.
+- **Sensitivity:**
+  - $D\uparrow \text{ or } S\uparrow \Rightarrow \text{EPQ}\uparrow$
+  - $H\uparrow \text{ or } \bar{c}\uparrow \Rightarrow \text{EPQ}\downarrow$
+- **Worked example (scooter seat cushions):**
+  - $D = 60,000$, 300 d ($\bar{d} = 200$/d), $\bar{c} = 1,000$/d, $S = \text{Rs. } 6,000$, $H = \text{Rs. } 12$ → $Q^* = \sqrt{720,000,000/9.6} \approx \mathbf{8,660\text{ units}}$
+  - Setup = **Rs. 41,569**
+  - Holding ≈ **Rs. 41,568**
+  - $t = 8,660/1,000 = \mathbf{8.66\text{ days}}$
 
 > **CLA:** In the EPQ model, which statement is TRUE?
 > - **Production and demand occur simultaneously** ✓
 >
-> **CLA:** EPQ is most suitable when:
+> **CLA:** The EPQ model is most suitable when:
 > - **Items are produced internally and consumed simultaneously** ✓
 >
 > **CLA:** Main difference between EOQ and EPQ:
 > - **EOQ assumes instantaneous replenishment, EPQ assumes gradual replenishment** ✓
 
-**CLA:** GreenTech: annual demand 48,000; production rate 2,40,000/yr; set-up ₹1,800/run; holding ₹10/unit/yr; 300 days. Optimal production lot size?
+**CLA:** GreenTech: $D = 48,000$/yr, capacity = 240,000/yr, $S = \text{Rs. } 1,800$, $H = \text{Rs. } 10$/unit/yr, 300 days. Find optimal lot size.
 
-> *Why: in-house production with simultaneous consumption → EPQ; the d/c ratio can use annual rates.*
->
-> $1 - \frac{48{,}000}{2{,}40{,}000} = 1 - 0.2 = 0.8$
->
-> $Q = \sqrt{\frac{2 \times 48{,}000 \times 1{,}800}{10 \times 0.8}} = \sqrt{2{,}16{,}00{,}000} = 4{,}647.6$
->
-> **Answer = 4,648 units** ✓
->
-> *(Plain EOQ gives 4,157, the trap when the (1 − d/c) factor is forgotten.)*
+> *Why: Annual production and demand rates give the exact same ratio $\bar{d}/\bar{c} = 48,000/240,000 = 0.2$.*\
+> $\text{EPQ} = \sqrt{\dfrac{2 \times 48,000 \times 1,800}{10 \times (1 - 0.2)}} = \sqrt{\dfrac{172,800,000}{8}} = \sqrt{21,600,000} \approx 4,647.58$\
+> **Answer = 4,648 units** ✓\
+> *(Trap: skipping $(1 - d/c)$ gives EOQ = 4,157, too small.)*
+
+**Q:** Scooter cushion EPQ = 8,660 units, daily capacity = 1,000/day, daily demand = 200/day. Find production run time $t$ per cycle.
+
+> *Why: Production runs at capacity $\bar{c}$, so $t = \text{EPQ} / \bar{c}$.*\
+> $t = 8,660 / 1,000 = 8.66\text{ days}$\
+> **Answer = 8.66 days** ✓\
+> *(Trap: $8,660/200 = 43.3$ days is the **full cycle** length, not production time.)*
 
 ---
 
-### Make or Buy: SoundMax Electronics Case
+### 3.6 Make-or-Buy Decision: SoundMax Case
 
-**Data:** plastic enclosure, D = **24,000/yr**, 300 days ($\bar{d}$ = 80/day). **Buy:** $C_s$ = ₹650, S = ₹1,000/order, H = 18% × 650 = **₹117**. **Make:** $C_m$ = ₹620, run cost S = ₹6,000, capacity $\bar{c}$ = 300/day, H = 18% × 620 = **₹111.6**.
+**Rule:** Compare **Total Annual Cost** including **$D \times \text{unit cost}$** — never compare setup/holding alone.
 
-| Item | **Buy (EOQ)** | **Make (EPQ)** |
-|---|---|---|
-| Lot size | √(2 × 24,000 × 1,000 / 117) = **641** | √(2 × 24,000 × 6,000 / (111.6 × (1 − 80/300))) = **1,876** |
-| Ordering / set-up cost | 24,000 / 641 × 1,000 ≈ **37,470** | 24,000 / 1,876 × 6,000 ≈ **76,760** |
-| Holding cost | 641 / 2 × 117 ≈ **37,470** | (220/300) × 1,876 / 2 × 111.6 ≈ **76,760** |
-| Purchase / manufacturing | 24,000 × 650 = **1,56,00,000** | 24,000 × 620 = **1,48,80,000** |
-| **Total annual cost** | **₹1,56,74,940** | **₹1,50,33,520** |
-| Decision | — | **MAKE** (lower TAC) ✓ |
+*Data:* $D = 24,000$/yr, 300 working days ($\bar{d} = 80$/d), holding rate **18%** of unit cost.
 
-- **Decision rule:** compare **TAC including unit purchase/manufacturing cost**; choose the lower. Holding cost % applies to the **respective unit cost** (650 for buy, 620 for make).
+| Item | Strategy 1: **BUY (EOQ)** | Strategy 2: **MAKE (EPQ)** |
+|------|---------------------------|----------------------------|
+| Unit cost / $H$ | • $C_s = \text{Rs. } 650$<br>• $H = \text{Rs. } 117$ | • $C_m = \text{Rs. } 620$<br>• $H = \text{Rs. } 111.6$ |
+| Order/Setup & Capacity | • $S = \text{Rs. } 1,000$<br>• Instant | • $S = \text{Rs. } 6,000$<br>• $\bar{c} = 300$/day |
+| Optimal lot size | $\sqrt{2(24,000)(1,000)/117} \approx \mathbf{641}$ *(exact 640.51)* | $\sqrt{\frac{2(24,000)(6,000)}{111.6(1-80/300)}} \approx \mathbf{1,876}$ *(exact 1,875.92)* |
+| Annual Order / Setup | **Rs. 37,470** | **Rs. 76,760** |
+| Annual Holding | **Rs. 37,470** | **Rs. 76,760** |
+| Annual Material Cost ($D \times C$) | $24,000 \times 650 =$ **Rs. 1,56,00,000** | $24,000 \times 620 =$ **Rs. 1,48,80,000** |
+| **Total Annual Cost** | **Rs. 1,56,74,940** | **Rs. 1,50,33,520** |
+
+- **Decision:** **MAKE in-house** — saves **Rs. 6,41,420/year** (~Rs. 6.41 lakh). *(On setup+holding alone, MAKE looks twice as dear, but the Rs. 30/unit material saving saves Rs. 7.20 lakh!)*
+
+---
+
+### Other tested points
+
+> **PYQ:** Little's Law is expressed as:
+> - **Average WIP inventory = Average flow rate × Average Lead Time** ✓
+>
+> **PYQ:** D1: extra technician for daily machine inspections; D2: automated drilling replacing manual. Impact?
+> - **D1: Increase in cost**<br>**D2: Improvement in quality** ✓
+>
+> **PYQ:** Three stations have capacities of 6, 4, and 5 u/hr. Overall system capacity?
+> - **4 units per hour** *(bottleneck = station with lowest capacity)* ✓
+>
+> **PYQ:** Which station is the bottleneck in a three-station line?
+> - **Station with lowest capacity** ✓
+>
+> **PYQ:** The process capability index ($C_p$) primarily assesses:
+> - **Process spread relative to specifications** ✓
+>
+> **PYQ:** Comparing $C_p > 1$ vs $C_p < 1$:
+> - **$C_p > 1$: process spread smaller than spec width**<br>**$C_p < 1$: spread larger than spec width** ✓
+
+**PYQ:** Average flow rate = 10 units/hour, average lead time = 5 hours. Find average WIP.
+
+> *Why: Little's Law: $\text{WIP} = R \times T$.*\
+> $\text{WIP} = 10 \times 5 = 50$\
+> **Answer = 50 units** ✓
+
+---
+
+## Quick Reference: Module 3
+
+| Situation | Formula / Answer |
+|-----------|-----------------|
+| Direction of info / material | • Info **upstream** (customer → supplier)<br>• Material **downstream** |
+| Reduce bullwhip | **POS + EDI**, 3PL/4PL, EDLP, cut lead time & fixed order cost |
+| Order from external supplier | **EOQ**: $\sqrt{2DS/H}$ |
+| Produce in-house while consuming | **EPQ**: $\sqrt{2DS / [H(1 - \bar{d}/\bar{c})]}$ |
+| When to reorder | **ROP** $= d \times L$ |
+| Production run time (EPQ) | $t = \text{EPQ} \div \bar{c}$ *(NOT $\bar{d}$)* |
+| Make vs Buy comparison | **Must include** $D \times C_s$ vs $D \times C_m$ |
+| EOQ / EPQ self-check | Annual ordering/setup cost **=** Annual holding cost |
+
+### Sounds right, but wrong
+
+| Tempting Mistake | Correct Rule |
+|------------------|--------------|
+| Distributor is upstream of factory | Distributor is **downstream** (closer to customer) |
+| Price discounts smooth supply chains | • Promotions **cause** bullwhip<br>• Use **EDLP** |
+| Include unit price inside EOQ formula | Ignore price unless $H$ is given as **% of price** |
+| Avg inventory at EOQ = $Q$ | Avg inventory $= \mathbf{Q/2}$ (bakery S2: 604, not 1,208) |
+| EPQ < EOQ | **EPQ > EOQ** because $(1 - d/c) < 1$ lowers denominator |
+| Run time $t = Q/\bar{d}$ | • $Q/\bar{d}$ = **full cycle**<br>• Run time $t = Q/\bar{c}$ |
+| Skip material cost in Make-vs-Buy | **Never skip $D \times C$** — SoundMax flips from Buy to **Make** |
+| Mix daily $d$ with annual $H$ | Always convert $d \to D$ using **365, 320, or 300** days |
+
+## Key Decision Rules Summary
+
+| Rule | Detail |
+|------|--------|
+| **Unit match** | • Annual $H$ demands annual $D$<br>• Match days/yr stated in the problem |
+| **Equal-cost check** | At optimal EOQ/EPQ, ordering (or setup) cost **equals** holding cost |
+| **ROP driver** | Same demand $\Rightarrow$ **longer lead time** always means higher ROP |
+| **Bullwhip cure** | Cut layers, cut delays, share **real-time POS** data, stabilise prices |
+| **Day-to-day stock** | • Cyclic, pipeline, and safety stock drive ongoing control<br>• Hedging/seasonal/decoupling are strategic |
 
 ---
 
@@ -1376,608 +1110,333 @@ $$Q_{EPQ} = \sqrt{\frac{2DS}{H\left(1 - \frac{\bar{d}}{\bar{c}}\right)}}$$
 
 ---
 
-### Six Sigma: Need, PPM and DPMO
+### 4.1 Six Sigma, DPMO & DMAIC
 
-| Item | Content |
-|---|---|
-| **Six sigma** | Mechanism to deliver **near-zero defects** using **principles of process control**; disciplined, structured, a trajectory to an unambiguous destination; pioneered by **Motorola and GE**; **Mumbai dabbawalas** (2,00,000 tiffins/day) cited at six-sigma level |
-| **Defect** | **Unacceptable state** of a product/service **for a customer**; six sigma makes it an **extraordinarily rare event** |
-| **Why near-zero defects** | Insurer issued 27,67,884 policies at ~**1.05% error** → **28,965 dissatisfied customers** even at ~99% quality |
-| **Old vs new metrics** | Earlier **AQL, AOQL in %** (grossly inadequate) → now **PPM** (manufacturing) and **DPMO** (services) |
-| **Changing perception** | Yesterday: quality improvement uneconomical. **Today: productivity ↑ and cost ↓ as quality ↑** (fewer disruptions, less rework, less inventory, less indirect cost) |
+**Six Sigma** delivers **near-zero defects** (1–2 defects per million) through disciplined, data-driven process control. **Mumbai dabbawalas** deliver **200,000 tiffins/day** at near-zero error via manual coordination, decentralised coding, and standard work — no GPS/AI.
 
-$$DPMO = \frac{d}{k \times n} \times 10^6$$
+- **Why 99% isn't enough:**
+  - Insurance firm (2,767,884 policies): 0.50% business + 1.10% retail (1.05% avg) = **28,965 defective policies**. *(5-star hotel at 99%: 1 unpaid checkout every 3 days, 15 soiled tables, 250 broken plates, 40 mixed drinks, 20 wrong laundry sets daily.)*
+  - Better quality → fewer disruptions, less rework/inventory/indirect cost → **higher productivity, lower cost**
 
-| Symbol | Meaning |
-|---|---|
-| $d$ | Number of defects observed |
-| $k$ | Opportunities for a defect per unit of execution |
-| $n$ | Number of units observed |
+$$\text{DPMO} = \left(\frac{d}{k \times n}\right) \times 1,000,000$$
 
-- **Hotel check-in example:** k = 11, n = 1,250 guests, d = 357 → DPMO = 357 / 13,750 × 10⁶ = **25,963.6**.
+• *Symbols:* $d$ = defects observed<br>• $k$ = defect opportunities per unit<br>• $n$ = units observed.<br>*(Mfg uses **PPM**; services use **DPMO**.)*
+*Worked check (hotel check-in):* $k = 11,\ n = 1,250,\ d = 357 \Rightarrow \dfrac{357}{11 \times 1,250} \times 10^6 = \mathbf{25,963}$ *(do not drop $k = 11$!).*
 
-> **CLA:** Which issue does a six-sigma programme address?
+- **4 Premises:**
+  1. Continuous & **data-driven**
+  2. **Prevention & elimination** (NOT detection & correction)
+  3. Standard = **zero defects**
+  4. Owned by **producers/deliverers**, NOT the QC dept
+
+| DMAIC Phase | Core Activity |
+|-------------|---------------|
+| **D**efine | Problem, requirements, project scope, charter, goals |
+| **M**easure | Variables to measure, method, data collection & synthesis |
+| **A**nalyze | Graphical tools, **sources of variation**, vital few root causes |
+| **I**mprove *(Implement)* | Generate/validate fixes, new process maps, eliminate variations |
+| **C**ontrol | Control plan, **revised standard procedures**, training to hold gains |
+
+- **Six Sigma Roles:** **Sponsor** (senior mgmt: scope, approvals, resources), **Coach** (stats/tools/change expert), **Master Black / Black / Green Belts** (depth of training & experience), **Process Owner** (manager/supervisor), **Team Leader & Members** (day-to-day operators).
+
+> **CLA:** Role, core strength, and OM principle of Mumbai's dabbawalas?
+> - Role: **Delivering home-cooked meals to office workers** ✓
+> - Core strength: **Manual coordination and decentralized logistics** ✓
+> - OM principle: **Continuous improvement and standard work** ✓
+>
+> **CLA:** A Six Sigma program specifically addresses:
 > - **Quality issues** ✓
 >
-> **CLA:** "Manufacturing firms measure defects in terms of defects per million opportunities."
-> - **True** ✓ *(bank key; PPM is used in manufacturing and DPMO in services)*
-
----
-
-### Premises of Quality Management and Six Sigma Organisation
-
-| Premise | Statement |
-|---|---|
-| **1** | Quality initiatives must be **continuous and data-driven** |
-| **2** | System of quality = **prevention & elimination**, **NOT** detection & correction |
-| **3** | Performance standard = **zero defects** |
-| **4** | Responsibility for quality lies with **those who produce and deliver** |
-
-| Six sigma role | Detail |
-|---|---|
-| **Enablers** | Structured programme; facilitating mechanisms for operators to **own, solve, obliterate** problems; structure and mandate for continuous improvement |
-| **Process owner** | Supervisor/manager responsible for the process steps |
-| **Team leader & members** | Employees of the chosen work area; day-to-day control |
-| **Master Black Belt, Black Belt, Green Belt** | Differ by **depth of training and experience** |
-| **Six sigma coach** | Expert (statistical tools, process design, change management, QC tools) |
-| **Sponsor** | **Senior manager**: oversees progress, refines scope, approves projects, provides resources |
-
-> **CLA:** Better method of quality management:
+> **CLA:** Manufacturing firms measure defects in terms of "defects per million opportunities".
+> - **True** ✓ *(PPM is typical for manufacturing, DPMO for services.)*
+>
+> **CLA:** Which system is a better method of quality management?
 > - **Prevention and Elimination** ✓
-
----
-
-### DMAIC Methodology
-
-| Phase | What happens |
-|---|---|
-| **Define** | Problem, requirements, **project scope, project charter**; **set improvement goals** |
-| **Measure** | Identify **variables to measure**, type of measurement; **data collection** |
-| **Analyze** | Tools & **graphical analysis**; **identify possible sources of variation and "vital few" root causes**; explore means of eliminating them |
-| **Improve** | **Generate & validate improvement alternatives**; new process maps |
-| **Control** | **Control plan**; **establish revised standard measures**; training plans to maintain standards |
-
-> **CLA:** Correct DMAIC sequence:
+>
+> **CLA:** Correct sequence of Six Sigma DMAIC phases?
 > - **Define → Measure → Analyze → Improve → Control** ✓
 >
-> **CLA:** Identifying possible sources of variation is done in:
-> - **Analyze** ✓
->
-> **CLA:** Stage at which plans to eliminate identified variations are arrived at:
-> - **Implement (Improve)** ✓ *(bank key; Analyze "explores means", Improve generates & validates the alternatives)*
->
-> **CLA:** Stage at which new standards are established:
-> - **Control** ✓
+> **CLA:** In DMAIC, at which stage is each done?
+> - Identifying possible sources of variation = **Analyze** ✓
+> - Arriving at plans to eliminate identified variations = **Improve (Implement)** ✓
+> - Establishing new standards = **Control** ✓
 
 ---
 
-### Quality Gurus and TQM
+### 4.2 Quality Gurus & TQM
 
-| Guru | Contribution |
-|---|---|
-| **W. E. Deming** | **Critical role of top management**; **PDCA** (Plan-Do-Check-Act); **14-point agenda**; **father of Japanese QMS** (Deming Award) |
-| **J. M. Juran** | **Quality trilogy**: quality **planning**, quality **control** (statistical methods), quality **improvement** (breakthrough) |
-| **Philip Crosby** | **Absolutes**: quality = **conformance to standards**; system = **prevention**; standard = **zero defects**; measurement = **price of non-conformance**; no such thing as a quality problem |
-| **Kaoru Ishikawa** | **Cause & effect (fishbone) diagram**; **CEDAC** |
-| **Shigeo Shingo** | **Poka-yoke** (fool/mistake/fail-proofing) |
-| **Genichi Taguchi** | **Loss function**; **design of experiments** (be on target) |
+| Guru | Key Exam Contribution |
+|------|-----------------------|
+| **W. E. Deming** | • Top-mgmt role, **PDCA cycle**, **14-point agenda**<br>• Father of Japanese QMS (Deming Award) |
+| **Joseph Juran** | **Quality Trilogy:** Planning → Control (stats) → Improvement (breakthroughs) |
+| **Philip Crosby** *(1980)* | **5 Absolutes:**<br>(1) Conformance to standards<br>(2) System = **prevention**<br>(3) Standard = **zero defects**<br>(4) Measure = **price of non-conformance**<br>(5) No such thing as a quality problem |
+| **Kaoru Ishikawa** | • **Cause & Effect (Fishbone)** diagram<br>• **CEDAC** (with Action Card) |
+| **Shigeo Shingo** | **Poka-Yoke** (mistake-proofing / fool-proofing) |
+| **Genichi Taguchi** | • **Loss function**<br>• **Design of Experiments (DoE)** |
 
-| TQM | Detail |
-|---|---|
-| **"Total"** | **Everyone, everywhere, every time** – possible only with **top management** involvement |
-| **4 elements** | **Role of top management**, **employee involvement & training/teamwork**, **tools & techniques**, **quality system** (e.g., ISO documentation) |
-| **Top management roles** | **Lead from the front**, signal importance of quality, help middle management resolve trade-offs |
-| **1980s quality revolution** | New ideas of good quality, new methods to build it in, new assessment tools, **middle managers from control → facilitation** |
-| **JIT vs TQM** | JIT **exposes** problems; TQM **solves** them |
+- **TQM** (*"Total"* = everyone, everywhere, every time):
+  - **4 critical aspects** — **Top management role** (lead, signal, resolve trade-offs), **Employee involvement & training** (middle mgmt shifts from control → facilitation), **Tools & techniques**, and **Quality system** (e.g., ISO docs)
+  - *(TQM solves problems; JIT exposes them.)*
 
-> **CLA:** TQM emphasises:
-> - **Organisation-wide involvement in continuous quality improvement** ✓
+> **CLA:** Total Quality Management (TQM) emphasizes:
+> - **Organization-wide involvement in continuous quality improvement** ✓
 >
-> **CLA:** Which is true of a TQM programme?
-> - **Top management support is very critical for it to succeed** ✓
+> **CLA:** Which is true with respect to a TQM program?
+> - **Top Management support is very critical for a TQM program to succeed** ✓
 
 ---
 
-### Quality Management Tools; Planning & Design Tools
+### 4.3 Quality Management & Planning Tools
 
-| Purpose | Tools |
-|---|---|
-| **Highlighting problems** | **Control charts** |
-| **Identifying improvement opportunities** | **Histograms, check sheets, Pareto diagrams, scatter diagrams, graphs** |
-| **Analysing problems & root causes** | **Cause & effect (fishbone)**, **CEDAC**, affinity diagram, relationship diagram |
-| **Building quality into products & services** | Tree diagram, **matrix diagram**, matrix data analysis, PDPC, arrow diagram, **poka-yoke** |
-| **Strategic planning** | **QFD**, quality costing |
+| Purpose | Operational QC Tools | Planning & Design / Mgmt Tools |
+|---------|----------------------|--------------------------------|
+| **Highlight problems** | **Control Charts** | — |
+| **Find opportunities** | **Histograms**, Check Sheets, **Pareto Diagrams** *(high→low bars + cum. %)*, Scatter Diagrams, Graphs | — |
+| **Analyse root causes** | **Fishbone (Cause & Effect)**, **CEDAC** *(open board + problem/solution cards)* | Affinity Diagram, Relationship Diagram |
+| **Build quality in / Strategy** | — | Tree Diagram, **Matrix Diagram**, Matrix Data Analysis, PDPC, Arrow Diagram, **Poka-Yoke**, **QFD** |
 
-| Tool | Key facts |
-|---|---|
-| **Pareto** | Few causes dominate (rework: design issues 33, drawing clarity 23, vendor 23, tooling 15, process control 6) |
-| **Fishbone** | Effect on the right; bones = materials, work methods, equipment, labour (e.g., screw head breakage) |
-| **CEDAC** | Fishbone left on an **open board with action cards** for everyone to add problems/solutions |
-| **Matrix diagram** | **2-D** strategic tool: **importance of attribute** (order winning / qualifying / less important) × **performance vs competition** (better / same / worse); zones: **excess, appropriate, urgent action** (earth-moving maker: delivery reliability = order winning but worse → urgent) |
-| **QFD / House of Quality** | Four houses: customer needs → design attributes → actions → implementation decisions → **process plans**; house = customer requirements, importance, product characteristics, **relationship matrix**, **trade-offs (roof)**, benchmarks, technical targets; relates **voice of customer to voice of process** (restaurant: "steaming hot" ↔ temperature, cooking time) |
-| **Poka-yoke** | Premise: many defects are **avoidable**; errors & defects have cause-effect link; **modify process/design so the defect is eliminated once and for all** (SIM-card notch, USB shape, sensors ensuring a radial drill always drills a through hole) |
+- **Pareto example (earth-moving equipment):** Reworks 26, Leakage 25, Missing 24, Loose fitting 15, Fouling 5, Poor routing 5 → drill into Reworks (Design 33, Drawing clarity 23, Vendor 23, Tooling 15, Process 6).
+- **Poka-Yoke examples:** SIM-card notch, pen-drive/USB shape, RAM slot, radial-drill sensors + auto-counter (forces through-hole before retracting).
+- **Matrix Diagram:** 2D plot of **importance** (*less imp / qualifying / order-winning*) × **performance vs competition** → flags **Urgent Action Zone** (e.g., enquiry lead time, mfg lead time, delivery reliability).
+- **QFD (House of Quality):**
+  - 4 linked houses (*needs → design attributes → actions → process*)
+  - Roof captures trade-offs (e.g., restaurant: steaming hot `++` vs quick order processing `−`)
 
-> **CLA:** Tool commonly used to determine root causes of defects:
-> - **Fishbone diagram** ✓
+> **CLA:** Which tool is commonly used to determine the root causes of defects?
+> - **Fishbone Diagram** ✓
 >
-> **CLA:** Poka-yoke is a technique to:
-> - **Build quality into the product by eliminating the source of the problem** ✓
+> **CLA:** Poka-Yoke is a technique to:
+> - **Build quality into a product by eliminating the source of the problem** ✓
 
 ---
 
-### SPC Fundamentals: Variation, Voice of Customer vs Voice of Process
+### 4.4 SPC Fundamentals & Early Detection Rules
 
-| Variation | Nature | Examples |
-|---|---|---|
-| **Common (chance) causes** | **Random events that cannot be controlled**, inherent to the process/environment | **Ambient temperature, humidity, normal wear & tear**, bad weather (airline) |
-| **Assignable causes** | **Non-random**, traceable | **Operator skill differences**, changed equipment operating condition, **changed SOP** |
+- **Common (random) causes:** inherent, uncontrollable (humidity, wear, bad weather).
+- **Assignable (special) causes:** non-random, fixable (skill gap, equipment shift, SOP change).
+- **Separating test — VOC vs VOP:** **Voice of Customer** = Target, **USL**, **LSL** (spec tolerance = USL − LSL). **Voice of Process** = process average, **UCL**, **LCL** (process spread = UCL − LCL). *"In control" ≠ "meets specs".*
+- **Normal rule:** $\pm 3\sigma$ covers **99.73%** → crossing UCL/LCL signals an **assignable cause** (out of control).
+- **Out-of-control response (5 steps):**
+  1. Remove outlier & recompute limits
+  2. Investigate assignable causes
+  3. None: resume with revised limits
+  4. Found: implement countermeasures & resume
+  5. Stabilise, re-establish limits & monitor
+- **7 Early Detection Rules ("When to Stop", zones C = $\pm 1\sigma$, B = $1$–$2\sigma$, A = $2$–$3\sigma$):**
+  - **1** point beyond Zone A
+  - **9** in a row in Zone C or beyond *(9, NOT 8)*
+  - **6** in a row steadily rising/falling
+  - **14** alternating up & down
+  - **2 of 3** in Zone A or beyond
+  - **4 of 5** in Zone B or beyond
+  - **15** in a row in Zone C.
 
-| | **Voice of the Customer** (design standard) | **Voice of the Process** (status of process) |
-|---|---|---|
-| Centre | **Target** (centre of spec limits) | **Process average** |
-| Limits | **USL, LSL** | **UCL, LCL** (±3σ) |
-| Width | **USL − LSL = desired tolerance** | **UCL − LCL = spread of the process** (6σ) |
-| Examples | Hotel check-out 90 ± 20 s; pen diameter 8 ± 0.5 mm | — |
-
-- **Logic of control charts:** within ±3σ lies **99.73%** of random variation; a point outside → probability it is random is very low → suspect an **assignable cause** (process **out of statistical control**).
-
-> **CLA:** Bad weather in an airline's operation is a:
+> **CLA:** Data points outside UCL/LCL suggest:
+> - **Assignable causes of variation — the process is out of control** ✓\
+> *(Trap: does NOT mean customer specification limits were exceeded.)*
+>
+> **CLA:** In an airline's operation, bad weather is a:
 > - **Common cause** ✓
 >
-> **CLA:** "Customer specification limits represent the voice of the process."
-> - **False** ✓ *(specs = voice of customer; control limits = voice of process)*
+> **CLA:** Customer specification limits represent the voice of the process.
+> - **False** ✓ *(Specs = **Voice of the Customer**; control limits = Voice of the Process.)*
 >
-> **CLA:** Main purpose of establishing control limits in SPC:
+> **CLA:** Main purpose of control limits in SPC?
 > - **To identify variations caused by assignable (non-random) causes** ✓
 >
-> **CLA:** Points falling outside the UCL/LCL suggest:
-> - **There are assignable causes of variation** ✓
->
-> **CLA:** In an X̄ and R chart, a point outside the control limits indicates:
-> - **The process is out of control** ✓ *(not "specification exceeded")*
-
----
-
-### Measurement Methods and Choosing the Control Chart
-
-| Method | Data | Features | Charts |
-|---|---|---|---|
-| **Attribute based** | Classify into categories (good/bad) or count | Easy, quick, cheap; **reveals little** about the process | **p chart** (proportion defective), **c chart** (count of defects) |
-| **Variable based** | Detailed measurement (length, diameter, **weight, time**) | Expensive, time-consuming; **wealth of information** | **X̄ chart** (mean), **R chart** (dispersion) |
-
-- **Example (admission time, VOC 20 ± 6 min):** count cases over 26 min (7 of 100 = 7%) → attribute; record actual times (24.95, 21.87, …) → variable.
-- **Steps to set up a control chart:**
-  1. Choose characteristic.
-  2. Choose measurement method.
-  3. Choose chart.
-  4. **Decide sampling plan**.
-  5. Collect data & **establish control limits**, then plot & analyse.
-
-| Situation (bank questions) | Chart |
-|---|---|
-| Good/bad, pass/fail, satisfied/not, **proportion defective** in a sample | **p chart** |
-| **Number of defects** per unit / area / time (knots per m² of cloth, scratches, **accidents of a fleet**, defects per fabric roll) | **c chart** |
-| Continuous measurement: **diameter, weight, approval time in hours** | **X̄ and R chart** |
-
-> **CLA/PYQ:** A c-chart is used to monitor:
-> - **Number of defects per inspection unit (count data)** ✓
->
-> **CLA:** A p-chart is used to monitor: *(asked three times)*
-> - **The proportion (fraction) of defective items in a sample** ✓
->
-> **CLA:** X̄ and R charts are used to monitor: *(asked twice, incl. "for variable-based measures we have")*
-> - **Variable data** ✓
->
-> **CLA:** Which is NOT true for X̄ and R charts?
-> - **They are used for attribute data** ✓ *(X̄ shows average, R shows variability, both for variables)*
->
-> **CLA:** A logistics company analysing the number of accidents its fleet is involved in should use:
-> - **c chart** ✓
->
-> **CLA:** A printing press treats a job as good only if there is no spelling mistake, font/colour mismatch or wrong spacing. Chart?
-> - **p chart** ✓ *(each job classified good/bad)*
->
-> **CLA:** A call centre counts a customer satisfied if answered within 4 rings. Chart?
-> - **p chart** ✓
->
-> **CLA:** Diameter of balls for bearings is recorded. Chart?
-> - **X̄ and R chart** ✓
->
-> **CLA:** Loan approval time (hours) in a financial services firm. Chart?
-> - **X̄ and R chart** ✓
-
----
-
-### X̄ and R Charts
-
-$$UCL_{\bar{X}} = \bar{\bar{X}} + A_2\bar{R} \qquad LCL_{\bar{X}} = \bar{\bar{X}} - A_2\bar{R}$$
-
-$$UCL_R = D_4\bar{R} \qquad LCL_R = D_3\bar{R}$$
-
-| Symbol | Meaning |
-|---|---|
-| $\bar{X}$ | Mean of one subgroup (sample of size n) |
-| $\bar{\bar{X}}$ | Grand mean of all subgroup means (centre line) |
-| $R$, $\bar{R}$ | Subgroup range (max − min); average range |
-| $A_2, D_3, D_4$ | Constants from the table, chosen by **subgroup size n** |
-
-📋 **Control chart constants (Juran & Gryna):**
-
-| n | $A_2$ | $D_3$ | $D_4$ |
-|---|---|---|---|
-| 2 | 1.880 | 0 | 3.268 |
-| 3 | 1.023 | 0 | 2.574 |
-| 4 | 0.729 | 0 | 2.282 |
-| **5** | **0.577** | **0** | **2.114** |
-| 6 | 0.483 | 0 | 2.004 |
-| 7 | 0.419 | 0.076 | 1.924 |
-| 8 | 0.373 | 0.136 | 1.864 |
-| 9 | 0.337 | 0.184 | 1.816 |
-| 10 | 0.308 | 0.223 | 1.777 |
-
-- **Cylinder example:** 15 subgroups of 5 (every 20 min); $\bar{\bar{X}}$ = **12.417 cm**, $\bar{R}$ = **0.119**; X̄ limits = 12.417 ± 0.577 × 0.119 = **12.486 / 12.348**; R limits = 2.114 × 0.119 = **0.252** / 0.
-- **Shakti Foods (500 g sugar pouches):** 16 subgroups of 5, extremes 488 g and 531 g; X̄ chart **in control**, but one range **above the R-chart UCL (≈0.03 kg)** → **dispersion out of control** → stop and diagnose. Plot **both** charts for variable data (mean and spread give different information).
-
-**CLA:** D₃ = 0 and D₄ = 2.114 for n = 5; R̄ = 4. Control limits for the R chart?
-
-> $UCL_R = 2.114 \times 4 = 8.456; \ LCL_R = 0 \times 4 = 0$
->
-> **Answer = LCL = 0, UCL = 8.456** ✓
-
-**CLA:** A₂ = 0.577, R̄ = 4, X̄̄ = 25. UCL and LCL of the X̄ chart?
-
-> *Why: X̄ limits use A₂ × R̄ around the grand mean.*
->
-> $A_2\bar{R} = 0.577 \times 4 = 2.308$
->
-> $UCL = 25 + 2.308 = 27.308; \ LCL = 25 - 2.308 = 22.692$
->
-> **Answer = UCL = 27.3, LCL = 22.7** ✓
-
----
-
-### p Chart (Proportion Defective)
-
-$$\bar{p} = \frac{\text{Total defectives}}{\text{Total units inspected}} \qquad \sigma_p = \sqrt{\frac{\bar{p}(1 - \bar{p})}{n}}$$
-
-$$UCL_p = \bar{p} + 3\sigma_p \qquad LCL_p = \max(0, \ \bar{p} - 3\sigma_p) \qquad p_i = \frac{\text{defectives in sample } i}{n}$$
-
-| Symbol | Meaning |
-|---|---|
-| $\bar{p}$ | Average proportion defective (centre line) |
-| $n$ | Units per sample |
-| $p_i$ | Proportion defective of sample i (the plotted point) |
-
-- **Cylinder example:** 12 samples of 100 (every 30 min), defects 10, 9, 8, 11, 7, 12, 7, 10, 13, 12, 13, 14 → $\bar{p}$ = **0.105**; σ = √(0.105 × 0.895 / 100) = 0.0307 → **UCL ≈ 0.197, LCL ≈ 0.013**.
-
-**CLA:** p̄ = 0.05, n = 100. Formula for σₚ?
-
-> $\sigma_p = \sqrt{\frac{0.05(1 - 0.05)}{100}}$
->
-> **Answer = √[0.05(1 − 0.05)/100]** ✓
-
-**How to solve this problem type (p-chart sample conclusion):**
-
-1. Convert the named sample's **count** to a **proportion**: $p_i = \text{defectives}_i / n$ (n = units per sample).
-2. If limits are given, use them. If not: $\bar{p} = \text{total defectives} / (m \times n)$ for m samples, $\sigma_p = \sqrt{\bar{p}(1-\bar{p})/n}$, $UCL = \bar{p} + 3\sigma_p$, $LCL = \max(0, \bar{p} - 3\sigma_p)$.
-3. Compare: $LCL \le p_i \le UCL$ → **within limits** (in control, common-cause variation only); $p_i > UCL$ → above UCL (assignable cause); $p_i < LCL$ → below LCL.
-4. Trap: comparing the raw count (15 or 9) with limits like 0.20.
-
-**PYQ:** (Feb 2026) p-chart, 20 samples of 100; stated total 215, p̄ = 0.1075, UCL = 0.20, LCL = 0.015. Sample 18 has 15 defectives. Conclusion?
-
-> *Why: plot the sample's proportion, not its count, against the limits.*
->
-> $\sigma_p = \sqrt{0.1075 \times 0.8925 / 100} = 0.0310; \ UCL = 0.1075 + 0.0929 = 0.200; \ LCL = 0.015$ ✓ (stated limits consistent with p̄)
->
-> $p_{18} = 15/100 = 0.15; \ 0.015 < 0.15 < 0.20$
->
-> **Answer = Sample 18 lies within the control limits** ✓
->
-> *(The printed table actually sums to 202 (p̄ = 0.101, limits 0.191 / 0.011); sample 18 is inside either way.)*
-
-**PYQ:** (Jun 2026) p-chart, 20 samples of 90; stated total 206, p̄ = 0.1144, UCL = 0.200, LCL = 0.027. Sample 20 has 9 defectives. Conclusion?
-
-> $p_{20} = 9/90 = 0.10; \ 0.027 < 0.10 < 0.200$
->
-> **Answer = Sample 20 lies within the control limits** ✓
->
-> *(Recomputed from p̄ = 0.1144, n = 90: σ = 0.0336, UCL = 0.215, LCL = 0.014; the table sums to 202. The point is inside under every version, so the key holds. Don't compare the count 9 with the limits.)*
-
----
-
-### c Chart (Count of Defects)
-
-$$\bar{c} = \frac{\sum c_i}{m} \qquad \sigma_c = \sqrt{\bar{c}} \qquad UCL_c = \bar{c} + 3\sqrt{\bar{c}} \qquad LCL_c = \max(0, \ \bar{c} - 3\sqrt{\bar{c}})$$
-
-| Symbol | Meaning |
-|---|---|
-| $c_i$ | Number of defects in unit/sample i (fixed size: roll, m² of cloth) |
-| $m$ | Number of samples |
-| $\bar{c}$ | Average defects per unit (centre line) |
-
-- **Textile case:** 20 fabric rolls, $\bar{c}$ = **4.2**, σ = √4.2 = 2.05 → **UCL = 10.34**, LCL = 4.2 − 6.15 < 0 → **0**; highest counts (7) are inside, pattern random → **in control, don't stop production**.
-
-> **CLA:** Formula for UCL in a c-chart:
-> - **c̄ + 3√c̄** ✓
-
-**CLA:** Average defect count per unit c̄ = 9. Control limits?
-
-> $UCL = 9 + 3\sqrt{9} = 9 + 9 = 18$
->
-> $LCL = 9 - 9 = 0$
->
-> **Answer = UCL = 18, LCL = 0** ✓
-
-**CLA:** Textile problem: average defects per unit = 4. UCL using 3-sigma limits?
-
-> $UCL = \bar{c} + 3\sqrt{\bar{c}} = 4 + 3\sqrt{4} = 10$
->
-> **Answer = 4 + 3√4** ✓
-
-> **CLA:** A point above the UCL in a c-chart indicates:
-> - **Assignable cause** ✓
-
----
-
-### Using Control Charts: Out-of-Control Action and Early Detection Rules
-
-| Step when a point is out of control | Action |
-|---|---|
-| **1** | **Remove the outlier and re-compute** control limits |
-| **2** | **Investigate** for assignable causes |
-| **3** | No assignable cause → resume with revised parameters |
-| **4** | Assignable cause found → implement **countermeasures**, resume |
-| **5** | Stabilise, re-establish limits, ensure process in control |
-
-- **Zones:** C = nearest the mean (within 1σ), B = 1σ–2σ, A = 2σ–3σ.
-
-| When to stop the process (early detection rules) |
-|---|
-| **One point beyond Zone A** (outside 3σ) |
-| **Nine points in a row in Zone C or beyond** (one side) |
-| **Six points in a row steadily increasing or decreasing** (trend) |
-| **Fourteen points in a row alternating up and down** |
-| **Two out of three points in a row in Zone A or beyond** |
-| **Four out of five points in a row in Zone B or beyond** |
-| **Fifteen points in a row in Zone C** |
-
-> **CLA:** Main purpose of early detection rules in SPC:
+> **CLA:** Main purpose of early detection rules in SPC?
 > - **Detect non-random patterns or drifts before defects occur** ✓
 >
-> **CLA:** Which pattern suggests a possible assignable cause?
+> **CLA:** Which SPC zone pattern suggests a possible assignable cause?
 > - **Six points in a row steadily increasing or decreasing** ✓
 
 ---
 
-### Process Capability: Cp and Cpk
+### 4.5 Control Charts: Choosing, Formulas & Worked Cases
 
-$$C_p = \frac{USL - LSL}{6\sigma} \qquad C_{pk} = \min\left(\frac{USL - \mu}{3\sigma}, \ \frac{\mu - LSL}{3\sigma}\right)$$
+| Chart | Data Type | Use When | Center Line | Limits |
+|-------|-----------|----------|-------------|--------|
+| **$\bar{X}$ & $R$** | **Variable** *(continuous)* | Measuring weight, length, diameter, time | $\bar{\bar{X}}$ / $\bar{R}$ | • $\bar{\bar{X}} \pm A_2\bar{R}$<br>• $D_3\bar{R}$ to $D_4\bar{R}$ |
+| **$p$-chart** | **Attribute** *(binary)* | Proportion defective (good vs bad per item) | $\bar{p}$ | $\bar{p} \pm 3\sqrt{\bar{p}(1-\bar{p})/n}$ *(floor LCL at 0)* |
+| **$c$-chart** | **Attribute** *(count)* | Defect count per constant unit/area/time | $\bar{c}$ | $\bar{c} \pm 3\sqrt{\bar{c}}$ *(floor LCL at 0)* |
 
-| Symbol | Meaning |
-|---|---|
-| $USL, LSL$ | Upper / lower specification limits (voice of customer) |
-| $\mu$ | Process centre (mean) |
-| $\sigma$ | Process standard deviation; $6\sigma$ = process spread (UCL − LCL) |
-| $C_p$ | **Potential capability**: spec width ÷ process spread (assumes centred) |
-| $C_{pk}$ | **Actual capability**: accounts for **offset of mean from target**; conservative (min of two sides) |
+- **1 bottle with 2 faults** = **1 defective** ($p$-chart) vs **2 defects** ($c$-chart). **Multiple fault criteria, 1 good/bad verdict** = still **$p$-chart**!
+- **Exact constants** *(Juran & Gryna, 1995; **$n$ = subgroup size**, NOT number of subgroups)*:
 
-| Interpretation | Rule |
-|---|---|
-| **$C_p > 1$** | Process spread **smaller** than specification width |
-| **$C_p < 1$** | Process spread **larger** than specification width → output outside specs |
-| **Centred process** | $\mu$ = (USL + LSL)/2 → $C_{pk} = C_p$; **if not centred use $C_{pk}$** |
-| **Higher $C_{pk}$** | Closer to target and within specs → **fewer defects** |
-| **Six sigma organisation** | **$C_{pk}$ = 2** |
-| **Lower spread = better process**; for equal spread, **centred on target = better** | — |
-| **Uses of $C_{pk}$** | Predict defects, set improvement targets (e.g., 0.5 → 0.75 → 1), **ask suppliers to submit $C_{pk}$** |
+| $n$ | 2 | 3 | 4 | **5** | 6 | 7 | 8 | 9 | 10 |
+|-----|---|---|---|-------|---|---|---|---|----|
+| **$A_2$** | 1.880 | 1.023 | 0.729 | **0.577** | 0.483 | 0.419 | 0.373 | 0.337 | 0.308 |
+| **$D_3$** | 0 | 0 | 0 | **0** | 0 | 0.076 | 0.136 | 0.184 | 0.223 |
+| **$D_4$** | 3.268 | 2.574 | 2.282 | **2.114** | 2.004 | 1.924 | 1.864 | 1.816 | 1.777 |
 
-- **Key distinction:** $C_p$ = **spread only** (spec width vs $6\sigma$); $C_{pk}$ = **spread + centering**. Neither index measures **stability / statistical control** (that is the control chart's job), defect counts, rejections or speed. Higher value = better.
+**How to solve any chart (4 steps):**
+1. Pick chart: continuous → $\bar{X}$ & $R$<br>Good/bad → $p$<br>Defect count/unit → $c$.
+2. Compute centre line ($\bar{\bar{X}}, \bar{R}$, or $\bar{p}$, or $\bar{c}$)<br>Look up $A_2, D_3, D_4$ using **subgroup size $n$**.
+3. Compute UCL and LCL (if $p$- or $c$-chart LCL $< 0$, write **0**).
+4. Plot **every** sample (check **both** $\bar{X}$ and $R$!) and zone rules → conclude in control or stop.
 
-📋 **Cpk → defects outside specs (Juran & Gryna):**
+**3 Case Results:**
+- **Textile ($c$-chart, 20 rolls):** Sum = 84 → $\bar{c} = \mathbf{4.2}$, $\sigma = \mathbf{2.05}$, limits **0 to 10.35** *(max = 7 → in control)*.
+- **Bottling ($p$-chart, 25 × 100):** Sum = 162 → $\bar{p} = \mathbf{0.0648}$, $\sigma_p = \mathbf{0.0246}$, limits **0 to 0.1387** *(max = 0.12 → in control)*.
+- **Shakti Foods Part A ($\bar{X}$ & $R$, 16 × $n=5$ pouches):** $\bar{\bar{X}} = \mathbf{0.5050}$, $\bar{R} = \mathbf{0.0142}$. $\bar{X}$ limits: **0.4968–0.5132** (all OK). $R$ limits: **0–0.0300** → Subgroup 16 has $R = \mathbf{0.0316 > 0.0300}$ (**OUT OF CONTROL — dispersion!**).
+- *(Cylinders: $\bar{X}$ & $R$: $\bar{\bar{X}}=12.417, \bar{R}=0.119 \Rightarrow$ 12.348–12.486 & 0–0.252. $p$-chart: $n=100, \bar{p}=0.105 \Rightarrow$ 0.012–0.198.)*
 
-| $C_{pk}$ | 0.25 | 0.50 | 0.60 | 0.80 | **1.00** | 1.20 | 1.50 | 1.70 | **2.00** |
-|---|---|---|---|---|---|---|---|---|---|
-| ppm | 4,53,255 | 1,33,614 | 71,861 | 16,395 | **2,700** | 318 | 7 | 0.34 | **0.0018** |
-
-> **CLA/PYQ:** Cp is primarily used to assess / represents:
-> - **Process spread relative to specifications (ratio of specification spread to process spread)** ✓ *(not stability, not centering, not defect count)*
+> **CLA/PYQ:** A **p-chart** is used to monitor:
+> - **The proportion (fraction) of defective items in a sample** ✓
 >
-> **CLA:** Correct formula for Cp:
-> - **(USL − LSL) / 6σ** ✓
+> **PYQ:** A **c-chart** is used to monitor:
+> - **Number of defects per inspection unit** *(count data)* ✓
 >
-> **PYQ:** Correct comparison of Cp > 1 vs Cp < 1:
-> - **Cp > 1: process spread smaller than specification width; Cp < 1: process spread larger than specification width** ✓ *(Cp says nothing about control/stability or centering)*
+> **CLA:** $\bar{X}$ and $R$ charts are used to monitor:
+> - **Variable (continuous) data — $\bar{X}$ shows average, $R$ shows variability** ✓
 >
-> **CLA/PYQ:** Cpk is primarily used to assess (primary objective):
-> - **Process centering and spread relative to specs, i.e. how well a process meets customer specifications** ✓
->
-> **PYQ:** Correct statement about Cpk:
-> - **Higher Cpk indicates the process is closer to target and within specs** ✓
+> **CLA:** Which chart fits each scenario?
+> - Logistics fleet **number of accidents** = **c-chart** ✓
+> - Printing press: job good if **no spelling, font, colour, or spacing error** = **p-chart** ✓
+> - Call centre: customer satisfied if **answered within 4 rings** = **p-chart** ✓
+> - Ball bearings **diameter** = **$\bar{X}$ and R chart** ✓
+> - Loan approval **time in hours** = **$\bar{X}$ and R chart** ✓
 
-**Q:** (Shakti Foods capability case) Mean 0.500 kg, σ = 0.006 kg, specs 0.490–0.510 kg; later mean drifts to 0.505 kg with the same σ. Capability before and after?
+**CLA:** Formulas — (a) UCL for c-chart; (b) $\sigma_p$ when $\bar{p}=0.05,\ n=100$.
 
-> *Why: original process is centred → Cp; shifted process is off-centre → Cpk (min of the two sides).*
->
-> $C_p = \frac{0.510 - 0.490}{6 \times 0.006} = \frac{0.020}{0.036} = 0.556$
->
-> $C_{pk} = \min\left(\frac{0.510 - 0.505}{0.018}, \frac{0.505 - 0.490}{0.018}\right) = \min(0.278, 0.833) = 0.278$
->
-> **Answer = Original ≈ 0.56; changed ≈ 0.28** ✓
->
-> *(Off-centring halves capability even though σ is unchanged; remedy: re-centre the mean to 0.500 kg or reduce σ.)*
+> **Answer (a):** $\text{UCL} = \mathbf{\bar{c} + 3\sqrt{\bar{c}}}$ ✓\
+> **Answer (b):** $\sigma_p = \mathbf{\sqrt{0.05(1 - 0.05)/100}}$ ✓
+
+**CLA:** Control limit numericals (direct plug-in):
+
+> *1. $\bar{c} = 9$ defects/unit:* $\text{UCL} = 9 + 3\sqrt{9} = \mathbf{18}$; $\text{LCL} = 9 - 9 = \mathbf{0}$ ✓\
+> *2. $\bar{c} = 4$ defects/unit:* $\text{UCL} = \mathbf{4 + 3\sqrt{4}}$ ✓\
+> *3. $R$-chart ($n=5,\ D_3=0,\ D_4=2.114,\ \bar{R}=4$):* $\text{LCL} = 0(4) = \mathbf{0}$; $\text{UCL} = 2.114(4) = \mathbf{8.456}$ ✓\
+> *4. $\bar{X}$-chart ($A_2=0.577,\ \bar{R}=4,\ \bar{\bar{X}}=25$):* $25 \pm 0.577(4) = 25 \pm 2.308 \Rightarrow$ **UCL = 27.3, LCL = 22.7** ✓
+
+**Q:** Call centre: 20 daily samples of $n = 100$ calls; 100 non-conforming calls total (>4 rings). Find $p$-chart UCL.
+
+> *Why: $\bar{p} = \text{total defectives} / \text{total calls}$; then $\bar{p} + 3\sigma_p$.*\
+> $\bar{p} = 100 / 2,000 = 0.05$; $\sigma_p = \sqrt{0.05 \times 0.95 / 100} = 0.02179$\
+> $\text{UCL} = 0.05 + 3(0.02179) = 0.1154$ *(LCL negative → 0)*\
+> **Answer = 0.1154** ✓
+
+**PYQ (15 Feb 2026) — $p$-chart Case:** 20 samples, $n = 100$. Given limits: **LCL = 0.015, UCL = 0.20**. Sample 18 = **15 defectives**.
+
+> *Why: Compare $p_{18}$ to the given control limits.*\
+> $p_{18} = 15 / 100 = 0.15$. Since $0.015 < 0.15 < 0.20$:\
+> **Sample 18 lies within the control limits** ✓
+
+**PYQ (21 Jun 2026) — $p$-chart Case:** 20 samples, $n = 90$. Given limits: **LCL = 0.027, UCL = 0.200**. Sample 20 = **9 defectives**.
+
+> *Why: Compare $p_{20}$ to the given control limits.*\
+> $p_{20} = 9 / 90 = 0.10$. Since $0.027 < 0.10 < 0.200$:\
+> **Sample 20 lies within the control limits** ✓
 
 ---
 
-### Quality in Service Organisations
+### 4.6 Process Capability ($C_p$ & $C_{pk}$)
 
-| Unique feature | Implication |
-|---|---|
-| **Intangibility** | **Performances, not objects**; precise specs rarely possible; **cannot be counted, measured, inventoried, tested or verified in advance** |
-| **Heterogeneity** | Performance varies across producers, consumers, days; consistency hard to assure |
-| **Simultaneity** | Not made in a plant and delivered intact; **quality occurs during delivery** while the customer interacts; **consumer input may be critical**; less real-time managerial control |
-| **Service quality** | How well delivered service **matches expectations**; mainly a function of **customer perceptions** |
-| **Evaluation** | Not only the **outcome** but also the **process of delivery** (airline delay handling, e-tailers' 1999 Christmas failure) → **service recovery is difficult** (no recall) |
+$$C_p = \frac{\text{USL} - \text{LSL}}{6\sigma} \qquad C_{pk} = \min\!\left(\frac{\text{USL} - \mu_p}{3\sigma},\ \frac{\mu_p - \text{LSL}}{3\sigma}\right)$$
 
-| Gap (Parasuraman et al.) | Between | Why it occurs |
-|---|---|---|
-| **Gap 1** | Consumer expectations ↔ **management perceptions** of them | Executives do not understand what consumers want, which features, what performance levels |
-| **Gap 2** | Management perceptions ↔ **service-quality specs** | Means to deliver absent; **absence of management commitment**; lack of know-how (e.g., cannot invest in needed technology) |
-| **Gap 3** | Specs ↔ **service delivery** | **Variability in employee performance** (low morale) → training, SOPs |
-| **Gap 4** | Service delivery ↔ **external communications** | **Promising more than delivered** (ambitious brochure); not informing customers of invisible quality efforts |
-| **Gap 5** | **Expected service ↔ perceived service** (= service quality) | **Gap 5 = f(Gap 1, 2, 3, 4)** |
+- **Separating test:** $C_p$ = **spread only** (ignores centering). $C_{pk}$ = **spread + centering** (always $\le C_p$).
+- **Benchmark defects (Juran & Gryna):**
+  - $C_{pk} = 0.25 \to$ **453,255 ppm**
+  - $0.50 \to$ 133,614
+  - $0.60 \to$ 71,861
+  - $0.80 \to$ 16,395
+  - **1.00 → 2,700 ppm**
+  - $1.20 \to$ 318
+  - $1.50 \to$ 7
+  - **2.00 → 0.0018 ppm (Six Sigma)**
+- **Shakti Foods Part B:** USL = 0.510, LSL = 0.490 ($\mu_s = 0.500$), $\sigma = 0.006$.
+  - Original ($\mu_p = 0.500$): $C_p = 0.020/0.036 = \mathbf{0.56}$.
+  - Drifted ($\mu_p = 0.505$): $C_{pk} = \min(0.005/0.018,\ 0.015/0.018) = \min(0.28,\ 0.83) = \mathbf{0.28}$.
+  - *Same $\sigma$, capability halved by drift!* Fix: **re-centre to 0.500 kg** (then cut $\sigma$).
 
-> **CLA:** Why is it difficult to assure quality in services?
-> - **Services are performances that cannot be counted, measured or verified before delivery** ✓
+> **CLA:** What does $C_p$ represent, and its formula?
+> - **Ratio of specification spread to process spread: $(\text{USL} - \text{LSL}) / 6\sigma$** ✓
 >
-> **CLA:** Differentiating factor(s) of services vs products (options: cannot be inventoried; quality happens only on delivery so cannot be planned in advance; service workers less skilled; both a and b):
-> - **Both (a) and (b)** ✓
+> **CLA/PYQ:** Primary objective of $C_{pk}$?
+> - **Evaluating process centering and spread relative to customer specifications** ✓
 >
-> **CLA:** Differentiating factor(s) of services vs products (options: cannot be inventoried; service firms do not sell products; service workers need only interpersonal skills; all):
-> - **Services cannot be inventoried** ✓ *(only (a); service firms do sell products, service workers need technical skills too)*
->
-> **CLA:** Which relates to a gap causing a service quality problem? (no money for needed technology; ambitious brochure; low worker morale)
-> - **All of the above** ✓ *(Gap 2, Gap 4, Gap 3)*
+> **PYQ:** Which statement is correct about $C_{pk}$?
+> - **Higher $C_{pk}$ indicates the process is closer to target and within specs** ✓
+
+**Q:** Ball bearings: USL = 10.05 mm, LSL = 9.95 mm, $\mu = 10.02$ mm, $\sigma = 0.01$ mm. Assess $C_p$ and $C_{pk}$.
+
+> *Why: Compute $C_p$ from full tolerance, then $C_{pk}$ from the nearer limit.*\
+> $C_p = (10.05 - 9.95) / (6 \times 0.01) = 0.10/0.06 = \mathbf{1.67}$\
+> $C_{pk} = \min\!\left(\dfrac{10.05 - 10.02}{0.03},\ \dfrac{10.02 - 9.95}{0.03}\right) = \min(1.00,\ 2.33) = \mathbf{1.00}$\
+> **Answer: $C_p = 1.67$, $C_{pk} = 1.00$ — spread capable, mean off-centre toward USL** ✓
 
 ---
 
-### Case: Mumbai Dabbawalas
+### 4.7 Service Quality & Five-Gap Model
 
-- Deliver **home-cooked meals** to office workers (**2,00,000 tiffins/day** home → office → home) with **six-sigma-level reliability** through **manual coordination, decentralised logistics**, a simple coding system, **standard work and continuous improvement** (no automation/IT).
+- **3 unique features:**
+  - **Intangibility** (performances — cannot be counted, inventoried, measured, or verified before delivery), **Heterogeneity** (varies by staff/customer/day), **Simultaneity** (produced & consumed together; no "service recall")
+  - Quality depends on **expectations vs perceptions** and **delivery process** *(not just outcome — e.g., airline delay handling, 1999 US e-tailers returning money + USD 50)*
+- **5-Gap Model (Parasuraman, Zeithaml & Berry, 1985):**
+  - **Gap 1** (mgmt misunderstands expectations)
+  - **Gap 2** (no means/commitment/know-how to set specs)
+  - **Gap 3** (delivery falls short — staff variability, training, morale)
+  - **Gap 4** (external comms — over-promising in brochures, hiding QA efforts)
+  - **Gap 5** (Expected − Perceived $= f(\text{Gaps 1–4})$)
 
-> **CLA:** Primary role of the dabbawalas:
-> - **Delivering home-cooked meals to office workers** ✓
+> **CLA:** Differentiating factor(s) of services vs products?
+> - **Services cannot be inventoried; quality happens during/after delivery and cannot be tested in advance** ✓
 >
-> **CLA:** Core strength of the dabbawala model:
-> - **Manual coordination and decentralised logistics** ✓
+> **CLA:** Why is service quality harder to assure than product quality?
+> - **Services are performances that cannot be counted, measured, or verified before delivery** ✓
 >
-> **CLA:** OM principle most evident in their error reduction:
-> - **Continuous improvement and standard work** ✓
+> **CLA:** Which relates to a service quality gap?
+> - **Lack of tech investment (G2) AND ambitious brochures (G4) AND low worker morale (G3) — All of the above** ✓
 
 ---
 
-## Quick Reference: Which Formula / Chart / Method to Use
+### Other tested points
 
-| Situation in the question | Use |
-|---|---|
-| Stations in **series**, capacities given | **Process capacity = min(capacities)**; bottleneck = lowest capacity |
-| **Parallel** machines/workers at a station | **Add** their capacities, then take the min across stations |
-| Process **time** per unit + **no. of workers** | $C = \text{workers} / \text{time}$ per resource; lowest = bottleneck |
-| Batch resource (holds N units for T time) | $C = N / T$ |
-| "Time for first unit / rush order" | **Throughput time = sum of process times** |
-| "How often a unit comes out" | **Cycle time = bottleneck time = 1 / flow rate** |
-| Demand and capacity both given | **Flow rate = min(demand, capacity)** |
-| Utilisation of a station | Line output ÷ station capacity (bottleneck = 100%) |
-| Idle time | Cycle time − station time (bottleneck = 0) |
-| Labour utilisation | (flow rate × labour content) ÷ (workers × 60) |
-| Direct labour cost | Total wages per hour ÷ units per hour |
-| WIP, flow rate, lead time (any two given) | **Little's Law** $I = R \times T$ |
-| Project network, longest path | **Critical path**; slack = LS − ES = LF − EF |
-| Activity with ≥2 predecessors | **Merge point**: ES = max EF of predecessors |
-| Delay of x weeks on an activity with slack s | Project delay = max(0, x − s) |
-| Crash or not | Crash cheapest **critical** activity only if crash cost/week < overhead saving/week |
-| Buying from a supplier, lot size | **EOQ** $\sqrt{2DS/H}$ |
-| Producing in-house, consumed while produced | **EPQ** $\sqrt{2DS / (H(1 - \bar{d}/\bar{c}))}$ |
-| When to order (constant demand) | **ROP = daily demand × lead time** |
-| Average inventory | EOQ: Q/2; EPQ: (Q/2)(1 − d/c) |
-| How often to order | Q ÷ daily demand (or working days ÷ no. of orders) |
-| Make vs buy | Compare **TAC incl. unit cost** (ordering/set-up + holding + D × unit cost) |
-| Defects with many opportunities per unit (service) | **DPMO** = d / (k × n) × 10⁶ |
-| Good/bad classification, proportion defective | **p chart** |
-| Count of defects per unit/area/time | **c chart** |
-| Measurement (weight, diameter, time) | **X̄ and R charts** (constants by n) |
-| Process centred on target | **Cp** = (USL − LSL)/6σ |
-| Process mean off target | **Cpk** = min[(USL − μ)/3σ, (μ − LSL)/3σ] |
+*Data:* $d = 100$ kg/day, 365 days/yr, $H = \text{Rs. } 2$/kg/yr. **S1:** Rs. 10/kg, $S = \text{Rs. } 100$, $L = 5$ d. **S2:** Rs. 9.50/kg, $S = \text{Rs. } 81$ (free delivery), $L = 8$ d.
+
+> **PYQ:** Compared to S1, S2 is: **Lower-cost, longer lead-time supplier** ✓
+>
+> *Why: Annualise $d$, apply $\text{EOQ} = \sqrt{2DS/H}$ and $\text{ROP} = d \times L$.*\
+> $D = 100 \times 365 =$ **36,500 kg/year** ✓\
+> $\text{EOQ}_{S1} = \sqrt{\dfrac{2 \times 36,500 \times 100}{2}} = \sqrt{3,650,000} \approx$ **1,910 kg** ✓\
+> $\text{EOQ}_{S2} = \sqrt{\dfrac{2 \times 36,500 \times 81}{2}} = \sqrt{2,956,500} \approx$ **1,720 kg** ✓\
+> **Higher ROP = Supplier S2** *(800 kg vs 500 kg — longer lead time needs more cover)* ✓
 
 ---
+
+## Quick Reference: Module 4
+
+| Situation | Answer / Tool |
+|-----------|---------------|
+| Continuous measurement (weight, length, hrs) | **$\bar{X}$ & $R$ chart** *(read **both**!)* |
+| Binary item (good/bad, pass/fail, ≤4 rings) | **$p$-chart** |
+| Count of defects per constant unit/roll/area | **$c$-chart** |
+| Negative LCL on $p$- or $c$-chart | Set **LCL = 0** |
+| $n$ for $A_2, D_3, D_4$ table | **Subgroup size** *(e.g., 5, NOT 16)* |
+| Root-cause analysis | **Fishbone / CEDAC** |
+| Eliminate mistake at source | **Poka-Yoke** |
+| Off-centre process | • **$C_{pk} < C_p$**<br>• Re-centre first |
+| Six Sigma capability target | **$C_{pk} = 2$** *(0.0018 ppm)* |
+
+### Sounds right, but wrong
+
+| Tempting Mistake | Correct Rule |
+|------------------|--------------|
+| DPMO divides defects by units ($d/n$) | Divide by **total opportunities** ($d / (k \times n)$) — don't drop $k$ |
+| Many fault types = $c$-chart | If each item gets **one good/bad verdict**, use **$p$-chart** |
+| Look up $n$ = number of subgroups | $n$ = **items per subgroup** (Shakti: $n=5$, not 16) |
+| Report negative LCL on $p$- or $c$-chart | Clamp LCL to **0** |
+| $\bar{X}$ chart OK means process is in control | Check **$R$ chart too** (Shakti SG 16 failed $R$, not $\bar{X}$) |
+| 8 points on one side = stop rule | Rule = **9 points in a row** in Zone C or beyond |
+| Specs (USL/LSL) = Voice of Process | • Specs = **Voice of Customer**<br>• UCL/LCL = Voice of Process |
+| "In control" means "meets customer specs" | Stability ≠ capability — check **$C_p$ and $C_{pk}$** |
 
 ## Key Decision Rules Summary
 
 | Rule | Detail |
-|---|---|
-| **Bottleneck** | Lowest capacity (not longest time when workers differ); 100% utilised, zero idle time; sets cycle time and output |
-| **Debottleneck** | Add capacity only at the bottleneck; expect a **wandering bottleneck**; try **policy change** first (no investment) |
-| **Little's Law** | WIP = flow rate × lead time; check units (per hour × hours) |
-| **Flow systems** | HV-LV = continuous; MV-MV = intermittent; LV-HV / configured-to-order / non-standard routes = jumbled; functional grouping = process layout; high-variety firms hold RM + WIP |
-| **Decision impacts** | Extra people/checks → cost ↑; automation/SOPs → quality & speed ↑; cross-training → flexibility ↑; product layout → flexibility ↓ |
-| **Productivity paradox** | Local optima ≠ global optima; value is defined by the customer |
-| **Lean pillars** | JIT exposes problems (lower the water); TQM solves them (chisel the rocks) |
-| **Lead time : work content** | Ideal 1–2.5; 15.85 = unproductive; process speed : sales = 1 is perfection |
-| **Critical path** | Longest path, zero slack; multiple CPs need careful resource management |
-| **Slack** | Delay ≤ slack → no project impact; excess passes straight through |
-| **Crashing** | Critical activities only; cheapest first; cut every CP together; stop when cost > overhead saving |
-| **EOQ** | At EOQ ordering cost = holding cost; H ↑ → EOQ ↓; S ↑ or D ↑ → EOQ ↑; flat-bottom curve = robust |
-| **Ordering cost** | Any fixed per-order cost (vehicle trip, staff visit) is S, even if "placing the order is free" |
-| **ROP** | Longer lead time → higher ROP (same demand) |
-| **EPQ** | Gradual replenishment; capacity ↑ → EPQ ↓; EPQ > EOQ for same D, S, H |
-| **Make vs buy** | Lower total annual cost wins (SoundMax: make ₹1,50,33,520 < buy ₹1,56,74,940) |
-| **Bullwhip** | Amplification upstream; reduce via fewer layers, shorter delays, POS/EDI data sharing, EDLP |
-| **Quality premises** | Continuous & data-driven; prevention & elimination; zero defects; responsibility with producers |
-| **DMAIC** | Analyze = sources of variation / root causes; Improve = alternatives; Control = new standards |
-| **Variation** | Common = random, uncontrollable; assignable = traceable → point beyond limits |
-| **VOC vs VOP** | Spec limits = customer; control limits (±3σ) = process |
-| **Control chart limits** | Always plot p = defectives/n against p-chart limits; LCL below 0 → set to 0 |
-| **Capability** | Cp > 1 spread fits specs; Cpk accounts for centering; six sigma = Cpk 2; Cpk 1 = 2,700 ppm |
-| **Service quality** | Gap 5 (expected vs perceived) = f(Gaps 1–4) |
-
----
-
-## RAPID-FIRE: Most Repeated Q&A Patterns
-
-| Question Pattern | Answer |
-|---|---|
-| **Project network caselet, 6–8 Qs per paper** | Build successor list + ES/EF/LS/LF table; CP = longest path, slack 0 (Feb: two CPs of 19 weeks; Jun: B-D-F-I-J = 20 weeks) ✓ |
-| ↳ **Reading the network: merge point / successors / start activities / valid path** | Merge = ≥2 predecessors (**I**); final merge = **J**; D early → **F**; F early → **I may start earlier**; C delayed → **E and G** first; no predecessor = **A and B**; valid path **A → C → E → I → J** ✓ |
-| ↳ **ES/LF meaning, slack and delay impact** | ES = earliest start after predecessors; LF = latest finish without delaying successors; slack 1 = can slip 1 week; project delay = max(0, delay − slack): C on CP +2 → **+2 weeks**; I +3 with slack 7 → **no impact** ✓ |
-| ↳ **Critical path / multiple CPs / crash one activity** | Monitor **both** 19-week paths; multiple CPs → **manage resources carefully across all of them**; crash a critical activity on every path (**J**) ✓ |
-| **Two-supplier EOQ / ROP caselet, 5 Qs per paper** | D = d × 365; S = per-order trip / visit cost; EOQ = √(2DS/H); avg inventory = EOQ/2; ROP = d × L ✓ |
-| ↳ **S2 vs S1** | **Lower-cost, longer lead-time supplier** ✓ |
-| ↳ **Annual demand** | 100 × 365 = **36,500 kg**; 80 × 365 = **29,200 kg** ✓ |
-| ↳ **EOQ / average inventory** | Rice S1 **1,910 kg**, S2 **1,720 kg**; flour S1 **1,450 kg**; flour S2 EOQ 1,208 → avg **604 kg** ✓ |
-| ↳ **Higher reorder point** | **S2, because lead time is longer** (800 vs 500 kg; 560 vs 320 kg) ✓ |
-| **Little's Law statement + calc** | Average WIP = average flow rate × average lead time; 10/hr × 5 hr = **50 units**; 40 units ÷ 8/hr = **5 hours** ✓ |
-| **Cp / Cpk** | Cp = spread vs specs (USL − LSL)/6σ; Cp > 1 spread smaller than specs; Cpk = centering + spread; higher Cpk = closer to target; neither measures stability ✓ |
-| **Line capacity / bottleneck** | Min of station capacities (6, 4, 5 → **4**); parallel 12 + 12 then min with 18 → **18**; bottleneck = **lowest capacity** ✓ |
-| **Flow system / layout from caselet** | Functional grouping + many models in batches = **intermittent** (Feb) / configured-to-order pumps with jobs waiting between departments = **jumbled** (Jun); functional grouping = **process layout** ✓ |
-| **Where is inventory concentrated** | **Raw materials + WIP** (high variety, customised; not FG) ✓ |
-| **Improve without cutting variety** | **Supplier development + lead-time reduction** (Feb); **reduce set-up times** (Jun) ✓ |
-| **Decision → measure impact** | Extra technician → cost ↑; automation → quality ↑; cross-training → flexibility ↑; kiosks → speed ↑; product layout → flexibility ↓; SOPs → delivery ↑ ✓ |
-| **p-chart sample conclusion** | p = defectives/n (15/100 = 0.15; 9/90 = 0.10) lies **within limits** ✓ |
-| **c-chart monitors** | Number of defects per inspection unit ✓ |
-| Toy process throughput / cycle / daily output | **55 min / 20 min (painting) / 24 pallets** ✓ |
-| Second paint booth effect | Output 3 → **5** (not 6): **wandering bottleneck** to pre-treatment ✓ |
-| Worker-paced R1 10/2, R2 6/1, R3 16/3 | Bottleneck **R2**, 1/6 u/min, CT **6 min**, labour content **32**, utilisation **88.9%**, DLC **₹300/unit** ✓ |
-| Productivity paradox | Internal strong, external poor; local ≠ global optima ✓ |
-| Value is determined by | **End customer** ✓ |
-| Customer won't pay for it | **Non-value adding** ✓ |
-| JIT goal / NOT JIT | Produce to demand, minimise waste / **processing WIP in batches** ✓ |
-| Kanban containers | = **number of Kanban cards** ✓ |
-| Process speed : sales for perfection | **1** ✓ |
-| Improvement only on shop floor? | **False** (end-of-road syndrome) ✓ |
-| Fest / Wi-Fi maintenance | **Project** / **Operation** ✓ |
-| Most work done in phase | **Execution (quick momentum)** ✓ |
-| Admin-office electricity | **Indirect cost** ✓ |
-| Crash A (₹5,000) to save 1 week of ₹6,000 overhead | **Total cost falls by ₹1,000** ✓ |
-| Information flow starts at / material flows | **Customer**, upstream / **downstream** ✓ |
-| Bullwhip definition / NOT a cause | Amplification upstream / **information sharing, centralised forecasting** ✓ |
-| Reduce bullwhip | **Share POS data** ✓ |
-| Price-fluctuation inventory / lead-time inventory | **Hedging** / **Pipeline** ✓ |
-| H ↑ effect on EOQ | **EOQ ↓** ✓ |
-| EOQ vs EPQ | Instantaneous vs **gradual** replenishment ✓ |
-| Acquire supplier → which cost falls | **Ordering cost** ✓ |
-| Order frequency 200/day, S 300, H 150 | EOQ 490 → every **2.45 days** ✓ |
-| GreenTech EPQ | **4,648 units** ✓ |
-| SoundMax decision | **Make** (₹1,50,33,520 vs ₹1,56,74,940) ✓ |
-| DMAIC order / variation sources / new standards | D-M-A-I-C / **Analyze** / **Control** ✓ |
-| Better quality system | **Prevention and elimination** ✓ |
-| Root-cause tool / Poka-yoke | **Fishbone** / eliminate the source of the defect ✓ |
-| TQM | **Organisation-wide**, top-management support critical ✓ |
-| Bad weather (airline) | **Common cause** ✓ |
-| Spec limits | **Voice of the customer** (not process) ✓ |
-| Point outside limits | **Assignable cause / out of control** ✓ |
-| Six points steadily rising | **Assignable cause (trend)** ✓ |
-| Accidents count / good-bad job / ring-within-4 / diameter / loan time | **c / p / p / X̄-R / X̄-R** ✓ |
-| c̄ = 9 limits | **UCL 18, LCL 0** ✓ |
-| R chart R̄ = 4, n = 5 | **UCL 8.456, LCL 0** ✓ |
-| X̄ chart A₂ 0.577, R̄ 4, X̄̄ 25 | **27.3 / 22.7** ✓ |
-| Services hard to assure | Performances, cannot be measured/verified **before delivery** ✓ |
-| Service gaps (technology, brochure, morale) | **All of the above** ✓ |
+|------|--------|
+| **Chart pick** | • Measured scale → $\bar{X}, R$<br>• Pass/fail → $p$<br>• Count/unit → $c$ |
+| **Zone alarm** | Stop even inside limits for: 1 >3$\sigma$, **9** same side, **6** trending, **14** alternating |
+| **Capability check** | • Always report $C_{pk}$ when $\mu_p \neq \mu_s$<br>• **$C_{pk} = 1 \to 2,700$ ppm**, **$2 \to$ Six Sigma** |
+| **Service gaps** | Fix Gaps 1–4 (research, specs/resources, training, honest comms) to close Gap 5 |
+| **Quality owner** | Quality belongs to **people doing the work**, not the QC department |
