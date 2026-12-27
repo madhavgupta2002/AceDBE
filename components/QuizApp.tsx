@@ -509,8 +509,8 @@ const QuizApp: React.FC<QuizAppProps> = ({ subjectCode, autoExam, autoType, auto
           {!loading && allQuestions.length === 0 && (
             <StudyMaterials subjectCode={subjectCode} hasShortNotes={hasShortNotes} />
           )}
-          {!loading && moduleNumbers.length > 0 && allQuestions.length === 0 && (
-            <VideoPlaylists subjectVideos={subjectVideos} moduleNumbers={moduleNumbers} />
+          {!loading && allQuestions.length === 0 && (
+            <VideoPlaylists subjectCode={subjectCode} subjectVideos={subjectVideos} moduleNumbers={moduleNumbers} />
           )}
 
           {loading && (

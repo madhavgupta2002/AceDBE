@@ -189,7 +189,7 @@ $$\text{Idle Time per Cycle} = \text{CT} - \text{Station Process Time}$$
 > **CLA:** Which is part of the basic information required to start a capacity analysis?
 > - **Technological and logical constraints** ✓
 >
-> **CLA:** The bottleneck in a process is the step that:
+> **CLA/PYQ:** The bottleneck in a process is the step that:<br>**Also asked:** Which station is the bottleneck in a three-station line?
 > - **Has the lowest capacity** ✓
 >
 > **CLA:** Why is a stage like drying often a "non-capacity constrained resource"?
@@ -329,8 +329,8 @@ $$\text{WIP} = \text{Flow Rate (Throughput)} \times \text{Lead Time (Flow Time)}
 - **Units rule:** Flow rate time unit (e.g., per **hour**) must match lead time unit (**hours**).
 - **Worked check:** $40\text{ units} = 8\text{ units/hr} \times 5\text{ hr}$.
 
-> **PYQ:** Little's Law states that:
-> - **WIP = Throughput × Flow Time** ✓
+> **PYQ:** Little's Law states that:<br>**Also asked:** Little's Law is expressed as:
+> - **WIP = Throughput (average flow rate) × Flow Time (average lead time)** ✓
 
 **PYQ:** Average WIP is 40 units and average flow rate is 8 units/hour. Find average lead time.
 
@@ -995,11 +995,8 @@ $$\text{TAC} = \frac{D}{Q}S + \frac{Q}{2}\left(1 - \frac{\bar{d}}{\bar{c}}\right
   - Holding ≈ **Rs. 41,568**
   - $t = 8,660/1,000 = \mathbf{8.66\text{ days}}$
 
-> **CLA:** In the EPQ model, which statement is TRUE?
-> - **Production and demand occur simultaneously** ✓
->
-> **CLA:** The EPQ model is most suitable when:
-> - **Items are produced internally and consumed simultaneously** ✓
+> **CLA:** The EPQ model is most suitable when:<br>**Also asked:** In the EPQ model, which statement is TRUE?
+> - **Items are produced internally, and production and demand (consumption) occur simultaneously** ✓
 >
 > **CLA:** Main difference between EOQ and EPQ:
 > - **EOQ assumes instantaneous replenishment, EPQ assumes gradual replenishment** ✓
@@ -1042,20 +1039,11 @@ $$\text{TAC} = \frac{D}{Q}S + \frac{Q}{2}\left(1 - \frac{\bar{d}}{\bar{c}}\right
 
 ### Other tested points
 
-> **PYQ:** Little's Law is expressed as:
-> - **Average WIP inventory = Average flow rate × Average Lead Time** ✓
->
 > **PYQ:** D1: extra technician for daily machine inspections; D2: automated drilling replacing manual. Impact?
 > - **D1: Increase in cost**<br>**D2: Improvement in quality** ✓
 >
 > **PYQ:** Three stations have capacities of 6, 4, and 5 u/hr. Overall system capacity?
 > - **4 units per hour** *(bottleneck = station with lowest capacity)* ✓
->
-> **PYQ:** Which station is the bottleneck in a three-station line?
-> - **Station with lowest capacity** ✓
->
-> **PYQ:** The process capability index ($C_p$) primarily assesses:
-> - **Process spread relative to specifications** ✓
 >
 > **PYQ:** Comparing $C_p > 1$ vs $C_p < 1$:
 > - **$C_p > 1$: process spread smaller than spec width**<br>**$C_p < 1$: spread larger than spec width** ✓
@@ -1349,8 +1337,8 @@ $$C_p = \frac{\text{USL} - \text{LSL}}{6\sigma} \qquad C_{pk} = \min\!\left(\fra
   - Drifted ($\mu_p = 0.505$): $C_{pk} = \min(0.005/0.018,\ 0.015/0.018) = \min(0.28,\ 0.83) = \mathbf{0.28}$.
   - *Same $\sigma$, capability halved by drift!* Fix: **re-centre to 0.500 kg** (then cut $\sigma$).
 
-> **CLA:** What does $C_p$ represent, and its formula?
-> - **Ratio of specification spread to process spread: $(\text{USL} - \text{LSL}) / 6\sigma$** ✓
+> **CLA/PYQ:** What does $C_p$ represent, and its formula?<br>**Also asked:** The process capability index ($C_p$) primarily assesses:
+> - **Ratio of specification spread to process spread** (process spread relative to specs): $(\text{USL} - \text{LSL}) / 6\sigma$ ✓
 >
 > **CLA/PYQ:** Primary objective of $C_{pk}$?
 > - **Evaluating process centering and spread relative to customer specifications** ✓

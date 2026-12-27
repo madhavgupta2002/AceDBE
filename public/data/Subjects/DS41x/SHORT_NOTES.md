@@ -98,20 +98,14 @@ $$E_{ij} = \frac{\text{Row Total}_i \times \text{Column Total}_j}{\text{Grand To
 > **CLA:** Formula for the chi-square test statistic for independence?
 > - **$\sum (O - E)^2 / E$** ✓
 >
-> **CLA:** What is the null hypothesis for a Chi-Square Test of Independence?
-> - **The two variables are independent of each other** ✓
+> **CLA/PYQ:** What is the null hypothesis for a Chi-Square Test of Independence?<br>**Also asked:** Retail firm studies store location (Urban/Semi-urban/Rural) vs payment mode (Cash/Card/UPI). Correct $H_0$?
+> - **The two variables are independent of each other** (e.g. store location and mode of payment) ✓
 >
 > **CLA:** In a Chi-Square Test of Independence, reject $H_0$ when ______
 > - **p-value is less than the significance level ($\alpha$)** ✓
 >
-> **CLA:** Chi-square test of independence gives p-value = 0.003. Best interpretation?
-> - **Enough evidence to conclude the two variables are dependent** *(NOT causation or normality)* ✓
->
-> **PYQ:** A very small p-value in the Chi-Square test indicates:
-> - **Strong evidence against independence** ✓
->
-> **PYQ:** Retail firm studies store location (Urban/Semi-urban/Rural) vs payment mode (Cash/Card/UPI). Correct $H_0$?
-> - **Store location and mode of payment are independent** ✓
+> **CLA/PYQ:** Chi-square test of independence gives p-value = 0.003. Best interpretation?<br>**Also asked:** A very small p-value in the Chi-Square test indicates:
+> - **Strong evidence against independence — the two variables are dependent** *(NOT causation or normality)* ✓
 >
 > **PYQ:** Contingency table analysis gives $\chi^2 = 18.2$, $df = 6$, $p = 0.006$. Decision at $\alpha = 0.01$?
 > - **Reject $H_0$; variables are not independent** *($0.006 < 0.01$)* ✓
@@ -297,11 +291,8 @@ $$z = \frac{W^+ - \mu_W}{\sigma_W}, \qquad \mu_W = \frac{n(n+1)}{4}, \qquad \sig
 - **HR Avg Monthly Hours ($n=14,999$, $m_0 = 200$):** $W^+ = 57,539,873$, $z = 2.44$. Rejects at **5%** ($2.44 > 1.96$), **NOT** at **1%** ($2.44 < 2.58$).
 - **Business meaning:** Evaluates whether a shift/intervention changed the **median** without letting outliers distort results.
 
-> **CLA:** When is the Wilcoxon Signed-Rank test used?
-> - **Comparing two dependent (paired) groups without assuming normality** ✓
->
-> **Q:** Which test is a non-parametric alternative to the paired t-test?
-> - **Wilcoxon signed-rank test** ✓
+> **CLA/Q:** When is the Wilcoxon Signed-Rank test used?<br>**Also asked:** Which test is a non-parametric alternative to the paired t-test?
+> - **Wilcoxon signed-rank test — compares two dependent (paired) groups without assuming normality** ✓
 >
 > **CLA:** What does the Wilcoxon Signed-Rank test statistic measure?
 > - **Sum of the ranks of positive and negative differences** ✓
@@ -597,17 +588,14 @@ $$p = \frac{e^z}{1 + e^z} = \frac{1}{1 + e^{-z}}, \qquad \text{Odds Ratio (for }
   - Use pseudo-$R^2$ or classification metrics
 - **Assumptions:** Binary $Y$, linear relation to **log-odds**, independent observations, no severe multicollinearity. Residuals do **NOT** need to be normal.
 
-> **CLA:** Logistic regression expresses ______ as a linear function of independent variables.
-> - **Log-odds (logit)** ✓
->
 > **CLA:** In logistic regression, the dependent variable is transformed using:
 > - **The logistic (sigmoid) function** ✓
 >
 > **CLA:** Employee attrition refers to:
 > - **Voluntary or involuntary departure of employees from an organization** ✓
 >
-> **Q:** Primary purpose of the logit transformation $\ln(p/(1-p))$?
-> - **To model a linear relationship between predictors and log-odds (bounded $p$ via S-curve)** ✓
+> **CLA/Q:** Primary purpose of the logit transformation $\ln(p/(1-p))$?<br>**Also asked:** Logistic regression expresses ______ as a linear function of independent variables.
+> - **Log-odds (logit) — makes the relationship with predictors linear, while $p$ stays bounded via the S-curve** ✓
 >
 > **Q:** Which is **NOT** an assumption of logistic regression?
 > - **Residuals must be normally distributed** ✓

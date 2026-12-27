@@ -33,11 +33,8 @@
   - Attitude = *opinion/judgment* about a specific person or object
   - Value = *enduring moral conviction* guiding "ought to / ought not to"
 
-> **CLA:** Which accurately summarises the intuitive method for predicting others' behaviour?
-> - **Observe phenomena → collect data → identify patterns → build heuristics → predict future behaviour** ✓
->
-> **CLA:** Natural human ability to predict behaviour from past experiences and heuristics:
-> - **Intuition** ✓
+> **CLA:** Which accurately summarises the intuitive method for predicting others' behaviour?<br>**Also asked:** Natural human ability to predict behaviour from past experiences and heuristics:
+> - **Intuition**: observe phenomena → collect data → identify patterns → build heuristics → predict future behaviour ✓
 >
 > **CLA:** Discipline explaining behaviour through cultures, norms, and collective practices:
 > - **Anthropology** ✓
@@ -72,11 +69,8 @@
 > **CLA:** Why align organisational values with personal values?
 > - **To enable collaboration and trust within the organisation** ✓
 >
-> **CLA:** Crucial focus for effective management and leadership:
-> - **Understanding both individual and environmental factors** ✓
->
-> **CLA:** Relationship between behaviour and environment:
-> - **Behaviour is influenced by both individual traits and the environment** ✓
+> **CLA:** Relationship between behaviour and environment:<br>**Also asked:** Crucial focus for effective management and leadership:
+> - **Behaviour is influenced by both individual traits and the environment**, so managers must understand both ✓
 >
 > **CLA:** Implication of behaviour–environment interaction for managers:
 > - **Create an environment conducive to natural and authentic behaviour** ✓
@@ -163,11 +157,8 @@
     - Viewable as personality/perception clash, peer-to-manager shift, power, or missing norms
   - *Decision:* Vikram (as manager) initiates first — keep it work-focused (not personal), clarify norms/standards, and involve Rohan in setting them.
 
-> **CLA:** Watching a video amidst AC hum, traffic, and family talk while staying focused shows:
-> - **Detect multiple stimuli → selectively attend to some → organise and interpret them → give meaning while filtering out others** ✓
->
-> **CLA:** Best definition of perception:
-> - **Process of organising and interpreting sensory information to give meaning to the environment** ✓
+> **CLA:** Watching a video amidst AC hum, traffic, and family talk while staying focused shows:<br>**Also asked:** Best definition of perception:
+> - **Detect stimuli → selectively attend → organise and interpret sensory information → give meaning to the environment**, filtering out the rest ✓
 >
 > **CLA:** Manager labels Rohan "careless and disrespectful" without checking norms or role changes. Deepest perceptual flaw?
 > - **Ignores that attitudes, past experience, and expectations shape what is noticed and interpreted** ✓
@@ -175,11 +166,8 @@
 > **CLA:** The Vikram and Rohan conflict primarily illustrates:
 > - **Differences in personality and perception** ✓
 >
-> **PYQ:** Extremely attractive or unattractive people stand out most in a group because:
-> - **We don't look at targets in isolation** ✓
->
-> **PYQ:** Nine conservative auditors over-attribute team outputs to one boisterous, casually dressed marketing director. Why?
-> - **Extreme distinctiveness against the group background creates high perceptual salience** ✓
+> **PYQ:** Extremely attractive or unattractive people stand out most in a group because:<br>**Also asked:** Nine conservative auditors over-attribute team outputs to one boisterous, casually dressed marketing director. Why?
+> - **We don't look at targets in isolation** — extreme distinctiveness against the group background creates high perceptual salience ✓
 >
 > **PYQ:** *[Select all]* Eleven 60-year-old male financiers appoint one 28-year-old female entrepreneur and over-scrutinise her errors. Concepts?
 > - **Extreme Perceptual Salience from stark contrast (A) AND Tokenism/distinctiveness driving over-indexing, stereotyping, and memory bias (C)** ✓
@@ -214,11 +202,8 @@
 > **CLA:** Critique of *"High consistency alone always means internal cause"*:
 > - **Incomplete — consistency must be interpreted together with distinctiveness and consensus** ✓
 >
-> **CLA:** Fundamental attribution theory asks:
-> - **Whether the behaviour is internally or externally caused** ✓
->
-> **CLA:** Observing behaviour to decide person vs situation cause is called:
-> - **Attribution** ✓
+> **CLA:** Fundamental attribution theory asks:<br>**Also asked:** Observing behaviour to decide person vs situation cause is called:
+> - **Attribution** — deciding whether behaviour is internally (person) or externally (situation) caused ✓
 >
 > **CLA:** Checking whether Rohan behaves the same across different activities refers to:
 > - **Consistency** ✓
@@ -261,20 +246,14 @@
 > **CLA:** Alderfer's modification of Maslow's hierarchy:
 > - **Collapsed into Existence, Relatedness, Growth**<br>**Can operate simultaneously**<br>**Frustration-regression occurs** ✓
 >
-> **CLA:** MNC offers top pay/facilities, yet graduates quit saying *"work is boring, no growth."* Explanation?
-> - **Hygiene factors eliminate dissatisfaction but do NOT create strong, sustained motivation** ✓
->
 > **CLA:** Why might people join startups despite lower salaries?
 > - **Motivating factors (growth, autonomy) outweigh low hygiene factors** ✓
 >
 > **CLA:** **NOT** a need in McClelland's theory:
 > - **Need for security** ✓
 >
-> **PYQ:** Under Herzberg, acceptable hygiene + absent motivators results in:
-> - **No dissatisfaction, but low satisfaction** ✓
->
-> **PYQ:** Tech firm pays 20% above market with pristine conditions, but repetitive legacy work and zero growth/recognition. State?
-> - **No job dissatisfaction, but low job satisfaction** ✓
+> **CLA/PYQ:** Under Herzberg, acceptable hygiene + absent motivators results in:<br>**Also asked:** Tech firm pays 20% above market with pristine conditions, but repetitive legacy work and zero growth/recognition. State?<br>**Also asked:** MNC offers top pay/facilities, yet graduates quit saying *"work is boring, no growth."* Explanation?
+> - **No dissatisfaction, but low satisfaction** — hygiene factors remove dissatisfaction but do NOT create strong, sustained motivation ✓
 >
 > **PYQ:** Factory upgrades AC, chairs, and safety, while assembly line stays rigid with zero autonomy/variety. Herzberg + JCM?
 > - **Hygiene optimised ("no dissatisfaction")**<br>**Core job characteristics lack meaningfulness and autonomy, leaving staff unmotivated** ✓
@@ -505,11 +484,8 @@ $$M = E \times I \times V$$
 > **CLA:** Assigning school roles like class leader, event coordinator, and discipline monitor shows:
 > - **Schools operate with organisational characteristics** ✓
 >
-> **CLA:** Central managerial function when a head assigns tasks to people with needed specialisation:
-> - **Delegation and division of labour** ✓
->
-> **CLA:** A new non-profit splits into fundraising, volunteer coordination, and outreach teams. Principle illustrated?
-> - **Grouping and delegation of tasks based on specialisation (division of duties)** ✓
+> **CLA:** Central managerial function when a head assigns tasks to people with needed specialisation:<br>**Also asked:** A new non-profit splits into fundraising, volunteer coordination, and outreach teams. Principle illustrated?
+> - **Delegation and division of labour (division of duties)** — grouping and delegating tasks by specialisation ✓
 
 ---
 
@@ -554,11 +530,8 @@ $$M = E \times I \times V$$
 > **CLA:** Neighbourhood gym mapped on the input–conversion–output framework:
 > - **Inputs (equipment, trainers, space) → conversion (routines, scheduling, support) → output (fitness experience/results)** ✓
 >
-> **CLA:** Why is customer loyalty/satisfaction highlighted for organisational survival?
-> - **Signals that organisational value creation (people, processes, outputs) is perceived and appreciated** ✓
->
-> **CLA:** Ultimate result when a customer "sees value" in a delivered product or service:
-> - **Creation of loyalty to the organisation** ✓
+> **CLA:** Why is customer loyalty/satisfaction highlighted for organisational survival?<br>**Also asked:** Ultimate result when a customer "sees value" in a delivered product or service:
+> - **It signals that the value created is perceived and appreciated**, which creates loyalty to the organisation ✓
 >
 > **CLA:** Element described as "core to organisations" in fulfilling customer aspirations:
 > - **Human abilities, skills, and behaviours** ✓
@@ -621,11 +594,8 @@ $$M = E \times I \times V$$
 > **CLA:** Jubilant FoodWorks board member evaluates regional expansion for long-term profit, compliance, and sustainability (not store ops). Role?
 > - **Board member exercising oversight on behalf of shareholders** ✓
 >
-> **CLA:** Manager clarifies targets, arranges training, gives feedback, negotiates deadlines, assigns ownership. Core role?
-> - **Aligning team to goals, building productivity, giving feedback, and ensuring deadlines via effective delegation** ✓
->
-> **CLA:** Which set summarises the four broad managerial activities?
-> - **Align team to org goals**<br>**Ensure people/processes are productive**<br>**Give performance/development feedback**<br>**Meet deadlines while growing careers** ✓
+> **CLA:** Manager clarifies targets, arranges training, gives feedback, negotiates deadlines, assigns ownership. Core role?<br>**Also asked:** Which set summarises the four broad managerial activities?
+> - **Align team to org goals<br>Ensure people/processes are productive (training)<br>Give performance/development feedback<br>Meet deadlines while growing careers, via effective delegation** ✓
 >
 > **CLA:** Why is delegation called a "hallmark" of an effective manager?
 > - **Gets work done through others, distributes responsibilities, and supports employee growth** ✓
@@ -678,11 +648,8 @@ $$M = E \times I \times V$$
   - **Job rotation** *(lateral moves)*: Hurts during peak seasons, short-term throughput focus, heavy training disruption, acute understaffing, change fatigue, or high-risk specialised roles *(surgery)*.
   - **Job enrichment** *(vertical expansion — planning/eval autonomy)*: Fails with **low Growth Need Strength (GNS)**, missing competence, or supervisors resisting authority loss.
 
-> **CLA:** Correct definition of work:
-> - **Effortful, productive activity that results in a product or service** ✓
->
-> **CLA:** How is a "job" distinguished from "work"?
-> - **Work is effortful productive activity**<br>**a job is work inside a formal organisational role with assigned tasks/outcomes (often monetised)** ✓
+> **CLA:** How is a "job" distinguished from "work"?<br>**Also asked:** Correct definition of work:<br>**Also asked:** In an organisational context, a job is best described as:
+> - **Work** = effortful, productive activity that results in a product or service<br>**Job** = work inside a formal organisational role: a set of tasks and responsibilities designed to deliver organisational outcomes (often monetised) ✓
 >
 > **CLA:** Younger people chase meaningful hobbies/startups; families doubt it's "real work." Best interpretation?
 > - **Differing mental models and meanings of work — needs explicit reflection and dialogue** ✓
@@ -696,9 +663,6 @@ $$M = E \times I \times V$$
 > **CLA:** In work design, what most directly keeps pizza delivery smooth?
 > - **Coordination of tasks, roles, and responsibilities** ✓
 >
-> **CLA:** In an organisational context, a job is best described as:
-> - **A set of tasks and responsibilities designed to deliver organisational outcomes** ✓
->
 > **CLA:** Why are jobs foundational elements of organisations?
 > - **Coordinated jobs enable organisations to deliver products and services** ✓
 >
@@ -708,14 +672,8 @@ $$M = E \times I \times V$$
 > **PYQ:** *[Select all]* CEO says *"be creative"*; direct manager says *"follow the manual exactly."* Employee experiences:
 > - **Role Ambiguity (A) AND Role Conflict (B)** ✓
 >
-> **PYQ:** *[Select all]* Strong arguments against immediately implementing a **job rotation** program:
-> - **Entering peak busy season with critical deadlines (A) AND Maximising short-term productivity next month (C) AND Training/transition disrupts current workflows (D)** ✓
->
-> **PYQ:** *[Select all]* Healthcare firm debates mandatory job rotation for surgical nurses and admin staff. Arguments against?
-> - **Admin staff have acute exhaustion/change fatigue (A) AND Surgical roles are high-risk, specialised, non-interchangeable (C) AND Surgical unit is severely understaffed with trauma surge (D)** ✓
->
-> **PYQ:** *[Select all]* Electronics factory faces 30% demand surge; considers rotating technicians to unfamiliar stations. Arguments against?
-> - **Supervisory/audit burden stretches management (B) AND Peak season prioritises short-term throughput (C) AND Transition causes temporary productivity dip (D)** ✓
+> **PYQ:** *[Select all]* Strong arguments against immediately implementing a **job rotation** program:<br>**Also asked:** *[Select all]* Electronics factory faces 30% demand surge; considers rotating technicians to unfamiliar stations. Arguments against?<br>**Also asked:** *[Select all]* Healthcare firm debates mandatory job rotation for surgical nurses and admin staff. Arguments against?
+> - **Peak season / critical deadlines** — short-term output matters most<br>**Training and transition** disrupt workflows and dip productivity<br>**Supervisory/audit burden** stretches management<br>**Surgical/healthcare case:** staff exhausted or understaffed, and roles high-risk, specialised, non-interchangeable ✓
 >
 > **PYQ:** *[Select all]* Arguments against immediately launching **job enrichment** (vertical expansion of autonomy/planning):
 > - **Employees have low Growth Need Strength / prefer routine (A) AND Workforce lacks technical/decision competence (B) AND Supervisors fear authority loss and may sabotage (C)** ✓
@@ -745,11 +703,8 @@ $$M = E \times I \times V$$
 > **CLA:** Most effective way for an individual to positively influence a group:
 > - **Actively contributing and encouraging reciprocity within the group** ✓
 >
-> **CLA:** Why are people central to organisational success?
-> - **Bring skills, values, motivation, and problem-solving abilities that shape products and services** ✓
->
-> **CLA:** How do people's capabilities contribute to organisational outcomes?
-> - **Applied daily through stakeholder interactions to deliver and improve products and services** ✓
+> **CLA:** Why are people central to organisational success?<br>**Also asked:** How do people's capabilities contribute to organisational outcomes?
+> - **They bring skills, values, motivation, and problem-solving abilities**, applied daily through stakeholder interactions to deliver and improve products and services ✓
 >
 > **PYQ:** Milton Farms hires diverse staff for compliance but promotes the owner's cousin over three qualified candidates from other cultures:
 > - **Ingroup Favouritism** ✓
@@ -772,8 +727,8 @@ $$M = E \times I \times V$$
 > **PYQ:** *[Select all]* Transitioning from organic/flat to mechanistic/tall with rigid silos and high formalisation (JCM effects):
 > - **Drop in critical psychological states for intrinsic satisfaction (A) AND Lower Task Identity from fragmented silos (B) AND Lower Autonomy from rules/centralised approvals (C)** ✓
 >
-> **PYQ:** *[Select all]* MNC decentralises pricing from Chicago HQ to regional managers. Valid justifications?
-> - **Faster tactical response to local threats (B) AND Reduces frontline alienation / boosts empowerment (C) AND Frees top executives for macro strategy (D)** ✓
+> **PYQ:** *[Select all]* MNC decentralises pricing from Chicago HQ to regional managers. Valid justifications?<br>**Also asked:** *[Select all]* Global retail chain decentralises pricing to local store managers. Justifications?
+> - **Faster tactical response to local threats AND Empowers lower managers / cuts frontline alienation AND Frees top executives for macro strategy** ✓
 >
 > **PYQ:** *[Select all]* Electronics firm's dual-reporting Matrix struggles with VP infighting. Leadership must realise:
 > - **Use formal dual-budgeting and shared metrics (A) AND Needs EI and lateral communication skills (B) AND Matrix institutionalises conflict — build conflict-resolution capacity (D)** ✓
@@ -885,20 +840,20 @@ $$M = E \times I \times V$$
 > **CLA:** New team lead hears a struggling direct report's career aspirations during a check-in. Most comprehensive response?
 > - **One-on-one coaching, feedback, and career guidance alongside task coordination** ✓
 >
-> **CLA:** Department head jumps from supplier dispute to missed-deadline crisis to peer meeting to customer call. Highlights:
-> - **Heavy involvement in crisis management, conflict resolution, and quick context switches** ✓
+> **CLA:** Department head jumps from supplier dispute to missed-deadline crisis to peer meeting to customer call. Highlights:<br>**Also asked:** Typical managerial workday based on the lesson:
+> - **Fast-paced and frequently interrupted** — crisis management, conflict resolution, and rapid context switching ✓
 >
 > **CLA:** Packed calendar leads to constant firefighting after unnoticed minor issues explode, then back to routine busyness:
 > - **Managing on autopilot (false security → problems fester → explode → reactive mode)** ✓
 >
-> **CLA:** Two managers resolve conflicts differently using personal strengths yet achieve equal effectiveness. Demonstrates management as:
-> - **A craft blending science principles and individual artistry for signature styles** ✓
+> **CLA:** Two managers resolve conflicts differently using personal strengths yet achieve equal effectiveness. Demonstrates management as:<br>**Also asked:** Why is people management considered a craft?
+> - **A craft** blending science principles with individual artistry, so managers bring their own signature style and personality ✓
 >
 > **CLA:** Activity trap causes managers to miss asking how they add value, overlooking management as:
 > - **A science with rules, hypotheses, and principles (like delegation) applicable across contexts** ✓
 >
-> **CLA:** Google's Project Oxygen shows that beyond "laundry lists," effective leaders share:
-> - **Core characteristics corroborated across multiple research studies** ✓
+> **CLA:** Google's Project Oxygen shows that beyond "laundry lists," effective leaders share:<br>**Also asked:** Project Oxygen conclusion:
+> - **A consistent set of core characteristics/behaviours**, corroborated across multiple research studies despite individual variation ✓
 >
 > **CLA:** Which is **NOT** part of `PODSCORB`?
 > - **Coaching** ✓
@@ -909,26 +864,17 @@ $$M = E \times I \times V$$
 > **CLA:** Considered central to a manager's role:
 > - **Engaging with people inside and outside the organisation** ✓
 >
-> **CLA:** Typical managerial workday based on the lesson:
-> - **Fast-paced, frequently interrupted, with rapid context switching** ✓
->
 > **CLA:** Implications of the activity trap for organisations:
 > - **Excessive focus on targets/goals AND weak inter-departmental coordination** ✓
 >
 > **CLA:** Core risk of the activity trap:
 > - **Focusing so heavily on current tasks that managers sacrifice learning, reflection, and mindset evolution** ✓
 >
-> **CLA:** Why is people management considered a craft?
-> - **It allows managers to bring their unique style and personality** ✓
->
 > **CLA:** Why people management cannot be reduced to "common sense":
 > - **Most organisations prioritise functional training over formal development in people management** ✓
 >
 > **CLA:** Why is self-assessment recommended?
 > - **To pinpoint areas for personal growth** ✓
->
-> **CLA:** Project Oxygen conclusion:
-> - **Consistent set of behavioural attributes appears across research despite individual variation** ✓
 
 ---
 
@@ -970,11 +916,8 @@ $$M = E \times I \times V$$
 > **CLA:** Risk when managers keep a traditional execution mindset in a shifting context:
 > - **Persistence of outdated goals and siloed behaviour despite contextual misalignment** ✓
 >
-> **CLA:** Key attribute of an effective manager in a changing context:
-> - **Challenging the status quo** ✓
->
-> **CLA:** Why "challenging the status quo" is critical in volatile contexts:
-> - **Innovation emerges from questioning assumptions and re-evaluating processes to sustain relevance and value** ✓
+> **CLA:** Why "challenging the status quo" is critical in volatile contexts:<br>**Also asked:** Key attribute of an effective manager in a changing context:
+> - **Challenging the status quo** — innovation emerges from questioning assumptions and re-evaluating processes to sustain relevance and value ✓
 
 ---
 
@@ -1046,11 +989,8 @@ $$M = E \times I \times V$$
 > **CLA:** Why avoid repeatedly delegating to the same expert?
 > - **Prevents the expert from becoming indispensable and potentially stagnant in their career** ✓
 >
-> **CLA:** Primary strategic reason managers delegate (in bank):
-> - **To identify potential leaders within the team** ✓
->
-> **CLA:** One strategic aspect of delegation:
-> - **Using delegation to socialise the team with upcoming challenges** ✓
+> **CLA:** Primary strategic reason managers delegate (in bank):<br>**Also asked:** One strategic aspect of delegation:
+> - **To identify potential leaders within the team**; also to socialise the team with upcoming challenges ✓
 
 ---
 
@@ -1114,17 +1054,14 @@ $$M = E \times I \times V$$
 > **CLA:** Warm open-door boss replaced by formal, documentation-heavy leader demanding agendas. Key lesson:
 > - **Knowing your boss's preferred information style and work methods** ✓
 >
-> **CLA:** Effective boss management adds priorities, strengths/weaknesses, info preferences, aspirations, plus:
-> - **Flagging issues with pre-emptive solutions from the boss's perspective** ✓
->
 > **CLA:** *[Select all]* Preparation needed to manage former peers effectively:
 > - **Understanding team activities/challenges (A) AND Identifying strengths (C) AND Planning communication/meetings (D)** ✓
 >
 > **CLA:** *[Select all]* Why a meaningful relationship with your boss matters:
 > - **Personal job satisfaction (A) AND Goals are symbiotically linked (B) AND Directly impacts org performance (D)** ✓
 >
-> **CLA:** *[Select all]* Recommended strategies for managing a boss effectively:
-> - **Knowing boss's priorities (A) AND Presenting problems with solutions (C) AND Keeping informed / no surprises (D)** ✓
+> **CLA:** *[Select all]* Recommended strategies for managing a boss effectively:<br>**Also asked:** Effective boss management adds priorities, strengths/weaknesses, info preferences, aspirations, plus:
+> - **Know the boss's priorities, strengths/weaknesses, info preferences, and aspirations AND Present problems with pre-emptive solutions AND Keep informed / no surprises** ✓
 
 ---
 
@@ -1146,17 +1083,11 @@ $$M = E \times I \times V$$
   - Stock jump from rival bankruptcy credited to CEO → **Attribution Theory of Leadership**
   - Training successor leaders with own styles → **stewardship / servant leadership**
 
-> **PYQ:** *[Select all]* Veteran aerospace engineers on ambiguous project, highly motivated. Redundant or harmful actions?
-> - **Step-by-step task instructions (A) AND Emotional "cheerleading" for routine tasks (C)** ✓
+> **PYQ:** *[Select all]* Veteran aerospace engineers on ambiguous project, highly motivated. Redundant or harmful actions?<br>**Also asked:** *[Select all]* Emergency hospital epidemiologists tackling unmapped pathogen. Interventions that damage performance?
+> - **Step-by-step / micro-detailed task instructions AND Emotional "cheerleading" for routine tasks** — experts need neither ✓
 >
-> **PYQ:** *[Select all]* Emergency hospital epidemiologists tackling unmapped pathogen. Interventions that damage performance?
-> - **Emotional "cheerleading" on routine reporting (B) AND Micro-detailed step-by-step lab sample instructions (D)** ✓
->
-> **PYQ:** *[Select all]* Department head Sarah has hire/fire authority, 20-yr niche expertise, supportive mentoring. Correct power-base statements?
+> **PYQ:** *[Select all]* Department head Sarah has hire/fire authority, 20-yr niche expertise, supportive mentoring. Correct power-base statements?<br>**Also asked:** *[Select all]* Operations director (formal authority + legendary supply-chain rep + supportive mentor). Accurate power profile?
 > - **Personal bases (expert/referent) beat formal for commitment (A) AND Legitimate power is unstable/position-tied (C) AND Coercive power sparks resistance (D)** ✓
->
-> **PYQ:** *[Select all]* Operations director (formal authority + legendary supply-chain rep + supportive mentor). Accurate power profile?
-> - **Personal bases drive stronger commitment than position power (B) AND Legitimate power is unstable/hierarchy-tied (D)** ✓
 >
 > **PYQ:** *[Select all]* Dept head splits team into favoured In-Group and transactional Out-Group. LMX outcomes?
 > - **Out-group: withdrawal, CWBs, turnover (A) AND Fragmented unit metrics from perceived relational injustice (C) AND In-group: higher OCB and satisfaction (D)** ✓
@@ -1275,8 +1206,8 @@ $$M = E \times I \times V$$
 > **CLA:** Manager wants quick employee views and improvement ideas on a new policy. Best primary channel?
 > - **Conducting an employee feedback survey or using suggestion boxes** ✓
 >
-> **CLA:** Core roles of sender and receiver in communication:
-> - **Sender thinks/communicates ideas using language**<br>**Receiver hears/interprets through own perceptions and experiences** ✓
+> **CLA:** Core roles of sender and receiver in communication:<br>**Also asked:** Why communication fails even when the sender has clear intentions:
+> - **Sender thinks/communicates ideas using language<br>Receiver hears/interprets through own perceptions and experiences** — this difference is why clear intentions still fail ✓
 >
 > **CLA:** HR manager leaves a supply chain review confused by "SAP", "JIT", and internal codes. Why communication failed?
 > - **Jargon meaningful only inside that specific community hindered an outsider's understanding** ✓
@@ -1296,9 +1227,6 @@ $$M = E \times I \times V$$
 > **CLA:** Feedback shared via internal suggestion box for senior management:
 > - **Bottom-up communication** ✓
 >
-> **CLA:** Why communication fails even when the sender has clear intentions:
-> - **Differences in perceptions and interpretation between sender and receiver** ✓
->
 > **CLA:** Why face-to-face is a richer medium than email:
 > - **Enables both verbal and non-verbal cues to be interpreted and adjusted in real time** ✓
 >
@@ -1314,11 +1242,8 @@ $$M = E \times I \times V$$
 > **PYQ:** *[Select all]* CEO's "cultural integration" directive morphs into "cost-cutting" down to frontline staff. Causes?
 > - **Information Filtering (A) AND Selective Perception by middle management (D)** ✓
 >
-> **PYQ:** *[Select all]* Negotiator says *"very interested"* while sitting with crossed arms, no eye contact, rapid foot-tapping. Conclusions?
-> - **Non-verbal communication contradicts verbal message (B) AND Negotiator may feel anxiety or discomfort (C)** ✓
->
-> **PYQ:** *[Select all]* Appraisal: employee welcomes feedback verbally, yet jaw clenched, white-knuckled fists, leaning toward exit. Conclude?
-> - **Kinesic cues heavily contradict verbal message, signalling defensiveness/resentment (A) AND Involuntary physical cues leak true emotion more reliably than words (D)** ✓
+> **PYQ:** *[Select all]* Appraisal: employee welcomes feedback verbally, yet jaw clenched, white-knuckled fists, leaning toward exit. Conclude?<br>**Also asked:** *[Select all]* Negotiator says *"very interested"* while sitting with crossed arms, no eye contact, rapid foot-tapping. Conclusions?
+> - **Kinesic (non-verbal) cues contradict the verbal message, signalling anxiety, discomfort, defensiveness, or resentment AND Involuntary physical cues leak true emotion more reliably than words** ✓
 >
 > **PYQ:** *[Select all]* PM gets 300 emails, 50 Slacks, 10 urgent pings daily and misses deadlines. Likely consequences?
 > - **Poor information "filtering" (A) AND Vital info ignored/"lost" in noise (C) AND Significant stress and burnout (D)** ✓
@@ -1356,8 +1281,8 @@ $$M = E \times I \times V$$
      - Mindfully use **"I"** *(not "we")*
   4. **Follow-up:** **2-part documentation** *(internal record for legal/HR fairness + follow-up email with summary/action points)* + **15 min self-reflection**.
 
-> **CLA:** Reliable IC expects promotion, manager sees no managerial potential, avoids talk fearing morale drop/exits. Why difficult?
-> - **Anxiety over phrasing without hurting, uncertain reception, and consequences like turnover** ✓
+> **CLA:** Reliable IC expects promotion, manager sees no managerial potential, avoids talk fearing morale drop/exits. Why difficult?<br>**Also asked:** Why are difficult conversations often avoided?
+> - **They induce anxiety and stress** — over phrasing without hurting, uncertain reception, and consequences like turnover ✓
 >
 > **CLA:** Star hits targets but is rude and withholds info from colleagues. Category?
 > - **Performance-related (objective high performance with attitudinal issues)** ✓
@@ -1374,23 +1299,14 @@ $$M = E \times I \times V$$
 > **CLA:** Correct conduct sequence:
 > - **State objective/agenda upfront, talk less/listen more (incl. unsaid), summarise, mindful "I", stick to facts/purpose** ✓
 >
-> **CLA:** Why are difficult conversations often avoided?
-> - **They can induce anxiety and stress** ✓
->
-> **CLA:** Key aspect of preparing for a difficult conversation:
-> - **Reflecting on context and past experiences** ✓
->
 > **CLA:** Which of the 7 examples falls under ethical issues?
 > - **Employee sharing more information than necessary with a client** ✓
 >
 > **CLA:** Why is coaching linked to the poor-performance case?
 > - **It is associated with behavioural changes** ✓
 >
-> **CLA:** First basic principle for mastering difficult conversations:
-> - **Preparing for the meeting** ✓
->
-> **CLA:** Addressing repeated missed deadlines effectively requires:
-> - **Preparing by gathering facts, clarifying intent, and planning key messages** ✓
+> **CLA:** First basic principle for mastering difficult conversations:<br>**Also asked:** Addressing repeated missed deadlines effectively requires:<br>**Also asked:** Key aspect of preparing for a difficult conversation:
+> - **Preparing for the meeting** — gather facts, clarify intent, plan key messages, and reflect on context and past experiences ✓
 
 ---
 
@@ -1507,14 +1423,8 @@ $$M = E \times I \times V$$
 > **PYQ:** *[Select all]* Abhoy dismisses Jordan's budget proposal calling him *"arrogant"*; Jordan blocks data/retaliates *(Finance vs Marketing in Jun)*:
 > - **Shifted from Task to Relationship conflict (A) AND Dysfunctional / personal retaliation (C) AND Stage II Cognition & Personalisation drives hostility (D)** ✓
 >
-> **PYQ:** *[Select all]* Sales (volume) vs Production (cost efficiency) constant feud. Structural causes?
-> - **Goal incompatibility (A) AND Interdependence (D)** ✓
->
-> **PYQ:** *[Select all]* Airline Ops (turnaround speed) vs Maintenance (zero-tolerance slow checks) feud. Structural causes?
-> - **Interdependence (ops needs maintenance clearance) (C) AND Split rewards causing Goal Incompatibility (D)** ✓
->
-> **PYQ:** *[Select all]* Auto Innovation (patents/novelty) vs Mass Production (cycle time/cost) hostility. Structural causes?
-> - **Interdependence (factory floor needed) (A) AND Jurisdictional ambiguity (unclear veto power) (B) AND Goal incompatibility (D)** ✓
+> **PYQ:** *[Select all]* Sales (volume) vs Production (cost efficiency) constant feud. Structural causes?<br>**Also asked:** *[Select all]* Airline Ops (turnaround speed) vs Maintenance (zero-tolerance slow checks) feud. Structural causes?<br>**Also asked:** *[Select all]* Auto Innovation (patents/novelty) vs Mass Production (cycle time/cost) hostility. Structural causes?
+> - **Goal incompatibility (split rewards) AND Interdependence (one needs the other)**<br>**Patents vs Mass Production adds:** jurisdictional ambiguity (unclear veto power) ✓
 >
 > **PYQ:** *(Digital Transformation Deadlock)* Dispute over "launch date" vs "security patches":
 > - **Task Conflict** ✓
@@ -1618,9 +1528,6 @@ $$M = E \times I \times V$$
 | **Horizon & Goal** | • **Short-term**<br>• Profitability *(FY-end)* | • **Long-term**<br>• **Sustainability** *(even if unprofitable)* |
 | **Delivers & Aim** | • Tangible **outputs**<br>• **Efficiency** | • Intangible **outcomes**/vision<br>• **Effectiveness** |
 
-> **CLA:** Founder pushes vision and intangibles despite unprofitability; ops fixates on year-end targets. Contrast?
-> - **Owner long-term over manager short-term** ✓
->
 > **CLA:** Early-stage entrepreneurs primarily demonstrate people management by:
 > - **Influencing and identifying the right people who complement their strengths** ✓
 >
@@ -1633,11 +1540,8 @@ $$M = E \times I \times V$$
 > **CLA:** Why do successful entrepreneurs receive less feedback?
 > - **Teams fear giving honest criticism due to their status and achievements** ✓
 >
-> **CLA:** Managers primarily focus on:
-> - **Achieving short-term profitability and measurable results** ✓
->
-> **CLA:** An owner's primary concern is:
-> - **Long-term sustainability and alignment with vision** ✓
+> **CLA:** An owner's primary concern is:<br>**Also asked:** Managers primarily focus on:<br>**Also asked:** Founder pushes vision and intangibles despite unprofitability; ops fixates on year-end targets. Contrast?
+> - **Owner = long-term sustainability and alignment with vision<br>Manager = short-term profitability and measurable results** ✓
 
 ---
 
@@ -1702,20 +1606,11 @@ $$M = E \times I \times V$$
   3. **Rewards, recognition & punishment** — topped by **founder's tone at the top** *(walking the talk; outlives founder)*
 - **External check:** customer/vendor/stakeholder feedback reveals **image** *(external mirror of internal culture)*.
 
-> **CLA:** Org design pairs structure (hardware) and culture (software). What unifies both?
-> - **Mutual compatibility is essential** ✓
+> **CLA:** Why do similar descriptors (supportive/caring) hide different lived experiences across firms?<br>**Also asked:** Why can two "open" or "caring" firms still feel very different?
+> - **Distinct programming per group** — employees interpret and experience cultural values differently in each organisation ✓
 >
-> **CLA:** Founder calls org design a mere "org chart" from Office templates. Deeper view?
-> - **Integrate structure and culture** ✓
->
-> **CLA:** Why do similar descriptors (supportive/caring) hide different lived experiences across firms?
-> - **Distinct programming per group** ✓
->
-> **CLA:** Organisation design involves:
-> - **Both structure (hardware) and culture (software)** ✓
->
-> **CLA:** In the computer analogy, structure is hardware and culture is:
-> - **The software** ✓
+> **CLA:** Organisation design involves:<br>**Also asked:** In the computer analogy, structure is hardware and culture is:<br>**Also asked:** Org design pairs structure (hardware) and culture (software). What unifies both?<br>**Also asked:** Founder calls org design a mere "org chart" from Office templates. Deeper view?
+> - **Both structure (hardware) and culture (software)** — not a mere org chart; the two must be integrated and mutually compatible ✓
 >
 > **CLA:** Expanding to 50 staff while keeping informal reporting likely causes:
 > - **Confusion in accountability and misalignment with growing strategic demands** ✓
@@ -1731,9 +1626,6 @@ $$M = E \times I \times V$$
 >
 > **CLA:** Culture is called "shared programming" because:
 > - **Members share similar values and beliefs, yielding complementary ways of thinking and acting** ✓
->
-> **CLA:** Why can two "open" or "caring" firms still feel very different?
-> - **Employees interpret and experience cultural values differently in each organisation** ✓
 >
 > **CLA:** What does "setting the tone at the top" mean?
 > - **Entrepreneur leading by example** ✓
@@ -1790,38 +1682,20 @@ $$M = E \times I \times V$$
   - Trained senior panels + non-repetitive questions *(cut bias)*
   - **Founders must sit on key interview panels** — selection embeds founding philosophy into culture!
 
-> **CLA:** Tech startup loses star Raj and demands *"another exactly like Raj."* Flaw?
-> - **Failing to recognise a position exists independent of the person (person-specific vs task-based)** ✓
+> **CLA:** Tech startup loses star Raj and demands *"another exactly like Raj."* Flaw?<br>**Also asked:** Risk of writing JDs only *after* hiring, tailored to each person's strengths:
+> - **A position exists independent of the person** — person-specific JDs blur structural clarity and make roles person-dependent, not org-driven ✓
 >
-> **CLA:** Edtech JD lists only *"10 videos/week,"* omitting student mentoring and investor reports. Impact?
-> - **Weakens position as building block by lacking clarity on stakeholder role expectations beyond countable tasks** ✓
+> **CLA:** Edtech JD lists only *"10 videos/week,"* omitting student mentoring and investor reports. Impact?<br>**Also asked:** Listing only countable tasks (omitting mentoring/teamwork) indicates:
+> - **Fails to capture role-based responsibilities defined by stakeholder expectations**, weakening the position as a building block ✓
 >
-> **CLA:** E-commerce restructures without founder oversight on position specs → mismatches, unfair evals, pay disputes. Why leadership matters?
-> - **PDs anchor restructuring, ads, selection, compensation, and performance in volatile contexts** ✓
+> **CLA:** E-commerce restructures without founder oversight on position specs → mismatches, unfair evals, pay disputes. Why leadership matters?<br>**Also asked:** Strategic role of PDs during rapid-growth restructuring:
+> - **PDs guide reassignment of tasks, roles, and responsibilities**, and anchor ads, selection, compensation, and performance in volatile contexts ✓
 >
 > **CLA:**<br>• Startup skips coding tests<br>• Junior panel repeats *"tell me about yourself"*<br>• Rejects fluent Excel hire as *"not senior."*<br>Flaw?
 > - **No role-tailored tests, untrained/non-senior panels lacking culture grasp, repetitive questions amplifying bias** ✓
 >
-> **CLA:**<br>• Founder skips sales-manager panels during volatility<br>• Hires via agencies<br>• Culture turns compliance-bound.<br>Undervalued lever?
-> - **Selection as key legacy driver where founder interviews embed philosophy into culture bedrock** ✓
->
-> **CLA:** Risk of writing JDs only *after* hiring, tailored to each person's strengths:
-> - **Blurs structural clarity — positions become person-dependent rather than org-driven** ✓
->
-> **CLA:** Listing only countable tasks (omitting mentoring/teamwork) indicates:
-> - **Fails to capture role-based responsibilities defined by stakeholder expectations** ✓
->
-> **CLA:** Long-term risk of treating PDs as static documents updated only for vacancies:
-> - **Misalignment between evolving organisational goals and role expectations** ✓
->
-> **CLA:** Strategic role of PDs during rapid-growth restructuring:
-> - **Guide reassignment of tasks, roles, and responsibilities across teams for alignment and efficiency** ✓
->
-> **CLA:** Skipping PD review before shortlisting most likely causes:
-> - **Hiring misfits misaligned with evolving role expectations** ✓
->
-> **CLA:** Outdated PDs during hiring cycle — HR-mindset action?
-> - **Update PD to reflect current expectations before advertising or interviewing** ✓
+> **CLA:** Outdated PDs during hiring cycle — HR-mindset action?<br>**Also asked:** Skipping PD review before shortlisting most likely causes:<br>**Also asked:** Long-term risk of treating PDs as static documents updated only for vacancies:
+> - **Outdated PDs cause misfit hires and misalignment with evolving goals and roles** — so update the PD before advertising, shortlisting, or interviewing ✓
 >
 > **CLA:** Departments independently track job applications without a central system. Likely result?
 > - **Missed suitable candidates due to scattered, untracked data** ✓
@@ -1829,11 +1703,8 @@ $$M = E \times I \times V$$
 > **CLA:** Same strong candidate rejected in one interview round and shortlisted in another. Root cause?
 > - **Unchecked interviewer biases and lack of structured selection process** ✓
 >
-> **CLA:** Why is selection crucial for building organisational culture?
-> - **It shapes the culture and high-performance nature of the organisation** ✓
->
-> **CLA:** Founder who joins every interview builds stronger cohesion than one who doesn't. Why?
-> - **Founder-led hiring transmits founding philosophy and reinforces shared values** ✓
+> **CLA:** Why is selection crucial for building organisational culture?<br>**Also asked:** Founder who joins every interview builds stronger cohesion than one who doesn't. Why?<br>**Also asked:** <br>• Founder skips sales-manager panels during volatility<br>• Hires via agencies<br>• Culture turns compliance-bound.<br>Undervalued lever?
+> - **Selection is the key legacy driver** — founder-led hiring transmits founding philosophy, reinforces shared values, and shapes a high-performance culture ✓
 
 ---
 
@@ -1866,14 +1737,14 @@ $$M = E \times I \times V$$
 > **CLA:** Sarah's organic business runs *"business as usual"* while she steps away. Implication?
 > - **Enterprise is successful**<br>**Sarah must shift from BAU to growing through a vision "beyond her"** ✓
 >
-> **CLA:** High sales/margins, yet staff can't implement customer innovations. Primary gap?
+> **CLA:** High sales/margins, yet staff can't implement customer innovations. Primary gap?<br>**Also asked:** High profits and repeat customers, weak retention and leadership depth — gap?
 > - **The Organisation Dimension** ✓
 >
 > **CLA:** CEO tells managers *"improve reliability,"* yet junior coders chase *"coding speed."* Failure?
 > - **Failed to cascade "reliability" into programmers' specific tasks and behaviours** ✓
 >
-> **CLA:** Why is 80% BAU on an entrepreneur's goal sheet a problem?
-> - **Means the entrepreneur is doing work they hired managers to do** ✓
+> **CLA:** Why is 80% BAU on an entrepreneur's goal sheet a problem?<br>**Also asked:** Consequence of 80% BAU / 15% long-term / 5% personal development goal sheet:
+> - **The entrepreneur is doing work they hired managers to do**, causing organisational stagnation from overemphasis on immediate tasks ✓
 >
 > **CLA:** Lead developer struggles after switch to an unfamiliar programming language. Coaching response?
 > - **Identify as a "personal constraint" and use coaching to bridge the capability gap** ✓
@@ -1889,12 +1760,6 @@ $$M = E \times I \times V$$
 >
 > **CLA:** Crucial infrastructure for scaling effectively:
 > - **IT infrastructure, physical infrastructure, AND tools/working equipment** *(All of the above)* ✓
->
-> **CLA:** High profits and repeat customers, weak retention and leadership depth — gap?
-> - **Organisational perspective** ✓
->
-> **CLA:** Consequence of 80% BAU / 15% long-term / 5% personal development goal sheet:
-> - **Organisational stagnation due to overemphasis on immediate tasks** ✓
 >
 > **CLA:** Cascading all five dimensions into every departmental goal exemplifies:
 > - **Comprehensive goal alignment** ✓
@@ -1939,8 +1804,8 @@ $$M = E \times I \times V$$
 > **CLA:** During cash-flow crunch delaying salaries, founder regulates frustration, says *"this too shall pass,"* guides solutions. Shows:
 > - **Personal effectiveness via emotion regulation, resilience, and enabling others** ✓
 >
-> **CLA:** Primary dimension for leaving a legacy regarding organisational foundations:
-> - **Courageously, periodically re-examining philosophies/assumptions — adapting to environment while retaining core** ✓
+> **CLA:** Primary dimension for leaving a legacy regarding organisational foundations:<br>**Also asked:** Why periodically re-examine founding values and beliefs?
+> - **Courageously, periodically re-examining philosophies/assumptions — adapting to the external environment while retaining core** ✓
 >
 > **CLA:** Focusing only on profits/expansion while neglecting self-care ignores:
 > - **Personal effectiveness** ✓
@@ -1972,9 +1837,6 @@ $$M = E \times I \times V$$
 > **CLA:** Reflecting on legacy means:
 > - **Recognising and shaping impact on community, stakeholders, and business future** ✓
 >
-> **CLA:** Why periodically re-examine founding values and beliefs?
-> - **To adapt and change based on the external environment** ✓
->
 > **CLA:** Recommended approach to leaving a legacy:
 > - **Making decisions and taking actions with ethics in mind** ✓
 
@@ -1992,9 +1854,6 @@ $$M = E \times I \times V$$
 
 > **PYQ:** *[Select all]* Structural traits for a tech firm in a dynamic, complex environment:
 > - **High decentralisation (A) AND Low formalisation (B) AND Wide spans of control (D)** ✓
->
-> **PYQ:** *[Select all]* Global retail chain decentralises pricing to local store managers. Justifications?
-> - **Empowers lower managers' input (A) AND Faster tactical local response (C) AND Cuts frontline alienation (D)** ✓
 >
 > **PYQ:** *[Select all]* Practices sustaining *"Spirit of Service"* culture after CEO retires:
 > - **Selection hiring for matching values/risk-tolerance (A/B) AND Top management modelling values/failures (B/A) AND Structured socialisation programs (C/D)** ✓
@@ -2099,12 +1958,6 @@ $$M = E \times I \times V$$
   - Wages hit **70–80%** of total costs (especially services)
   - Treating people purely as costs kills commitment & innovation → shift to **value creators** building **intellectual, human, and social capital** *(tacit knowledge, novel solutions, grooming others)*
 
-> **CLA:** Inconsistent peak-hour employee behaviour causes delays/safety risks. Using the traffic-signal analogy:
-> - **Implement strict HRM policies on work hours and safety protocols to standardise actions across shifts** ✓
->
-> **CLA:** In Storey's (1995) definition, what directly reframes people as human capital beyond exploitation?
-> - **Distinctive, organisation-specific implementation building commitment and capability strategically** ✓
->
 > **CLA:** Post-merger cultural resistance breaks strategy execution. Integrated action?
 > - **Leverage HRM policies combining cultural, structural, and personnel techniques across the lifecycle** ✓
 >
@@ -2114,11 +1967,11 @@ $$M = E \times I \times V$$
 > **CLA:** Why can't line managers hire/promote independently without HR?
 > - **HRM ensures fairness, consistency, and regulatory compliance across the organisation** ✓
 >
-> **CLA:** Traffic-light analogy for HRM policies emphasises:
-> - **Enabling structured behaviour through coordination and control mechanisms** ✓
+> **CLA:** Traffic-light analogy for HRM policies emphasises:<br>**Also asked:** Inconsistent peak-hour employee behaviour causes delays/safety risks. Using the traffic-signal analogy:
+> - **Enabling structured behaviour through coordination and control** — e.g. strict HRM policies on work hours and safety to standardise actions across shifts ✓
 >
-> **CLA:** Storey (1995): HRM achieves competitive advantage primarily through:
-> - **Strategic deployment of a highly committed and capable workforce** ✓
+> **CLA:** Storey (1995): HRM achieves competitive advantage primarily through:<br>**Also asked:** In Storey's (1995) definition, what directly reframes people as human capital beyond exploitation?
+> - **Strategic deployment of a highly committed and capable workforce**, through distinctive, organisation-specific implementation ✓
 >
 > **CLA:** "Integrated array of cultural, structural, and personnel techniques" signifies:
 > - **Combining people practices, culture, and structure into a unified strategic system** ✓
@@ -2201,11 +2054,8 @@ $$M = E \times I \times V$$
   - **Content** *(JD, JS, attributes, relevant Qs)*
   - **Conduct** *(introduce self, **interviewer 1/3 : candidate 2/3 talk time**, dignity — waits, emails, no insults)*
 
-> **CLA:** Architecture studio runs 1-hr sustainable-design simulation, yet rude conduct hurts employer brand online. Synthesise selection rules:
-> - **Align JD, JS, elimination, job simulation, structured open-ended Qs, 2/3 candidate talk time, and dignity as brand ambassadors** ✓
->
-> **CLA:** Optimising selection for organisational signalling in talent wars:
-> - **Introduce self, comfortable start, job simulation, 2/3 candidate talk time, no hypotheticals, physical/psych comfort, post-interview dignity** ✓
+> **CLA:** Optimising selection for organisational signalling in talent wars:<br>**Also asked:** Architecture studio runs 1-hr sustainable-design simulation, yet rude conduct hurts employer brand online. Synthesise selection rules:
+> - **Align JD, JS, and elimination; run a job simulation with structured open-ended Qs (no hypotheticals)<br>Introduce self, comfortable start, 2/3 candidate talk time, physical/psych comfort<br>Dignity after the interview — interviewers are brand ambassadors** ✓
 >
 > **CLA:** Interviewer interrupts repeatedly and answers own questions to show expertise. Violated 3 C?
 > - **Conduct (failed to create dignity and space, hurting perception)** ✓
@@ -2258,9 +2108,6 @@ $$M = E \times I \times V$$
 > **CLA:** Why integrate the performance–potential matrix with skills framework?
 > - **Distinguishes quadrants and potential traits for individualised planning per policies** ✓
 >
-> **CLA:** Manager self-adjudicates harassment case without defence/docs, giving tenure-biased penalties. Role?
-> - **Uphold natural justice/progressive discipline, shifting to institutional leadership for credible fairness** ✓
->
 > **CLA:** High performer, moderate potential (hasn't explored broader roles). Best intervention?
 > - **Rotate into adjacent roles to expand breadth and uncover hidden potential** ✓
 >
@@ -2270,8 +2117,8 @@ $$M = E \times I \times V$$
 > **CLA:** Ignoring repeated attendance violations hoping they self-correct violates:
 > - **Hot Stove Rule (delayed immediate action loses credibility)** ✓
 >
-> **CLA:** Manager involved in an incident judges the disciplinary inquiry. Violated principle?
-> - **Impartiality (No one should be a judge in their own case) — triggers perceived unfairness** ✓
+> **CLA:** Manager involved in an incident judges the disciplinary inquiry. Violated principle?<br>**Also asked:** Manager self-adjudicates harassment case without defence/docs, giving tenure-biased penalties. Role?
+> - **Natural justice: impartiality** (no one should be a judge in their own case), right to defence, documentation, and progressive discipline without tenure bias ✓
 >
 > **Q:** Junior gets written warning for absence; director's relative gets only a word same week. Hot-stove rule violated?
 > - **Impersonality** *(same consequence regardless of who)* ✓
@@ -2310,11 +2157,8 @@ $$M = E \times I \times V$$
   - Link goals to multi-year aspirations *(e.g. cross-sell/upsell for support star)*
   - **McCall, Lombardo & Morrison (1988)** *(191 leaders, 7 yrs, 6 firms)*: developmental jobs = start something new, unstructured cross-functional problem, turnaround, stretch adjacent goals, scaling quality
 
-> **CLA:** Why is performance management a "strategy implementation tracker"?
-> - **Cascades strategies to dept/team/individual KRAs/KPIs with periodic reviews, feedback, and symbiotic growth** ✓
->
-> **CLA:** Why does cascading (org → dept → team → individual) with all three aspects build culture?
-> - **Translates explicit/implicit strategies downward for alignment, giving progress visibility via goal setting, coaching, and feedback reviews** ✓
+> **CLA:** Why does cascading (org → dept → team → individual) with all three aspects build culture?<br>**Also asked:** Deriving every member's goals directly from dept/org objectives shows:<br>**Also asked:** Ambitious strategy but vague, unconnected employee objectives reflect:
+> - **Goal cascading = strategic alignment** — translates explicit/implicit strategy downward, with progress visible via goal setting, coaching, and feedback reviews<br>**Without it:** vague, unconnected employee objectives ✓
 >
 > **CLA:** Handling intangible factors, interdependencies (90%–10%), and max-4 goals:
 > - **Agree metrics upfront, document modified goals, review quarterly, customise to capability/interdependency** ✓
@@ -2325,29 +2169,17 @@ $$M = E \times I \times V$$
 > **CLA:** Manager texts during rushed annual review without self-assessment or behaviour feedback. Optimal process?
 > - **Begin with self-assessment**<br>**Give specific behaviour feedback linked to development** ✓
 >
-> **CLA:** Undocumented episodes, standing during calls, arguing without closure. Fairness duty?
-> - **Quarterly coaching + prep (no surprises), identify behaviours/impacts, apply the 3 Cs as a moral responsibility** ✓
->
 > **CLA:** Support star lacks product breadth; manager sets identical peer revenue goals. Optimal integration?
 > - **Link performance to aspirations: recognise strengths, set stretch/cross-sell goals, trade present gains for versatile growth** ✓
 >
-> **CLA:** Performance management primarily functions as:
-> - **A strategy implementation tracker aligning organisational and individual goals** ✓
->
-> **CLA:** Ambitious strategy but vague, unconnected employee objectives reflect:
-> - **Lack of cascading alignment between organisational and individual goals** ✓
->
-> **CLA:** Deriving every member's goals directly from dept/org objectives shows:
-> - **Strategic alignment through goal cascading** ✓
+> **CLA:** Performance management primarily functions as:<br>**Also asked:** Why is performance management a "strategy implementation tracker"?
+> - **A strategy implementation tracker** — cascades strategy to dept/team/individual KRAs/KPIs with periodic reviews, aligning organisational and individual goals ✓
 >
 > **CLA:** Excelling at goal setting but avoiding feedback weakens:
 > - **Review and feedback — hampers performance culture and continuous improvement** ✓
 >
-> **CLA:** Setting +15% sales **and** stronger cross-dept collaboration shows:
-> - **Balancing quantitative and qualitative objectives for holistic performance** ✓
->
-> **CLA:** Strictly numeric goals causing falling morale/collaboration:
-> - **Absence of qualitative goals undermined behavioural and cultural alignment** ✓
+> **CLA:** Setting +15% sales **and** stronger cross-dept collaboration shows:<br>**Also asked:** Strictly numeric goals causing falling morale/collaboration:
+> - **Balance quantitative and qualitative objectives** — purely numeric goals undermine behavioural and cultural alignment ✓
 >
 > **CLA:** Why consider interdependencies when setting goals?
 > - **Helps understand challenges faced by employees with higher interdependencies** ✓
@@ -2364,14 +2196,11 @@ $$M = E \times I \times V$$
 > **CLA:** Taking calls/checking messages during a performance review compromises:
 > - **Psychological safety and respect** ✓
 >
-> **CLA:** Employee feels annual appraisal is biased/inconsistent with prior talks — most likely missing:
-> - **Regular quarterly coaching and documentation** ✓
+> **CLA:** Employee feels annual appraisal is biased/inconsistent with prior talks — most likely missing:<br>**Also asked:** Undocumented episodes, standing during calls, arguing without closure. Fairness duty?
+> - **Regular quarterly coaching and documentation** (no surprises) — identify behaviours/impacts and apply the 3 Cs as a moral responsibility ✓
 >
-> **CLA:** Key aspect of managing performance:
-> - **Identifying growth and development opportunities for team members** ✓
->
-> **CLA:** Supporting career growth during goal setting means:
-> - **Helping employees create development plans and acquire new skills** ✓
+> **CLA:** Key aspect of managing performance:<br>**Also asked:** Supporting career growth during goal setting means:
+> - **Identifying growth opportunities and helping employees create development plans and acquire new skills** ✓
 
 ---
 
@@ -2406,17 +2235,14 @@ $$M = E \times I \times V$$
 > **PYQ:** *[Select all]* Ensuring training "Learning" translates into on-the-job "Transfer":
 > - **Training matches work environment (A) AND Immediate practice opportunities (B) AND "Culture of transfer" support (D)** ✓
 >
-> **PYQ:** *(CloudScale)* In MBO, goals are set:
-> - **Jointly by the manager and employee** ✓
->
 > **PYQ:** *(CloudScale)* For remote work, better than login-time behaviours is evaluating:
 > - **Task Outcomes (results produced)** ✓
 >
 > **PYQ:** *(CloudScale)* Why Peer Appraisals help remote developers:
 > - **Peers have a more intimate view of daily performance than remote managers** ✓
 >
-> **PYQ:** *(CloudScale)* For MBO to work, goals must be:
-> - **SMART (Specific, Measurable, Attainable, Results-oriented, Time-bound)** ✓
+> **PYQ:** *(CloudScale)* For MBO to work, goals must be:<br>**Also asked:** *(CloudScale)* In MBO, goals are set:
+> - **SMART** (Specific, Measurable, Attainable, Results-oriented, Time-bound) and **set jointly by the manager and employee** ✓
 >
 > **PYQ:** *[Select all]* Consulting firm's 6-week collective, formal, sequential MBA bootcamp stripping old habits:
 > - **Institutionalised strategy: Collective, Formal, Sequential (A) AND Minimises role innovation for predictability/conformity (C)** ✓
@@ -2520,11 +2346,8 @@ $$M = E \times I \times V$$
 > **CLA:** Firm automates operational roles while hiring data scientists, with zero reskilling. Likely structural risk?
 > - **Digital divide within the workforce** ✓
 >
-> **CLA:** Frequent phone checks during complex tasks slow completion. Best explained by:
-> - **Attention fragmentation and recovery cost** ✓
->
-> **CLA:** Constant digital availability lowers decision quality because of:
-> - **Loss of deep focus and reflection** ✓
+> **CLA:** Frequent phone checks during complex tasks slow completion. Best explained by:<br>**Also asked:** Constant digital availability lowers decision quality because of:
+> - **Attention fragmentation and recovery cost**, leading to loss of deep focus and reflection ✓
 >
 > **CLA:** Leader wants ethical, effective AI use. Best policy?
 > - **Encourage AI use after independent problem framing** ✓
@@ -2559,26 +2382,14 @@ $$M = E \times I \times V$$
 > **CLA:** Manager from Odisha joins Tata serving Chile and China, facing internal North–South gaps first. Key insight?
 > - **Cultural dimensions scale from India's internal subcultures to international raw-material partners** ✓
 >
-> **CLA:** Indian consulting boutique sources SE Asia data and sells reports to North America (no foreign office). Reality?
-> - **Inherently a global professional — success depends on cross-cultural navigation across the value chain** ✓
->
 > **CLA:** *"People & Organisation"* lesson from East India Company, HSBC, and Citibank entering early:
 > - **High-performing global firms show long-term commitment to navigating diverse cultural landscapes** ✓
->
-> **CLA:** Why Warren Buffett's genie lottery *(6 billion Lotto balls)* opens the culture unit:
-> - **Forces reflection on unknown starting points mirroring nationality differences** ✓
->
-> **CLA:** Core implication of Hofstede's "shared programming of the mind" for cross-cultural intelligence:
-> - **Centralises personal and professional effectiveness via self-awareness** ✓
 >
 > **CLA:** Why start with cultural "differences" before similarities?
 > - **Appreciation of differences enables similarity-seeking across nationalities** ✓
 >
-> **CLA:** *"How global are we?"* challenges the misconception that:
-> - **Being global requires international travel or physical relocation** ✓
->
-> **CLA:** Best counter to *"working for an Indian firm in India means culture doesn't matter"*:
-> - **Indian firms sit in global value chains and interact with diverse national and regional cultures** ✓
+> **CLA:** Best counter to *"working for an Indian firm in India means culture doesn't matter"*:<br>**Also asked:** *"How global are we?"* challenges the misconception that:<br>**Also asked:** Indian consulting boutique sources SE Asia data and sells reports to North America (no foreign office). Reality?
+> - **Indian firms sit in global value chains** and deal with diverse national and regional cultures — being global needs no foreign office, travel, or relocation ✓
 >
 > **CLA:** Why mention East India Company and pre-Independence multinationals?
 > - **Shows globalisation is a long-standing phenomenon, NOT a recent trend** ✓
@@ -2586,11 +2397,11 @@ $$M = E \times I \times V$$
 > **CLA:** Best counter to *"global pop culture makes national culture irrelevant"*:
 > - **Cultural differences persist and still shape values, behaviours, and product responses** ✓
 >
-> **CLA:** What the "birth lottery" thought experiment primarily illustrates:
-> - **Life outcomes are shaped by contextual factors beyond individual control** ✓
+> **CLA:** What the "birth lottery" thought experiment primarily illustrates:<br>**Also asked:** Why Warren Buffett's genie lottery *(6 billion Lotto balls)* opens the culture unit:
+> - **Life outcomes are shaped by contextual factors beyond individual control** — unknown starting points mirror nationality differences ✓
 >
-> **CLA:** Hofstede's "shared programming of the mind" reflects:
-> - **Deeply embedded patterns of thinking and behaviour learned through socialisation** ✓
+> **CLA:** Hofstede's "shared programming of the mind" reflects:<br>**Also asked:** Core implication of Hofstede's "shared programming of the mind" for cross-cultural intelligence:
+> - **Deeply embedded patterns of thinking and behaviour learned through socialisation**; knowing this builds self-awareness for personal and professional effectiveness ✓
 
 ---
 
@@ -2698,9 +2509,6 @@ $$M = E \times I \times V$$
 > **CLA:** Why invest in codes of conduct, whistleblower policies, and ethics committees?
 > - **To protect reputation, manage risk, and sustain trust** ✓
 >
-> **CLA:** Ethical maturity across countries with differing gift-giving and punctuality norms:
-> - **Balance cultural sensitivity with universal values like dignity and fairness** ✓
->
 > **CLA:** Core position on ethics vs legality:
 > - **Legal compliance is necessary but insufficient for ethical business conduct** ✓
 >
@@ -2710,8 +2518,8 @@ $$M = E \times I \times V$$
 > **CLA:** Investor asks founder to hide fundraising risks. Best compass question?
 > - **What is the worst that could happen if this information becomes public?** ✓
 >
-> **CLA:** Local gift-giving is normal, company policy strictly limits gifts. Most ethical response?
-> - **Follow organisational standards while showing cultural sensitivity in non-material ways** ✓
+> **CLA:** Local gift-giving is normal, company policy strictly limits gifts. Most ethical response?<br>**Also asked:** Ethical maturity across countries with differing gift-giving and punctuality norms:
+> - **Follow organisational standards and universal values (dignity, fairness)** while showing cultural sensitivity in non-material ways ✓
 
 ---
 
@@ -2816,17 +2624,14 @@ $$M = E \times I \times V$$
 > **CLA:** Which competency synthesis transcends traditional learning/unlearning in complex global environments?
 > - **Deliberately shedding self-believed competencies ("I should not do this anymore") to make room for innovation** ✓
 >
-> **CLA:** Arjun (8 yrs) runs all negotiations himself; nobody is even 70% ready to replace him, stalling his promotion. Priority?
-> - **Create a successor (≥70% ready in 1–2 yrs) by delegating — indispensability signals a plateaued career** ✓
+> **CLA:** Arjun (8 yrs) runs all negotiations himself; nobody is even 70% ready to replace him, stalling his promotion. Priority?<br>**Also asked:** No successor ready to take over a manager's role indicates:
+> - **Indispensability signals a plateaued career** — create a successor (≥70% ready in 1–2 yrs) by delegating ✓
 >
 > **CLA:** Sales team of 8 has 6 stars driving 80% of results and 2 vacant regional posts ahead of digital push. First priority?
 > - **Identify key talent gaps (unfilled posts as weakest links) and plan future needs via rotations** ✓
 >
 > **CLA:** Karan masters blockchain but gives poor reviews and feedback (360° reveals coaching gaps). Priority focus?
 > - **Use 360° feedback/conflicts for self-awareness on non-technical attitudes (enabling/coaching/integrity)** ✓
->
-> **CLA:** No successor ready to take over a manager's role indicates:
-> - **The manager's career may have plateaued from over-dependence on indispensability** ✓
 >
 > **CLA:** Why answer the three reflection questions annually **outside** appraisal cycles?
 > - **Appraisals are performance-focused**<br>**Self-reflection should be personally motivated and ongoing** ✓
@@ -2869,26 +2674,14 @@ $$M = E \times I \times V$$
 
 *(Review every **Sunday night / Monday morning**.)*
 
-> **CLA:** Neha logs 48h sleep, 40h work, 20h social media, 10h hanging out; struggles to hit 6h/wk learning. Best reflection?
-> - **Spot time wasters (social media), cut low-value hanging out, redirect mindfully to learning** ✓
->
-> **CLA:** Karan procrastinates fintech modules, tempted by 2× videos. How time analysis drives deep learning:
-> - **Track 168 hours, cut media wasters, protect 6 learning hours mindfully, inspect social-support gaps** ✓
->
-> **CLA:** Role of 168-hour analysis in self-management vs guilt/procrastination:
-> - **Proactive reflection on allocations, wastages, and missed priorities — valuing time > money** ✓
->
-> **CLA:** How Maya's weekly plan (Mon–Tue prep ahead of Wed sports & Thu quiz) prevents overwhelm vs daily lists:
-> - **Breaks calendar into priorities, anticipating distractions/fatigue**<br>**Reflects on done/undone** ✓
+> **CLA:** Role of 168-hour analysis in self-management vs guilt/procrastination:<br>**Also asked:** Neha logs 48h sleep, 40h work, 20h social media, 10h hanging out; struggles to hit 6h/wk learning. Best reflection?<br>**Also asked:** Karan procrastinates fintech modules, tempted by 2× videos. How time analysis drives deep learning:<br>**Also asked:** Why time analysis is crucial in asynchronous online learning:
+> - **Track all 168 hours to spot time wasters and missed priorities**, then mindfully reallocate to learning and priority tasks (time > money)<br>**Neha/Karan:** cut social media and low-value hanging out, protect 6 learning hours, check social-support gaps ✓
 >
 > **CLA:** Ravi delays assignment (fuel panic), binges series, skips courier delegation. Matrix fix?
 > - **Do Q1 now (earlier ideally), schedule Q2 (book), delegate Q3 (plans), eliminate Q4 (media/series)** ✓
 >
-> **CLA:** Why Quadrant 2 (*Important, Not Urgent*) demands deliberate scheduling:
-> - **Highest for long-term growth**<br>**Postponed indefinitely otherwise — prevents future Q1 crises** ✓
->
-> **CLA:** Why time analysis is crucial in asynchronous online learning:
-> - **Spots unproductive patterns to consciously reallocate time to priority tasks** ✓
+> **CLA:** Why Quadrant 2 (*Important, Not Urgent*) demands deliberate scheduling:<br>**Also asked:** Why learners should focus most on Quadrant 2 (*Important, Not Urgent*):
+> - **Highest for long-term growth and learning, but postponed for lack of urgency** — scheduling it prevents future Q1 crises ✓
 >
 > **CLA:** What differentiates temporary behavioural change from sustainable self-improvement?
 > - **Temporary comes from external pressure**<br>**Sustainable from personal mindfulness and intrinsic motivation** ✓
@@ -2896,11 +2689,8 @@ $$M = E \times I \times V$$
 > **CLA:** Why review **unfinished** checklist items?
 > - **Reveals patterns in priorities, motivation, and time-management behaviours** ✓
 >
-> **CLA:** Why a weekly checklist outperforms a daily one:
-> - **Better anticipation of energy levels, priorities, and upcoming events across multiple days** ✓
->
-> **CLA:** Why learners should focus most on Quadrant 2 (*Important, Not Urgent*):
-> - **Drives long-term growth and learning, often neglected for lack of urgency** ✓
+> **CLA:** Why a weekly checklist outperforms a daily one:<br>**Also asked:** How Maya's weekly plan (Mon–Tue prep ahead of Wed sports & Thu quiz) prevents overwhelm vs daily lists:
+> - **Better anticipation of energy levels, distractions, priorities, and upcoming events across multiple days**; then reflect on done/undone ✓
 >
 > **CLA:** Core advice on Quadrant 4 time wasters (*Not Urgent, Not Important*):
 > - **Reduce mindfully since they consume time without adding effectiveness or growth** ✓
@@ -2925,14 +2715,11 @@ $$M = E \times I \times V$$
 > **CLA:** Swiss cheese technique's unique niche vs others:
 > - **Small 5–20 min holes during fragmented time (e.g. travel) progressively eat into big tasks** ✓
 >
-> **CLA:** Behavioural logic of the Premack Principle:
+> **CLA:** Behavioural logic of the Premack Principle:<br>**Also asked:** How Premack enhances motivation:
 > - **Doing difficult/less-liked task first unlocks preferred task as reward, countering procrastination** ✓
 >
 > **CLA:** Why Pomodoro boosts focus for easily distracted learners:
 > - **Short structured bursts with fixed breaks reinforce discipline and prevent mental fatigue** ✓
->
-> **CLA:** How Premack enhances motivation:
-> - **Less-preferred/difficult task first, using enjoyable task as natural reward** ✓
 
 ---
 
@@ -2962,15 +2749,6 @@ $$M = E \times I \times V$$
 > **CLA:** Priya models a mentor, reflects on mismatches, observes others, and hybridises styles. Three methods?
 > - **Reflection (intentions/outcomes/feedback), observation (others' ways), emulation (hybrid role-modelling)** ✓
 >
-> **CLA:** Why ≤50% sustain journaling, and what 90-day consistency unlocks:
-> - **Discipline falters for most**<br>**90-day adherents see recurring behavioural patterns enabling dispassionate multi-perspective insight** ✓
->
-> **CLA:** Primary value of journaling beyond emotional venting:
-> - **Dispassionate, unemotional, multi-perspective analysis — seeing self through others' eyes for patterns** ✓
->
-> **CLA:** Priya relies on two friends for crisis/plateau/esteem, lacking role models and local social contacts. Core gap?
-> - **Over-reliance on friends (sympathetic, non-direct)**<br>**Seek diverse professionals (role models + social contacts)** ✓
->
 > **CLA:** Vikram faces plateau, low esteem, isolation, crisis, confusion, and aloneness. Comprehensive fix?
 > - **Diverse 6-type network: role model, social interest, friend, action-oriented, affirmer, challenger** ✓
 >
@@ -2980,17 +2758,17 @@ $$M = E \times I \times V$$
 > **CLA:** Key insight on emulation as a developmental method:
 > - **True growth adapts and personalises role-modelled behaviours into your own managerial style** ✓
 >
-> **CLA:** Primary benefit of consistent journaling over time:
-> - **Identifies recurring behavioural patterns, strengths, and weaknesses through self-observation** ✓
+> **CLA:** Primary benefit of consistent journaling over time:<br>**Also asked:** Why ≤50% sustain journaling, and what 90-day consistency unlocks:
+> - **Identifies recurring behavioural patterns, strengths, and weaknesses through self-observation**<br>**90 days:** discipline falters for most (≤50% sustain it); those who continue gain dispassionate, multi-perspective insight ✓
 >
-> **CLA:** Why journaling is called "seeing yourself through the eyes of the other":
-> - **Writing detaches emotion for an external, objective view of personal behaviour** ✓
+> **CLA:** Why journaling is called "seeing yourself through the eyes of the other":<br>**Also asked:** Primary value of journaling beyond emotional venting:
+> - **Writing detaches emotion for an objective, multi-perspective view of yourself** — seeing self through others' eyes for patterns ✓
 >
 > **CLA:** Why knowing what to change is **NOT** enough for lasting change:
 > - **Awareness needs consistent action, accountability, and feedback from mentors/peers** ✓
 >
-> **CLA:** Why friends are insufficient as a sole professional support network:
-> - **Often too sympathetic, avoid objective/hard feedback, and lack professional context** ✓
+> **CLA:** Why friends are insufficient as a sole professional support network:<br>**Also asked:** Priya relies on two friends for crisis/plateau/esteem, lacking role models and local social contacts. Core gap?
+> - **Friends are often too sympathetic, avoid hard feedback, and lack professional context** — seek diverse professionals (role models + social contacts) ✓
 
 ---
 
@@ -3013,11 +2791,8 @@ $$M = E \times I \times V$$
 > **CLA:** Aarav spreads crisis negativity, skips joy, doubts ethics, lacks stamina. Model + journaling focus?
 > - **Reframe emotions (avoid contagion), align values/integrity, schedule joy/relaxation for energy**<br>**Journal to examine self** ✓
 >
-> **CLA:** Why personal resilience supersedes continuous learning for future leadership:
-> - **Integrates perspectives, emotion regulation, purpose, networks, and energy — self-work beyond taught skills** ✓
->
-> **CLA:** What distinguishes personal resilience from other leadership attributes?
-> - **Integrates emotion regulation, purpose, values, and energy management to sustain performance under pressure** ✓
+> **CLA:** What distinguishes personal resilience from other leadership attributes?<br>**Also asked:** Why personal resilience supersedes continuous learning for future leadership:
+> - **Integrates emotion regulation, purpose, values, networks, and energy management to sustain performance under pressure** — self-work beyond taught skills ✓
 >
 > **CLA:** How is resilience linked to reflection:
 > - **Journaling records, reframes, and examines emotional/ethical experiences to build resilience** ✓

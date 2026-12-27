@@ -87,11 +87,8 @@
 > **CLA:** Operant resources drive competitive advantage because they are:
 > - **Knowledge-based and difficult to imitate** ✓
 >
-> **CLA:** Which PESTLE factor creates opportunities and threats across an entire industry?
-> - **Industry context factors** ✓
->
-> **PYQ:** Which element explicitly captures macro-level opportunities and threats?
-> - **Context** ✓
+> **CLA/PYQ:** Which element explicitly captures macro-level opportunities and threats?<br>**Also asked:** Which PESTLE factor creates opportunities and threats across an entire industry?
+> - **Context** (industry context factors) ✓
 >
 > **CLA:** Offering extended warranties instead of price discounts to protect margins is a:
 > - **Non-financial incentive** ✓
@@ -132,14 +129,11 @@
   - Privacy laws / iOS restrictions curb third-party cookie data
 - **Digital CRM:** Centralises customer history and behaviour for personalised, continuous service.
 
-> **PYQ:** Segmenting, selecting a narrow target, and designing for unmet needs amid rivals reflects:
-> - **Differentiation through positioning** ✓
->
 > **PYQ:** STP decisions are strategic primarily because they:
 > - **Guide long-term allocation of resources** ✓
 >
-> **PYQ:** Positioning is most accurately described as:
-> - **Differentiation for a chosen target segment** ✓
+> **PYQ:** Positioning is most accurately described as:<br>**Also asked:** Segmenting, selecting a narrow target, and designing for unmet needs amid rivals reflects:
+> - **Differentiation (through positioning) for a chosen target segment** ✓
 >
 > **PYQ:** Marketing mix decisions belong to 'action' rather than 'analysis' because they:
 > - **Operationalize strategic intent in the marketplace** ✓
@@ -272,11 +266,8 @@
   - Stage 2 **Tactics** = residual choices inside it (**Walmart/Reliance Mart** 6,000–10,000 SKUs vs **kirana** ~500)
   - **Flexible consequence** changes at once with choice *(low fare → large volume)*. **Rigid consequence** changes slowly *(reputation for low fares)*.
 
-> **CLA:** A business model is best understood as an integrated view of:
-> - **Value proposition, value delivery, and target customers** ✓
->
-> **PYQ:** A business model is best interpreted as:
-> - **A snapshot of how value is created and captured** ✓
+> **CLA/PYQ:** A business model is best understood as an integrated view of:<br>**Also asked:** A business model is best interpreted as:
+> - **An integrated view of value proposition, value delivery, and target customers** — a snapshot of how value is created and captured ✓
 >
 > **CLA:** Company A expands the overall ride-hailing market via quality and new use cases; Company B cuts prices solely to steal rivals' customers. They follow:
 > - **Company A follows positive-sum competition, while Company B follows zero-sum competition** ✓
@@ -418,11 +409,8 @@
 > **PYQ:** Negative experiences at critical touchpoints are strategically important because they:
 > - **Have disproportionate impact on overall brand perception** ✓
 >
-> **PYQ:** Firms should track customer experiences across channels because:
-> - **Customer perception is shaped by cumulative experiences** ✓
->
-> **PYQ:** Why is it problematic to evaluate channels in isolation?
-> - **Consumers are exposed to multiple touchpoints** ✓
+> **PYQ:** Firms should track customer experiences across channels because:<br>**Also asked:** Why is it problematic to evaluate channels in isolation?
+> - **Consumers meet multiple touchpoints, and perception is shaped by cumulative experiences** ✓
 >
 > **PYQ (Subjective):** How can customer journey mapping improve digital marketing outcomes? Give a brief example.
 > - **Core idea:** Journey mapping aligns message, channel, and spend to each buyer stage, lowering CAC/CPC and eliminating friction.
@@ -531,11 +519,8 @@
   - **FMOT** = load speed on real networks, uncluttered UI, UPI/1-click pay, BOPIS, clear return policy
   - **SMOT** = recent balanced reviews, loyalty, how-to FAQs/videos
 
-> **CLA:** Ravi sees an Instagram ad for a phone, then searches Google, reads reviews, watches YouTube, and compares prices before buying. This stage is:
-> - **Zero Moment of Truth (ZMOT)** ✓
->
-> **PYQ:** Zero Moment of Truth (ZMOT) primarily occurs when customers:
-> - **Search for information before purchase** ✓
+> **CLA/PYQ:** Zero Moment of Truth (ZMOT) primarily occurs when customers:<br>**Also asked:** Ravi sees an Instagram ad for a phone, then searches Google, reads reviews, watches YouTube, and compares prices before buying. This stage is:<br>**Also asked:** The Zero Moment of Truth emphasizes:
+> - **Zero Moment of Truth (ZMOT) — searching for information before purchase** ✓
 >
 > **PYQ:** First Moment of Truth most closely corresponds to:
 > - **Evaluation and purchase interaction** ✓
@@ -560,13 +545,10 @@
 - **Behavioural targeting:** Uses **observed online actions** (clickstream, search, browsing, transactions) — **NOT** declared preferences or static demographics.
 - **CLV vs short-term metrics:** High clicks/impressions + quick churn signals need a pivot to **Customer Lifetime Value (CLV)** (total net profit over the full relationship).
 
-> **PYQ:** Behavioral targeting relies primarily on information about users':
-> - **Observed online actions** ✓
+> **CLA/PYQ:** Behavioral targeting relies primarily on information about users':<br>**Also asked:** Targeting users who previously visited product pages with tailored ads is:
+> - **Behavioural targeting — uses observed online actions** ✓
 >
-> **PYQ:** A campaign drives strong impressions and clicks but customers churn quickly. Prioritize:
-> - **Customer lifetime value** ✓
->
-> **PYQ:** Which metric best reflects long-term value creation rather than short-term response?
+> **CLA/PYQ:** Which metric best reflects long-term value creation rather than short-term response?<br>**Also asked:** A campaign drives strong impressions and clicks but customers churn quickly. Prioritize:<br>**Also asked:** Which metric best captures long-term relationship value?<br>**Also asked:** Which metric combines average spend, purchase frequency, and expected duration?
 > - **Customer lifetime value** ✓
 
 ---
@@ -585,20 +567,14 @@
 > **CLA:** Customers evaluate benefits vs sacrifices. Pricing should therefore:
 > - **Reflect customer-perceived value** ✓
 >
-> **CLA:** Two customers pay the same price but report different satisfaction. This is explained by:
-> - **Customer expectations** ✓
->
-> **CLA:** Faster delivery and after-sales support without changing the core product add value via:
-> - **Augmented product elements** ✓
->
 > **CLA:** Communicating superior reliability to justify a higher price is:
 > - **Value communication** ✓
 >
 > **CLA:** Customers switch despite similar prices/features due to poor service encounters. Failure occurred at:
 > - **Value delivery** ✓
 >
-> **CLA:** Customer value is best defined as:
-> - **Total benefits minus total costs perceived by the customer** ✓
+> **CLA:** Customer value is best defined as:<br>**Also asked:** Perceived value is subjective because:
+> - **Total benefits minus total costs perceived by the customer** — both differ across customers ✓
 >
 > **CLA:** Which element is NOT typically a customer cost?
 > - **Brand equity** ✓
@@ -606,17 +582,14 @@
 > **CLA:** The core product primarily represents:
 > - **Problem-solving benefit sought** ✓
 >
-> **CLA:** Perceived value is subjective because:
-> - **Benefits and costs differ across customers** ✓
->
-> **CLA:** Augmented product elements mainly help firms:
-> - **Differentiate beyond core benefits** ✓
+> **CLA:** Augmented product elements mainly help firms:<br>**Also asked:** Faster delivery and after-sales support without changing the core product add value via:
+> - **Augmented product elements — differentiate beyond core benefits** ✓
 >
 > **CLA:** Which activity belongs to value delivery rather than value communication?
 > - **Logistics and distribution** ✓
 >
-> **CLA:** Customer satisfaction results when:
-> - **Perceived performance equals expectations** ✓
+> **CLA:** Customer satisfaction results when:<br>**Also asked:** Two customers pay the same price but report different satisfaction. This is explained by:
+> - **Perceived performance vs customer expectations** — satisfied when performance meets them ✓
 >
 > **CLA:** Which outcome best represents value captured by the firm?
 > - **Revenue and profit** ✓
@@ -723,8 +696,8 @@
 - **Digital triopoly (2023):** **~65%** of US digital ad spend goes to **Google (~26%), Meta (~24%), Amazon (~14–15%)** *(non-triopoly: 37% → 35%)*.
 - **MAP trend:** **Metrics, Accuracy, Privacy** (iOS/Safari tracking limits; **DuckDuckGo**).
 
-> **CLA:** Outbound digital marketing differs from inbound marketing primarily in:
-> - **Initiation of communication** ✓
+> **CLA:** Outbound digital marketing differs from inbound marketing primarily in:<br>**Also asked:** Inbound digital communication is best characterized by:
+> - **Initiation of communication** — inbound is customer-initiated, outbound is firm-initiated ✓
 >
 > **CLA:** Which characteristic best distinguishes digital communication from traditional broadcast media?
 > - **Interactivity and measurability** ✓
@@ -751,11 +724,8 @@
 - **Awareness objective** tracks **brand salience** (degree brand comes to mind)
 - **Distracted commuters** need simple, visual **modality/execution** for quick processing
 
-> **CLA:** In the 6M framework, which element links campaign outcomes to objectives?
-> - **Metrics** ✓
->
-> **PYQ:** Which 6M component addresses accountability and learning in inbound marketing?
-> - **Measures** ✓
+> **CLA/PYQ:** In the 6M framework, which element links campaign outcomes to objectives?<br>**Also asked:** Which 6M component addresses accountability and learning in inbound marketing?
+> - **Metrics / Measures** ✓
 >
 > **CLA:** Which outcome is most closely aligned with awareness objectives?
 > - **Brand salience** ✓
@@ -871,9 +841,6 @@ $$\text{Ad Rank} = \text{Max Bid} \times \text{Quality Score} \qquad \text{Actua
 > **PYQ:** Which principle best guides media budget allocation?
 > - **Considering both effectiveness and efficiency** ✓
 >
-> **CLA:** The Zero Moment of Truth emphasizes:
-> - **Information search prior to purchase** ✓
->
 > **CLA:** The strategic risk of focusing only on bottom-of-funnel metrics is:
 > - **Undervalue upper-funnel brand-building efforts** ✓
 
@@ -920,13 +887,10 @@ $$\text{Ad Rank} = \text{Max Bid} \times \text{Quality Score} \qquad \text{Actua
 > **CLA:** Reallocating the entire budget to display ads based solely on last-click conversions ignores:
 > - **Attribution bias** ✓
 >
-> **CLA:** Rules-based attribution models are criticized because they:
-> - **Ignore intermediate touchpoints** ✓
+> **CLA/PYQ:** The main limitation of last-click attribution is that it:<br>**Also asked:** Rules-based attribution models are criticized because they:
+> - **Ignores intermediate, upper-funnel / earlier touchpoints** ✓
 >
-> **PYQ:** The main limitation of last-click attribution is that it:
-> - **Ignores upper-funnel / earlier touchpoints** ✓
->
-> **CLA:** Marketing mix modeling is preferred over single-channel analytics because it:
+> **CLA/PYQ:** Marketing mix modeling is preferred over single-channel analytics because it:<br>**Also asked:** Marketing mix models are particularly useful because they:
 > - **Accounts for multiple marketing variables simultaneously** ✓
 
 ---
@@ -956,17 +920,11 @@ $$\text{Ad Rank} = \text{Max Bid} \times \text{Quality Score} \qquad \text{Actua
   - Dealers ask *"Are you on TV?"*
   - Tone shifts from **aspirational** (consumers) to **factual/margin** (channel partners)
 
-> **PYQ:** Online advertising increases offline sales while online conversions stay flat. This illustrates:
-> - **Cross-channel spillover effects** ✓
+> **PYQ:** Cross-channel advertising effects imply that:<br>**Also asked:** Online advertising increases offline sales while online conversions stay flat. This illustrates:
+> - **Cross-channel spillover: advertising in one channel can affect outcomes in another** ✓
 >
-> **PYQ:** Social engagement improving long after a campaign ends reflects:
-> - **Dynamic carryover effect** ✓
->
-> **PYQ:** Cross-channel advertising effects imply that:
-> - **Advertising in one channel can affect outcomes in another** ✓
->
-> **PYQ:** Dynamic advertising effects refer to the idea that:
-> - **Advertising impact changes over time** ✓
+> **CLA/PYQ:** Dynamic advertising effects refer to the idea that:<br>**Also asked:** Social engagement improving long after a campaign ends reflects:<br>**Also asked:** Dynamic effects of advertising suggest that:
+> - **Dynamic carryover: advertising impact changes over time and may persist beyond exposure** ✓
 >
 > **PYQ (Subjective):** Explain cross-channel effects in advertising with reference to online and offline media.
 > - **Core idea:** Customer journeys are non-linear; exposure in one medium (online or offline) triggers awareness and purchases in another (**spillover effect**).
@@ -1160,11 +1118,8 @@ $$\text{Ad Rank} = \text{Max Bid} \times \text{Quality Score} \qquad \text{Actua
 > **PYQ:** Which SEO element MOST directly influences CTR from search results?
 > - **Title tag and meta description** ✓
 >
-> **CLA:** Which metric best indicates poor alignment between search intent and landing page content?
-> - **High bounce rate** ✓
->
-> **PYQ:** High bounce rate combined with low time spent on site usually signals:
-> - **Poor landing page relevance** ✓
+> **CLA/PYQ:** High bounce rate combined with low time spent on site usually signals:<br>**Also asked:** Which metric best indicates poor alignment between search intent and landing page content?
+> - **High bounce rate = poor landing page relevance** (weak match with search intent) ✓
 
 ---
 
@@ -1189,11 +1144,8 @@ $$\text{Ad Rank} = \text{Max Bid} \times \text{Quality Score} \qquad \text{Actua
 
 - *Budget rule:* Seed active, reciprocating **micro-influencers** when follower **synchronicity** (online timing) is high.
 
-> **CLA:** Content that induces high physiological arousal is more likely to:
-> - **Trigger sharing and interaction** ✓
->
-> **CLA:** Which emotion type is most associated with viral transmission?
-> - **High-arousal positive or negative emotion** ✓
+> **CLA:** Which emotion type is most associated with viral transmission?<br>**Also asked:** Content that induces high physiological arousal is more likely to:
+> - **High-arousal emotion, positive or negative — triggers sharing and interaction** ✓
 >
 > **CLA:** In networked audiences, hub users differ from non-hub users because they:
 > - **Possess many connections with low reciprocity** ✓
@@ -1311,9 +1263,6 @@ $$\text{Ad Rank} = \text{Max Bid} \times \text{Quality Score} \qquad \text{Actua
 > **CLA:** The core objective of targeting in digital campaigns is to:
 > - **Improve campaign efficiency** ✓
 >
-> **CLA:** Inbound digital communication is best characterized by:
-> - **Customer-initiated engagement** ✓
->
 > **CLA:** Why is social media distinct from traditional broadcast media?
 > - **Two-way interaction capability** ✓
 >
@@ -1410,9 +1359,6 @@ $$\text{Ad Rank} = \text{Max Bid} \times \text{Quality Score} \qquad \text{Actua
 - **Auction delivery:** Balances **advertiser value** *(bid × estimated action rate)* + **user experience**.
 - **Measurement trap:** Journey **FB → Search → IG → Display → Purchase** credits **Display 100%** under **last-click attribution** — never shift the entire budget there blindly. Compare via **A/B tests** (test vs control) and **MMM**.
 
-> **CLA:** Targeting users who previously visited product pages with tailored ads is:
-> - **Behavioral targeting** ✓
->
 > **CLA:** As a campaign moves down the engagement funnel, targeting sharpens to:
 > - **Reach more qualified audiences** ✓
 
@@ -1435,14 +1381,8 @@ $$\text{Ad Rank} = \text{Max Bid} \times \text{Quality Score} \qquad \text{Actua
 | **Success** | **Replicate, scale & grow** | **Naive optimism** *(avoid)* |
 | **Failure** | **Measurable failure** *(reassess/fix)* | **Dead end** *(discontinue)* |
 
-> **CLA:** Evaluating campaigns mainly via likes and shares despite weak revenue impact shows:
-> - **Overreliance on intermediate metrics** ✓
->
-> **PYQ:** Intermediate metrics such as likes are limited because they:
-> - **Do not directly measure business outcomes** ✓
->
-> **CLA:** Dynamic effects of advertising suggest that:
-> - **Effects may persist beyond exposure** ✓
+> **CLA/PYQ:** Intermediate metrics such as likes are limited because they:<br>**Also asked:** Why are intermediate metrics like impressions and clicks limited indicators of effectiveness?<br>**Also asked:** Evaluating campaigns mainly via likes and shares despite weak revenue impact shows:
+> - **They do not directly measure business outcomes** — relying on them is overreliance on intermediate metrics ✓
 >
 > **PYQ:** Why is assessing social media ROI using only short-term sales problematic?
 > - **Social effects are often long-term** ✓
@@ -1539,9 +1479,6 @@ $$\text{Ad Rank} = \text{Max Bid} \times \text{Quality Score} \qquad \text{Actua
 > **CLA:** A fitness app lets users build/share workout playlists and customise plans; active creators renew more. This shows:
 > - **Customer-owned resources strengthen the impact of customer engagement on firm performance** ✓
 >
-> **PYQ:** Marketing mix models are particularly useful because they:
-> - **Incorporate multiple marketing variables simultaneously** ✓
->
 > **PYQ:** Which outcome best indicates successful customer engagement?
 > - **Positive customer response and action** ✓
 >
@@ -1571,9 +1508,6 @@ $$\text{CEV} = \text{CLV} + \text{CRV} + \text{CIV} + \text{CKV}$$
 
 > **CLA:** To maximise CEV via **Customer Referral Value (CRV)** alone, which action fits best?
 > - **Launching a referral reward program to encourage existing customers to bring in new ones** ✓
->
-> **PYQ:** Which metric best captures long-term relationship value?
-> - **Customer lifetime value** ✓
 
 ---
 
@@ -1618,9 +1552,6 @@ $$\text{CEV} = \text{CLV} + \text{CRV} + \text{CIV} + \text{CKV}$$
 >
 > **CLA:** Market basket analysis primarily helps firms understand:
 > - **Product co-occurrence patterns** ✓
->
-> **CLA:** Which metric combines average spend, purchase frequency, and expected duration?
-> - **Customer lifetime value** ✓
 >
 > **CLA:** Providing faster fulfilment to high-value customers exemplifies:
 > - **Relevant value creation** ✓
@@ -1676,8 +1607,8 @@ $$\text{CEV} = \text{CLV} + \text{CRV} + \text{CIV} + \text{CKV}$$
 - **3 building blocks:** **Elicitation**, **Process flexibility** *(most critical)*, **Logistics** *(upfront pay, D2C delivery)*.
 - **Co-production:** Customers actively contribute **information or effort** in creating the core offering (design → assembly → usage).
 
-> **CLA:** Mass customization differs from pure customization because it emphasizes:
-> - **Standardization with flexibility** ✓
+> **CLA/PYQ:** Mass customization differs from pure customization because it emphasizes:<br>**Also asked:** Which capability is most critical for large-scale mass customization?
+> - **Standardization with (process) flexibility** ✓
 >
 > **CLA:** When the product stays unchanged but presentation varies by customer, it is:
 > - **Cosmetic customization** ✓
@@ -1690,9 +1621,6 @@ $$\text{CEV} = \text{CLV} + \text{CRV} + \text{CIV} + \text{CKV}$$
 >
 > **PYQ:** Co-production requires customers primarily to:
 > - **Share information or effort in creation** ✓
->
-> **PYQ:** Which capability is most critical for large-scale mass customization?
-> - **Process flexibility** ✓
 
 ---
 
@@ -2036,14 +1964,8 @@ $$\text{Value}_f = B_f - C_f \qquad \text{CIB}_f = \text{Value}_f - \text{Price}
 > **PYQ:** Reallocating budget to channels with high CTR while ignoring downstream conversions risks:
 > - **Focusing on vanity metrics** ✓
 >
-> **PYQ:** Why are intermediate metrics like impressions and clicks limited indicators of effectiveness?
-> - **They do not directly capture business outcomes** ✓
->
-> **PYQ:** Performance marketing emphasizes experimentation because:
-> - **Small changes can materially impact outcomes** ✓
->
-> **PYQ:** A/B testing in performance marketing is primarily used to:
-> - **Identify causal impact of changes** ✓
+> **PYQ:** Performance marketing emphasizes experimentation because:<br>**Also asked:** A/B testing in performance marketing is primarily used to:
+> - **Small changes can materially impact outcomes, and A/B tests identify their causal impact** ✓
 
 ---
 

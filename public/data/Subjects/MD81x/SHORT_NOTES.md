@@ -433,3 +433,237 @@ $$\text{Total LD} = 1{,}000 \times ₹2 = ₹2{,}000; \quad \text{Payment} = 1{,
 | **Punishment** | Only a court levies punitive damages |
 | **Personal skill** | Only the promisor performs; legal heirs cannot |
 | **Impossibility** | Destruction, change in law, death/incapacity, war; NOT cost, price, profit or finance |
+
+---
+
+## MODULE 2: Sale of Goods
+
+---
+
+### Meaning of Goods
+
+- **Goods:** **all movables** except **actionable claims** and **money** (Sale of Goods Act, 1930)
+- **Movables:** everything other than immovables
+- **Immovables:** land, buildings and things attached to land with **no intention of severing** them
+
+| Goods | NOT Goods |
+|---|---|
+| Shares, stocks, goodwill | **Money** in circulation |
+| Patents, trademarks, copyrights | **Actionable claims** (claim for a debt or under a will) |
+| Water, gas, electricity | Land and buildings |
+| Growing crops, grass, trees **to be severed** for the sale | Things attached to land with no intention to sever |
+| **Antique** coins and notes | – |
+
+- **Actionable claim:** a claim **enforced by law** that brings money or a beneficial interest in property
+
+---
+
+### Four Types of Goods
+
+| # | Type | Meaning | Example |
+|---|---|---|---|
+| 1 | **Specific / ascertained** | **Identified** at the time of sale | The 200 g packet of Modern Bread |
+| 2 | **Generic / unascertained** | Defined **only by description** | "I want bread" |
+| 3 | **Future** | **Yet to come into existence** | Dress a tailor will stitch |
+| 4 | **Contingent** | Depends on an event that **may or may not happen** | Farmer's rice, if no storm or flood destroys the crop |
+
+---
+
+### Sale vs Agreement to Sell
+
+- **Contract of sale:** the seller **transfers or agrees to transfer** the **ownership** of goods to the buyer for a **price**
+- "**Transfers**" = sale
+- "**Agrees to transfer**" = agreement to sell
+
+**Seller + Goods + Buyer + Price + Transfer of ownership = Sale of goods**
+
+| Basis | Sale | Agreement to Sell |
+|---|---|---|
+| **Ownership passes** | **Immediately** (buying a pen) | On a **future date** or on a condition (apartment yet to be built) |
+| **Goods** | **Existing and specific** (chosen bread) | Usually **future** (dress to be stitched) |
+| **Risk of loss** | **Buyer** (tumbler breaks after purchase) | Normally **seller** (tailor stitches wrongly and compensates) |
+| **Buyer breaches** | Seller sues for the **price** | Seller sues only for **damages** |
+| **Seller breaches** | Buyer sues for **goods, damages or refund** | Buyer sues only for **damages** |
+| **Resale by seller** | Generally **NOT** allowed | **Allowed** |
+| **Buyer insolvent** | Seller gives paid-for goods to the **official receiver** | Contract **void** |
+| **Seller insolvent** | Buyer gets paid-for goods from the **official receiver** | Contract **void** |
+
+- **Risk goes with ownership**
+- Existing goods can also be under an agreement to sell, if ownership is to pass later
+
+---
+
+### Ownership, Possession and Title
+
+| Term | Meaning |
+|---|---|
+| **Ownership** | **Exclusive right** over property: you choose what to do with it |
+| **Possession** | **Physical control or custody** |
+| **Title** | **Documentary representation** of ownership (RC book for a car, sale deed for a house) |
+
+- **Ownership and title mean the same thing** in business
+- **Rule:** ownership passes **when it is intended to pass**
+
+| Intention Shown By | Example | When Ownership Passes |
+|---|---|---|
+| **Terms of the contract** | Pointer for Rs. 500 | On delivery or on payment, **as agreed** |
+| **Circumstances of the case** | Glass bowl picked up in a shop | You enter to buy, so you **intend to own** what you pick up |
+| **Conduct of the parties** | Dine-in pizza, paid for after eating | When it is **served** |
+
+- Ownership can pass **only** in **specific and ascertained** goods
+- It **cannot** pass while goods are generic, future or contingent
+
+---
+
+### Documents of Title to Goods
+
+- **Document of title:** represents ownership, so the holder of the **original** can claim the goods
+- The document itself **can be sold** while goods are **in transit or in storage**
+- **Base example:** 1,00,000 pointers sent from Chennai to Calcutta
+
+| Document | Given By | Key Point |
+|---|---|---|
+| **Bill of lading** | **Ship** | Acknowledges goods received for carriage<br>Released only against the original |
+| **Railway receipt (RR)** | **Railway** | Original couriered to the buyer<br>Photocopy not accepted |
+| **Lorry receipt (LR)** | **Lorry operator** | Driver waits outside the city<br>Delivers to whoever has the original |
+| **Warehouse warrant** | **Warehouse keeper** | Goods split into many receipts<br>Cement: 100 tons = 20 receipts of 5 tons |
+
+- All four are **negotiable documents**: give the document, get the goods
+- **Airway bill (AWB):** **NOT** a document of title, because the receiver shows **identification**, not the original
+- **Exception:** a rare **negotiable airway bill** (about 99.9% are not negotiable)
+
+---
+
+### Conditions vs Warranties
+
+- **Stipulations:** the promises (terms) in a contract
+- **Milk order:** 5 litres, in bottles, by 7:00 am, at Rs. 20 per litre
+
+| Basis | Condition | Warranty |
+|---|---|---|
+| **Meaning** | **Essence** of the contract, its very purpose | **Collateral** to the essence, supports it |
+| **On breach** | Buyer **can cancel** | **Damages only**, cannot cancel |
+| **In the milk order** | Milk | Bottles, 5 litres, 7:00 am |
+| **Example of breach** | White paint and water instead of milk | Pouches instead of bottles (pay, say, Rs. 15 per litre) |
+| **Conversion** | Buyer **can** treat it as a warranty | **Cannot** be treated as a condition |
+
+- **Who decides:** it depends on the **construction and purpose** of the contract, as contracts do not usually label their promises
+- After a breach of condition, the **buyer chooses** to cancel or to continue and claim damages
+- **Anand Sweets:** half a litre of milk is useless to a sweet maker, so **quantity becomes a condition**
+- **4 litres instead of 5:** even if every term is a condition, the buyer may take the milk and treat the breach as a breach of warranty
+
+| Time as the Essence | Default | Example |
+|---|---|---|
+| **Delivery / performance** | **Essence** (condition) | Shop hands over goods first<br>Employee works before the salary |
+| **Payment** | **Warranty**, so the seller cannot cancel for late payment alone | Becomes the essence only if **stated at the start**, e.g. KFC, Pizza Hut or McDonald's |
+
+---
+
+### Implied Conditions and Warranties
+
+- **Implied:** part of every sale even when nobody states them
+
+| Implied Promise | Type | Meaning | Example |
+|---|---|---|---|
+| **Title** | Condition | Seller has the **right to sell** | Stolen used car: A recovers the **full price** from B despite months of use |
+| **Description** | Condition | Goods **match the description** | Laptop bought on Amazon with the wrong configuration: reject and get a refund |
+| **Quality, fitness, merchantability** | Condition | Goods **serve their purpose** | Microwave container melts<br>Watch shows the wrong time |
+| **Quiet possession, no encumbrances** | **Warranty** | No one else has a **right or claim** | No one can say the car was also sold to him |
+
+---
+
+### Caveat Emptor
+
+- **Caveat emptor:** "**let the buyer beware**"
+- The buyer must check **quality, fitness and purpose**
+- The seller is **not generally bound** to point out defects
+- **Headphones** bought unchecked with poor sound: **no refund or exchange**
+- **Buyer take care, NOT buyer take chance**
+
+| # | Exception | Example |
+|---|---|---|
+| 1 | Reliance on the **seller's skill or judgment** | Machine bought on the seller's recommendation |
+| 2 | Sale by **description** | Goods bought on Amazon |
+| 3 | Sale by **sample** | 100 bags of rice do not match the sample |
+| 4 | **Condition implied by law** | Car must be registered with the RTO |
+| 5 | **Fraud or misrepresentation** | Car said to give 40 km per litre gives 10 |
+| 6 | Seller **conceals a defect** that must be disclosed | Past insurance claims on a car hidden |
+
+---
+
+### Contracts That Resemble a Sale
+
+- **Test:** does **ownership** pass for a **price**?
+- All of these are **valid contracts** but **NOT** covered by the Sale of Goods Act
+
+| Contract | How It Differs from a Sale | Example |
+|---|---|---|
+| **Barter** | Goods for **goods**, not money | Rice for wheat |
+| **Bailment** | Only **possession** passes, with instructions | Goods left with a warehouse for distributors |
+| **Hire purchase** | Possession now<br>Ownership on the **last instalment**, if the hirer chooses | Rs. 500 pointer at Rs. 100 × 5 months<br>RentoMojo or Furlenco furniture |
+| **Works contract** | **Buyer's material**, other party's labour | Tata assembles iPhones for Apple |
+
+| Security for a Debt | Lender Gets | Possession | Ownership | Example |
+|---|---|---|---|---|
+| **Mortgage** | A **right** in the property | Borrower | Borrower | Property mortgaged for a loan |
+| **Pledge** | The **goods**, held as security | **Lender** | Borrower | Gold loan from Muthoot Finance |
+| **Hypothecation** | A **charge** | Borrower | Borrower | Car bought with a bank loan |
+
+- Mortgage, pledge and hypothecation are **methods of financing**, so the security is released on repayment
+
+---
+
+### Worked Application: Sunita's Coffee Machine
+
+- **Facts:** Sunita needs **200 cups a day**, the dealer recommends a model and she orders it in **silver**
+- **Delivered:** a **black** machine that makes **80 cups a day**
+
+| Issue | Answer | Reason |
+|---|---|---|
+| **200 cups a day** | **Condition** | Very purpose of the purchase |
+| **Silver colour** | **Warranty** | Only supports the purpose |
+| **Can she cancel?** | **Yes** | Condition breached<br>She may instead keep it and claim damages |
+| **Caveat emptor for the dealer?** | **No** | She stated her purpose and relied on his skill and judgment |
+
+- If **only the colour** were wrong, she could claim **damages only**
+
+---
+
+## Quick Reference: Sale of Goods Concepts and Benchmark Examples
+
+| Concept | Core Rule | Benchmark Example |
+|---|---|---|
+| **Goods** | Movables except money and actionable claims | Antique coin = goods, currency note = not goods |
+| **Specific vs generic** | Identified vs only described | "Modern Bread 200 g" vs "bread" |
+| **Future vs contingent** | Yet to exist vs uncertain event | Stitched dress vs farmer's rice |
+| **Sale** | Ownership passes now | Pen |
+| **Agreement to sell** | Ownership passes later | Dress to be stitched |
+| **Transfer of ownership** | When intended | Pointer, glass bowl, pizza |
+| **Title** | Document showing ownership | RC book, sale deed |
+| **Document of title** | Original holder gets the goods | Bill of lading, RR, LR, warehouse warrant |
+| **Airway bill** | Not a document of title | Courier parcel collected with identification |
+| **Condition** | Essence, so cancel | Paint instead of milk |
+| **Warranty** | Collateral, so damages | Pouches instead of bottles |
+| **Implied title** | Seller has the right to sell | Stolen car |
+| **Caveat emptor** | Buyer must take care | Headphones |
+| **Pledge** | Goods held as security | Gold loan |
+| **Hypothecation** | Charge only | Car loan |
+| **Hire purchase** | Ownership on last instalment | Rs. 100 × 5 pointer |
+| **Works contract** | Buyer owns the material | iPhone assembly |
+
+## Key Decision Rules Summary
+
+| Rule | Detail |
+|---|---|
+| **Goods test** | Movable, and not money or an actionable claim |
+| **Crops test** | To be severed for the sale = goods |
+| **Sale test** | Ownership passes now = sale<br>Ownership passes later = agreement to sell |
+| **Risk test** | Risk goes with ownership |
+| **Ownership test** | Look at terms, circumstances and conduct |
+| **Negotiable test** | Original document needed to get the goods = document of title |
+| **Condition test** | Would the contract lose its purpose without it? Yes = condition |
+| **Remedy** | Condition = cancel, or keep and claim damages<br>Warranty = damages only |
+| **Conversion** | Condition to warranty = yes<br>Warranty to condition = no |
+| **Time** | Delivery = essence by default<br>Payment = only if stated at the start |
+| **Caveat emptor** | Applies unless one of the six exceptions exists |
+| **Look-alike test** | No money price = barter<br>Only possession = bailment<br>Only security = mortgage, pledge or hypothecation |

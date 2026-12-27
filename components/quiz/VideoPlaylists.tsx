@@ -1,6 +1,8 @@
-/** One thumbnail card per module playlist. */
+/** One thumbnail card per module playlist, then our own revision playlist (if the subject has one) as a separate group. */
 import React from 'react';
 import { Youtube, Play } from 'lucide-react';
+import { getRevisionPlaylist } from '@/lib/revisionPlaylists';
+import RevisionPlaylist from './RevisionPlaylist';
 
 const videoIdOf = (link: string): string | null => {
   const match = link.match(/(?:youtu\.be\/|youtube\.com\/watch\?v=|youtube\.com\/embed\/)([a-zA-Z0-9_-]{11})/);
@@ -15,22 +17,26 @@ const createPlaylistUrl = (videoLinks: string[]): string => {
 };
 
 export default function VideoPlaylists({
+  subjectCode,
   subjectVideos,
   moduleNumbers,
 }: {
+  subjectCode: string;
   subjectVideos: Record<string, string[]>;
   /** Keys of `subjectVideos` in display order. */
   moduleNumbers: string[];
 }) {
+  if (moduleNumbers.length === 0 && !getRevisionPlaylist(subjectCode)) return null;
   const cards = moduleNumbers.map((m) => ({ key: m, label: isNaN(+m) ? m : `Module ${m}`, videos: subjectVideos[m] || [] }));
   return (
     <div className="mb-6 bg-surface border border-surface-border/60 rounded-xl p-5">
       <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
         <h2 className="text-lg font-bold text-white flex items-center gap-2">
           <Youtube className="w-5 h-5 text-red-400" aria-hidden />
-          Video Playlists
+          Lecture Playlists
         </h2>
       </div>
+      {cards.length > 0 && (
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3">
         {cards.map(({ key, label, videos }) => {
           const playlistUrl = createPlaylistUrl(videos);
@@ -71,6 +77,8 @@ export default function VideoPlaylists({
           );
         })}
       </div>
+      )}
+      <RevisionPlaylist subjectCode={subjectCode} />
     </div>
   );
 }

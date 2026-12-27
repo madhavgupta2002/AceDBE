@@ -341,7 +341,7 @@ const COURSE_TERMS = {
     },
     {
       "term": 8,
-      "code": "",
+      "code": "MK82x",
       "names": [
         "Customer Relationship Management"
       ]
@@ -365,6 +365,13 @@ const COURSE_TERMS = {
       "code": "",
       "names": [
         "UI/UX Design"
+      ]
+    },
+    {
+      "term": 8,
+      "code": "MD81x",
+      "names": [
+        "Commercial Environment of Business"
       ]
     }
   ],

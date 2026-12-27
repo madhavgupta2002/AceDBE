@@ -90,14 +90,8 @@ An **organisational structure** clarifies roles, responsibilities, task allocati
 > **CLA:** Which organisational structure groups employees primarily by their specialised functions (e.g., marketing, finance)?
 > - **Functional** ✓
 >
-> **PYQ:** In a "Matrix" organisational structure:
-> - **Dual reporting lines exist (e.g., functional and product)** ✓
->
-> **CLA:** A tech startup's developers report to both a product manager (features) and an engineering lead (tech). Which structure is this and what is its main challenge?
-> - **Matrix**<br>**Confusion over authority** ✓
->
-> **PYQ:** Why is the "Matrix Structure" often difficult to implement?
-> - **It can lead to power struggles and confusion due to dual reporting** ✓
+> **CLA/PYQ:** In a "Matrix" organisational structure:<br>**Also asked:** Why is the "Matrix Structure" often difficult to implement?<br>**Also asked:** A tech startup's developers report to both a product manager (features) and an engineering lead (tech). Which structure is this and what is its main challenge?
+> - **Matrix: dual reporting lines (e.g., functional and product)** — can cause confusion over authority and power struggles ✓
 
 ---
 
@@ -427,8 +421,8 @@ A firm is a sequence of internal activities where Rs. 1 of input must exit as > 
 3. Extend upstream/downstream (partners)
 4. Suggest fixing weak links or outsourcing non-core steps.
 
-> **CLA:** In the Value Chain framework, inbound logistics and operations are examples of:
-> - **Primary activities** ✓
+> **CLA:** In the Value Chain framework, inbound logistics and operations are examples of:<br>**Also asked:** Which of the following best reflects a primary activity in the value chain?<br>**Also asked:** Which of the following is a primary activity under Porter's value chain?
+> - **Primary activities — inbound logistics, operations, outbound logistics, marketing and sales, service** ✓
 >
 > **PYQ:** Which statement best captures the extended value chain concept?
 > - **Traces activities before and after the firm's internal chain and shows value co-creation across organisational boundaries** ✓
@@ -474,10 +468,7 @@ A firm is a sequence of internal activities where Rs. 1 of input must exit as > 
 
 - *Cricket analogy:* Good tactics without strategy may win matches, **NOT** the tournament.
 
-> **CLA:** Tactics are best described as:
-> - **Short-term actions and manoeuvres to implement strategy** ✓
->
-> **PYQ:** Which statement best captures the difference between strategy and tactics?
+> **CLA/PYQ:** Which statement best captures the difference between strategy and tactics?<br>**Also asked:** Tactics are best described as:
 > - **Strategy defines long-term direction and resource allocation**<br>**Tactics are short-term actions to implement it** ✓
 
 ---
@@ -500,17 +491,14 @@ A firm is a sequence of internal activities where Rs. 1 of input must exit as > 
   - **Apple** (PCs → mobile/services ecosystem)
   - **N. Chandrasekaran** (Tata Sons digital, sustainability, portfolio simplification)
 
-> **CLA:** The key question at the Corporate level strategy is:
-> - **What businesses should we be in?** ✓
+> **CLA/PYQ:** The key question at the Corporate level strategy is:<br>**Also asked:** Which question is central to corporate-level strategy?
+> - **What businesses or industries should we be in?** ✓
 >
 > **CLA:** Which activity falls under corporate-level strategy?
 > - **Deciding whether to acquire another company or divest a business unit** ✓
 >
-> **CLA:** Business-level strategy mainly addresses:
-> - **How to compete in a specific market** ✓
->
-> **CLA:** Marico's positioning of Saffola as a health-focused brand is an example of:
-> - **Business-level strategy** ✓
+> **CLA:** Business-level strategy mainly addresses:<br>**Also asked:** Marico's positioning of Saffola as a health-focused brand is an example of:
+> - **Business-level strategy — how to compete in a specific market** ✓
 >
 > **CLA:** What is a key risk when the three levels of strategy are not aligned?
 > - **Execution gaps and poor organisational performance** ✓
@@ -884,11 +872,8 @@ A **strategic group** is a cluster of firms inside an industry following **simil
   3. **Plot 2×2 / scatter map**
   4. Assess **mobility barriers** + **white spaces** *(unserved gaps: BigBasket/Blinkit, Treebo/FabHotels, Zudio/H&M/Zara)*
 
-> **CLA:** High mobility barriers in an industry result in:
-> - **Stability and sustained profitability of the group** ✓
->
-> **PYQ:** Why do some strategic groups (e.g., luxury hotels) consistently earn higher profit margins?
-> - **They are protected by mobility barriers such as brand prestige and entry restrictions** ✓
+> **CLA/PYQ:** High mobility barriers in an industry result in:<br>**Also asked:** Why do some strategic groups (e.g., luxury hotels) consistently earn higher profit margins?
+> - **Stability and sustained high profitability of the group** — protected by barriers such as brand prestige and entry restrictions ✓
 >
 > **PYQ:** Which is given as a mobility barrier that increases customer switching costs in banking?
 > - **Loyalty programmes, digital banking innovations, and personalised service** ✓
@@ -923,10 +908,7 @@ Acts as a **scouting report / playbook** to avoid inward-focused myopia (**Kodak
   4. Predict next moves (scenario planning, factory/patent signals)
   5. Craft proactive response *(balance rival watch with customer focus)*
 
-> **CLA:** Which of the following is a key component of competitor analysis?
-> - **Future objectives** ✓
->
-> **Q:** According to Porter's Competitor Analysis framework, which four core components predict a rival's future moves?
+> **CLA/Q:** According to Porter's Competitor Analysis framework, which four core components predict a rival's future moves?<br>**Also asked:** Which of the following is a key component of competitor analysis?
 > - **Future objectives, current strategy, assumptions, and capabilities** ✓
 
 ---
@@ -1047,17 +1029,14 @@ Tests whether a resource or capability delivers lasting advantage. **How to appl
 > **Q:** A resource that is valuable but **NOT** rare gives:
 > - **Competitive parity** ✓
 >
-> **PYQ:** A resource that is valuable and rare, but easy to imitate, leads to:
+> **CLA/PYQ:** A resource that is valuable and rare, but easy to imitate, leads to:<br>**Also asked:** A unique logistics algorithm cuts delivery time 40%, but rivals imitate it in 6 months. What advantage did it initially give?
 > - **Temporary competitive advantage** ✓
 >
 > **PYQ:** Intellectual property rights (like patents) help a firm by:
 > - **Increasing barriers to imitation** ✓
 >
-> **CLA:** A firm has a V, R, and costly-to-imitate resource, but its fragmented structure prevents exploiting it. Its position is:
-> - **Unused competitive potential due to organisational misalignment** ✓
->
-> **PYQ:** If a resource is valuable and rare, but the firm is **NOT** organised to exploit it, it has:
-> - **Unexploited competitive advantage** ✓
+> **CLA/PYQ:** If a resource is valuable and rare, but the firm is **NOT** organised to exploit it, it has:<br>**Also asked:** A firm has a V, R, and costly-to-imitate resource, but its fragmented structure prevents exploiting it. Its position is:
+> - **Unexploited competitive advantage** — unused potential due to organisational misalignment ✓
 >
 > **PYQ:** Which VRIO dimension asks whether a firm's structure, processes, and incentives enable it to capture value?
 > - **Organised to capture value (O)** ✓
@@ -1099,11 +1078,6 @@ Breaks internal operations into discrete activities (*symphony orchestra*: **pri
   3. Spot bottlenecks or leaks
   4. Recommend upgrading, integrating, or outsourcing non-core links
 
-> **CLA:** Which of the following best reflects a primary activity in the value chain?
-> - **Marketing and sales** ✓
->
-> **CLA:** Which of the following is a primary activity under Porter's value chain?
-> - **Inbound logistics** ✓
 
 ---
 
@@ -1281,9 +1255,6 @@ Static positioning fails in volatile markets (*ship adjusting sails / dynamic ch
 > **CLA:** A retail chain has advanced demand-forecasting analytics, but frontline staff lack training to use them. What should it prioritise?
 > - **Train and empower front-end staff** ✓
 >
-> **CLA:** A unique logistics algorithm cuts delivery time 40%, but rivals imitate it in 6 months. What advantage did it initially give?
-> - **Temporary competitive advantage** ✓
->
 > **CLA:** Valuable, rare production technology lacks patents. How should the firm prevent imitation?
 > - **Build organisational routines and secrecy** ✓
 >
@@ -1352,8 +1323,6 @@ Static positioning fails in volatile markets (*ship adjusting sails / dynamic ch
 - **Leadership & renewal (*Tata Group*):** HQ sets operational discipline, talent mobility, portfolio renewal, and shared values (**Tata Steel** green steel, **Tata Motors** Nexon EV, **TCS** cloud/AI) while avoiding **overextension**, **integration clashes**, and **value destruction**
 - **Glocalisation** pairs global scale with local adaptation
 
-> **PYQ:** Which question is central to corporate-level strategy?
-> - **What businesses or industries should the company operate in?** ✓
 
 ---
 

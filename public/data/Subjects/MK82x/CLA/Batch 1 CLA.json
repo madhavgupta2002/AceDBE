@@ -213,6 +213,216 @@
       "correct_option_label": "A",
       "explanation": "You can't take the same formula and product abroad; you have to adapt and customise it to the local market's needs.",
       "module": 1
+    },
+    {
+      "question_id": "CLA_M2_Q01",
+      "question_text": "What does the 'F' stand for in the RFM model used to measure customer transactions?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Frequency",
+        "B": "Fidelity",
+        "C": "Feedback",
+        "D": "Function"
+      },
+      "correct_option_label": "A",
+      "explanation": "RFM stands for recency, frequency and monetary value: how recently, how often and how much a customer buys.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q02",
+      "question_text": "Which type of perceived risk is most associated with danger from consuming food products or traveling on an unsafe airline?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Financial risk",
+        "B": "Social risk",
+        "C": "Physical risk",
+        "D": "Performance risk"
+      },
+      "correct_option_label": "C",
+      "explanation": "Physical risk is the danger of bodily harm from a product or service, such as unsafe food or an unsafe airline.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q03",
+      "question_text": "Which definition best captures the meaning of trust in a relationship marketing context?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Enduring desire to maintain a valued relationship",
+        "B": "Willingness to share information with a competitor",
+        "C": "Expectation of equal bargaining power between parties",
+        "D": "Confidence in the exchange partner's integrity and reliability"
+      },
+      "correct_option_label": "D",
+      "explanation": "Trust is confidence in the exchange partner's integrity and reliability. The enduring desire to maintain a valued relationship is commitment, not trust.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q04",
+      "question_text": "In the six markets (multiple markets) framework of relationship marketing, which market occupies the central position?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Customer markets",
+        "B": "Supplier markets",
+        "C": "Referral markets",
+        "D": "Internal markets"
+      },
+      "correct_option_label": "A",
+      "explanation": "Customer markets sit at the centre of the six markets framework. The other five (supplier, referral, internal, influence and recruitment markets) support them.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q05",
+      "question_text": "Which of the following is one of the four components of customer engagement value?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Customer knowledge value",
+        "B": "Customer satisfaction value",
+        "C": "Customer loyalty value",
+        "D": "Customer service value"
+      },
+      "correct_option_label": "A",
+      "explanation": "Customer engagement value has four components: customer lifetime value, customer referral value, customer influence value and customer knowledge value.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q06",
+      "question_text": "In relationship marketing, which metric is typically emphasized as a criterion for success instead of overall market share?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Brand equity",
+        "B": "Share of wallet",
+        "C": "Profitability of transaction",
+        "D": "Customer satisfaction score"
+      },
+      "correct_option_label": "B",
+      "explanation": "Transaction marketing measures success by market share. Relationship marketing looks at share of wallet: how much of each customer's spending the firm wins.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q07",
+      "question_text": "The Harley-Davidson Owners Group, which fosters a community among bike owners through events and trips, best illustrates which type of customer bond?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Financial bonds",
+        "B": "Social bonds",
+        "C": "Structural bonds",
+        "D": "Customization bonds"
+      },
+      "correct_option_label": "B",
+      "explanation": "The Harley-Davidson Owners Group connects owners with each other through events and trips. Bonds built through community and personal ties are social bonds.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q08",
+      "question_text": "A credit card company that awards points for every rupee spent and converts them into discounts and rewards is primarily building which type of customer bond?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Financial bonds",
+        "B": "Social bonds",
+        "C": "Structural bonds",
+        "D": "Customization bonds"
+      },
+      "correct_option_label": "A",
+      "explanation": "Points that turn into discounts and rewards give customers a monetary reason to stay, which makes them financial bonds. They are the easiest bonds for rivals to copy.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q09",
+      "question_text": "In agency theory, when a packaged goods company like Hindustan Unilever sells through independent retailers, who is considered the agent?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "The consumer",
+        "B": "The packaged goods company",
+        "C": "The regulatory authority",
+        "D": "The retailer"
+      },
+      "correct_option_label": "D",
+      "explanation": "In agency theory the principal delegates work to an agent. Hindustan Unilever is the principal, and the independent retailer that sells its products is the agent.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q10",
+      "question_text": "According to resource dependence theory, which set of factors together determine an organization's level of dependence on a supplier?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Criticality, quantity, replaceability, and slack",
+        "B": "Trust, commitment, satisfaction, and loyalty",
+        "C": "Search cost, risk reduction, switching cost, and benefits",
+        "D": "Power, control, conflict, and negotiation"
+      },
+      "correct_option_label": "A",
+      "explanation": "Resource dependence is a function of how critical the resource is, the quantity needed, how replaceable the supplier is, and the slack available.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q11",
+      "question_text": "In the Morgan and Hunt KMV model of relationship marketing, what is the effect of high relationship termination costs on commitment?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "It decreases commitment to the relationship",
+        "B": "It has no effect on commitment",
+        "C": "It increases commitment to the relationship",
+        "D": "It increases uncertainty in the relationship"
+      },
+      "correct_option_label": "C",
+      "explanation": "In the KMV model, relationship termination costs have a positive effect on commitment: the costlier it is to leave, the more committed the partner stays.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q12",
+      "question_text": "Which type of buyer-seller exchange is characterized by high perceived risk of alternatives but low switching costs?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Transactional exchange",
+        "B": "Vulnerable exchange",
+        "C": "Relational buying",
+        "D": "Constrained relationship"
+      },
+      "correct_option_label": "B",
+      "explanation": "High perceived risk with low switching costs gives a vulnerable exchange: the buyer stays because alternatives look risky, but can leave easily. Low risk with high switching costs is the constrained relationship.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q13",
+      "question_text": "What is the correct sequence of steps in the IDIC framework for building one-to-one customer relationships?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Identify, interact, differentiate, customize",
+        "B": "Differentiate, identify, customize, interact",
+        "C": "Interact, identify, customize, differentiate",
+        "D": "Identify, differentiate, interact, customize"
+      },
+      "correct_option_label": "D",
+      "explanation": "IDIC stands for identify, differentiate, interact and customize, in that order.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q14",
+      "question_text": "On the ladder of loyalty, how do supporters typically differ from advocates in their behavior toward a brand?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Supporters actively promote the brand, advocates speak only when asked",
+        "B": "Supporters and advocates both avoid giving any recommendations",
+        "C": "Supporters are business customers, advocates are retail customers",
+        "D": "Supporters speak positively when asked, advocates actively promote the brand"
+      },
+      "correct_option_label": "D",
+      "explanation": "Supporters like the brand and speak well of it when asked. Advocates go further and actively recommend it on their own.",
+      "module": 2
+    },
+    {
+      "question_id": "CLA_M2_Q15",
+      "question_text": "In the Starbucks case, what ultimately ensures that AI-driven personalization translates into higher customer lifetime value rather than customer frustration?",
+      "question_type": "MCQ",
+      "options": {
+        "A": "Reducing the number of customers enrolled in the loyalty program",
+        "B": "Removing in-store Wi-Fi and digital ordering options",
+        "C": "Standardizing menu offerings identically across every store location",
+        "D": "Operational synergy that reliably delivers the promised personalized experience"
+      },
+      "correct_option_label": "D",
+      "explanation": "Personalised offers raise lifetime value only if stores, stock and digital ordering work together to deliver what was promised. The other options would weaken loyalty, digital access or personalisation.",
+      "module": 2
     }
   ]
 }

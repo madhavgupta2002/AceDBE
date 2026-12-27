@@ -13,6 +13,11 @@ import styles from './NotesReader.module.css';
 
 const SETTINGS_KEY = 'ace_dbe_notes_reader';
 
+/** The first words of an exam question, or of the case that introduces several, in a notes quote. */
+const QUESTION_START = /^[\s•]*(?:PYQ|CLA|Q|Case)\b/;
+/** Questions with more characters than this print at full width. */
+const LONG_QUESTION = 600;
+
 type NotesView = 'detailed' | 'short' | 'short-old';
 const NO_NOTES: Record<NotesView, string | null> = { detailed: null, short: null, 'short-old': null };
 const VIEW_LABELS: Record<NotesView, string> = { detailed: 'Detailed notes', short: 'Short notes', 'short-old': 'Short notes (old)' };
@@ -179,7 +184,7 @@ export default function NotesPage({ subjectCode }: { subjectCode: string }) {
     copy.querySelectorAll('blockquote').forEach(quote => {
       let block = quote;
       Array.from(quote.children).forEach(child => {
-        const startsQuestion = child.tagName === 'P' && /^\s*(?:PYQ|CLA|Q|Case)\b/.test(child.textContent ?? '');
+        const startsQuestion = child.tagName === 'P' && QUESTION_START.test(child.textContent ?? '');
         if (startsQuestion && child !== quote.firstElementChild) {
           const next = quote.cloneNode(false) as HTMLQuoteElement;
           block.after(next);
@@ -188,6 +193,35 @@ export default function NotesPage({ subjectCode }: { subjectCode: string }) {
         if (block !== quote) block.append(child);
       });
     });
+    // Questions only recap the notes above them, so set each run of them small and in two columns.
+    // A long answer can't share a row, so it takes the full width.
+    copy.querySelectorAll('blockquote').forEach(quote => {
+      if (!QUESTION_START.test(quote.textContent ?? '')) return;
+      if ((quote.textContent ?? '').length > LONG_QUESTION) {
+        quote.classList.add('print-long');
+        return;
+      }
+      const previous = quote.previousElementSibling;
+      if (previous?.classList.contains('print-questions')) {
+        previous.append(quote);
+        return;
+      }
+      const group = document.createElement('div');
+      group.className = 'print-questions';
+      quote.before(group);
+      group.append(quote);
+    });
+    copy.querySelectorAll('.print-questions').forEach(group => {
+      if (group.childElementCount === 1) group.classList.add('print-single');
+    });
+    // Start every module after the first on a new page, without the divider that came before it.
+    Array.from(copy.querySelectorAll('h1, h2'))
+      .filter(heading => /^\s*module\s+\d+/i.test(heading.textContent ?? ''))
+      .slice(1)
+      .forEach(heading => {
+        heading.classList.add('print-module');
+        if (heading.previousElementSibling?.tagName === 'HR') heading.previousElementSibling.remove();
+      });
     // Print quotes keep newlines, so drop the one that follows each <br> or lines get double spacing.
     copy.querySelectorAll('br').forEach(br => {
       const next = br.nextSibling;
@@ -220,6 +254,12 @@ export default function NotesPage({ subjectCode }: { subjectCode: string }) {
           blockquote { border-left: 3px solid #6366f1; padding: 3px 8px; margin: 4px 0; background: #f8f8ff; font-style: italic; color: #333; }
           blockquote p { white-space: pre-line; }
           blockquote > *:last-child { margin-bottom: 0; }
+          .print-questions { columns: 2; column-gap: 12px; margin: 4px 0; }
+          .print-questions.print-single { columns: 1; }
+          .print-questions blockquote, .print-long { font-size: 10px; line-height: 1.4; border-left-width: 2px; padding: 1px 6px; margin: 0 0 4px; font-style: normal; }
+          .print-questions p, .print-long p, .print-questions li, .print-long li { margin-bottom: 0; }
+          .print-questions details, .print-long details { margin: 0; }
+          .print-questions ul, .print-questions ol, .print-long ul, .print-long ol { margin: 0 0 0 12px; }
           table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 10px; }
           tr { page-break-inside: avoid; }
           th, td { border: 1px solid #d1d5db; padding: 3px 6px; text-align: left; color: #1a1a1a; }
@@ -252,9 +292,13 @@ export default function NotesPage({ subjectCode }: { subjectCode: string }) {
           [class*="bg-surface"], [class*="bg-slate"] { background: transparent !important; }
           .footer { position: fixed; bottom: 6mm; right: 8mm; font-size: 8px; color: #aaa; }
           @media print {
-            body { padding: 8mm 8mm; }
+            @page { margin: 10mm; @bottom-right { content: 'acedbe.in'; font: 8px Arial, sans-serif; color: #aaa; } }
+            body { padding: 0; line-height: 1.45; }
+            .footer { display: none; }
             h1, h2, h3, h4 { page-break-after: avoid; }
             pre, blockquote { page-break-inside: avoid; }
+            .print-long { page-break-inside: auto; }
+            .print-module { page-break-before: always; margin-top: 0; }
           }
         </style>
       </head>

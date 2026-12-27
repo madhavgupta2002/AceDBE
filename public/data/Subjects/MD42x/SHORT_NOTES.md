@@ -44,11 +44,8 @@
 > **CLA/PYQ:** According to C. Wright Mills, why do many "ordinary men" feel their private lives are a series of traps?
 > - **Their awareness is bounded by private orbits, while their lives are shaped by impersonal world changes** ✓
 >
-> **CLA:** Which of the following BEST defines Mills' sociological imagination?
-> - **Understanding how individual experiences are influenced by broader social and historical forces** ✓
->
-> **CLA:** Mills says that a sociological imagination helps to:
-> - **Understand history and biography and how the two relate** ✓
+> **CLA:** Which of the following BEST defines Mills' sociological imagination?<br>**Also asked:** Mills says that a sociological imagination helps to:
+> - **Understanding how individual experiences are influenced by broader social and historical forces** — history, biography, and how the two relate ✓
 >
 > **CLA:** [Select all] Mills would **NOT** agree with the following:
 > - **Air purifiers are a personal solution to a public issue** **AND** **The sociological imagination delinks the macro from the micro** ✓
@@ -173,8 +170,8 @@
 > **CLA:** How is the "Sovereign" or "Leviathan" created?
 > - **By every person agreeing to authorize and give up their right of governing themselves to one man or assembly** ✓
 >
-> **CLA/PYQ:** According to Hobbes, what happens to justice, injustice, and property in the natural state of war?
-> - **They do not exist because they require laws and a common sovereign power** ✓
+> **CLA/PYQ:** According to Hobbes, what happens to justice, injustice, and property in the natural state of war?<br>**Also asked:** According to Hobbes, when do justice and injustice begin to exist?
+> - **They do not exist in the natural state of war** — they begin only after a common sovereign power is established and laws are created ✓
 >
 > **PYQ:** What is the fundamental difference between a Right of Nature and a Natural Law?
 > - **A right is the freedom to do anything for self-preservation, while a law is a rule of reason that forbids destructive actions** ✓
@@ -331,9 +328,6 @@
 
 > **CLA:** How does Marx describe the "devaluation of the human world"?
 > - **It occurs in direct proportion to the increase in the value of the world of things** ✓
->
-> **CLA:** What central irony does Marx identify regarding the worker in a modern capitalist system?
-> - **The worker becomes a "wretched commodity" in inverse proportion to the power and magnitude of their production** ✓
 
 ---
 
@@ -435,11 +429,8 @@
 > **CLA:** What does Marx mean by the "alienation of labour"?
 > - **Labour becomes external and forced** ✓
 >
-> **CLA:** A factory worker produces luxury cars but cannot afford basic housing. According to Marx, this best illustrates:
+> **CLA/PYQ:** A car factory worker tightens the same two bolts on a chassis and has never seen a completed car. According to Marx, he experiences:<br>**Also asked:** A factory worker produces luxury cars but cannot afford basic housing. According to Marx, this best illustrates:
 > - **Alienation from the product of labour** ✓
->
-> **PYQ:** A car factory worker tightens the same two bolts on a chassis and has never seen a completed car. According to Marx, he experiences:
-> - **Alienation — he is separated from the product of his labor** ✓
 
 ---
 
@@ -561,10 +552,7 @@
   1. Not rich throwing off religion (Calvinism was *stricter*)
   2. Not minority status forcing trade (Catholic minorities in Germany did not dominate business)
 
-> **PYQ:** What does Weber define as the fundamental enemy that capitalism had to overcome?
-> - **Traditionalism** ✓
->
-> **PYQ:** An 18th-century textile owner raises piece-rates, and workers go home earlier once habitual needs are met. Weber labels this:
+> **PYQ:** What does Weber define as the fundamental enemy that capitalism had to overcome?<br>**Also asked:** An 18th-century textile owner raises piece-rates, and workers go home earlier once habitual needs are met. Weber labels this:
 > - **Traditionalism — prioritizing customary living standards over accumulating more income** ✓
 >
 > **PYQ:** Weber argues capitalism requires workers to perform work as an "absolute end in itself." What term does he use?
@@ -609,42 +597,6 @@
 
 ### Other tested points
 
-> **CLA:** According to C. Wright Mills, why do many "ordinary men" feel their private lives are a series of traps?
-> - **Their awareness is bounded by private orbits, while their lives are shaped by impersonal world changes** ✓
->
-> **CLA:** In the "Three Guiding Questions," what is the focus of the "Structure" question?
-> - **Which institutions matter here and how they connect** ✓
->
-> **CLA:** How does India's shift from "joint family" to "nuclear family" relate to Mills' theory?
-> - **It is a fact of contemporary history that shapes individual success and failure** ✓
->
-> **CLA:** In the "5-Step Mini-Framework," what is the purpose of Step 2: "Check for patterns"?
-> - **To see if the problem is repeating across many people, indicating a public issue** ✓
->
-> **CLA:** According to Coontz, how does the modern "love match" compare to historical models of marriage?
-> - **It is a historical anomaly that would have been seen as impractical for most of human history** ✓
->
-> **CLA:** In Medieval Europe, how was "courtly love" viewed in relation to marriage?
-> - **It was idealized as a form of love entirely separate from the practical alliances of marriage** ✓
->
-> **CLA:** What is Coontz's "Modern Paradox" of marriage?
-> - **By expecting a single relationship to satisfy all our needs, we have made the institution more fragile** ✓
->
-> **CLA:** How does power influence "Sleep Inequities"?
-> - **The ability to control the timing and environment of sleep is unevenly distributed based on social status** ✓
->
-> **CLA:** Why does the "Politics of Sleep" raise a "right not to sleep"?
-> - **Because advances in biomedicine (like Modafinil) could turn sleep into an optional commodity** ✓
->
-> **CLA:** What do Coontz's marriage history and Williams' sociology of sleep have in common?
-> - **Both demonstrate that seemingly "private" behaviors are shaped by history, institutions, and social rules** ✓
->
-> **CLA:** According to Hobbes, when do justice and injustice begin to exist?
-> - **Only after a common power is established and laws are created** ✓
->
-> **CLA:** How is the "Sovereign" or "Leviathan" created?
-> - **By every person agreeing to authorize and give up their right of governing themselves to one man or assembly** ✓
->
 > **CLA:** What does Adam Smith mean by "Universal Opulence"?
 > - **A state of abundance where even the poorest person benefits from the cooperation of thousands of specialized workers** ✓
 
@@ -732,11 +684,8 @@
 > **PYQ:** A student privately loves heavy metal music but publicly performs enthusiasm for classical concerts to fit her peer group. This illustrates:
 > - **Individual consciousness (personal tastes) alongside collective consciousness (shared norms) exerting pressure on behavior** ✓
 >
-> **CLA:** Differentiate mechanical solidarity from organic solidarity:
-> - **Mechanical is based on similarity, shared values, and collective consciousness**<br>**Organic is based on specialized roles and mutual interdependence** ✓
->
-> **CLA/PYQ:** Organic solidarity in modern society is primarily based on:
-> - **The specialized division of labor and mutual interdependence** ✓
+> **CLA/PYQ:** Differentiate mechanical solidarity from organic solidarity:<br>**Also asked:** Organic solidarity in modern society is primarily based on:<br>**Also asked:** What is the fundamental structural transition from pre-modern to modern industrialized societies?
+> - **Mechanical = similarity, shared values, and collective consciousness (pre-modern)<br>Organic = specialized division of labour and mutual interdependence (modern)** ✓
 >
 > **CLA:** Durkheim uses the analogy of a "living organism" to describe:
 > - **Organic solidarity** ✓
@@ -744,11 +693,8 @@
 > **CLA:** "Mechanical solidarity" is most found in which type of society?
 > - **Small, traditional villages or clans where everyone performs similar tasks** ✓
 >
-> **CLA/PYQ:** Why is criminal law most prevalent where the collective consciousness is very large (mechanical solidarity)?
-> - **Crimes are seen as a direct offense to the strong collective consciousness** ✓
->
-> **CLA:** An act is considered criminal, according to Durkheim, because it:
-> - **Offends strong and well-defined states of the collective consciousness** ✓
+> **CLA/PYQ:** An act is considered criminal, according to Durkheim, because it:<br>**Also asked:** Why is criminal law most prevalent where the collective consciousness is very large (mechanical solidarity)?
+> - **Crimes offend strong and well-defined states of the collective consciousness**, so criminal law dominates where it is very large ✓
 >
 > **PYQ:** What is the effect of collective consciousness on the concept of beauty?
 > - **Beauty is determined by collective approval** ✓
@@ -783,17 +729,11 @@
 > **PYQ:** How does Durkheim explain the shift from a segmentary structure to modern society?
 > - **Isolated clans come closer together and identities become more general** ✓
 >
-> **PYQ:** What is the fundamental structural transition from pre-modern to modern industrialized societies?
-> - **A shift from mechanical solidarity based on similarities to organic solidarity based on specialization** ✓
->
 > **CLA:** Why does Durkheim argue the transition to organic solidarity is "not automatic"?
 > - **It requires sufficient time for new laws and norms to form to regulate the new structure** ✓
 >
-> **CLA/PYQ:** How is "anomie" defined in Durkheim's typology and social change?
-> - **A pathological state of normlessness caused by lack of regulation when rapid change outpaces new rules** ✓
->
-> **PYQ:** Rapid rural-to-urban migration produces high depression, isolation, and suicide despite full employment. Durkheim attributes this to:
-> - **Anomie — the breakdown of shared norms and collective bonds** ✓
+> **CLA/PYQ:** How is "anomie" defined in Durkheim's typology and social change?<br>**Also asked:** Rapid rural-to-urban migration produces high depression, isolation, and suicide despite full employment. Durkheim attributes this to:
+> - **A pathological state of normlessness — breakdown of shared norms and bonds when rapid change outpaces new rules** ✓
 >
 > **PYQ:** Which of the following is a consequence of "anomie" noted by Durkheim?
 > - **A rise in suicides among individuals** ✓
@@ -836,17 +776,14 @@
   - Durkheim saw scapegoating Dreyfus as a desperate bid to restore **mechanical solidarity** by punishing a designated **"other"**
   - His eventual exoneration via rational justice/evidence pointed toward **organic solidarity**
 
-> **CLA:** What is "collective effervescence" (group fizz)?
-> - **An intense shared emotion that makes individuals feel part of a greater whole** ✓
+> **CLA/PYQ:** What is "collective effervescence" (group fizz)?<br>**Also asked:** After a terrorist attack, citizens put up flags and hold candlelight vigils—even strangers feeling united. Durkheim calls this:
+> - **An intense shared emotion that makes individuals feel part of a greater whole, recharging the collective consciousness** ✓
 >
 > **CLA:** Why is "group fizz" important even in organic solidarity (modern) societies?
 > - **It is necessary for solidarity to be preserved and felt by individuals** ✓
 >
 > **CLA:** Which is an example of "Integration" in a modern society with a high division of labor?
 > - **Celebrating rituals or "collective effervescence" events that bring people together** ✓
->
-> **PYQ:** After a terrorist attack, citizens put up flags and hold candlelight vigils—even strangers feeling united. Durkheim calls this:
-> - **Collective effervescence — a shared emotional experience recharging the collective consciousness** ✓
 >
 > **CLA:** How did France's response to the Dreyfus Affair reflect a transition in solidarity?
 > - **An attempt by a changing society to restore mechanical solidarity by punishing a designated "other"** ✓
@@ -936,11 +873,8 @@
 > **PYQ:** If a large percentage of people do not vote in a democracy, what would Hornsby argue is the cause?
 > - **A failure of socialization into the norms of a democratic society** ✓
 >
-> **CLA:** According to Anne Hornsby, online communities develop solidarity by using:
-> - **Both regulation (rules/enforcement) and integration (rituals/meetings)** ✓
->
-> **PYQ:** An online gaming community bans offensive language, publicly shames cheaters, and runs weekly veteran-led co-op missions. This exemplifies:
-> - **Both regulation (rules enforced by shaming) and integration (cooperative rituals building belonging)** ✓
+> **CLA/PYQ:** According to Anne Hornsby, online communities develop solidarity by using:<br>**Also asked:** An online gaming community bans offensive language, publicly shames cheaters, and runs weekly veteran-led co-op missions. This exemplifies:
+> - **Both regulation (rules, shaming/enforcement) and integration (rituals, meetings, cooperative missions)** ✓
 
 ---
 
@@ -1042,11 +976,8 @@
 > **CLA:** How is "social capital" defined in Bourdieu's framework?
 > - **Resources linked to a durable network of institutionalized relationships or group membership** ✓
 >
-> **PYQ:** While serving in Algeria, Bourdieu transferred from a dangerous unit to clerical work through connections. This illustrates:
-> - **Social Capital** ✓
->
-> **PYQ:** Graduate A has a family connection giving an interview tip; Graduate B has a higher GPA and no connections. Graduate A's advantage illustrates:
-> - **Social capital — a larger network whose members hold relevant capital (information and access) that can be mobilized** ✓
+> **PYQ:** While serving in Algeria, Bourdieu transferred from a dangerous unit to clerical work through connections. This illustrates:<br>**Also asked:** Graduate A has a family connection giving an interview tip; Graduate B has a higher GPA and no connections. Graduate A's advantage illustrates:
+> - **Social capital** — a network whose members hold relevant capital (e.g. information) ✓
 >
 > **PYQ:** What two core elements directly dictate the volume and efficacy of an individual's social capital?
 > - **The size of the network mobilized and the specific volume of capital possessed by each member** ✓
@@ -1092,11 +1023,8 @@
 > **PYQ:** What is an "unmeant gesture" in Goffman's dramaturgical theory?
 > - **An accidental action that disrupts the formal aura or consensus of a performance** ✓
 >
-> **CLA:** What is "dramaturgical discipline" as a defensive practice?
-> - **Suppressing spontaneous feelings to remain poised, functional, and emotionally detached (affective dissociation)** ✓
->
-> **PYQ:** A customer service agent stays calm while shouted at (or a furious employee adjusts uniform and smiles at clients). This practices:
-> - **Dramaturgical discipline** ✓
+> **CLA/PYQ:** What is "dramaturgical discipline" as a defensive practice?<br>**Also asked:** A customer service agent stays calm while shouted at (or a furious employee adjusts uniform and smiles at clients). This practices:
+> - **Dramaturgical discipline — suppressing spontaneous feelings to stay poised, functional, and emotionally detached** ✓
 >
 > **PYQ:** A software team discovers a major bug before a client pitch, speaks confidently in the meeting, and discusses it privately after. This represents:
 > - **Dramaturgical loyalty** ✓
@@ -1120,11 +1048,8 @@
   - Contemporary scholars (**Goffman**, **Garfinkel**) highlight **dissent / speaking up**—avoiding the **"banality of evil"** (Nazi bureaucrats just "doing their small part") or silent tolerance of harassment/unethical acts out of dramaturgical loyalty
 - **Giddens' Structuration Theory:** **External structures** (institutions, norms) and **individual agency** continuously shape each other. Social change happens when individuals **collectively break existing norms** and enact a new social reality.
 
-> **CLA:** In Giddens' "Structuration" theory, how does society change?
-> - **Through the constant interaction between external structures and individual agency** ✓
->
-> **PYQ:** How does social change occur according to Structuration theory?
-> - **Through the collective choice of individuals to break existing norms and enact a new social reality** ✓
+> **CLA/PYQ:** In Giddens' "Structuration" theory, how does society change?<br>**Also asked:** How does social change occur according to Structuration theory?
+> - **Constant interaction between structures and individual agency** — individuals collectively break existing norms and enact a new social reality ✓
 
 ---
 
