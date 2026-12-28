@@ -1,0 +1,26 @@
+<!doctype html><meta charset=utf-8>
+<link rel=stylesheet href="../kit.css"><link rel=stylesheet href="../katex/katex.min.css">
+<script src="../katex/katex.min.js"></script><script src="../katex/contrib/auto-render.min.js"></script><script src="../kit.js"></script><script src="../icons.js"></script><script src="../lib.js"></script>
+<body>
+<script>
+// Each scene is one library visual. In a real topic give items `at:'beat|phrase'` so they appear with the voice.
+SECTION='Library gallery';
+scene('g1','chain: a process or cause and effect',t=>chain(t,[{title:'Order placed',sub:'Customer clicks buy',icon:'shopping-cart'},{title:'Packed',sub:'Warehouse picks it',icon:'package',tone:'green'},{title:'Shipped',sub:'Courier collects',icon:'truck'},{title:'Late',sub:'Trust falls',icon:'frown',tone:'red'}],{y:380,h:260}));
+scene('g2','grid: a set of parallel items',t=>grid(t,['store','users','banknote','globe','shield','lightbulb'].map((i,n)=>({title:'Item '+(n+1),sub:'One short line about it',icon:i,tone:n==1?'green':'plain'})),{cols:3}));
+scene('g3','steps: numbered rows',t=>steps(t,[{title:'Set the goal',sub:'What should change, by when'},{title:'Measure today',sub:'Collect the starting number'},{title:'Act and compare',sub:'Did it move?',tone:'red'}],{rowH:150}));
+scene('g4','cycle: a loop that repeats',t=>cycle(t,[{title:'Plan'},{title:'Do'},{title:'Check'},{title:'Act',tone:'green'}],{mid:'Repeat'}));
+scene('g5','pyramid: levels',t=>pyramid(t,[{title:'Top',note:'Few people'},{title:'Middle',note:'Translates plans',tone:'blue'},{title:'Base of the firm',note:'Most of the work',tone:'plain'}]));
+scene('g6','hbars: compare amounts',t=>hbars(t,[{label:'Search ads',v:62,text:'62%'},{label:'Social',v:28,text:'28%',tone:'blue'},{label:'Email',v:10,text:'10%',tone:'red'}]));
+scene('g7','vbars: compare amounts',t=>vbars(t,[{label:'2022',v:4,tone:'mid'},{label:'2023',v:6,tone:'mid'},{label:'2024',v:9}]));
+scene('g8','quad: a 2x2 matrix',t=>quad(t,[{title:'Question mark',sub:'Invest or drop',tone:'amber'},{title:'Star',sub:'Invest to grow',tone:'green'},{title:'Dog',sub:'Exit',tone:'red'},{title:'Cash cow',sub:'Fund the others',tone:'blue'}],{xl:'Market share',yl:'Market growth'}));
+scene('g9','tree: a hierarchy or classification',t=>tree(t,{title:'Data',tone:'dark',kids:[{title:'Numbers',kids:[{title:'Discrete',sub:'Counted'},{title:'Continuous',sub:'Measured'}]},{title:'Categories',kids:[{title:'Nominal'},{title:'Ordinal',tone:'green'}]}]}));
+scene('g10','venn: overlap',t=>venn(t,{title:'Desirable',items:['Customers want it']},{title:'Feasible',items:['We can build it']},{title:'Build this'}));
+scene('g11','timeline: events in order',t=>timeline(t,[{year:'1651',title:'Leviathan',sub:'Hobbes'},{year:'1762',title:'Social contract',sub:'Rousseau'},{year:'1776',title:'Wealth of Nations',sub:'Smith'},{year:'1959',title:'Sociological imagination',sub:'Mills'}]));
+scene('g12','versus: two things side by side',t=>versus(t,{title:'Outbound',icon:'megaphone',items:[{text:'The firm starts the talk'},{text:'Interrupts people who may not care'}]},{title:'Inbound',icon:'search',items:[{text:'The customer starts the talk'},{text:'Found when they are looking'}]},{h:480}));
+scene('g13','net: people, firms or variables and their links',t=>net(t,{a:{x:400,y:380,title:'Firm',icon:'factory',h:150},b:{x:1500,y:380,title:'Customer',icon:'user',h:150},c:{x:950,y:800,title:'Platform',tone:'green'}},[{a:'a',b:'b',label:'sells'},{a:'b',b:'c',label:'data',tone:'blue'},{a:'c',b:'a',label:'insight',tone:'green'}]));
+scene('g14','axes, curve, area, normPdf: distributions and functions',t=>{const g=axes({x0:-3.5,x1:3.5,y0:0,y1:.45,w:1200,xt:[-2,0,2],xl:'z'});return area(g,normPdf,1.645,3.5,{f:C.redmid})+g.s+curve(g,normPdf)+tx(g.X(2.1),g.Y(.14),'5%',{z:36,w:700,f:C.red})});
+scene('g15','axes, dot, ln: scatter with a line',t=>{const g=axes({x0:0,x1:10,y0:0,y1:10,w:1200,xt:[2,4,6,8],yt:[2,4,6,8],xl:'Hours studied',yl:'Score'});return g.s+[[1,2.2],[2,2.7],[3,4.4],[4,4.1],[5,5.9],[6,6.2],[7,7.8],[8,7.7],[9,9]].map(p=>dot(g,...p)).join('')+ln(g.X(.5),g.Y(1.6),g.X(9.6),g.Y(9.5),{s:C.red,sw:5})});
+scene('g16','table (html, rows on cue)',null,table(['Test','Use it when','Example'],[{at:'g16',c:['Chi-square','Two categories','Region and brand']},{at:'g16',c:['Mann-Whitney','Two separate groups','Old and new page']}],{w:[25,40,35]}));
+scene('g17','traps: wrong claim struck out, right one below',t=>traps(t,[{at:'g17',fix:'g17',wrong:'A bigger sample removes bias',right:'It only shrinks random error'},{at:'g17',fix:'g17',wrong:'Correlation proves cause',right:'A third factor may drive both'}]));
+scene('g18','box, person, icon, big, para, tick, cross, ar: build your own',t=>person(300,480)+person(420,480,C.blue)+person(540,480,C.red,.8)+ar(640,480,840,480,{sw:5})+box(870,390,360,180,'Manager',{sub:'decides',tone:'dark'})+icon('scale',1420,480,140,C.amber)+big(1660,520,'42%','stay')+tick(300,700)+cross(420,700)+para(560,700,900,'para wraps longer text to the width you give it, for the few places where a label needs two lines.',{z:32}));
+</script>

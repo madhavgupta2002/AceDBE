@@ -36,7 +36,7 @@ Our own revision videos (YouTube playlist per subject, one video per module) are
 
 **Tests** (`scripts/*.test.cjs`) use `node:test` and load real `lib/*.ts` modules by transpiling with the TypeScript compiler into a `vm` sandbox with injected fake `localStorage`/Supabase and an explicit dependency allowlist. A new `require`/`import` in a tested `lib/` module throws "Unexpected dependency" until the test supplies it.
 
-`tools/` (extensions, LLM prompts for generating notes/transcribing questions, Python helpers) is content tooling outside the app build.
+`tools/` (extensions, LLM prompts for generating notes/transcribing questions, Python helpers) is content tooling outside the app build. Narrated revision videos (plan, build, render, YouTube, playlist entry): follow `tools/revision-videos/WORKFLOW.md`.
 
 ## Content workflows
 

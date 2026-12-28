@@ -11,7 +11,7 @@ const REVISION_PLAYLISTS: Record<string, RevisionPlaylist> = {
   },
   DS41x: {
     playlistId: 'PLSBF68ZLDZ7M',
-    videos: ['U3GVkd8Nwo8', 'Y8pWSJ0rMn0', 't4fMkAgdm2o', 'sdElXBjPP5U'],
+    videos: ['WOtSX_-O_Dg', 'oXVkAdyhuk0', 'oXDdTpL3axE', 'hh9Yxj8mrBY'],
   },
   ST41x: {
     playlistId: 'PLc3_AMje79iU',

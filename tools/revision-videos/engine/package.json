@@ -1,0 +1,6 @@
+{
+  "name": "revision-videos-engine",
+  "private": true,
+  "description": "Playwright drives headless Chromium for rendering. KaTeX (MIT), Lucide icons (ISC) and the Inter font (OFL) are bundled.",
+  "dependencies": { "playwright-core": "1.66.1" }
+}

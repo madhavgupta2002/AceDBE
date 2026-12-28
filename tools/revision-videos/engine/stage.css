@@ -1,0 +1,12 @@
+@font-face{font-family:Inter;src:url(fonts/inter-variable.woff2);font-weight:100 900}
+:root{--bg:#f1ede5;--sheet:#fffcf6;--line:#d3ccbe;--head:#232f33;--text:#3f464b;--muted:#656d70;--green:#17634b;--greenbg:#dfeae0;--blue:#31568a;--red:#b0402b;--redbg:#f5e0d8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--text);font:400 32px/1.35 Inter,"Helvetica Neue",Arial,sans-serif}
+.scene{position:absolute;inset:0;opacity:0}
+.crumb{position:absolute;left:96px;top:52px;font-size:26px;color:var(--muted)}
+h1{position:absolute;left:96px;top:92px;font-size:58px;font-weight:700;letter-spacing:-.02em;color:var(--head);line-height:1.15}
+#bar{position:absolute;left:0;bottom:0;height:8px;background:var(--green)}
+svg{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:visible}
+svg text{font-family:Inter,"Helvetica Neue",Arial,sans-serif;fill:var(--text)}
+.abs{position:absolute}
+b{color:var(--head);font-weight:650}
